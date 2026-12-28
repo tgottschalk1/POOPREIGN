@@ -9,6 +9,9 @@ no permission needed. Pull requests and issues are welcome too. Agents start at 
 
 - **Needs [Daybreak](https://www.nexusmods.com/eldenringnightreign)** (2.1.9 Hotfix-1), a separate mod with its own download.
   None of its files are in here.
+  Daybreak itself needs the Forsaken Hollows DLC. This project is **not made, approved or supported by the Daybreak team**, who
+  use no AI and ask that their work is not included in other mods: do not publish their files or a merged version, and do not
+  ask them for help with this.
 - **No game files are in here.** Models, animations, textures and sounds from other games are not included. The tools
   read them from your own installed copies and convert them on your PC.
 - Setup and building: [docs/COLLABORATING.md](docs/COLLABORATING.md). Credits: [CREDITS.md](CREDITS.md).
