@@ -187,7 +187,7 @@ struct Arena2DEntry { std::string id, name; };
 // Everything the Weapons page can give, read from the data files: Nightwatch guns (data/weapons/nw_*.json), call-ins
 // (data/nightwatch_callins.json), Minecraft (mc_*), Valheim (vh_*), MHW (mhw_* and variants.json), the ELDEN RING imports
 // (er_weapons.json) and any other file with a "weapon" entry. "Give" applies the item's trigger SpEffect; its award event in
-// common.emevd (standalone: tools/lab/install_lab_warps.py, addon: tools/daybreak/encounters_stream.py) hands over the
+// common.emevd (standalone: tools/lab/install_lab_warps.py, addon: tools/streams/encounters_stream.py) hands over the
 // item lot. The addon lists its award triggers in data/weapons/awards.json: what this build cannot give is not offered.
 enum class GiveGroup { Nightwatch, CallIns, Minecraft, Valheim, MonsterHunter, EldenRing, Other };
 constexpr std::array<const char*, 7> kGiveGroups{"Guns", "Strikes (single use)", "Minecraft", "Valheim", "Monster Hunter", "Elden Ring",
@@ -290,10 +290,12 @@ std::string GiveCallIn(const ImportedWeapon& item) {
 }
 const std::vector<Arena2DEntry>& Arenas2D(const std::wstring& root) {
     static std::vector<Arena2DEntry> list;
-    if (!list.empty()) return list;
-    for (size_t i = 0; i < kHollowKnightArenas.size(); ++i) list.push_back({kHollowKnightArenas[i], kHollowKnightNames[i]});
-    std::vector<Arena2DEntry> silk;
+    static bool read = false;
+    if (std::exchange(read, true)) return list;
     std::error_code ec;
+    for (size_t i = 0; i < kHollowKnightArenas.size(); ++i)  // a package may come without them
+        if (fs::exists(fs::path(root) / "data/arenas" / (std::string(kHollowKnightArenas[i]) + ".json"), ec)) list.push_back({kHollowKnightArenas[i], kHollowKnightNames[i]});
+    std::vector<Arena2DEntry> silk;
     for (const auto& f : fs::directory_iterator(fs::path(root) / "data/arenas", ec)) {
         const std::string stem = f.path().stem().string();
         if (f.path().extension() != ".json" || !stem.starts_with("hollow_knight_silksong_")) continue;
@@ -312,6 +314,7 @@ const std::vector<Arena2DEntry>& Arenas2D(const std::wstring& root) {
     }
     std::sort(terra.begin(), terra.end(), [](const auto& a, const auto& b) { return a.name < b.name; });
     list.insert(list.end(), terra.begin(), terra.end());
+    if (list.empty()) log::Info("arena2d: no 2D fights in this package");
     return list;
 }
 
@@ -457,7 +460,7 @@ struct State {
     SourceEvents events;              // original EMEVD self-effect rules (ER imports)
     bool animationTesting = false;
     // Applying an arena trigger SpEffect only succeeds as far as the SpEffect: the WarpToMap itself lives in
-    // mod/event/common.emevd.dcx (standalone: tools/lab/install_lab_warps.py, addon: tools/daybreak/encounters_stream.py). With that file absent the Lab still reported
+    // mod/event/common.emevd.dcx (standalone: tools/lab/install_lab_warps.py, addon: tools/streams/encounters_stream.py). With that file absent the Lab still reported
     // "trigger applied" and every test silently ran where the player already stood - the 2026-11-02 DS2 projectile
     // batch spent an hour in the Roundtable Hold believing it was in m16. Re-check the position and say so instead.
     float warpCheck = -1;
@@ -809,6 +812,7 @@ void LoadNightlordTests() {
     g.nightlords.clear();g.nightlordGraphs.clear();
     try {
         const auto path=fs::path(g.root)/"data/poopreign";
+        if(!fs::exists(path/"custom_nightlords.json"))return;   // developer list, not in every package
         const auto designs=nlohmann::json::parse(std::ifstream(path/"custom_nightlords.json"));
         nlohmann::json cached=nlohmann::json::object();
         if(std::ifstream file(path/"nightlord_lab.json");file)cached=nlohmann::json::parse(file);
@@ -1429,6 +1433,7 @@ void Process(const Command& c) {
             Despawn("entering empty 2D arena");
             std::string message;
             const auto& arenas=Arenas2D(g.root);
+            if (arenas.empty()) { Say("This package has no 2D fights"); break; }
             const int index=std::clamp(c.arg,0,int(arenas.size())-1);
             if (arena2d::Enter(message,arenas[size_t(index)].id.c_str())) { g.menuOpen = false; platform::overlay::SetMouseInput(false); }
             Say(message);

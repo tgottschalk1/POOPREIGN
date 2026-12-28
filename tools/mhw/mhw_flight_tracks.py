@@ -1,7 +1,7 @@
 """Root travel and body height of every clip of a built flyer, for BossControllerTests --mhw-flight, and a check of the
 flight locomotion loops and chains (height pops at loop / clip boundaries, hover clips used as glides).
 
-    tools/.venv/Scripts/python.exe tools/mhw/mhw_flight_tracks.py [--root extracted/daybreak/mhw_ai_f24/bosses] [em002=c6700-... ...]
+    tools/.venv/Scripts/python.exe tools/mhw/mhw_flight_tracks.py [--root extracted/streams/mhw_ai_f24/bosses] [em002=c6700-... ...]
 Writes extracted/mhw/flight/tracks/<registry id>.json: {"<clip>": {"step": s, "x": [], "z": [], "y": [], "loop": bool}} (metres, turning
 frame, z forward negative). Default build: the newest one of the monster holding a build_report.json.
 """
@@ -49,7 +49,7 @@ def tracks(em, build):
 
 def main():
     args = dict(a.split("=") for a in sys.argv[1:] if "=" in a)
-    root = Path(sys.argv[sys.argv.index("--root") + 1]) if "--root" in sys.argv else ROOT / "extracted/daybreak/mhw_ai_f24/bosses"
+    root = Path(sys.argv[sys.argv.index("--root") + 1]) if "--root" in sys.argv else ROOT / "extracted/streams/mhw_ai_f24/bosses"
     dst = ROOT / "extracted/mhw/flight/tracks"; dst.mkdir(parents=True, exist_ok=True)
     for em, (name, chr_id) in FLYERS.items():
         build = ROOT / "extracted/mhw/build" / args[em] if em in args else newest(chr_id)

@@ -103,6 +103,7 @@ Book ReadBook(const std::wstring& root) {
             if (const auto it = e.find("spawn"); it != e.end() && it->is_string()) ids.push_back(*it);
             for (const auto& a : e.value("also", std::vector<std::string>())) ids.push_back(a);
             std::error_code ec;
+            b.enemies[i].model.clear();   // stays empty when this package has no model for it
             for (const auto& id : ids) if (fs::exists(ModelFile(id), ec)) { b.enemies[i].model = id; break; }
         }
         for (const auto& e : j.at("weapons")) b.weapons.push_back({e.at("id"), e.at("group"), e.at("name"), "weapon", e.value("where", ""), e.value("text", "")});
@@ -356,7 +357,10 @@ void DrawEntry(ImVec2 at, ImVec2 size, const codex::Store& store, bool weapons) 
     if (it == all.end()) return;
     const auto& e = *it;
     auto* dl = ImGui::GetWindowDrawList();
-    const ImVec2 a(at.x, at.y), b(at.x + size.x, at.y + size.y - 300 * k);
+    // an entry without a model or picture in this package gets no frame: its text starts at the top
+    const bool bare = !weapons && e.model.empty() && !u.sprites.contains(e.id);
+    const ImVec2 a(at.x, at.y), b(at.x + size.x, bare ? at.y - 14 * k : at.y + size.y - 300 * k);
+    if (!bare) {
     dl->AddRectFilledMultiColor(a, b, IM_COL32(84, 72, 56, 255), IM_COL32(60, 51, 40, 255), IM_COL32(24, 20, 16, 255), IM_COL32(36, 30, 23, 255));
     dl->AddRect(a, b, kGoldDim);
     // the model
@@ -396,6 +400,7 @@ void DrawEntry(ImVec2 at, ImVec2 size, const codex::Store& store, bool weapons) 
         if (shown) Text({b.x - Width(15, "Drag to turn, wheel to zoom") - 12 * k, b.y - 24 * k}, 15, IM_COL32(214, 200, 170, 120), "Drag to turn, wheel to zoom");
     }
     if (!shown) { const std::string t = waiting ? "Loading..." : "No picture yet"; Text({(a.x + b.x - Width(20, t)) / 2, (a.y + b.y) / 2 - 10 * k}, 20, kDim, t); }
+    }
 
     // name and text
     float y = b.y + 14 * k;

@@ -8,7 +8,7 @@ import math
 import sys
 import time
 
-sys.path.insert(0, r"C:\GameMashups\NightreignBossMashup\tools\reflab\ror2")
+sys.path.insert(0, r"C:\GameMashups\PoopreignSolo_src\tools\reflab\ror2")
 import reflab
 
 tag, master, state, machine, dist, ts, times = sys.argv[1:8]

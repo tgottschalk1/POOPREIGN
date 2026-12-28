@@ -22,7 +22,7 @@ int main(int argc, char** argv) {
     Check(std::equal(t.enemyGroups.begin(), t.enemyGroups.end(), codex::kEnemies.begin(), codex::kEnemies.end()), "enemy games in the same order");
     Check(std::equal(t.weaponGroups.begin(), t.weaponGroups.end(), codex::kWeapons.begin(), codex::kWeapons.end()), "weapon sets in the same order");
     Check(!t.nights.empty() && !t.places.empty() && !t.stand.empty(), "codex data is there");
-    Check(codex::Group("ror2.titan") == 10 && codex::Group("er.morgott") == 2 && codex::Group("granny.granny") == 17 && codex::Group("nr.c4900") == 0 && codex::Group("x.y") == -1, "registry ids");
+    Check(codex::Group("ror2.titan") == 9 && codex::Group("er.morgott") == 1 && codex::Group("granny.granny") == 16 && codex::Group("nr.c4900") == 0 && codex::Group("x.y") == -1, "registry ids");
     std::map<int, std::map<int, int>> patternOf;
     std::map<int, std::pair<int, int>> lot;       // row -> (site, pattern)
     for (const auto& s : t.sites) for (const auto& l : s.lots) lot[l.row] = {s.id, l.pattern};
@@ -56,7 +56,7 @@ int main(int argc, char** argv) {
                         const auto mask = t.PlaceOf(site, int(w.value));
                         const auto it = std::find_if(t.sites.begin(), t.sites.end(), [&](const auto& x) { return x.id == site; });
                         const bool ours = it != t.sites.end() && Has(it->ours, int(w.value));
-                        if (off & ~3ull) if (ours) Check(!(mask & off), "a switched off camp " + std::to_string(site) + "/" + std::to_string(w.value));
+                        if (off & ~1ull) if (ours) Check(!(mask & off), "a switched off camp " + std::to_string(site) + "/" + std::to_string(w.value));
                         if (ours) Check(once[{site, pattern}].insert(int(w.value)).second, "one of our camps twice in a layout");
                     }
                 }
@@ -80,7 +80,7 @@ int main(int argc, char** argv) {
     std::filesystem::remove_all(file.parent_path());
     codex::Store a;
     Check(!a.Load(file), "no file yet");
-    a.off = codex::Mask(false, 10) | codex::Mask(true, 3);
+    a.off = codex::Mask(false, 9) | codex::Mask(true, 3);
     a.Put({"enemy:ror2.titan", "Stone Titan", "too \"strong\"\nin loop 1", 2});
     a.Put({"game:hd2", "Helldivers 2", "", 1});
     a.Put({"enemy:ror2.titan", "Stone Titan", "fine now", 3});

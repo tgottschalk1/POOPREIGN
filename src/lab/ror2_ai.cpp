@@ -164,7 +164,7 @@ std::shared_ptr<const Ror2Config> LoadRor2(const std::string& path, const std::v
     if (!input) throw std::runtime_error("missing " + path);
     const auto j = nlohmann::json::parse(input, nullptr, true, true);
     auto c = std::make_shared<Ror2Config>();
-    c->raid = j.value("daybreak_raid", false);
+    c->raid = j.value("run_raid", false);
     c->phaseHealth = j.value("phase_health", false);
     c->sweepEnd = j.value("sweep_end", -1);
     c->stealItems = j.value("steal_items", false);

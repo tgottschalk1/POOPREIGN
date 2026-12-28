@@ -13,7 +13,7 @@ from pathlib import Path
 import struct
 
 ROOT = Path(__file__).resolve().parents[2]
-TEST = Path("C:/GameMashups/PoopreignTest")
+TEST = Path("C:/GameMashups/PoopreignSoloTest")
 # collection, clip
 KNIGHT = {
     "absolute_radiance": ("Radiance Cln", "Idle"), "failed_champion": ("False Knight", "Idle"), "god_tamer": ("Lobster Lancer Cln", "Lobster Idle"),

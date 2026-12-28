@@ -1,5 +1,5 @@
 #pragma once
-// Pile-up Nightlord fights of the endless run (Daybreak addon; data/poopreign/finales.json, docs/FINALES.md).
+// Pile-up Nightlord fights of the endless run (data/poopreign/finales.json, docs/FINALES.md).
 // From loop 2 on the Nightlord can bring a crowd: it stands frozen and unhurt while the crowd fights, then it is
 // released, weakened. Its own fight, death, victory and rewards stay entirely the game's. Whatever goes wrong with
 // the crowd, the Nightlord is released at full strength and the run goes on.

@@ -1,0 +1,15 @@
+CREDITS
+
+ELDEN RING NIGHTREIGN belongs to FromSoftware and Bandai Namco. This is a free fan project, not connected to or
+approved by them. The edited game files in mod/ are the game's own files with this project's additions.
+
+Made by AI agents (mostly Claude, some Codex), directed by tgottschalk1.
+Code contributions: Lasador.
+
+Inside the program (licences in the folder "licenses"):
+  Dear ImGui (Omar Cornut and contributors), MinHook (Tsuda Kageyu), JSON for Modern C++ (Niels Lohmann), miniaudio (David Reid)
+
+Used to build it, not included:
+  me3 (garyttierney and contributors), Smithbox, SoulsFormats, Soulstruct (Grimrukh)
+
+If your work is in here and you are missing from this list, write to the project page and it will be fixed.

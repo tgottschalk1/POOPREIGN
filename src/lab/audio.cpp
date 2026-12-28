@@ -231,7 +231,7 @@ void UpdateEncounterMusic(float dt,const std::vector<MusicCandidate>& candidates
     for(const auto& c:candidates) {
         if(!c.engaged || (!c.alive && !c.pending) || c.distance>65)continue;
         if(!s.musicCatalog.contains(c.registry)) {
-            if(s.musicMissing.insert(c.registry).second)
+            if(!c.registry.starts_with("vanilla.") && s.musicMissing.insert(c.registry).second)   // the game's own bosses keep the game's music
                 log::Warn("audio: {} engaged but has no installed verified source music; no substitution",c.registry);
             continue;
         }

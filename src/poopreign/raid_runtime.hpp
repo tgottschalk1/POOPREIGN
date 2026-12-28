@@ -1,6 +1,6 @@
 #pragma once
 // The endless run's invasions in the running game (raid_director.hpp on live data). Active only when
-// data/poopreign/invasions_active.json exists, which only the Daybreak addon ships; invasion_runtime.cpp hands over then.
+// data/poopreign/invasions_active.json exists, which only the endless run ships; invasion_runtime.cpp hands over then.
 #include <string>
 #include <vector>
 #include "poopreign/invasion_runtime.hpp"

@@ -1,13 +1,13 @@
 """Nightreign's own explosions for strikes and rockets (docs/GUNS_V2.md):
   DATA/nightwatch_fx.json           section "native" (effects by name, bullets of every strike) and the st_* sounds; everything else in the file is kept
-  DATA/nightwatch_strike_rows.json  Bullet + AtkParam_Pc rows for stage_rows.py ({"rows": [...]}, format of tools/daybreak/regulation.py)
+  DATA/nightwatch_strike_rows.json  Bullet + AtkParam_Pc rows for stage_rows.py ({"rows": [...]}, format of tools/streams/regulation.py)
   docs/GUNS_V2.md                   the table below the last heading
 usage: tools/.venv/Scripts/python.exe tools/nightwatch/strikes/make_native.py [--data data]     (run again after make_fx_json.py: that one drops the section)
-Reads Daybreak's tables, checks every donor row, field and effect file; writes nothing if one is wrong."""
+Reads the game's tables, checks every donor row, field and effect file; writes nothing if one is wrong."""
 import json, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT/"tools/daybreak"))
+sys.path.insert(0, str(ROOT/"tools/streams"))
 import regulation as R  # noqa: E402
 from param_codec import schema_for  # noqa: E402
 DATA = ROOT/(sys.argv[sys.argv.index("--data")+1] if "--data" in sys.argv else "data/guns_v2")
@@ -16,7 +16,7 @@ BANK = ROOT/"extracted/critical_vfx_assets/sfxbnd_commoneffects.ffxbnd.dcx.unpac
 # name: (effect, bullet row it was found on, whose attack that is, metres (radius of that attack), its own sound, what for)
 E = dict(
     blast_small=(300125, 13030001, "Fire Pot, the thrown pot's blast", 4, 300122, "Iron Rain; a round that bursts"),
-    blast_flame=(524008, 100091105, "burst of a charged Flame Sling; also an unnamed enemy's fire burst", 2, 524008, "smaller than the pot, no smoke"),
+    blast_flame=(524008, 10601050, "burst of a charged Flame Sling", 2, 524008, "smaller than the pot, no smoke"),
     blast_medium=(524028, 10610051, "charged Giantsflame Take Thee (the Fire Giant's flame)", 3.5, 524028, "Scatterwing; a light rocket"),
     barrel=(800140, 87001000, "EXPLOSIVE BARREL: AssetEnvironmentGeometryParam 217060, 217062-217065, 568451, 4698 break into bullet 87001000", 5, 800140, "Marching Thunder, Talon Volley, ring of Widowbell; rockets"),
     enemy_fireblast=(800601, 100911, "enemy or trap blast without a name; leaves ground_fire behind", 4, 800601, "alternative to the barrel with burning ground"),
@@ -26,7 +26,7 @@ E = dict(
     fire_column=(450342, 2031, "Taker's Flames (Rykard's Blasphemous Blade): pillar of fire about 12 m high, 1.2 s", 1.7, 450342, "foot of Skyfire Lance, Judgement Spike"),
     ground_fire=(800602, 100912, "burning ground left by enemy_fireblast", 5, 800602, "burns 3 s with its bullet; then ends by itself"),
     ground_magma=(450012, 2015, "Eruption, lava pool", 1.5, 524504, "burns as long as its bullet lives (4 s there)"),
-    dust_small=(690003, 205260232, "golem stomp: dust ring", 3.5, 0, "under small blasts"),
+    dust_small=(690003, 4770253, "golem stomp: dust ring (no bullet of the game carries it: the row of dust_medium is the pattern)", 3.5, 0, "under small blasts"),
     dust_medium=(690006, 4770253, "Valiant Gargoyle landing", 5, 0, "under large blasts"),
     dust_large=(690009, 4510921, "Ancient Dragon landing", 8, 0, "Judgement Spike"),
     dust_huge=(690011, 4450230, "Walking Mausoleum stomp", 11, 0, "Widowbell"),
@@ -36,6 +36,7 @@ E = dict(
     muzzle=(515000, None, "native muzzle flash, small (already used by the guns)", 0.5, 0, "guns"),
     muzzle_big=(515010, None, "native muzzle flash, large (already used by the guns)", 1, 0, "guns, launcher"),
 )
+PATTERN = {"dust_small"}      # bullet row is only the pattern, the effect number is set by us
 # strike: hit (effect, dmgLevel, knockback) + what else is seen
 P = dict(
     st_skylance=dict(blast=("fire_column", 2, .5), fire="ground_fire"),
@@ -55,7 +56,7 @@ STILL = dict(HitBulletID=-1, isHitBothTeam=0, spEffectIDForShooter=-1, **{f"spEf
 
 def build(ids, strikes):
     rows, plan = [], {}
-    def add(param, i, src, **v): rows.append(dict(param=param, id=i, copy_from=src, **{"from": "daybreak"}, set=v))
+    def add(param, i, src, **v): rows.append(dict(param=param, id=i, copy_from=src, **{"from": "streams"}, set=v))
     def look(i, name, **v):
         add("Bullet", i, E[name][1], **STILL | dict(sfxId_Bullet=E[name][0], atkId_Bullet=NOTHING, hitRadius=.01, hitRadiusMax=.01, initVellocity=0., maxVellocity=0., minVellocity=0., dist=0.) | v); return i
     add("AtkParam_Pc", NOTHING, 10030001, atkFire=0, atkPhys=0, atkStam=0, atkSuperArmor=0., dmgLevel=0, knockbackDist=0., friendlyTarget=0, selfTarget=0)
@@ -89,20 +90,20 @@ def check(rows):
         if not (BANK/f"f{fx:09}.fxr").exists(): bad.append((n, fx, "not in the common effects"))
         if bullet:
             b = code["Bullet"].decode(tab["Bullet"].by_id[bullet][2])
-            if fx not in (b["sfxId_Bullet"], b["sfxId_Hit"]): bad.append((n, fx, "not the effect of", bullet))
+            if n not in PATTERN and fx not in (b["sfxId_Bullet"], b["sfxId_Hit"]): bad.append((n, fx, "not the effect of", bullet))
     if len({(r["param"], r["id"]) for r in rows}) != len(rows): bad.append("same id twice")
     return bad
 
 HEAD = "## Native effects (written by strikes; guns uses them for rockets, muzzle flashes and impacts)"
 def doc(plan):
-    t = [HEAD, "", "Written by tools/nightwatch/strikes/make_native.py from its table; also in nightwatch_fx.json, \"native\". Found in Daybreak 2.1.9's own param tables (Bullet, AssetEnvironmentGeometryParam).",
+    t = [HEAD, "", "Written by tools/nightwatch/strikes/make_native.py from its table; also in nightwatch_fx.json, \"native\". Found in the game's own param tables (Bullet, AssetEnvironmentGeometryParam).",
          "All of them lie in sfxbnd_commoneffects, which is always loaded: nothing to merge. The sound is part of the effect (a sound node with the id below), so it plays by itself; \"-\" = silent.", "",
          "| name | effect (sfx) | sound | found on | radius there | for |", "|---|---|---|---|---|---|"]
     t += [f"| {n} | {fx} | {snd or '-'} | {'Bullet '+str(b)+': ' if b else ''}{who} | {r:g} m | {use} |" for n, (fx, b, who, r, snd, use) in E.items()]
     return "\n".join(t+["", "**How to play them.** Guns: put the effect into your own Bullet rows: `sfxId_Bullet` of the rocket = shell_big or rocket_flame, `HitBulletID` = a blast row copied from the row in \"found on\" with your own",
         "`atkId_Bullet` (a copy in AtkParam_Pc; stock enemy and barrel attacks exist only in AtkParam_Npc), `isHitBothTeam` 0, `spEffectId0-4` -1. Two effects at once (blast + dust): a second bullet as the blast's own `HitBulletID`, life 0.05.",
         "At any world point without a weapon: `callins::native::Spawn(bullet, point, forward, target)` in src/lab/callins_native.hpp (game's own function at RVA 0x35A460 of nightreign.exe 1.3.3, bytes checked before the first call).",
-        "**Kingsfall / Kilnmouth**: blast_large (460000) + dust_medium for the big rocket, barrel (800140) for the small one. Do not use 450633 for a gun: its glow covers the screen.",
+        "**Crownbreaker / Kilnmouth**: blast_large (460000) + dust_medium for the big rocket, barrel (800140) for the small one. Do not use 450633 for a gun: its glow covers the screen.",
         "**Not found**: a native beam from above in amber (1010 is a pale 48 m light shaft that needs 2 s to appear; 450472-450474 is blue; the fire pillars 635742 of c3570 are not in the common effects) and a native camera shake or scorch mark",
         "on a bullet. The beam, the spike's flash, warning rings, the bomb's body, rocket trails and the shake are our own; everything that burns or explodes is native.", "",
         "| strike | bullets (own rows, nightwatch_strike_rows.json) |", "|---|---|"]+[f"| {k} | {json.dumps(v)[1:-1].replace(chr(34), '')} |" for k, v in plan.items()])+"\n"

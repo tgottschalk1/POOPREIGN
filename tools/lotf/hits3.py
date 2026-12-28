@@ -1,8 +1,8 @@
 """real hits: damage that falls inside the attack's own hit windows (tae_events + spawn times); steady storm ticks dropped"""
 import re,sys,json,glob,collections
-R='C:/GameMashups/NightreignBossMashup/'; U=json.load(open(R+'data/lotf_roster.json',encoding='utf8'))['units']; T=lambda s:sum(float(x)*m for x,m in zip(s.split(':'),(3600,60,1))); allm=[]
+R='C:/GameMashups/PoopreignSolo_src/'; U=json.load(open(R+'data/lotf_roster.json',encoding='utf8'))['units']; T=lambda s:sum(float(x)*m for x,m in zip(s.split(':'),(3600,60,1))); allm=[]
 for k in [x for x in sys.argv[1:] if x!="-s"] or U:
-    try: L=open(f'C:/GameMashups/PoopreignTest/logs/hit_{k}.log',encoding='utf8',errors='replace').readlines()
+    try: L=open(f'C:/GameMashups/PoopreignSoloTest/logs/hit_{k}.log',encoding='utf8',errors='replace').readlines()
     except FileNotFoundError: continue
     ev=json.load(open(sorted(glob.glob(R+f"extracted/lotf/build/{U[k]['dst']}-*"))[-1]+'/tae_events.json'))['animations']; W={}
     for a in U[k]['attacks']: W[a['clip']]=[(e['start'],e['end'],e['type']) for e in ev[str(U[k]['clips'][a['clip']]['id'])]['events'] if e['type'] in(1,2)]

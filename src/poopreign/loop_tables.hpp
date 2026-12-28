@@ -1,7 +1,7 @@
 #pragma once
 // Rare things become more frequent with every loop, pure part: which boss stands in which layout, which camp or field boss at which
 // site, how often a roll is rare, which merchants sell strikes. Data: data/poopreign/loop_tables.json, written by
-// tools/daybreak/loop_tables.py from the finished regulation. loop_run.cpp writes the result into the game's tables.
+// tools/streams/loop_tables.py from the finished regulation. loop_run.cpp writes the result into the game's tables.
 #include <array>
 #include <cstdint>
 #include <string>
@@ -14,7 +14,7 @@ namespace nbl::poopreign::loop {
 struct Write { std::string table; int row; std::string field; int64_t value; };
 
 struct LoopTables {
-    struct Layout { int row; std::array<int, 2> boss, extra; };          // extra: Daybreak's additional boss of that night, 0 = none
+    struct Layout { int row; std::array<int, 2> boss, extra; };          // extra: additional boss of that night, 0 = none
     struct Lot { int row, pattern, variation; };
     struct Site { int id; std::vector<Lot> lots; std::vector<int> ours, rare; };  // ours: at most once per pattern
     struct Weight { std::string table; int row; std::string field; int64_t own; int kind; };

@@ -1365,7 +1365,7 @@ def build(key, install=False, reextract=False):
                          f"(health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."}
         if cfg.get("flight"):  # invasion ships: the flight is in the clips (hd2_ai.cpp "flight")
             controller["flight"] = {k_: cfg["flight"][k_] for k_ in ("height", "in_s", "hover_s", "out_s")}
-        # what an install would write, for streams that stage the unit elsewhere (tools/daybreak/invasion_stream.py)
+        # what an install would write, for streams that stage the unit elsewhere (tools/streams/invasion_stream.py)
         (work / "definition.json").write_text(json.dumps({"boss": boss, "controller": controller, "animations": animations}, indent=1))
         report.update(status="staged", hp=info["hp"], requestable=len(requests))
         if install:

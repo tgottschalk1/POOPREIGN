@@ -1,5 +1,5 @@
 """Write data/arenas/terraria_<key>.json for the lab and check them.
-Health: the budget of the boss's night (the Hollow Knight fights' median in data/daybreak/balance_targets.json, the number expeditions
+Health: the budget of the boss's night (the Hollow Knight fights' median in data/streams/balance_targets.json, the number expeditions
 hand over too) times `share`: more
 where the scripted player of tests/terraria_test.cpp has the boss in reach most of the time, less where it is mostly in the air. Hits are raw native damage before the player's defences, like the other night bosses' typical_hit
 (392 in night 1, 706 in night 2), a little lower because Terraria bosses touch the player more often.

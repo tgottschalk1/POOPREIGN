@@ -1,7 +1,7 @@
 """Joins the Nightwatch code to the main build. --dry only checks the places."""
 import sys
 from pathlib import Path
-R=Path("C:/GameMashups/NightreignBossMashup"); dry="--dry" in sys.argv; todo=[]
+R=Path("C:/GameMashups/PoopreignSolo_src"); dry="--dry" in sys.argv; todo=[]
 def sub(p,prs):
     p=R/p; raw=p.read_bytes().decode("utf-8"); crlf="\r\n" in raw; t=raw.replace("\r\n","\n")
     for a,b in prs:
@@ -42,12 +42,12 @@ sub("src/lab/lab.cpp",[('#include "lab/mhw_weapon.hpp"\n','#include "lab/mhw_wea
             else gunner::Inject(arg, s);
         }
         else if (verb == "mhw" && !arg.empty()) {''')])
-sub("tools/daybreak/regulation.py",[('"loop", "items")','"loop", "items", "../nightwatch/data")')])
-sub("tools/daybreak/chr_shared.py",[('for s in ("encounters/proof", "encounters", "hk", "weapons"):','for s in ("encounters/proof", "encounters", "hk", "weapons", "../nightwatch/data"):')])
-t=(R/"tools/daybreak/encounters_stream.py").read_bytes().decode("utf-8"); line=next(l for l in t.replace("\r\n","\n").split("\n") if l.startswith("    guns = [x for w in map(read"))
-sub("tools/daybreak/encounters_stream.py",[(line+"\n",line+'\n    guns += [read(p)["weapon"] for p in sorted((ROOT/"data/weapons").glob("nw_*.json"))]\n')])
-icons=next(l for l in (R/"tools/daybreak/bowgun_icons.py").read_text(encoding="utf-8").split("\n") if l.startswith("ICONS ="))
-sub("tools/daybreak/bowgun_icons.py",[(icons+"\n",icons+'''
+sub("tools/streams/regulation.py",[('"loop", "items")','"loop", "items", "../nightwatch/data")')])
+sub("tools/streams/chr_shared.py",[('for s in ("encounters/proof", "encounters", "hk", "weapons"):','for s in ("encounters/proof", "encounters", "hk", "weapons", "../nightwatch/data"):')])
+t=(R/"tools/streams/encounters_stream.py").read_bytes().decode("utf-8"); line=next(l for l in t.replace("\r\n","\n").split("\n") if l.startswith("    guns = [x for w in map(read"))
+sub("tools/streams/encounters_stream.py",[(line+"\n",line+'\n    guns += [read(p)["weapon"] for p in sorted((ROOT/"data/weapons").glob("nw_*.json"))]\n')])
+icons=next(l for l in (R/"tools/streams/bowgun_icons.py").read_text(encoding="utf-8").split("\n") if l.startswith("ICONS ="))
+sub("tools/streams/bowgun_icons.py",[(icons+"\n",icons+'''
 NIGHTWATCH = ROOT / "extracted/nightwatch/data/icons"
 
 

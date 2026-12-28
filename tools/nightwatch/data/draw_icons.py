@@ -191,7 +191,7 @@ def main():
         sheet.alpha_composite(im.resize((310, 310), Image.LANCZOS), (i % 4*320+5, i//4*320+5)); sheet.alpha_composite(im.resize((72, 72), Image.LANCZOS), (i*90+10, 650))
     sheet.save(OUT/"sheet.png")
     if "--dds" in sys.argv:
-        sys.path[:0] = [str(ROOT/"tools/daybreak")]; import weapons_common, weapon_mhw  # noqa: E401,F401
+        sys.path[:0] = [str(ROOT/"tools/streams")]; import weapons_common, weapon_mhw  # noqa: E401,F401
         ids = json.loads((ROOT/"data/nightwatch_ids.json").read_text(encoding="utf-8")); icon = {k: w["icon"] for k, w in ids["weapons"].items()} | ids["goods_icons"]
         to = ROOT/"extracted/nightwatch/data/icons/menu"; to.mkdir(parents=True, exist_ok=True)
         for k, im in pics.items():

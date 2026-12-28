@@ -1,5 +1,5 @@
 using CUE4Parse.FileProvider; using CUE4Parse.UE4.Versions; using CUE4Parse.MappingsProvider.Usmap; using Newtonsoft.Json;
-var root=@"C:\GameMashups\NightreignBossMashup\extracted\lotf";
+var root=@"C:\GameMashups\PoopreignSolo_src\extracted\lotf";
 var p=new DefaultFileProvider(@"C:\Program Files (x86)\Steam\steamapps\common\Lords of the Fallen\LOTF2\Content\Paks",SearchOption.TopDirectoryOnly,new VersionContainer(EGame.GAME_UE5_1));
 p.MappingsContainer=new FileUsmapTypeMappingsProvider(Path.Combine(root,"lotf.usmap"));
 p.Initialize(); p.Mount(); p.PostMount();

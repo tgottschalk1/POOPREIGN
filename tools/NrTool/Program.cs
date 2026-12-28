@@ -345,7 +345,7 @@ public static class Program
             case "poop-source-map": return PoopreignNative.SourceMap(args[1],args[2],args[3]);
             case "poop-native-inventory": return PoopreignNative.Inventory(args[1],args[2]);
             case "poop-native-package": return PoopreignNative.Package(args[1],args[2],args[3]);
-            case "daybreak-arenas": return NrDaybreakArena.Run(args[1],args[2]);
+            case "base-arenas": return NrBaseArena.Run(args[1],args[2]);
             case "tae-native-states": return NrNativeStates.Run(args[1], args[2], args[3], args[4]);
             case "tae-blade-vfx": return NrBladeVfx.Run(args[1], args[2], args[3], args[4], args[5]);
             case "tae-ffx": return NrResidentFfx.Run(args[1], args[2], args[3], args[4], args[5]);

@@ -2,12 +2,12 @@
 
     tools/.venv/Scripts/python.exe tools/nightwatch/data/native_dps.py
 
-Same method as tools/daybreak/loot_damage.py native() (which measures the greataxe only), for every melee class: motion values of the hits of
+Same method as tools/streams/loot_damage.py native() (which measures the greataxe only), for every melee class: motion values of the hits of
 30000 + n*10, time until the next attack is allowed, base attack of all elements with the growth of hero 10000's strength and dexterity, enemy
 defence ignored. {rarity: {class: [weapons, HP/s at level 1..15 without upgrades]}}, class = median over its weapons; "all" = mean of the classes."""
 import collections, json, statistics, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/daybreak"), str(ROOT/"tools/weapons")]
+ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/streams"), str(ROOT/"tools/weapons")]
 import regulation as R  # noqa: E402
 from loot_damage import lerp  # noqa: E402
 from param_codec import schema_for  # noqa: E402

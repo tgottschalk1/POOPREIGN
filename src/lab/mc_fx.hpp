@@ -26,7 +26,7 @@ void Poof(const game::Vec3& feet, float width, float height);
 void Teleport(const game::Vec3& from, const game::Vec3& to, float width, float height);
 // Explosion effect (ServerExplosion -> client): emitter for radius >= 2, a single explosion otherwise.
 void Explosion(const game::Vec3& centre, float radius);
-// Soft (not Minecraft) particles, pictures of tools/daybreak/soft_fx.py. kind: smoke | fire | glow | spark. Velocity in m/s,
+// Soft (not Minecraft) particles, pictures of tools/streams/soft_fx.py. kind: smoke | fire | glow | spark. Velocity in m/s,
 // size = half width in metres from birth to end; r g b tint; drag per second; rise = upward pull in m/s2.
 struct SoftLook { float r = 1, g = 1, b = 1, alpha = 1, from = .3f, to = .6f, seconds = 1, drag = 1.5f, rise = 0; };
 void Soft(const std::string& kind, const game::Vec3& at, const game::Vec3& velocity, const SoftLook& look);

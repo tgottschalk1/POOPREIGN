@@ -5,14 +5,14 @@
     tools/.venv/Scripts/python.exe tools/nightwatch/data/stage_rows.py          # data/guns_v2 -> extracted/nightwatch/data_v2
     all three with `--data data`: the live data -> extracted/nightwatch/data
 
-Row format of tools/daybreak/regulation.py; run after weapons_stream.py + bowgun_stage.py (the weapon pools are read from their rows).
-Every row is encoded and decoded with regulation.py's own schema; links are followed; the whole set is applied to copies of Daybreak's
+Row format of tools/streams/regulation.py; run after weapons_stream.py + bowgun_stage.py (the weapon pools are read from their rows).
+Every row is encoded and decoded with regulation.py's own schema; links are followed; the whole set is applied to copies of the base build
 tables, packed and read back. Nothing outside that output folder is written."""
 import collections, json, sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT/"tools/daybreak"))
+sys.path.insert(0, str(ROOT/"tools/streams"))
 sys.path.insert(1, str(ROOT/"tools/weapons"))
 import loot_merge  # noqa: E402
 import place  # noqa: E402
@@ -37,8 +37,8 @@ RETIRED = set(IDS["retired_goods"])
 STRIKES = {k: v for k, v in json.loads((place.DATA/"nightwatch_callins.json").read_text(encoding="utf-8"))["callins"].items() if k not in RETIRED}
 MIX_WEIGHTS = {k: {2: 15, 3: 9}[v["rarity"]] for k, v in STRIKES.items()}
 PRICE = {2: 12000, 3: 18000}                          # runes; the tear costs 5000, an epic weapon 42000 to 50000
-SHOPS = (20000, 25000, 30000, 35000, 40000, 45000)    # the six merchant stocks (loot_weapons.py); each shows ONE of the sets 90000-90022, drawn per expedition
-STOCK_SETS = (90001, 90003, 90005, 90008, 90010, 90012, 90015, 90018)      # 8 of the 23 sets offer a strike; no tear loses more than three of its seven rows
+SHOPS = (1000, 3000, 5000)     # the merchant stocks that sell crystal tears, 1000 ids each (loot_weapons.py); each shows ONE of the sets 90000-90020, drawn per expedition
+STOCK_SETS = (90001, 90003, 90005, 90008, 90010, 90012, 90015, 90018)      # 8 of the 21 sets offer a strike; no tear loses more than three of its seven rows
 
 GOODS = {
     "st_skylance": ("Skyfire Lance", "Calls a burning beam that hunts nearby foes",
@@ -79,6 +79,10 @@ GOODS = {
         "Every round began at such a fire. A few of them ended at one, too.", 1)}
 
 
+GUNS_ONLY = "--guns-only" in sys.argv
+if GUNS_ONLY: OUT = OUT.parent/"guns_only/data"
+
+
 class Tables:
     def __init__(self):
         self.data, self.version = R.tables(R.DB)
@@ -100,7 +104,7 @@ EMPTY = {f"lotItem{f}0{j}": 0 for f in ("Id", "Category", "BasePoint", "Num") fo
 
 def build(t):
     rows, edit, lots = [], [], collections.Counter()
-    def add(param, i, src, **values): rows.append({"param": param, "id": i, "copy_from": src, "from": "daybreak", "set": values})
+    def add(param, i, src, **values): rows.append({"param": param, "id": i, "copy_from": src, "from": "streams", "set": values})
     weapons = {k: json.loads((place.DATA/f"weapons/{k}.json").read_text(encoding="utf-8")) for k in IDS["weapons"]}
     absorb = t.row("EquipParamWeapon", TEMPLATE)["absorpParamId"]
     copied = ("rarity materialSetId reinforceTypeId reinforceShopCategory levelSyncCorrectId DerivationLevelType properStrength properAgility properMagic "
@@ -114,7 +118,7 @@ def build(t):
             equipModelId=w["model"], iconId=w["icon"], sortId=w["sort"], absorpParamId=w["absorp"], behaviorVariationId=w["variation"], swordArtsTableId=-1, swordArtsParamId=10,  # 10 = no skill
             enableSparringGrounds=1, sparringGroundsEventFlagId=0, heroID=0, heroMovesetOverrideID=0, heroBehaviorVariationID=-1, attachEffectId=-1)
         add("EquipParamCustomWeapon", w["custom"], donor, targetWeaponId=wid, swordArtsTableId=-1, **bonus(t["EquipParamCustomWeapon"], t.schema("EquipParamCustomWeapon"), TEMPLATE, g["weapon"]["tier"]))
-        add("ItemTableParam", w["leaf"], 450000000, itemCategory=6, itemId=wid, chanceWeight=100)
+        add("ItemTableParam", w["leaf"], loot_merge.LEAF_ROW, itemCategory=6, itemId=wid, chanceWeight=100)
         add("ItemLotParam_map", w["lot"], 0, lotItemId01=wid, lotItemCategory01=2, lotItemBasePoint01=1000, lotItemNum01=1, getItemFlagId01=0, **EMPTY)
         add("SpEffectParam", w["trigger"], 2, effectEndurance=1.5, vfxId=-1)
         rocket = g["blast"] > 0
@@ -149,7 +153,7 @@ def build(t):
         add("EquipParamGoods", i, 820, refId_default=mark, level2RefId=mark, level3RefId=mark, refCategory=2, goodsUseAnim=3, isConsume=1, maxNum=most(key), bagcraftMaxNum=most(key),
             useItemConferBullets=-1, itemConferBulletId=-1, level2_itemConferBulletId=-1, level3_itemConferBulletId=-1, castSfxId=-1, fireSfxId=-1, effectSfxId=-1,
             aiUseJudgeId=-1, autoReplenishType=0, iconId=IDS["goods_icons"][key], sortId=5600+n*10, rarity=rarity, sellValue=300)
-        add("ItemTableParam", IDS["goods_leaves"][key], 450000000, itemCategory=1, itemId=i, chanceWeight=100)
+        add("ItemTableParam", IDS["goods_leaves"][key], loot_merge.LEAF_ROW, itemCategory=1, itemId=i, chanceWeight=100)
         add("SpEffectParam", IDS["goods_awards"][key]["trigger"], 2, effectEndurance=1.5, vfxId=-1)
         add("ItemLotParam_map", IDS["goods_lots"][key], 0, lotItemId01=i, lotItemCategory01=1, lotItemBasePoint01=1000, lotItemNum01=1, getItemFlagId01=0, **EMPTY)
     # the safe window of dive and roll: no damage, no build-up; the DLL removes it, 0.4 s is the longest it can stay if that fails
@@ -157,20 +161,21 @@ def build(t):
         **{f"{k}DamageCutRate": 0. for k in ("slash", "blow", "thrust", "neutral", "magic", "fire", "thunder", "dark")},
         **{f"{k}DefDamageRate": 0. for k in ("poison", "disease", "blood", "curse", "freeze", "sleep", "madness")})
     first, *rest = MIX_WEIGHTS
-    add("ItemTableParam", MIX, 450000000, itemCategory=7, itemId=IDS["goods_leaves"][first], chanceWeight=MIX_WEIGHTS[first])
+    add("ItemTableParam", MIX, loot_merge.LEAF_ROW, itemCategory=7, itemId=IDS["goods_leaves"][first], chanceWeight=MIX_WEIGHTS[first])
     edit.append({"param": "ItemTableParam", "id": MIX, "prepend": [dict(itemCategory=7, itemId=IDS["goods_leaves"][k], chanceWeight=MIX_WEIGHTS[k]) for k in rest]})
-    # merchants: a strike takes the place of a crystal tear in 8 of the 23 stock sets, with that slot's own "sold out" flag (one to buy)
+    # merchants: a strike takes the place of a crystal tear in 8 of the 21 stock sets, with that slot's own "sold out" flag (one to buy)
     shelf = list(STRIKES)
-    offers = {i: r for i in t["ShopLineupParam"].by_id if SHOPS[0] <= i < SHOPS[-1]+5000 for r in [t.row("ShopLineupParam", i)]
+    offers = {i: r for i in t["ShopLineupParam"].by_id if SHOPS[0] <= i < SHOPS[-1]+1000 for r in [t.row("ShopLineupParam", i)]
               if r["equipType"] == 3 and r["sellQuantity"] == 1 and r["value"] == 5000 and 11000 <= r["equipId"] < 11100 and r["eventFlag_forStock"] > 0}
     for n, shop in enumerate(SHOPS):
         for m, flag in enumerate(STOCK_SETS):
-            slot = max(i for i, r in offers.items() if shop <= i < shop+5000 and r["eventFlag_forRelease"] == flag); key = shelf[(m+3*n) % len(shelf)]
+            slot = max(i for i, r in offers.items() if shop <= i < shop+1000 and r["eventFlag_forRelease"] == flag); key = shelf[(m+3*n) % len(shelf)]
             edit.append({"param": "ShopLineupParam", "id": slot, "set": dict(equipId=IDS["goods"][key], value=PRICE[STRIKES[key]["rarity"]], sellQuantity=1, setNum=1)}); lots["strikes in shops"] += 1
-        left = collections.Counter(r["equipId"] for i, r in offers.items() if shop <= i < shop+5000 and i not in {e["id"] for e in edit if e["param"] == "ShopLineupParam"})
-        assert {r["equipId"] for i, r in offers.items() if shop <= i < shop+5000} == set(left), "a tear would leave a shop"
+        left = collections.Counter(r["equipId"] for i, r in offers.items() if shop <= i < shop+1000 and i not in {e["id"] for e in edit if e["param"] == "ShopLineupParam"})
+        assert {r["equipId"] for i, r in offers.items() if shop <= i < shop+1000} == set(left), "a tear would leave a shop"
     # weapons: the general pools of their tier, with the weight every other added weapon has there
-    doc = json.loads((ROOT/"extracted/daybreak/weapons/rows.json").read_text(encoding="utf-8"))
+    # --guns-only: no imported weapons there; loot_imports.py alone then puts the guns into the general tables
+    doc = {"rows": [], "edit": []} if GUNS_ONLY else json.loads((ROOT/"extracted/streams/weapons/rows.json").read_text(encoding="utf-8"))
     tier = {r["id"]: r["set"]["rarity"] for r in doc["rows"] if r["param"] == "EquipParamWeapon"}
     leaf = {r["id"]: tier[r["set"]["itemId"]] for r in doc["rows"] if r["param"] == "ItemTableParam"}
     for e in doc["edit"]:
@@ -179,7 +184,7 @@ def build(t):
         new = [dict(itemCategory=7, itemId=IDS["weapons"][k]["leaf"], chanceWeight=f["chanceWeight"]) for k, g in weapons.items() if g["weapon"]["tier"] == leaf[f["itemId"]]]
         if new: edit.append({"param": "ItemTableParam", "id": e["id"], "prepend": new}); lots["weapon pools"] += 1
     # call-ins: a free slot of lots that only chests / only strong enemies use, where the draw is random
-    busy = {(e["param"], e["id"]) for f in (ROOT/"extracted/daybreak").glob("*/rows.json") for e in json.loads(f.read_text(encoding="utf-8-sig")).get("edit", [])}
+    busy = {(e["param"], e["id"]) for f in (ROOT/"extracted/streams").glob("*/rows.json") for e in json.loads(f.read_text(encoding="utf-8-sig")).get("edit", [])}
     chance = collections.defaultdict(list)
     for source, param in (("chest", "ItemLotParam_map"), ("strong_enemy", "ItemLotParam_enemy"), ("strong_map", "ItemLotParam_map")):
         for i, placed in ((int(a), b) for a, b in SOURCES[source].items()):
@@ -230,7 +235,7 @@ def check(t, doc, names):
         again = R.Raw(t[p].pack())
         if [(r[0], r[2]) for r in again.rows] != [(r[0], r[2]) for r in sorted(t[p].rows, key=lambda r: r[0])]: bad.append((p, "pack"))
         edited = {r["id"] for r in doc["edit"] if r["param"] == p}; own = {r["id"] for r in doc["rows"] if r["param"] == p}
-        if sorted(x for x in before[p] if x[0] not in edited) != sorted((r[0], r[2]) for r in again.rows if r[0] not in edited and r[0] not in own): bad.append((p, "a Daybreak row changed"))
+        if sorted(x for x in before[p] if x[0] not in edited) != sorted((r[0], r[2]) for r in again.rows if r[0] not in edited and r[0] not in own): bad.append((p, "a the base build row changed"))
         n["tables packed and read back"] += 1
     def follow(p, i, field, v, target):
         n["links"] += 1
@@ -260,6 +265,7 @@ def check(t, doc, names):
         for e in table[k]:
             if e["chanceWeight"] > 0: todo.append(e["itemId"]) if e["itemCategory"] == 7 else found.add((e["itemCategory"], e["itemId"]))
     lost = ({(6, w["custom"]) for w in IDS["weapons"].values()} | {(1, IDS["goods"][k]) for k in STRIKES})-found
+    if GUNS_ONLY: lost = {x for x in lost if x[0] != 6}
     if lost: bad.append(("loot never reaches", sorted(lost)))
     if old := {(1, IDS["goods"][k]) for k in RETIRED} & found: bad.append(("retired call-ins still drop", sorted(old)))
     from chr_shared import MSG, texts
@@ -273,7 +279,9 @@ def check(t, doc, names):
 
 def main():
     t = Tables(); doc, names, lots, rate = build(t)
-    if (own := place.DATA/"nightwatch_strike_rows.json").exists(): doc["rows"] += json.loads(own.read_text(encoding="utf-8"))["rows"]   # the strikes' native bullets (strikes/make_native.py)
+    own = place.DATA/"nightwatch_strike_rows.json"                 # the strikes' native bullets
+    if not own.exists(): raise SystemExit(f"{own} is missing: run tools/nightwatch/strikes/make_native.py --data {place.DATA.name} first")
+    doc["rows"] += json.loads(own.read_text(encoding="utf-8"))["rows"]
     bad, n = check(t, doc, names)
     print("rows", dict(collections.Counter(r["param"] for r in doc["rows"]))); print("checked", n); print("loot", lots, "mean call-in chance per placement", rate)
     if bad:

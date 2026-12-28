@@ -7,5 +7,5 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
 DATA = (ROOT/(sys.argv[sys.argv.index("--data")+1] if "--data" in sys.argv else "data/guns_v2")).resolve()
 LIVE = DATA == (ROOT/"data").resolve()
-LOOT = DATA/("daybreak/loot.json" if LIVE else "loot.json")
+LOOT = DATA/("streams/loot.json" if LIVE else "loot.json")
 ROWS = ROOT/"extracted/nightwatch"/("data" if LIVE else "data_v2")

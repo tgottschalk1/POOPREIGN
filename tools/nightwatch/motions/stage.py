@@ -37,7 +37,7 @@ def bullet():
     return None, "docs/NIGHTWATCH_BULLETS.md has no json block with tae_event"
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--donor", default=str(ROOT / "extracted/daybreak/weapons/work/in/orig_a00.tae")); ap.add_argument("--test", action="store_true"); ap.add_argument("--v2", action="store_true"); a = ap.parse_args()
+    ap = argparse.ArgumentParser(); ap.add_argument("--donor", default=str(ROOT / "extracted/streams/weapons/work/in/orig_a00.tae")); ap.add_argument("--test", action="store_true"); ap.add_argument("--v2", action="store_true"); a = ap.parse_args()
     man = json.loads((OUT / "manifest.json").read_text())["clips"]; ids = {k: i for k, (_, _, i) in families.jobs(json.loads(IDS.read_text(encoding="utf-8"))).items()}
     if set(ids) != set(man): raise SystemExit(f"manifest and ids differ: {sorted(set(ids) ^ set(man))[:6]}: run make.py --hkx again")
     got = tool("tae-event-bytes", a.donor, 27100, 0).splitlines()[0]

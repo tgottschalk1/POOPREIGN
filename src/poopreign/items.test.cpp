@@ -306,7 +306,7 @@ void CheckNative(const Json& catalog,const std::filesystem::path& root) {
         }
         CHECK(i.Payload(maxCount)==i.Payload(levels));
     }
-    std::ifstream file(root/"extracted/daybreak/items/rows.json");
+    std::ifstream file(root/"extracted/streams/items/rows.json");
     if (file) {
         std::set<std::pair<std::string,int>> rows;
         auto doc=Json::parse(file);

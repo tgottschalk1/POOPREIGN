@@ -1,6 +1,6 @@
 #pragma once
 // Two (or three) players, each with this mod: what the game's own session cannot carry. docs/COOP.md
-// The session itself is Daybreak's server redirector; this link runs beside it over Steam's peer messages, only between
+// The session itself is the base build server redirector; this link runs beside it over Steam's peer messages, only between
 // Steam friends who run the same build with the co-op launcher (rich presence "poopreign"). It carries
 //   - the run: seed, loop, Nightlord and clock of the leader, so that both games build the same tables,
 //   - damage this mod writes itself (guns, strikes, items, Monster Hunter weapons): the engine does not send that,

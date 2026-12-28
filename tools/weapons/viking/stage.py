@@ -6,9 +6,9 @@ VK_STREAM=<folder>: works in that copy of a stream (its chr folder) and writes t
 The data files are called data/weapons/mc_vh_*.json: the icon, award-event and Boss Lab lists read mc_*.json. "origin" says where a weapon is from."""
 import json, os, shutil, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/daybreak"), str(ROOT/"tools/weapons"), str(ROOT/"tools/weapons/viking")]
+ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/streams"), str(ROOT/"tools/weapons"), str(ROOT/"tools/weapons/viking")]
 import moves
-SCRATCH = os.environ.get("VK_STREAM"); SRC, DATA, FILES = ROOT/"extracted/viking", ROOT/"extracted/block/data", Path(SCRATCH) if SCRATCH else ROOT/"extracted/daybreak/weapons/files"
+SCRATCH = os.environ.get("VK_STREAM"); SRC, DATA, FILES = ROOT/"extracted/viking", ROOT/"extracted/block/data", Path(SCRATCH) if SCRATCH else ROOT/"extracted/streams/weapons/files"
 FIRST = 19      # numbering of block/stage.py's ids(): 0-18 are its own ITEMS, 19-23 are these (reserved)
 FROST = 107600  # native frostbite build-up (38), as on the Dark Moon Greatsword
 KEEP = "rarity materialSetId reinforceTypeId reinforceShopCategory levelSyncCorrectId sellValue saleValue reinforcePrice baseChangePrice".split()
@@ -30,13 +30,13 @@ def ids(n): return dict(id=92710000+n*10000, icon=29181+n, trigger=66990771+n, a
 
 
 def rows():
-    import regulation as R
+    import loot_merge, regulation as R
     from param_codec import schema_for
     sys.path.insert(0, str(ROOT/"tools/weapons")); from bonus import bonus
     data, version = R.tables(R.DB); codec = schema_for(ROOT, "NR", "EquipParamWeapon", version); custom, custom_codec = R.Raw(data["EquipParamCustomWeapon"]), schema_for(ROOT, "NR", "EquipParamCustomWeapon", version); wep = R.Raw(data["EquipParamWeapon"]); out = []
     get = lambda i: codec.decode(wep.by_id[i][2]); arts = R.Raw(data["SwordArtsParam"]).by_id; effects = R.Raw(data["SpEffectParam"]).by_id
     empty = {f"lotItem{f}0{j}": 0 for f in ("Id", "Category", "BasePoint", "Num") for j in range(2, 9)}
-    def add(param, i, src, **v): out.append({"param": param, "id": i, "copy_from": src, "from": "daybreak", "set": v})
+    def add(param, i, src, **v): out.append({"param": param, "id": i, "copy_from": src, "from": "streams", "set": v})
     # own swings: hits, the cold burst on a hit body (sfx of the native frost bolts' hit) and the glow of Mistwalker (the look of a frost grease, without its effects)
     def table(p): c = schema_for(ROOT, "NR", p, version); return {i: c.decode(x[2]) for i, x in R.Raw(data[p]).by_id.items()}
     vfx = R.Raw(data["SpEffectVfxParam"]).by_id
@@ -52,7 +52,7 @@ def rows():
         add("EquipParamWeapon", d["id"], src, **{k: tier[k] for k in KEEP}, **origin, **w["set"], **own, attackBasePhysics=w["attack"], equipModelId=w["model"], iconId=d["icon"],
             sortId=d["id"], swordArtsTableId=-1, swordArtsParamId=w["skill"], attachEffectId=-1, enableSparringGrounds=1, sparringGroundsEventFlagId=0)
         add("EquipParamCustomWeapon", d["id"], src, targetWeaponId=d["id"], swordArtsTableId=-1, **bonus(custom, custom_codec, src, w["rarity"]))
-        add("ItemTableParam", d["leaf"], 450000000, itemCategory=6, itemId=d["id"], chanceWeight=100)
+        add("ItemTableParam", d["leaf"], loot_merge.LEAF_ROW, itemCategory=6, itemId=d["id"], chanceWeight=100)
         add("ItemLotParam_map", d["id"], 0, lotItemId01=d["id"], lotItemCategory01=2, lotItemBasePoint01=1000, lotItemNum01=1, getItemFlagId01=0, **empty)
         add("SpEffectParam", d["trigger"], 2, effectEndurance=1.5, vfxId=-1)
         if not SCRATCH: (ROOT/f"data/weapons/{w['key']}.json").write_text(json.dumps({"comment": "Written by tools/weapons/viking/stage.py", "origin": "Valheim", "runner": "native", "key": w["key"],

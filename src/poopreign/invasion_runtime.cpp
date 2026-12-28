@@ -134,6 +134,7 @@ void Publish() {
 void Init(const std::wstring& root) {
     if(endless::Init(root))return;
     g.root=root;g.definitions=g.root/"data/poopreign/invasions_runtime.json";g.state=g.root/"state/invasions.json";
+    if(!fs::exists(g.definitions)){platform::log::Info("invasions: not in this package");Publish();return;}
     try {
         Reload();
         if(fs::exists(g.state))g.director.Load(Read(g.state));

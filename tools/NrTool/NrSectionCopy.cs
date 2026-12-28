@@ -1,4 +1,4 @@
-// A new player weapon class out of an existing one (docs/BLOCK_AND_VIKING_WEAPONS.md), the way Daybreak's classes 70 / 71 are made.
+// A new player weapon class out of an existing one (docs/BLOCK_AND_VIKING_WEAPONS.md), the way the base build classes 70 / 71 are made.
 //
 // tae-section-copy <in.tae> <from> <spec.json> <out.tae>
 //   Every animation keeps its events and plays the clip of the old class (ImportsHKX from <from>_xxxxxx).

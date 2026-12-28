@@ -3,13 +3,13 @@
     tools/.venv/Scripts/python.exe tools/nightwatch/data/make_ids.py [--check] [--data data]      # default folder: data/guns_v2
 
 The first four guns and the four call-ins (OLD) are installed since 2026-12-26 and keep their ids: only their rows are ours already, so only NEW ids are
-proven, against game, Daybreak, our mod, every staged stream, the block and viking weapons and (read only) the built test copy. Once the new rows are
+proven, against game, the base build, our mod, every staged stream, the block and viking weapons and (read only) the built test copy. Once the new rows are
 merged into a build, --check finds that build's own copies: they are listed as "ours already", not as clashes."""
 import json, os, re, sys
 from pathlib import Path
 import place
 from used_ids import ROOT, used
-sys.path.insert(0, str(ROOT/"tools/daybreak"))
+sys.path.insert(0, str(ROOT/"tools/streams"))
 import regulation as R  # noqa: E402
 from param_codec import schema_for  # noqa: E402
 
@@ -23,7 +23,7 @@ ROLES = ("idle aim walk_f walk_b walk_l walk_r fire_auto fire_heavy reload_mag r
          "fire_charged prone_fire_charged").split()   # the last two: fire_heavy / prone_fire with judge 101, for a fully charged Longvigil
 CLIPS = 860000
 PATH = place.DATA/"nightwatch_ids.json"
-BUILT = Path("C:/GameMashups/PoopreignTest/mod")       # only read
+BUILT = Path("C:/GameMashups/PoopreignSoloTest/mod")       # only read
 INSTALLED = {CLIPS+(n+1)*10+plus for n in range(len(ROLES)) for plus in (0, 1, 2)}                                    # in the build of 2026-12-26: ours already
 ROLES += "fire_pump fire_bolt fire_revolver prone_bolt prone_pump prone_reload reload_belt reload_break reload_revolver".split()     # GUNS_V2: 860270 ... 860350; only append
 # guns that are held differently have their own versions of the motions they use; all guns of a set carry the same ids (shared id + 1 / + 2)
@@ -88,7 +88,7 @@ def wanted(d):
 
 
 def prove(d):
-    d = fresh(d); folders, streams = [R.DB, ROOT/"mod", R.GAME], [ROOT/"extracted/daybreak", ROOT/"extracted/block", ROOT/"extracted/nightwatch/data"]
+    d = fresh(d); folders, streams = [R.DB, ROOT/"mod", R.GAME], [ROOT/"extracted/streams", ROOT/"extracted/block", ROOT/"extracted/nightwatch/data"]
     built = R.Raw(R.tables(BUILT)[0]["EquipParamWeapon"]).by_id if (BUILT/"regulation.bin").exists() else {}
     if built and not any(x["weapon"] in built for x in d["weapons"].values()): folders.append(BUILT)
     else: print("the test copy is missing or already holds the new guns: not compared with it")
@@ -124,7 +124,7 @@ def prove(d):
     # menu icon names, weapon part files, clip names / states
     icons = b"|".join(b"%05d" % i for i in mine["icon"])
     files = 0
-    for folder in (*folders, *(ROOT/"extracted/daybreak").glob("*/files")):
+    for folder in (*folders, *(ROOT/"extracted/streams").glob("*/files")):
         for p in (folder/"parts").glob("wp_a_*"):
             files += 1
             if int(re.search(r"wp_a_(\d+)", p.name)[1]) in mine["model"]: bad.append(("part", str(p)))
@@ -135,7 +135,7 @@ def prove(d):
             files += 1
             if m := [x for x in re.findall(rb"Event(860\d{3})\b", p.read_bytes()) if int(x) in d["clips"].values()]: bad.append(("state", str(p), m[:3]))
     from weapons_common import binder
-    for folder in (*folders, *(ROOT/"extracted/daybreak").glob("*/files")):
+    for folder in (*folders, *(ROOT/"extracted/streams").glob("*/files")):
         for p in (folder/"menu").glob("01_common_*.sblytbnd.dcx"):
             files += 1
             if m := re.findall(b"MENU_ItemIcon_("+icons+b")", b"".join(bytes(e.data) for e in binder(p).entries)): bad.append(("atlas icon", str(p), m[:3]))

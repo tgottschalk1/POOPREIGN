@@ -3,7 +3,7 @@
 import hashlib, json, os, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent)); import moves as M
-W = Path(sys.argv[1]).resolve(); SRC = Path(sys.argv[2]) if len(sys.argv) > 2 else M.ROOT/"extracted/daybreak/weapons/files"; F = W/"stream"; WORK = W/"stream_work"
+W = Path(sys.argv[1]).resolve(); SRC = Path(sys.argv[2]) if len(sys.argv) > 2 else M.ROOT/"extracted/streams/weapons/files"; F = W/"stream"; WORK = W/"stream_work"
 def section(f, n, out):
     r = subprocess.run([str(M.TOOL), "binder-get", str(f), str(M.TAE+n), str(out)], capture_output=True, text=True); return out.read_bytes() if r.returncode == 0 and out.exists() else None
 

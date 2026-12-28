@@ -34,3 +34,4 @@ typer==0.27.2
 TypeTreeGeneratorAPI==0.0.10
 UnityPy==1.25.4
 zstandard==0.25.0
+cryptography

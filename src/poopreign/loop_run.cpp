@@ -53,7 +53,7 @@ struct Game {
     float locate = 0, holdTime = 0, scaleTimer = 0, noticeTime = 0;
     int tries = 0;
     bool tables = false;
-    std::map<std::pair<int, std::string>, int64_t> menu, layouts;  // Daybreak's own values
+    std::map<std::pair<int, std::string>, int64_t> menu, layouts;  // the game's own values
     std::optional<LoopTables> rarity;    // rare bosses, camps and items per loop
     struct Cell { int64_t now, own; };
     std::map<std::tuple<std::string, int, std::string>, Cell> written;   // what WriteRarity put there last, and what was there before
@@ -107,7 +107,7 @@ bool OnKeep() {
 }
 
 // Only this loop's Nightlord can be chosen, without name, picture or weakness. Loops 2+ never draw the Great Hollow;
-// a first expedition keeps Daybreak's own layout weights.
+// a first expedition keeps the game's own layout weights.
 void WriteTables() {
     if (!g.tables || !g.dirty) return;
     g.dirty = false;
@@ -128,7 +128,7 @@ void WriteTables() {
     }
     const bool limveld = g.state.loop >= g.config.limveldFromLoop;
     for (const auto& [key, own] : g.layouts) set(kLayouts, key.first, key.second, limveld ? 0 : own);
-    log::Info("loop: loop {} tables written, {} failed; layouts {}", g.state.loop, failed, limveld ? "Limveld only" : "as Daybreak has them");
+    log::Info("loop: loop {} tables written, {} failed; layouts {}", g.state.loop, failed, limveld ? "Limveld only" : "as the game has them");
 }
 
 // Rare things rise with the loop (data/poopreign/loop_tables.json). Never in the middle of an expedition, except after a
@@ -287,7 +287,7 @@ void Init(const std::wstring& root) {
     try {
         std::ifstream in(fs::path(root) / "data/poopreign/loop_tables.json", std::ios::binary);
         if (in) g.rarity = LoopTables::FromJson(nlohmann::json::parse(in));
-        else log::Warn("loop: no loop_tables.json, rare things stay as built");
+        else log::Info("loop: no loop_tables.json, rare things stay as built");
         const auto same = [](const auto& names, const auto& ours) { return names.size() == ours.size() && std::equal(names.begin(), names.end(), ours.begin()); };
         if (g.rarity && !(same(g.rarity->enemyGroups, codex::kEnemies) && same(g.rarity->weaponGroups, codex::kWeapons)))
             log::Warn("loop: loop_tables.json has other games than this build, the codex switches may do the wrong thing");

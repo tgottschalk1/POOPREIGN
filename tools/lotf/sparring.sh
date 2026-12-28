@@ -1,5 +1,5 @@
 # from the Roundtable Hold (test_run.sh hold) to the Sparring Grounds of the TEST copy, test mode on
-cd C:/GameMashups/PoopreignTest; source tools/game_window.sh
+cd C:/GameMashups/PoopreignSoloTest; source tools/game_window.sh
 umr() { for t in 1 2 3; do um "$@" >/dev/null 2>&1 && return 0; sleep 1; done; return 1; }
 key() { umr win drive --proc nightreign "focus" "scanmode on" "hold $1 ${2:-150}"; }
 click() { umr win drive --proc nightreign "focus" "move $1 $2" "click $1 $2"; }

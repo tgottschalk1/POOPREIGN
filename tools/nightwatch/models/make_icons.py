@@ -168,7 +168,7 @@ def main():
         c, r = (i % 7, i // 7) if i < 14 else ((i - 14) % 7, 2 + (i - 14) // 7); sheet.alpha_composite(im.resize((260, 260), Image.LANCZOS), (c * 270 + 5, r * 270 + 5)); sheet.alpha_composite(im.resize((72, 72), Image.LANCZOS), (i % 11 * 84 + 10, 1090 + i // 11 * 80))
     sheet.save(out / "sheet.png")
     if "--dds" in argv:
-        sys.path[:0] = [str(ROOT / "tools/daybreak")]; import weapons_common, weapon_mhw  # noqa: E401,F401
+        sys.path[:0] = [str(ROOT / "tools/streams")]; import weapons_common, weapon_mhw  # noqa: E401,F401
         i = argv.index("--dds"); to = Path(argv[i + 1]) if i + 1 < len(argv) and not argv[i + 1].startswith("--") else ROOT / "extracted/nightwatch/icons_v2/menu"; to.mkdir(parents=True, exist_ok=True)
         ids = json.loads(folder(argv, "--ids", ROOT / "data/guns_v2/nightwatch_ids.json").read_text(encoding="utf-8")); icon = {k: w["icon"] for k, w in ids["weapons"].items()} | ids["goods_icons"]
         for k, im in pics.items():

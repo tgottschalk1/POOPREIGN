@@ -129,7 +129,7 @@ void Load(const std::wstring& root) {
     try {
         const fs::path dir = fs::path(root) / "data";
         const auto ids = ReadJson(dir / "nightwatch_ids.json"), data = ReadJson(dir / "nightwatch_callins.json");
-        if (!ids || !data) return;
+        if (!ids || !data) { log::Info("callins: no nightwatch data in this package, strikes are off"); return; }
         const Json& table = data->contains("callins") ? data->at("callins") : *data;
         const Json effects = ids->value("effects", Json::object());
         int found = 0;

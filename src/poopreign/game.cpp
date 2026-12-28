@@ -121,6 +121,7 @@ void Save() {
 
 void BindNativePlan() {
     if (!native::Installed()) {
+        if (!g.enabled && !fs::exists(g.root / "data/poopreign/pools")) return;   // not part of this package (told by Init)
         const std::string error = "Native encounter package missing: replacements disabled; no additive/proxy fallback. Run tools/poopreign/native_encounters.py --install with the game closed.";
         if (std::find(g.errors.begin(),g.errors.end(),error)==g.errors.end()) { g.errors.push_back(error); Note(error); }
         return;
@@ -449,11 +450,14 @@ void Init(const std::wstring& root) {
     g.config = ReadJson(data / "config.json");
     g.enabled = g.config.value("enabled", true);
     g.nativeTracking = !g.enabled && g.config.value("native_tracking", false);
-    g.reg.LoadDir(data / "pools");
+    // the older run planner is off and its data is not in this package: say so once, its missing files are no errors
+    const bool planner = g.enabled || fs::exists(data / "pools");
+    if (!planner) platform::log::Info("poopreign: no planner data in this package, map replacements are off");
+    if (planner) g.reg.LoadDir(data / "pools");
     for (const auto& e : g.reg.Errors()) g.errors.push_back("pools: " + e);
-    g.curves = Curves::LoadFiles(data);
+    if (planner) g.curves = Curves::LoadFiles(data);
     for (const auto& e : g.curves.errors) g.errors.push_back(e);
-    g.map = MapContext::Load(data / "map_m60.json", &g.errors);
+    if (planner) g.map = MapContext::Load(data / "map_m60.json", &g.errors);
     g.opt = PlanOptions::FromConfig(g.config);
     clock::SetSpeed(g.config.value("time", nlohmann::json::object()).value("day_speed", 1.f));
     params::Init(root);
@@ -493,7 +497,7 @@ void Tick(float dt) {
         for (const auto& [c,arg] : q) Handle(c,arg);
     }
     clock::Tick(dt, IsDay() && g.where == "expedition" && g.expedition.Ready(), g.enabled || g.nativeTracking);
-    // Daybreak addon: the run belongs to Daybreak's tables, only our map-placed actors are followed
+    // endless run: the run belongs to the game's tables, only our map-placed actors are followed
     if ((g.paramsReady && g.enabled) || g.nativeTracking) {
         Track(dt);
         native::Tick(dt);

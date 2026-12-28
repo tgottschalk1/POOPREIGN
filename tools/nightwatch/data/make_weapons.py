@@ -9,11 +9,11 @@ import place
 from place import ROOT
 
 IDS = json.loads((place.DATA/"nightwatch_ids.json").read_text(encoding="utf-8"))
-DAMAGE = ROOT/"extracted/daybreak/weapons/root/data/weapons/daybreak_damage.json"
+DAMAGE = ROOT/"extracted/streams/weapons/root/data/weapons/base_damage.json"
 NATIVE = ROOT/"extracted/nightwatch/native/native_dps.json"
-SHARE = json.loads((ROOT/"data/daybreak/native_share.json").read_text(encoding="utf-8"))["native_share"]   # guns skip the enemy's defence
+SHARE = json.loads((ROOT/"data/streams/native_share.json").read_text(encoding="utf-8"))["native_share"]   # guns skip the enemy's defence
 MELEE = ("20", "23", "25", "26", "27", "28", "30", "31", "32", "36", "38")        # native classes compared with; no shields, staves, torches
-LIMIT = {2: (1.0, 1.3), 3: (1.0, 1.5)}       # also the bands of tools/daybreak/weapon_balance.py
+LIMIT = {2: (1.0, 1.3), 3: (1.0, 1.5)}       # also the bands of tools/streams/weapon_balance.py
 
 mag = lambda loaded, free, style="magazine": dict(style=style, loaded=loaded, free=free)
 fall = lambda start, end, least: dict(start=start, end=end, min=least)
@@ -44,13 +44,13 @@ GUNS = {   # posture = percent of the weapon's own poise damage per native hit, 
     "ar_stillwater": dict(name="Stillwater", role="marksman rifle", plain="semi-automatic marksman rifle with a scope, 10 rounds", tier=2, ratio=1.15, action="semi", automatic=False, clip=10, rate=3, pellets=1, pierce=1,
         spread_hip=2.8, spread_aim=.08, recoil=1.8, recoil_side=.25, recoil_max=7, recoil_return=10, speed=360, range=150, falloff=NONE, zoom=3,
         reload=mag(1.7, 2.4), aim_speed=.55, radius=.1, posture=45, hit_level=1),
-    "ar_lastword": dict(name="Last Word", role="anti-armour rifle", plain="heavy anti-armour rifle, 5 rounds, shoots through everything", tier=3, ratio=1.4, action="bolt", automatic=False, clip=5, rate=.6, pellets=1, pierce=20,
+    "ar_lastword": dict(name="Closing Argument", role="anti-armour rifle", plain="heavy anti-armour rifle, 5 rounds, shoots through everything", tier=3, ratio=1.4, action="bolt", automatic=False, clip=5, rate=.6, pellets=1, pierce=20,
         spread_hip=4.0, spread_aim=.04, recoil=7.0, recoil_side=.6, recoil_max=12, recoil_return=8, speed=500, range=200, falloff=NONE, zoom=5, push_back=1.0,
         reload=mag(2.7, 3.6), aim_speed=.35, radius=.14, posture=380, hit_level=3),
     "nw_kilnmouth": dict(name="Doorbreaker", role="rocket launcher", plain="rocket launcher, 1 rocket", tier=2, ratio=1.15, action="rocket", automatic=False, clip=1, rate=1, pellets=1, pierce=1,
         spread_hip=2.5, spread_aim=.3, recoil=4.0, recoil_side=.4, recoil_max=8, recoil_return=9, speed=50, range=120, falloff=NONE, blast=4.0, push_back=.6,
         reload=mag(2.7, 3.6, "rocket"), aim_speed=.45, radius=.25, posture=320, hit_level=3),
-    "ar_kingsfall": dict(name="Kingsfall", role="four-tube rocket launcher", plain="four-tube rocket launcher, its rockets steer to the locked-on enemy", tier=3, ratio=1.35, action="rocket", automatic=False, clip=4, rate=1.2, pellets=1, pierce=1,
+    "ar_kingsfall": dict(name="Crownbreaker", role="four-tube rocket launcher", plain="four-tube rocket launcher, its rockets steer to the locked-on enemy", tier=3, ratio=1.35, action="rocket", automatic=False, clip=4, rate=1.2, pellets=1, pierce=1,
         spread_hip=3.0, spread_aim=.5, recoil=3.0, recoil_side=.5, recoil_max=9, recoil_return=9, speed=45, range=120, falloff=NONE, blast=3.5, homing=35, push_back=.4,
         reload=mag(4.2, 5.4, "rocket"), aim_speed=.4, radius=.25, posture=220, hit_level=3),
     "ar_wasp": dict(name="Wasp", role="submachine gun", plain="submachine gun, 32 rounds, full speed while aiming", tier=2, ratio=1.25, action="auto", automatic=True, clip=32, rate=14, pellets=1, pierce=1,

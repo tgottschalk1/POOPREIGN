@@ -190,7 +190,7 @@ void Tick(float dt, bool suspended) {
         c.follow = !coop::Leader();
         c.allowed = daytime && alone && hollow && !*hollow;
         if ((g.look -= dt) <= 0) g.look = 1, g.nearBoss = at && NearBoss(*at);
-        // Daybreak's / the game's own raids and invaders
+        // the game's own raids and invaders
         const bool event = (on(8061) && !on(8062)) || (on(8040) && !on(8021)) || (on(8055) && !on(8024)) || (on(8035) && !on(8020)) || (on(8071) && !on(8027));
         c.blocked = event || g.nearBoss;
         c.seconds = run.seconds, c.coefficient = run.coefficient;

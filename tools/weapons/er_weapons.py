@@ -41,7 +41,8 @@ from soulstruct.containers import Binder  # noqa: E402
 TOOL = ROOT / "tools/NrTool/bin/out/NrTool.exe"
 RECIPE = ROOT / "data/weapons/er_weapons.json"
 STEAM = Path("C:/Program Files (x86)/Steam/steamapps/common")
-SOURCE = ROOT / "extracted/weapons/source"
+SOURCE = ROOT / "extracted/weapons/source"      # a junction into the main repo: only read
+CACHE = ROOT / "extracted/tooling/source"        # files that are not there yet are extracted here
 BASE_DIR = ROOT / "backups/weapon_import_base"
 RECEIPT = ROOT / "extracted/weapons/installed.json"
 MOD_CHR = ROOT / "mod/chr"
@@ -81,7 +82,9 @@ class Sources:
     def get(self, game, path):
         target = SOURCE / game / path.lstrip("/")
         if not target.exists():
-            (self.er if game == "ER" else self.nr).extract(path, SOURCE / game)
+            target = CACHE / game / path.lstrip("/")
+        if not target.exists():
+            (self.er if game == "ER" else self.nr).extract(path, CACHE / game)
         return target
 
     def has(self, game, path):

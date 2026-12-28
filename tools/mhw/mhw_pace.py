@@ -67,7 +67,7 @@ def ours(ai, clips, attack):
 
 
 if __name__ == "__main__":
-    bosses = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "extracted/daybreak/mhw/root/bosses")
+    bosses = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "extracted/streams/mhw/root/bosses")
     only = sys.argv[2:]
     for f in sorted((bosses / "MHW").glob("*/boss.json")):
         em = json.loads(f.read_text(encoding="utf8"))["source"]["em"]

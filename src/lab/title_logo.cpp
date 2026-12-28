@@ -1,6 +1,6 @@
-// The title is found by looking: while no player exists, the red channel of the DAYBREAK lettering's place on the screen is read back
-// (platform::overlay::ReadScreen, ~12 times a second) and compared with the lettering's shape. The sticker lies on the NIGHTREIGN line
-// above it, outside the region looked at, so it never disturbs its own check.
+// The title is found by looking: while no player exists, the red channel of the place where the logo has its REIGN is read back
+// (platform::overlay::ReadScreen, ~12 times a second) and compared with the shape of these letters. The sticker lies on the NIGHT
+// beside them, outside the region looked at, so it never disturbs its own check.
 #include "lab/title_logo.hpp"
 
 #include <algorithm>
@@ -19,22 +19,22 @@
 namespace nbl::lab::title_logo {
 namespace {
 
-// all in a centred 1920x1080 picture; the same numbers as in tools/codex/title_poop.py (BOX, PROBE, GRID)
-constexpr float kSticker[4] = {636, 232, 336, 144};
-constexpr int kCols = 72, kRows = 10, kParts = 4;
-constexpr platform::overlay::ScreenProbe kProbe{600, 376, 720, 150, kCols, kRows};
-// mean red per cell (hex, 0-15) of the original title: tools/codex/title_poop.py --probe <screenshot>
+// all in a centred 1920x1080 picture; the same numbers as in tools/codex/title_poop.py (SCREEN, PROBE, GRID)
+constexpr float kSticker[4] = {195, 281, 823, 353};
+constexpr int kCols = 64, kRows = 10, kParts = 4;
+constexpr platform::overlay::ScreenProbe kProbe{1000, 396, 656, 160, kCols, kRows};
+// mean red per cell (hex, 0-15) of the untouched title: tools/codex/title_poop.py --probe <screenshot>
 constexpr std::string_view kShape[kRows] = {
-    "000000000000000000000000000000000000000000000000000000000000000000000000",
-    "001233222200122322223222232210000013233333220000000222223222222300000222",
-    "001476676200046564345757556666400003585755655330000146899666767600000147",
-    "000006876000016820000a78000387830000097800037453000001997000003700000009",
-    "0000018784001682000019a810018ba40000198a10005566000001b9910000010000004b",
-    "1000012989415941000019991113ab9100011abb11117975100001ba9111127100001297",
-    "21000013a9a6b62100012bab568cd93210012bcc3227bb72100012cbb7787a82100128b3",
-    "721000126ccd931000013ccb578bddd731113beddccdd421000013ddc9999b9210124bbb",
-    "d42100023aee731000024eec42236eee73124cee658eec42100024eec43234931123bc88",
-    "fa4200024bfe831000135efd52124bffa4225dfe544cffd5321135ffd42112334348f942",
+    "2222221000001232222222200012221000000134444331000021000001111111",
+    "0463113640000027522222400004620000034310001253000035200000001310",
+    "0262000383000016400000100004620000341000000003000046641000000310",
+    "1273000282000018400000000003520003300000000000000134256200000410",
+    "0283000530000028644443000003520005500000000000000055004640001210",
+    "0682157300000027511113000002520016720000002344100055000265200310",
+    "0462004520000004300000000002520003640000000144000045000013850410",
+    "0352000255000015300000000003730001242000000044000055000000265610",
+    "0452000036510015511000220003530000015621000165000054000000005620",
+    "1232100000122123233433300012231000000224554331011222100000000210",
 };
 constexpr float kAlike = 0.80f;  // every quarter of the lettering must match this well (a window in front of the logo hides the sticker)
 

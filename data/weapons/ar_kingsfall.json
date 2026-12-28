@@ -11,7 +11,7 @@
  "charge": null,
  "blast": 3.5,
  "push_back": 0.4,
- "name": "Kingsfall",
+ "name": "Crownbreaker",
  "role": "four-tube rocket launcher",
  "plain": "four-tube rocket launcher, its rockets steer to the locked-on enemy",
  "tier": 3,
@@ -133,7 +133,7 @@
   "lot": 93070000,
   "leaf": 460000256,
   "id": 93070000,
-  "name": "Kingsfall",
+  "name": "Crownbreaker",
   "caption": "Four launch tubes in one iron frame.\nIts rockets lean toward the foe held in lock-on.\n\nA crown is only a taller thing to aim at.",
   "tier": 3
  }

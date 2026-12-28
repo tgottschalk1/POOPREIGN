@@ -3,7 +3,7 @@ built: `dotnet build -c Release -o bin/out` in that folder).
 
     PYTHONUTF8=1 tools/.venv/Scripts/python.exe tools/codex/models.py [--only id,prefix*,...] [--list] [--force] [--jobs 14]
 
-Resumable: finished files are skipped. Reads (never writes) the staged mod, Daybreak and the installed game.
+Resumable: finished files are skipped. Reads (never writes) the staged mod, the base build and the installed game.
 .pmdl, little endian: "PMDL", u32 version 1, vertices, indices, texture w, h; f32 min[3], max[3]; vertices * f32 pos[3], normal[3],
 uv[2]; indices * u16; w*h*4 bytes RGBA (sRGB, straight alpha). Metres, +Y up, front towards +Z, right-handed (seen from
 +Z the model's own right hand is on the left), lowest point y = 0, triangles counter-clockwise from outside.
@@ -26,14 +26,14 @@ import time
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
-TEST = Path("C:/GameMashups/PoopreignTest")
-ADDON = Path("C:/GameMashups/PoopreignDaybreak")
-DAYBREAK = Path("C:/GameMashups/Daybreak/Daybreak 2.1.9 Hotfix-1/mod")
+TEST = Path("C:/GameMashups/PoopreignSoloTest")
+ADDON = Path("C:/GameMashups/PoopreignSolo")
+BASE = Path("C:/GameMashups/PoopreignSolo_base/mod")
 TOOL = ROOT / "tools/codex/ModelDump/bin/out/ModelDump.exe"
 SMITHBOX = ROOT / "tools/smithbox"   # working directory of the tool (oodle)
 OUT = ROOT / "extracted/codex/models"
 WORK = ROOT / "extracted/codex/work"
-ORDER = "ror2 hd2 minecraft valheim mhw lotf ds1 ds2 ds3 sekiro bloodborne er tung granny encounter vanilla daybreak nr".split()
+ORDER = "ror2 hd2 minecraft valheim mhw lotf ds1 ds2 ds3 sekiro bloodborne er tung granny encounter vanilla base nr".split()
 LOW = 0x4000 if os.name == "nt" else 0   # BELOW_NORMAL_PRIORITY_CLASS
 # materials that only draw effects, shadows or helper planes
 SKIP_MATERIAL = re.compile(r"shadow|dmy|dummy|dissolve|decal|blood|invisible|nodraw|occlu|distort|_haze|hide|_arts_|_snow$|clone_", re.I)
@@ -66,7 +66,7 @@ def entries():
         g = e["id"].split(".")[0]
         out.append(dict(id=e["id"], game=g, name=e["display_name"], model=spawn["model"], npc=spawn["npc_param"],
                         init=spawn.get("chara_init_param", -1), kind=e.get("kind") or "enemy", idle=idle,
-                        roots=[str(DAYBREAK if g == "daybreak" else TEST / "mod")]))
+                        roots=[str(BASE if g == "streams" else TEST / "mod")]))
     codex = ROOT / "data/codex/entries.json"
     known = {e["id"] for e in out}
     for e in load_json(codex)["enemies"] if codex.exists() else []:   # the original game's own enemies, not in the registry as spawnable
@@ -84,7 +84,7 @@ def masks(rows):
     if want:
         base = [r for r in want if str(r).startswith("base:")]
         want = [r for r in want if r not in base]
-        sys.path[:0] = [str(ROOT / "tools/daybreak"), str(ROOT / "tools/eldenring")]
+        sys.path[:0] = [str(ROOT / "tools/streams"), str(ROOT / "tools/eldenring")]
         from chr_common import Reg
         if base:
             from chr_common import GAME
@@ -94,7 +94,7 @@ def masks(rows):
                 n = int(r[6:]) * 10000
                 looks = [tuple(int(reg.row("NpcParam", i).get(f"modelDispMask{k}", 0)) for k in range(32)) for i in ids if n <= i < n + 10000]
                 have[r] = list(collections.Counter(looks).most_common(1)[0][0]) if looks else None
-        for folder in (TEST / "mod", ADDON / "mod", DAYBREAK) if want else ():
+        for folder in (TEST / "mod", ADDON / "mod", BASE) if want else ():
             reg = Reg(folder)
             table = reg.table("NpcParam")
             for r in [r for r in want if str(r) not in have]:
@@ -425,8 +425,8 @@ def batch(args):
     shutil.rmtree(work, ignore_errors=True); work.mkdir(parents=True)
     jobs = [dict(out=str(work / str(i)), model=es[0]["model"], roots=es[0]["roots"], idle=es[0]["idle"] or [0]) for i, es in enumerate(items)]
     (work / "jobs.json").write_text(json.dumps(jobs))
-    mats = ";".join([str(TEST / "mod/material/allmaterial.matbinbnd.dcx"), str(DAYBREAK / "material/allmaterial.matbinbnd.dcx"),
-                     str(DAYBREAK / "material/allmaterial_dlc01.matbinbnd.dcx"), "game"])
+    mats = ";".join([str(TEST / "mod/material/allmaterial.matbinbnd.dcx"), str(BASE / "material/allmaterial.matbinbnd.dcx"),
+                     str(BASE / "material/allmaterial_dlc01.matbinbnd.dcx"), "game"])
     r = subprocess.run([str(TOOL), str(work / "jobs.json"), mats], capture_output=True, text=True, encoding="utf8", errors="replace", cwd=SMITHBOX, creationflags=LOW)
     log = {}
     for line in r.stdout.splitlines():

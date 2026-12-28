@@ -1,0 +1,11 @@
+ADD YOUR OWN GAMES
+
+The pictures on the mod page show creatures from other games. They are NOT in this download. Their models, animations
+and sounds belong to their studios, and they may not be shared.
+
+The project's code has import tools. They read a game that you own and have installed, and convert its creatures on
+your own PC, for your own use. You need the code for that, not this download:
+  https://github.com/tgottschalk1/POOPREIGN
+Open it with your own AI agent, point it at AGENTS.md and tell it which of your games you want to use.
+
+It is not a one-click step, and it takes time. Never share files that the tools make from other games.

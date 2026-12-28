@@ -1890,7 +1890,7 @@ void ReportGpu() {
 bool InstallDepthHooks() {
     static bool done = false;
     if (done) return true;
-    if (GetFileAttributesW(L"C:\\GameMashups\\PoopreignTest\\logs\\gpu_trace.on") != INVALID_FILE_ATTRIBUTES) StartGpuTrace();
+    if (GetFileAttributesW(L"C:\\GameMashups\\PoopreignSoloTest\\logs\\gpu_trace.on") != INVALID_FILE_ATTRIBUTES) StartGpuTrace();
     ID3D12Device* dev = nullptr;
     ID3D12CommandAllocator* alloc = nullptr;
     ID3D12GraphicsCommandList* list = nullptr;

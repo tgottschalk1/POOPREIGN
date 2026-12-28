@@ -199,7 +199,7 @@ struct Encounter {
     struct HurtProfile { int npc = 0; float radius = 0, height = 0; std::string model; };
     std::unordered_map<std::string, HurtProfile> hurtProfiles;
     float nativePerSourceHp = kNativePerSourceHp;
-    float maskScale = 1;            // the addon's damage balance (scaling_runtime.json with a "daybreak" block)
+    float maskScale = 1;            // the addon's damage balance (scaling_runtime.json with a "run" block)
     float fightHp = 0, dealt = 0;   // source health of the whole fight, and what the player has taken off it
     int guardHp = 0, guardMax = 0;  // player health at the end of the last frame (SetHpGuard)
     int safeAnimation = -1, safeRequest = -1;
@@ -821,7 +821,7 @@ bool Start(const std::string& bossKey) {
             if (matchup != matchups.end() && matchup->contains("native_per_source_hp")) {
                 e->nativePerSourceHp = matchup->at("native_per_source_hp");
                 e->fightHp = matchup->value("source_fight_hp", 0.f);
-                if (scaling.contains("daybreak")) {
+                if (scaling.contains("run")) {
                     const float balance = matchup->value("attack_multiplier", 1.f);
                     if (std::isfinite(balance)) e->maskScale = std::clamp(balance, .25f, 4.f);
                 }

@@ -12,8 +12,8 @@
 #include <vector>
 
 namespace nbl::poopreign::codex {
-// The order is the bit order of tools/daybreak/loop_tables.py (ENEMY_GROUPS, WEAPON_GROUPS); loop_run.cpp compares them.
-inline constexpr std::array<const char*, 18> kEnemies{"nightreign", "daybreak", "eldenring", "ds1", "ds2", "ds3", "bloodborne", "sekiro", "lotf",
+// The order is the bit order of loop_tables.py (ENEMY_GROUPS, WEAPON_GROUPS); loop_run.cpp compares them.
+inline constexpr std::array<const char*, 17> kEnemies{"nightreign", "eldenring", "ds1", "ds2", "ds3", "bloodborne", "sekiro", "lotf",
     "mhw", "ror2", "hd2", "minecraft", "valheim", "hollowknight", "silksong", "terraria", "memes"};
 inline constexpr std::array<const char*, 7> kWeapons{"base", "nightwatch", "strikes", "mhw", "minecraft", "valheim", "eldenring"};
 int Group(std::string_view registryId);                 // bit of "ror2.titan"; -1 = helper that belongs to no game

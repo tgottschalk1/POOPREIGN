@@ -1,7 +1,7 @@
 // Read-only probe of the game's own effect files: dominant colour, light colours, largest particle/scale, spread, loop.
 // usage: node fx_probe.mjs out.json id id id ...      Sizes are the file's own numbers (metres before any bullet scaling).
 import fs from 'node:fs';
-const R='C:/GameMashups/NightreignBossMashup/';
+const R='C:/GameMashups/PoopreignSolo_src/';
 const l=await import('file:///'+R+'extracted/tooling/fxr-runtime/node_modules/@cccode/fxr/dist/fxr.js');
 const B=R+'extracted/critical_vfx_assets/sfxbnd_commoneffects.ffxbnd.dcx.unpacked/';
 const vals=p=>p==null?[]:typeof p==='number'?[p]:Array.isArray(p)?p.filter(x=>typeof x==='number'):p.keyframes?p.keyframes.flatMap(k=>vals(k.value)):vals(p.value);

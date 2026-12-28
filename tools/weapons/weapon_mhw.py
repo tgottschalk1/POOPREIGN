@@ -50,7 +50,7 @@ def datafiles():
         if p == GS_DATA or p.name in ("mhw_weapon_stats.json",):
             continue
         doc = json.loads(p.read_text(encoding="utf-8"))
-        if doc.get("runner") == "gun":  # bowguns are added on top by tools/daybreak/bowgun_stage.py
+        if doc.get("runner") == "gun":  # bowguns are added on top by tools/streams/bowgun_stage.py
             continue
         w = doc.get("weapon", {})
         if w.get("id") and w.get("model") and (ROOT / "extracted/mhw/weapons" / f"wp_a_{w['model']:04d}.partsbnd.dcx").exists():

@@ -7,12 +7,12 @@ Source: NpcParam hitHeight / hitRadius (the capsule the game itself moves the en
 import json, struct, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT/"tools/daybreak"))
+sys.path.insert(0, str(ROOT/"tools/streams"))
 import regulation as R  # noqa: E402
 from param_codec import schema_for  # noqa: E402
 from soulstruct.containers import Binder  # noqa: E402
 
-folder = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("C:/GameMashups/PoopreignTest/mod")
+folder = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("C:/GameMashups/PoopreignSoloTest/mod")
 data, version = R.tables(folder); raw = R.Raw(data["NpcParam"]); codec = schema_for(ROOT, "NR", "NpcParam", version)
 out = {}
 for i, _, blob, _ in raw.rows:

@@ -11,7 +11,7 @@
  "charge": null,
  "blast": 0,
  "push_back": 1.0,
- "name": "Last Word",
+ "name": "Closing Argument",
  "role": "anti-armour rifle",
  "plain": "heavy anti-armour rifle, 5 rounds, shoots through everything",
  "tier": 3,
@@ -132,7 +132,7 @@
   "lot": 93060000,
   "leaf": 460000255,
   "id": 93060000,
-  "name": "Last Word",
+  "name": "Closing Argument",
   "caption": "A rifle as long as its bearer, made to stop armour.\nThe bullet goes through whatever it meets, and the shooter is shoved back for it.\n\nThere is seldom a reply.",
   "tier": 3
  }

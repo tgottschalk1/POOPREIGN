@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "comment": "Invasions of the endless run (docs/ROGUELIKE_DESIGN.md). Format: docs/INVASIONS.md, 'Invasions of the endless run'. Every [[c, value], ...] list is a curve over RunProgress.coefficient (1 = run start, 3 = end of loop 1, 6 = end of loop 2, 9 = end of loop 3, 14 = end of loop 4): straight lines between the points, held past the ends. Staged for the addon by tools/daybreak/invasion_stream.py; the standalone never reads this file.",
+ "comment": "Invasions of the endless run (docs/ROGUELIKE_DESIGN.md). Format: docs/INVASIONS.md, 'Invasions of the endless run'. Every [[c, value], ...] list is a curve over RunProgress.coefficient (1 = run start, 3 = end of loop 1, 6 = end of loop 2, 9 = end of loop 3, 14 = end of loop 4): straight lines between the points, held past the ends. Staged for the addon by tools/streams/invasion_stream.py; the standalone never reads this file.",
  "enabled": true,
  "pressure": {
   "first_check_s": 240,

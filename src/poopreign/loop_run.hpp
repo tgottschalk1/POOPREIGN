@@ -1,5 +1,5 @@
 #pragma once
-// The endless run in the running game (Daybreak addon; data/poopreign/roguelike.json "loop"."enabled"): follows the
+// The endless run in the running game (data/poopreign/roguelike.json "loop"."enabled"): follows the
 // expedition's own event flags, carries the character (loop_carry), offers only the loop's secret Nightlord, keeps
 // loops 2+ on Limveld and strengthens enemies. Called from poopreign::game only.
 #include <string>

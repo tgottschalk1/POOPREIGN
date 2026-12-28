@@ -1,4 +1,4 @@
-"""Stage the Terraria stream for the addon: extracted/daybreak/terraria/root/... (build_addon.py copies a stream's root/ over the addon).
+"""Stage the Terraria stream for the addon: extracted/streams/terraria/root/... (build_addon.py copies a stream's root/ over the addon).
 
 Shipped: our bridge mod (.tmod), its enabled.json, the arena configs and data/terraria.json.
 Never shipped: anything unpacked from Terraria. Textures, sounds, music and the worker's world are made on the player's PC,
@@ -6,7 +6,7 @@ from the player's own Terraria + tModLoader installs, in <addon>/terraria_worker
 import json, shutil, subprocess, sys
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "extracted/daybreak/terraria/root"
+OUT = ROOT / "extracted/streams/terraria/root"
 ALLOWED = {".json", ".tmod"}
 LIGHT_FX, LIGHT_EFFECT, LIGHTS = 861651000, 99994800, (4,)   # effect file and SpEffect of the light around the player; strengths tried one id apart
 
@@ -21,8 +21,8 @@ def player_light(strengths=LIGHTS):
                     str(work/"report.json"), str(vfx/"source_binder/sfxbnd_commoneffects.ffxbnd.dcx")], check=True, stdout=subprocess.DEVNULL)
     rows = []
     for i, fx in enumerate(ids):
-        rows.append(dict(param="SpEffectVfxParam", id=LIGHT_EFFECT+i, copy_from=5352, **{"from": "daybreak"}, set=dict(midstSfxId=fx, playPriority=1)))
-        rows.append(dict(param="SpEffectParam", id=LIGHT_EFFECT+i, copy_from=5255, **{"from": "daybreak"}, set=dict(effectEndurance=-1.0, vfxId=LIGHT_EFFECT+i,
+        rows.append(dict(param="SpEffectVfxParam", id=LIGHT_EFFECT+i, copy_from=5352, **{"from": "streams"}, set=dict(midstSfxId=fx, playPriority=1)))
+        rows.append(dict(param="SpEffectParam", id=LIGHT_EFFECT+i, copy_from=5255, **{"from": "streams"}, set=dict(effectEndurance=-1.0, vfxId=LIGHT_EFFECT+i,
                          **{f"effectTarget{t}": 1 for t in ("Self", "Friend", "Enemy", "Player", "AI", "Live", "Ghost")}, **{f"vowType{v}": 1 for v in range(16)})))
     (OUT.parent/"rows.json").write_text(json.dumps(dict(rows=rows), indent=1))
     # the Hollow Knight arenas have hidden hosts of their own; the character was nearly black there too

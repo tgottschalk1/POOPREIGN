@@ -31,7 +31,7 @@ long long Key(int x, int z) { return (long long(x) << 32) ^ (unsigned(z)); }
 void Load() {
     if (g.loaded || g.failed) return;
     std::ifstream in(g_path);
-    if (!in) { g.failed = true; platform::log::Warn("mc_path: missing {}", g_path.string()); return; }
+    if (!in) { g.failed = true; platform::log::Info("mc_path: no navigation data in this package, walking straight"); return; }
     try {
         const auto j = nlohmann::json::parse(in);
         for (const auto& v : j.at("vertices")) g.verts.push_back({v[0].get<float>(), v[1].get<float>(), v[2].get<float>()});

@@ -39,7 +39,7 @@ struct View {
     std::string barName;
     int barHp = 0, barMaxHp = 0, encountersActive = 0;
     std::vector<std::string> errors, recent;
-    // endless run of the Daybreak addon (loop_run): clockLine = small line in an expedition, notice = large text
+    // endless run (loop_run): clockLine = small line in an expedition, notice = large text
     bool endless = false, canEnd = false;
     std::string clockLine, notice;
 };

@@ -3,10 +3,9 @@
 Run: tools/.venv/Scripts/python.exe tools/codex/check_entries.py [--registry <enemies.json>]
 Edit the entries by hand; this only reads. Exit code 1 when something is wrong.
 
-"spawn" must be spawnable in the registry of the playable Daybreak build (default ../PoopreignDaybreak/data/enemies.json,
-788 entries: it also has the lotf.* and daybreak.* rows) or in this repo's data/enemies.json.
-"also" (optional) lists the other registry ids of the same creature: weapon variants, phases, partners, and our own import
-where the Daybreak build uses Daybreak's version.
+"spawn" must be spawnable in the registry of the playable build (default ../PoopreignSolo/data/enemies.json: it also has the
+lotf.* rows) or in this repo's data/enemies.json.
+"also" (optional) lists the other registry ids of the same creature: weapon variants, phases, partners.
 """
 import argparse
 import collections
@@ -15,7 +14,7 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-ENEMY_GROUPS = ("nightreign daybreak eldenring ds1 ds2 ds3 bloodborne sekiro lotf mhw ror2 hd2 minecraft valheim "
+ENEMY_GROUPS = ("nightreign eldenring ds1 ds2 ds3 bloodborne sekiro lotf mhw ror2 hd2 minecraft valheim "
                 "hollowknight silksong terraria memes").split()
 WEAPON_GROUPS = "mhw nightwatch strikes minecraft valheim eldenring base".split()
 TEXT_MAX, WHERE_MAX, NAME_MAX = 220, 100, 60
@@ -45,11 +44,11 @@ def weapon_keys():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--registry", default=str(ROOT.parent / "PoopreignDaybreak/data/enemies.json"))
+    ap.add_argument("--registry", default=str(ROOT.parent / "PoopreignSolo/data/enemies.json"))
     args = ap.parse_args()
     repo, live = registry(ROOT / "data/enemies.json"), registry(args.registry)
     if not live:
-        print("note: no playable registry at", args.registry, "- lotf.* and daybreak.* ids cannot be checked")
+        print("note: no playable registry at", args.registry, "- lotf.* ids cannot be checked")
     known = {**repo, **live}
     doc, bad = load(ROOT / "data/codex/entries.json"), []
     if doc.get("schema") != 1 or set(doc) != {"schema", "groups", "enemies", "weapons"}:
@@ -81,7 +80,7 @@ def main():
                 if e["kind"] not in ("boss", "enemy"):
                     bad.append(f"{who}: kind {e['kind']}")
                 if e["spawn"] is not None and not known.get(e["spawn"], {}).get("spawnable"):
-                    if live or not e["spawn"].startswith(("lotf.", "daybreak.", "hd2.dropship")):
+                    if live or not e["spawn"].startswith(("lotf.", "hd2.dropship")):
                         bad.append(f"{who}: spawn {e['spawn']} is not a spawnable registry id")
                 if live and e["spawn"] and e["spawn"] not in live:
                     bad.append(f"{who}: spawn {e['spawn']} is not in the playable build")

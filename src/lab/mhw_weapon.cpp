@@ -229,7 +229,7 @@ void Load(Config& c, const fs::path& file, const std::wstring& root) {
                 if (v.is_array()) for (const auto& x : v) c.mv[role].push_back(x.get<float>());
                 else c.mv[role].push_back(v.get<float>());
             }
-            if (!fs::exists(fs::path(root) / "data/weapons/daybreak_damage.json")) {
+            if (!fs::exists(fs::path(root) / "data/weapons/run_damage.json")) {
                 const auto st = nlohmann::json::parse(std::ifstream(fs::path(root) / "data/weapons/mhw_weapon_stats.json"));
                 const auto sc = nlohmann::json::parse(std::ifstream(fs::path(root) / "data/mhw_hp_scale.json"));
                 const auto& w = st.at("weapons").at(j.at("weapon").value("class", std::string("Great Sword")));
@@ -323,15 +323,20 @@ void Load(Config& c, const fs::path& file, const std::wstring& root) {
 std::vector<Config>& Configs(const std::wstring& root) {
     static std::vector<Config> all;
     if (!all.empty()) return all;
-    std::vector<fs::path> files{fs::path(root) / "data/weapons/mhw_greatsword.json"};
+    std::vector<fs::path> files;
     std::error_code ec;
+    // A package may come without these weapons: an empty first entry matches no weapon, so everything here stays idle,
+    // while the shared equip code (guns, strikes) goes on working.
+    if (const auto first = fs::path(root) / "data/weapons/mhw_greatsword.json"; fs::exists(first, ec)) files.push_back(first);
+    else all.emplace_back();
+    const size_t fixed = files.size();
     for (const auto& e : fs::directory_iterator(fs::path(root) / "data/weapons", ec)) {
         const auto n = e.path().filename().string();
         if (n.starts_with("mhw_") && n.ends_with(".json") && n != "mhw_greatsword.json" && n != "mhw_weapon_stats.json")
             files.push_back(e.path());
     }
-    std::sort(files.begin() + 1, files.end());
-    all.reserve(files.size());
+    std::sort(files.begin() + ptrdiff_t(fixed), files.end());
+    all.reserve(files.size() + 1);
     for (const auto& f : files) {
         Config c;
         Load(c, f, root);
@@ -380,14 +385,15 @@ std::vector<Config>& Configs(const std::wstring& root) {
         for (auto& c : extra) all.push_back(std::move(c));
     }
     try {
-        const auto path = fs::path(root) / "data/weapons/daybreak_damage.json";
+        const auto path = fs::path(root) / "data/weapons/run_damage.json";
         if (fs::exists(path)) {
             const auto doc = nlohmann::json::parse(std::ifstream(path));
             std::vector<decltype(Config::runDamage)> curves;
             for (const auto& c : all) {
                 auto& curve = curves.emplace_back();
+                if (!c.weapon) continue;
                 if (c.gun && !doc.contains(std::to_string(c.weapon))) {  // a gun that was not staged must not cost the others theirs
-                    log::Warn("mhw_weapon: no Daybreak damage for {}", c.weapon);
+                    log::Warn("mhw_weapon: no run damage for {}", c.weapon);
                     continue;
                 }
                 curve = doc.at(std::to_string(c.weapon)).get<decltype(Config::runDamage)>();
@@ -397,13 +403,22 @@ std::vector<Config>& Configs(const std::wstring& root) {
                         if (!(x > 0 && std::isfinite(x))) throw std::runtime_error("invalid damage factor");
             }
             for (size_t i = 0; i < all.size(); ++i) all[i].runDamage = std::move(curves[i]);
-            log::Info("mhw_weapon: Daybreak damage for {} weapons", all.size());
+            log::Info("mhw_weapon: run damage for {} weapons", all.size());
         }
-    } catch (const std::exception& e) { log::Warn("mhw_weapon: invalid Daybreak damage: {}", e.what()); }
+    } catch (const std::exception& e) { log::Warn("mhw_weapon: invalid run damage: {}", e.what()); }
     return all;
 }
 
 Config& Cfg(const std::wstring& root) { return Configs(root).front(); }
+bool HaveWeapons(const std::wstring& root) {
+    static const bool have = [&] {
+        const auto& all = Configs(root);
+        const bool any = std::any_of(all.begin(), all.end(), [](const Config& c) { return c.weapon != 0; });
+        if (!any) log::Info("mhw_weapon: no Monster Hunter weapons in this package, their combat is off");
+        return any;
+    }();
+    return have;
+}
 
 // ---- input -------------------------------------------------------------------------------------------------------
 struct Input {
@@ -2088,9 +2103,11 @@ bool DeathTick(const Config& c, uintptr_t player, std::optional<uintptr_t> gd, i
 void Tick(float dt, bool menuOpen, const std::wstring& root) {
     StartWheelHook();
     g_menuOpen = menuOpen;
-    LoadSounds(root);
-    LoadBlade(root);
-    LoadGuide(root);
+    if (HaveWeapons(root)) {
+        LoadSounds(root);
+        LoadBlade(root);
+        LoadGuide(root);
+    }
     for (auto& i : g_injected) (i.delay > 0 ? i.delay : i.left) -= dt;
     std::erase_if(g_injected, [](const Injected& i) { return i.left <= 0; });
     { std::lock_guard lock(g_gunHudMutex); g_gunHud.on = false; }  // GunTick switches it on again

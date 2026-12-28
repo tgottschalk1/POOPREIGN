@@ -583,7 +583,7 @@ void Combat(float dt,uintptr_t player,Vec3 at,int hp,int maxHp) {
 void Init(const std::filesystem::path& root) {
     auto dir = root/"data/poopreign";
     std::ifstream src(dir/"items_sources.json"), catalog(dir/"items.json");
-    if (!src || !catalog) return;
+    if (!src || !catalog) { log::Info("items: no items.json / items_sources.json in this package, passive items are off"); return; }
     try {
         auto j = Json::parse(src);
         flags = j.at("chests").get<std::vector<uint32_t>>();
@@ -858,7 +858,7 @@ void Draw(ImFont* font, uint64_t art) {
         dl->AddText(font,h,{x,y},c,t.c_str(),nullptr,wrap);
     };
     // Eight centre marks and eight silhouettes, one distinct seal per item.
-    // art: tools/daybreak/item_art.py, 8 columns of 128 px pictures, below them the same at 64 px for small tiles.
+    // art: tools/streams/item_art.py, 8 columns of 128 px pictures, below them the same at 64 px for small tiles.
     const auto icon = [&](float x,float y,int code,ImU32 color,float u) {
         if (art && code<64) {
             const float half = 11.5f*u, cell = half>24 ? 128.f : 64.f, top = half>24 ? 0.f : 1024.f;

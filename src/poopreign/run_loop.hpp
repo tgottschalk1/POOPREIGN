@@ -1,5 +1,5 @@
 #pragma once
-// The endless run of the Daybreak addon, pure part (docs/ROGUELIKE_DESIGN.md): which Nightlord each loop gets, when the
+// The endless run, pure part (docs/ROGUELIKE_DESIGN.md): which Nightlord each loop gets, when the
 // character is carried into the next loop, and how much stronger enemies are. The game side is loop_run.cpp.
 #include <cstdint>
 #include <filesystem>

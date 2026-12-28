@@ -548,8 +548,8 @@
    },
    "blast_flame": {
     "id": 524008,
-    "source": "burst of a charged Flame Sling; also an unnamed enemy's fire burst",
-    "bullet": 100091105,
+    "source": "burst of a charged Flame Sling",
+    "bullet": 10601050,
     "radius": 2,
     "sound": 524008,
     "use": "smaller than the pot, no smoke"
@@ -628,8 +628,8 @@
    },
    "dust_small": {
     "id": 690003,
-    "source": "golem stomp: dust ring",
-    "bullet": 205260232,
+    "source": "golem stomp: dust ring (no bullet of the game carries it: the row of dust_medium is the pattern)",
+    "bullet": 4770253,
     "radius": 3.5,
     "sound": 0,
     "use": "under small blasts"

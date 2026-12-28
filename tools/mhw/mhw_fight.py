@@ -121,7 +121,7 @@ if __name__ == "__main__":
     def opt(n, d): return sys.argv[sys.argv.index(n) + 1] if n in sys.argv else d
     values = {sys.argv[i + 1] for i, x in enumerate(sys.argv[:-1]) if x.startswith("--")}
     ems = [x for x in sys.argv[1:] if re.fullmatch(r"em\d+", x) and x not in values] or [p.name for p in sorted(FREE.iterdir()) if p.is_dir()]
-    exe = str(Path(opt("--exe", ROOT / "build_hk/RelWithDebInfo/BossControllerTests.exe")).resolve()); bosses = opt("--bosses", "C:/GameMashups/PoopreignTest/bosses")
+    exe = str(Path(opt("--exe", ROOT / "build_hk/RelWithDebInfo/BossControllerTests.exe")).resolve()); bosses = opt("--bosses", "C:/GameMashups/PoopreignSoloTest/bosses")
     tracks = opt("--tracks", str(ROOT / "extracted/mhw/flight/tracks_all")); secs = opt("--seconds", "540"); res = {}
     with ThreadPoolExecutor(4) as ex:
         for em, a, b in ex.map(lambda e: (e, original(e), ours(e, exe, bosses, tracks, secs)), ems):

@@ -1,5 +1,5 @@
 #pragma once
-// Title screen: a brown, crooked "POOP" stuck over the NIGHT of the logo, so that it reads POOPREIGN DAYBREAK.
+// Title screen: a brown, crooked "POOP" stuck over the NIGHT of the logo, so that it reads POOPREIGN.
 #include <string>
 
 namespace nbl::lab::title_logo {

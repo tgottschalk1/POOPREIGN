@@ -1,11 +1,13 @@
 """The brown, crooked "POOP" sticker over the NIGHT of the title logo -> data/codex/title_poop.etdi (drawn by src/lab/title_logo.cpp).
 
-    tools/.venv/Scripts/python.exe tools/codex/title_poop.py [--preview <title screenshot.png> <out.png>] [--probe <title screenshot.png>]
-Everything here is drawn by this script. The canvas is BOX in a 1920x1080 picture, K pixels per unit; keep BOX equal to kSticker in
-title_logo.cpp. --probe prints the reference grid of the DAYBREAK lettering that title_logo.cpp compares the screen with."""
+    tools/.venv/Scripts/python.exe tools/codex/title_poop.py [--preview <title screenshot.png> <out.png>] [--probe <title screenshot.png>] [--score <pictures>]
+Everything here is drawn by this script. The canvas is BOX, K pixels per unit; it lies at SCREEN in a 1920x1080 picture (kSticker in
+title_logo.cpp). --probe prints the reference grid of the REIGN lettering that title_logo.cpp compares the screen with (a clean picture of
+the untouched game's title); --score judges pictures with the grid and the rule in title_logo.cpp: 0 = no sticker."""
 import math
 from pathlib import Path
 import random
+import re
 import struct
 import sys
 
@@ -14,11 +16,12 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / "data/codex/title_poop.etdi"
-BOX = (636, 232, 336, 144)           # x, y, w, h; NIGHT is x 667-954, y 283-342 there and the R of REIGN starts at 955
-K, SS = 3, 2                         # file pixels per unit, supersampling
+BOX = (636, 232, 336, 144)           # x, y, w, h of the drawing; the word it covers is x 667-954, y 283-342 there
+SCREEN = (195, 281, 823, 353)        # BOX on the title: NIGHT is x 271-974, y 404-552, the R of REIGN starts at 995
+K, SS = 5, 2                         # file pixels per unit, supersampling
 F = K * SS
 W, H = BOX[2] * F, BOX[3] * F
-PROBE, GRID = (600, 376, 720, 150), (72, 10)   # kProbe, kCols x kRows in title_logo.cpp
+PROBE, GRID = (1000, 396, 656, 160), (64, 10)   # kProbe, kCols x kRows in title_logo.cpp
 rng = random.Random(7)
 
 
@@ -130,7 +133,25 @@ def grid(path):
     return out
 
 
+def score(path):
+    """LogoStrength() of title_logo.cpp on a picture file"""
+    source = (ROOT / "src/lab/title_logo.cpp").read_text(encoding="utf8")
+    shape = np.array([[int(c, 16) / 15 for c in row] for row in re.findall(r'^    "([0-9a-f]+)",$', source, re.M)])
+    assert shape.shape == GRID[::-1], shape.shape
+    alike = float(re.search(r"kAlike = ([0-9.]+)f", source)[1])
+    cells, weakest, match = grid(path) / 255, 1., 1.
+    for a, b in zip(np.hsplit(shape, 4), np.hsplit(cells, 4)):
+        va, vb, cov = ((a - a.mean()) ** 2).sum(), ((b - b.mean()) ** 2).sum(), ((a - a.mean()) * (b - b.mean())).sum()
+        match = min(match, cov / math.sqrt(va * vb) if vb > 0 else 0)
+        if vb < a.size * 0.0004 or cov < alike * math.sqrt(va * vb): weakest = 0
+        else: weakest = min(weakest, cov / va)
+    return max(0, min(1, weakest * 2)), match
+
+
 if __name__ == "__main__":
+    if "--score" in sys.argv:
+        for f in sys.argv[sys.argv.index("--score") + 1:]: print("%.2f  match %.2f  %s" % (*score(f), f))
+        sys.exit()
     if "--probe" in sys.argv:
         for row in grid(sys.argv[sys.argv.index("--probe") + 1]):
             print('    "' + "".join("0123456789abcdef"[min(15, int(v / 16))] for v in row) + '"')
@@ -143,6 +164,6 @@ if __name__ == "__main__":
         i = sys.argv.index("--preview")
         shot = Image.open(sys.argv[i + 1]).convert("RGBA")
         s = min(shot.width / 1920, shot.height / 1080)
-        q = im.resize((round(BOX[2] * s), round(BOX[3] * s)), Image.LANCZOS)
-        shot.alpha_composite(q, (round((shot.width - 1920 * s) / 2 + BOX[0] * s), round((shot.height - 1080 * s) / 2 + BOX[1] * s)))
+        q = im.resize((round(SCREEN[2] * s), round(SCREEN[3] * s)), Image.LANCZOS)
+        shot.alpha_composite(q, (round((shot.width - 1920 * s) / 2 + SCREEN[0] * s), round((shot.height - 1080 * s) / 2 + SCREEN[1] * s)))
         shot.convert("RGB").save(sys.argv[i + 2])

@@ -9,8 +9,8 @@ WarpToMap(area, block, 0, 0, default start). Arena maps (tools/NrTool nr-msb-sum
 m13_00 = an autumn chapel area (not a Nightlord arena), m16_00 = a very large open field (only inert placeholders: the
 recommended test arena), m18_00 = Heolstor's arena (c7580, the native Nightlord is live there), m16_10 = Traitorous
 Straghess's arena (c7610, live and hostile: seen attacking in the 2026-10-26 test). The Roundtable warp is the same instruction every native return-to-hold event uses.
-The Daybreak addon does not use this program's output: encounters_stream.py puts the same events (WARPS, QUIET below) into
-Daybreak's common.emevd. Never install while nightreign.exe runs.
+The the base build addon does not use this program's output: encounters_stream.py puts the same events (WARPS, QUIET below) into
+the base build common.emevd. Never install while nightreign.exe runs.
 """
 import argparse
 import json
@@ -32,7 +32,7 @@ WARPS = [  # event id, trigger SpEffect, map area / block, name (also in src/lab
     {"event": 9990130, "speffect": 66990130, "area": 16, "block": 10, "name": "straghess_m16_10", "lab_flag": LAB_FLAG, "flag_on": True},
     {"event": 9990190, "speffect": 66990190, "area": 10, "block": 0, "name": "roundtable", "lab_flag": LAB_FLAG, "flag_on": False},
 ]
-# Addon only (tools/daybreak/encounters_stream.py award_events): back in the Hold the flag goes off, whichever way the
+# Addon only (tools/streams/encounters_stream.py award_events): back in the Hold the flag goes off, whichever way the
 # player came back.
 CLEARS = [{"event": 9990191, "flag": LAB_FLAG, "area": 10, "block": 0}]
 AWARD_EVENT, AWARD_SPEFFECT = 9990500, 66990500  # + index in data/weapons/er_weapons.json

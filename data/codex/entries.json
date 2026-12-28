@@ -7,11 +7,6 @@
       "about": "The Nightlords, night bosses and creatures of Elden Ring Nightreign itself."
     },
     {
-      "key": "daybreak",
-      "name": "Daybreak",
-      "about": "Everything the Daybreak mod itself brings, including its own versions of bosses from other Souls games."
-    },
-    {
       "key": "eldenring",
       "name": "Elden Ring",
       "about": "Demigods, legends and Realm of Shadow bosses from the Lands Between."
@@ -727,77 +722,40 @@
       "spawn": "vanilla.marionette_soldier"
     },
     {
-      "id": "daybreak.902700011",
-      "group": "daybreak",
-      "name": "Afflicted Hunter",
-      "kind": "boss",
-      "where": "Added by the Daybreak mod",
-      "text": "A hunter lost to the blood who guards a night together with a partner. Quick steps and savage follow-ups.",
-      "spawn": "daybreak.902700011",
-      "also": [
-        "daybreak.903100010"
-      ]
-    },
-    {
-      "id": "daybreak.52523057",
-      "group": "daybreak",
-      "name": "The Traitorous Divine",
-      "kind": "boss",
-      "where": "Added by the Daybreak mod",
-      "text": "One of Daybreak's own night bosses, used at the end of the first day.",
-      "spawn": "daybreak.52523057"
-    },
-    {
-      "id": "daybreak.43401950",
-      "group": "daybreak",
-      "name": "Skeletal Gladiator",
-      "kind": "boss",
-      "where": "Added by the Daybreak mod",
-      "text": "A bony arena fighter that Daybreak adds as a tougher opponent.",
-      "spawn": "daybreak.43401950"
-    },
-    {
-      "id": "daybreak.47200200",
-      "group": "daybreak",
-      "name": "Godfrey, First Elden Lord (Lord of the Old Order)",
+      "id": "er.godfrey",
+      "group": "eldenring",
+      "name": "Godfrey, First Elden Lord",
       "kind": "boss",
       "where": "Leyndell, Ashen Capital",
       "text": "The first Elden Lord returns with his axe and stomps that split the ground. Later he drops the crown and wrestles.",
-      "spawn": "daybreak.47200200",
+      "spawn": "er.godfrey",
       "also": [
-        "er.godfrey",
-        "er.godfrey.hoarah_loux",
-        "daybreak.47210070"
+        "er.godfrey.hoarah_loux"
       ]
     },
     {
-      "id": "daybreak.20310050",
-      "group": "daybreak",
+      "id": "er.rennala",
+      "group": "eldenring",
       "name": "Rennala, Queen of the Full Moon",
       "kind": "boss",
       "where": "Academy of Raya Lucaria",
       "text": "The academy's lost queen. Throws moons and comets and calls spirits to fight for her.",
-      "spawn": "daybreak.20310050",
+      "spawn": "er.rennala",
       "also": [
-        "er.rennala",
         "er.rennala.summon.wolf",
         "er.rennala.summon.bloodhound_knight",
         "er.rennala.summon.glintstone_dragon",
-        "er.rennala.summon.troll",
-        "daybreak.20300000"
+        "er.rennala.summon.troll"
       ]
     },
     {
-      "id": "daybreak.47301000",
-      "group": "daybreak",
-      "name": "Starscourge Radahn (Starscourge General)",
+      "id": "er.starscourge_radahn",
+      "group": "eldenring",
+      "name": "Starscourge Radahn",
       "kind": "boss",
       "where": "Redmane Castle, Caelid",
       "text": "A giant general on a tiny horse who holds back the stars. Great arrows, gravity and a meteor landing.",
-      "spawn": "daybreak.47301000",
-      "also": [
-        "er.starscourge_radahn"
-      ]
+      "spawn": "er.starscourge_radahn"
     },
     {
       "id": "er.morgott",
@@ -822,15 +780,14 @@
       ]
     },
     {
-      "id": "daybreak.21200100",
-      "group": "daybreak",
-      "name": "Malenia, Blade of Miquella (Undefeated Valkyrie)",
+      "id": "er.malenia",
+      "group": "eldenring",
+      "name": "Malenia, Blade of Miquella",
       "kind": "boss",
       "where": "Elphael, Brace of the Haligtree",
       "text": "She has never known defeat. Heals with every hit and dances in deadly flurries of cuts.",
-      "spawn": "daybreak.21200100",
+      "spawn": "er.malenia",
       "also": [
-        "er.malenia",
         "er.malenia.phase2"
       ]
     },
@@ -847,15 +804,14 @@
       ]
     },
     {
-      "id": "daybreak.21101050",
-      "group": "daybreak",
+      "id": "er.maliketh",
+      "group": "eldenring",
       "name": "Maliketh, the Black Blade",
       "kind": "boss",
       "where": "Crumbling Farum Azula",
       "text": "Marika's shadow and keeper of Destined Death. First a beast priest, then a leaping black blade.",
-      "spawn": "daybreak.21101050",
+      "spawn": "er.maliketh",
       "also": [
-        "er.maliketh",
         "er.maliketh.phase2"
       ]
     },
@@ -869,28 +825,22 @@
       "spawn": "er.placidusax"
     },
     {
-      "id": "daybreak.45110100",
-      "group": "daybreak",
+      "id": "er.fortissax",
+      "group": "eldenring",
       "name": "Lichdragon Fortissax",
       "kind": "boss",
       "where": "Deeproot Depths",
       "text": "A dragon corrupted by Death inside a friend's dream. Fights with spears of dark red lightning.",
-      "spawn": "daybreak.45110100",
-      "also": [
-        "er.fortissax"
-      ]
+      "spawn": "er.fortissax"
     },
     {
-      "id": "daybreak.21900080",
-      "group": "daybreak",
+      "id": "er.radagon",
+      "group": "eldenring",
       "name": "Radagon of the Golden Order",
       "kind": "boss",
       "where": "Inside the Erdtree",
       "text": "A cracked god who still swings the hammer that tried to mend the Elden Ring.",
-      "spawn": "daybreak.21900080",
-      "also": [
-        "er.radagon"
-      ]
+      "spawn": "er.radagon"
     },
     {
       "id": "er.radagon.elden_beast",
@@ -902,31 +852,27 @@
       "spawn": "er.radagon.elden_beast"
     },
     {
-      "id": "daybreak.51300200",
-      "group": "daybreak",
+      "id": "er.messmer",
+      "group": "eldenring",
       "name": "Messmer the Impaler",
       "kind": "boss",
       "where": "Shadow Keep (Shadow of the Erdtree)",
       "text": "Marika's hidden son, who burnt the Realm of Shadow. Spear, flames and winged snakes.",
-      "spawn": "daybreak.51300200",
+      "spawn": "er.messmer",
       "also": [
-        "er.messmer",
         "er.messmer.phase2",
         "er.messmer.base_serpent",
         "er.messmer.small_serpent"
       ]
     },
     {
-      "id": "daybreak.53001000",
-      "group": "daybreak",
+      "id": "er.rellana",
+      "group": "eldenring",
       "name": "Rellana, Twin Moon Knight",
       "kind": "boss",
       "where": "Castle Ensis (Shadow of the Erdtree)",
       "text": "A Carian princess who followed Messmer. Two blades, one of fire and one of magic, then twin moons.",
-      "spawn": "daybreak.53001000",
-      "also": [
-        "er.rellana"
-      ]
+      "spawn": "er.rellana"
     },
     {
       "id": "er.bayle",
@@ -938,41 +884,31 @@
       "spawn": "er.bayle"
     },
     {
-      "id": "daybreak.50510100",
-      "group": "daybreak",
+      "id": "er.midra",
+      "group": "eldenring",
       "name": "Midra, Lord of Frenzied Flame",
       "kind": "boss",
       "where": "Midra's Manse, Abyssal Woods (Shadow of the Erdtree)",
       "text": "A tortured scholar who finally gives in, pulls off his head and lets the frenzied flame take its place.",
-      "spawn": "daybreak.50510100",
-      "also": [
-        "er.midra",
-        "daybreak.50500002"
-      ]
+      "spawn": "er.midra"
     },
     {
-      "id": "daybreak.52000100",
-      "group": "daybreak",
+      "id": "er.metyr",
+      "group": "eldenring",
       "name": "Metyr, Mother of Fingers",
       "kind": "boss",
       "where": "Below the Cathedral of Manus Metyr (Shadow of the Erdtree)",
       "text": "The mother of all Two Fingers and Fingercreepers. A nightmare of hands with cosmic beams.",
-      "spawn": "daybreak.52000100",
-      "also": [
-        "er.metyr"
-      ]
+      "spawn": "er.metyr"
     },
     {
-      "id": "daybreak.50301000",
-      "group": "daybreak",
+      "id": "er.romina",
+      "group": "eldenring",
       "name": "Romina, Saint of the Bud",
       "kind": "boss",
       "where": "Church of the Bud, Ancient Ruins of Rauh (Shadow of the Erdtree)",
       "text": "A keeper of a burnt church who found scarlet rot. Part woman, part centipede, all butterflies.",
-      "spawn": "daybreak.50301000",
-      "also": [
-        "er.romina"
-      ]
+      "spawn": "er.romina"
     },
     {
       "id": "er.putrescent_knight",
@@ -981,10 +917,7 @@
       "kind": "boss",
       "where": "Stone Coffin Fissure (Shadow of the Erdtree)",
       "text": "A skeletal rider made of putrid leftovers that slides around on a melting horse.",
-      "spawn": "er.putrescent_knight",
-      "also": [
-        "daybreak.50200090"
-      ]
+      "spawn": "er.putrescent_knight"
     },
     {
       "id": "er.scadutree_avatar",
@@ -996,21 +929,17 @@
       "spawn": "er.scadutree_avatar",
       "also": [
         "er.scadutree_avatar.body2",
-        "er.scadutree_avatar.body3",
-        "daybreak.52300080"
+        "er.scadutree_avatar.body3"
       ]
     },
     {
-      "id": "daybreak.50000100",
-      "group": "daybreak",
-      "name": "Commander Gaius (Wild Hog Rider)",
+      "id": "er.gaius",
+      "group": "eldenring",
+      "name": "Commander Gaius",
       "kind": "boss",
       "where": "Shadow Keep, back gate (Shadow of the Erdtree)",
       "text": "Messmer's old friend on an armoured boar. The opening charge ended many runs.",
-      "spawn": "daybreak.50000100",
-      "also": [
-        "er.gaius"
-      ]
+      "spawn": "er.gaius"
     },
     {
       "id": "er.consort_radahn",
@@ -1023,87 +952,6 @@
       "also": [
         "er.consort_radahn.phase2"
       ]
-    },
-    {
-      "id": "daybreak.45021940",
-      "group": "daybreak",
-      "name": "Moonlit Glintstone Dragon (Adula)",
-      "kind": "boss",
-      "where": "Moonlight Altar, Liurnia",
-      "text": "A glintstone dragon in the service of Ranni. Breathes cold magic and forms a blade of light in its mouth.",
-      "spawn": "daybreak.45021940"
-    },
-    {
-      "id": "daybreak.45020922",
-      "group": "daybreak",
-      "name": "Glintstone Dragon",
-      "kind": "boss",
-      "where": "Liurnia of the Lakes",
-      "text": "A dragon that ate sorcerers for their glintstone. Smarag is the best known of them.",
-      "spawn": "daybreak.45020922"
-    },
-    {
-      "id": "daybreak.46500210",
-      "group": "daybreak",
-      "name": "Dragonkin Soldier",
-      "kind": "boss",
-      "where": "Siofra River, Lake of Rot and other underground places",
-      "text": "A failed imitation of the ancient dragons, slow and huge, with frost or lightning.",
-      "spawn": "daybreak.46500210"
-    },
-    {
-      "id": "daybreak.46011001",
-      "group": "daybreak",
-      "name": "Troll Knight",
-      "kind": "enemy",
-      "where": "Caria Manor region, Liurnia",
-      "text": "A troll that swore itself to the Carian queen. Carries a big sword and uses glintstone.",
-      "spawn": "daybreak.46011001"
-    },
-    {
-      "id": "daybreak.58400610",
-      "group": "daybreak",
-      "name": "Black Knight (Greathammer)",
-      "kind": "enemy",
-      "where": "Messmer's forts in the Realm of Shadow (Shadow of the Erdtree)",
-      "text": "An elite knight of Messmer's army in black plate, here with a heavy hammer.",
-      "spawn": "daybreak.58400610"
-    },
-    {
-      "id": "daybreak.58000050",
-      "group": "daybreak",
-      "name": "Crucible Knight (Hammer)",
-      "kind": "boss",
-      "where": "Realm of Shadow (Shadow of the Erdtree)",
-      "text": "One of Godfrey's old knights with a great hammer. Grows a tail or wings when it needs them.",
-      "spawn": "daybreak.58000050"
-    },
-    {
-      "id": "daybreak.52503035",
-      "group": "daybreak",
-      "name": "Divine Beast Warrior",
-      "kind": "boss",
-      "where": "Realm of Shadow (Shadow of the Erdtree)",
-      "text": "A horned warrior of the tower who wears a beast's likeness and calls wind and storm.",
-      "spawn": "daybreak.52503035"
-    },
-    {
-      "id": "daybreak.41402210",
-      "group": "daybreak",
-      "name": "Spiritcaller Snail",
-      "kind": "enemy",
-      "where": "Catacombs and caves of the Lands Between",
-      "text": "A see-through snail that is harmless itself but summons spirits to fight for it.",
-      "spawn": "daybreak.41402210"
-    },
-    {
-      "id": "daybreak.36650050",
-      "group": "daybreak",
-      "name": "Gostoc",
-      "kind": "enemy",
-      "where": "Stormveil Castle",
-      "text": "The shifty gatekeeper of Stormveil who shows you a side entrance and takes a cut of your runes.",
-      "spawn": "daybreak.36650050"
     },
     {
       "id": "ds1.asylum_demon",
@@ -1133,16 +981,13 @@
       "spawn": "ds1.demon_firesage"
     },
     {
-      "id": "daybreak.96000010",
-      "group": "daybreak",
+      "id": "ds1.taurus_demon",
+      "group": "ds1",
       "name": "Taurus Demon",
       "kind": "boss",
       "where": "Undead Burg, on the castle wall",
       "text": "A horned demon with a huge axe that charges along the ramparts. Plunge attacks were the classic answer.",
-      "spawn": "daybreak.96000010",
-      "also": [
-        "ds1.taurus_demon"
-      ]
+      "spawn": "ds1.taurus_demon"
     },
     {
       "id": "ds1.capra_demon",
@@ -1238,16 +1083,13 @@
       "spawn": "ds1.four_kings"
     },
     {
-      "id": "daybreak.85300000",
-      "group": "daybreak",
-      "name": "Seath the Scaleless (The Scaleless)",
+      "id": "ds1.seath",
+      "group": "ds1",
+      "name": "Seath the Scaleless",
       "kind": "boss",
       "where": "Duke's Archives and Crystal Cave",
       "text": "The pale dragon that betrayed its own kind. Its breath raises crystals that curse those they touch.",
-      "spawn": "daybreak.85300000",
-      "also": [
-        "ds1.seath"
-      ]
+      "spawn": "ds1.seath"
     },
     {
       "id": "ds1.sif",
@@ -1295,16 +1137,13 @@
       "spawn": "ds1.kalameet"
     },
     {
-      "id": "daybreak.85000000",
-      "group": "daybreak",
-      "name": "Manus (Father of the Abyss)",
+      "id": "ds1.manus",
+      "group": "ds1",
+      "name": "Manus",
       "kind": "boss",
       "where": "Chasm of the Abyss (Artorias of the Abyss)",
       "text": "The source of the Abyss in Oolacile. A frenzied beast with a huge clawed hand and dark sorcery.",
-      "spawn": "daybreak.85000000",
-      "also": [
-        "ds1.manus"
-      ]
+      "spawn": "ds1.manus"
     },
     {
       "id": "ds1.gwyn",
@@ -1527,28 +1366,22 @@
       ]
     },
     {
-      "id": "daybreak.95100010",
-      "group": "daybreak",
+      "id": "ds2.lostsinner",
+      "group": "ds2",
       "name": "The Lost Sinner",
       "kind": "boss",
       "where": "Sinners' Rise",
       "text": "A masked prisoner who punishes herself for wanting to light the First Flame again. Fast with a greatsword.",
-      "spawn": "daybreak.95100010",
-      "also": [
-        "ds2.lostsinner"
-      ]
+      "spawn": "ds2.lostsinner"
     },
     {
-      "id": "daybreak.95180010",
-      "group": "daybreak",
-      "name": "Scorpioness Najka (Scorpioness of Rot)",
+      "id": "ds2.najka",
+      "group": "ds2",
+      "name": "Scorpioness Najka",
       "kind": "boss",
       "where": "Shaded Woods",
       "text": "Half woman, half scorpion. Two stinging tails and a habit of burrowing under the sand.",
-      "spawn": "daybreak.95180010",
-      "also": [
-        "ds2.najka"
-      ]
+      "spawn": "ds2.najka"
     },
     {
       "id": "ds2.covetousdemon",
@@ -1618,29 +1451,25 @@
       "spawn": "ds2.giantlord"
     },
     {
-      "id": "daybreak.95150012",
-      "group": "daybreak",
+      "id": "ds2.darklurker",
+      "group": "ds2",
       "name": "Darklurker",
       "kind": "boss",
       "where": "Dark Chasm of Old",
       "text": "A winged being of the dark, hidden behind the Pilgrims of Dark. It splits in two halfway through.",
-      "spawn": "daybreak.95150012",
+      "spawn": "ds2.darklurker",
       "also": [
-        "ds2.darklurker",
         "ds2.darklurkerclone"
       ]
     },
     {
-      "id": "daybreak.95250010",
-      "group": "daybreak",
-      "name": "Sir Alonne (Samurai of the Iron Keep)",
+      "id": "ds2.siralonne",
+      "group": "ds2",
+      "name": "Sir Alonne",
       "kind": "boss",
       "where": "Memory of the Old Iron King (Crown of the Old Iron King)",
       "text": "A swordsman from the east who made the Iron King great. Long lunges, clean cuts and no wasted moves.",
-      "spawn": "daybreak.95250010",
-      "also": [
-        "ds2.siralonne"
-      ]
+      "spawn": "ds2.siralonne"
     },
     {
       "id": "ds2.ludzallen",
@@ -1655,16 +1484,13 @@
       ]
     },
     {
-      "id": "daybreak.95000010",
-      "group": "daybreak",
+      "id": "ds2.burntivoryking",
+      "group": "ds2",
       "name": "Burnt Ivory King",
       "kind": "boss",
       "where": "The Old Chaos below Eleum Loyce (Crown of the Ivory King)",
       "text": "The king who went into the chaos to hold it back. Fights with a burning, growing blade.",
-      "spawn": "daybreak.95000010",
-      "also": [
-        "ds2.burntivoryking"
-      ]
+      "spawn": "ds2.burntivoryking"
     },
     {
       "id": "ds2.charredloyceknight",
@@ -1700,28 +1526,22 @@
       ]
     },
     {
-      "id": "daybreak.84000000",
-      "group": "daybreak",
-      "name": "Champion Gundyr (Ashen Champion)",
+      "id": "ds3.champion_gundyr",
+      "group": "ds3",
+      "name": "Champion Gundyr",
       "kind": "boss",
       "where": "Untended Graves",
       "text": "Gundyr in his prime: the same halberd, but much faster and with nasty kicks.",
-      "spawn": "daybreak.84000000",
-      "also": [
-        "ds3.champion_gundyr"
-      ]
+      "spawn": "ds3.champion_gundyr"
     },
     {
-      "id": "daybreak.22400000",
-      "group": "daybreak",
-      "name": "Vordt (Watchdog of the Boreal Valley)",
+      "id": "ds3.vordt",
+      "group": "ds3",
+      "name": "Vordt",
       "kind": "boss",
       "where": "High Wall of Lothric",
       "text": "A frost-covered knight turned beast by a ring of Pontiff Sulyvahn. Charges in series and breathes frost.",
-      "spawn": "daybreak.22400000",
-      "also": [
-        "ds3.vordt"
-      ]
+      "spawn": "ds3.vordt"
     },
     {
       "id": "ds3.crystal_sage",
@@ -1777,34 +1597,25 @@
       "kind": "boss",
       "where": "Profaned Capital",
       "text": "A giant lord of cinder with a great machete. In the original one special sword makes the fight short.",
-      "spawn": "ds3.yhorm",
-      "also": [
-        "daybreak.84100000"
-      ]
+      "spawn": "ds3.yhorm"
     },
     {
-      "id": "daybreak.83300000",
-      "group": "daybreak",
+      "id": "ds3.old_demon_king",
+      "group": "ds3",
       "name": "Old Demon King",
       "kind": "boss",
       "where": "Smouldering Lake",
       "text": "The last great demon, its flame nearly out. Its final outburst still fills the room with fire.",
-      "spawn": "daybreak.83300000",
-      "also": [
-        "ds3.old_demon_king"
-      ]
+      "spawn": "ds3.old_demon_king"
     },
     {
-      "id": "daybreak.83000000",
-      "group": "daybreak",
+      "id": "ds3.dragonslayer_armour",
+      "group": "ds3",
       "name": "Dragonslayer Armour",
       "kind": "boss",
       "where": "Bridge to the Grand Archives, Lothric Castle",
       "text": "Empty armour that still remembers its duty. Swings a lightning axe and a crushing greatshield.",
-      "spawn": "daybreak.83000000",
-      "also": [
-        "ds3.dragonslayer_armour"
-      ]
+      "spawn": "ds3.dragonslayer_armour"
     },
     {
       "id": "ds3.oceiros",
@@ -1872,30 +1683,25 @@
       "spawn": "ds3.midir"
     },
     {
-      "id": "daybreak.62000000",
-      "group": "daybreak",
-      "name": "Slave Knight Gael (Vessel of the Dark Soul)",
+      "id": "ds3.slave_knight_gael",
+      "group": "ds3",
+      "name": "Slave Knight Gael",
       "kind": "boss",
       "where": "End of the world, past the Ringed City",
       "text": "An old undead who hunted the Dark Soul to the very end of time. Many see him as the best fight of the series.",
-      "spawn": "daybreak.62000000",
+      "spawn": "ds3.slave_knight_gael",
       "also": [
-        "ds3.slave_knight_gael",
-        "ds3.slave_knight_gael_phase2",
-        "daybreak.62000001"
+        "ds3.slave_knight_gael_phase2"
       ]
     },
     {
-      "id": "daybreak.62201020",
-      "group": "daybreak",
-      "name": "Demon (Fire Demon)",
+      "id": "ds3.demon",
+      "group": "ds3",
+      "name": "Fire Demon",
       "kind": "boss",
       "where": "Undead Settlement and Smouldering Lake",
       "text": "A stocky demon with burning fists. Siegward helps against the first one in the original.",
-      "spawn": "daybreak.62201020",
-      "also": [
-        "ds3.demon"
-      ]
+      "spawn": "ds3.demon"
     },
     {
       "id": "ds3.stray_demon",
@@ -1907,28 +1713,22 @@
       "spawn": "ds3.stray_demon"
     },
     {
-      "id": "daybreak.22500000",
-      "group": "daybreak",
+      "id": "ds3.sulyvahns_beast",
+      "group": "ds3",
       "name": "Sulyvahn's Beast",
       "kind": "boss",
       "where": "Irithyll of the Boreal Valley",
       "text": "A crocodile-like horror that waits on the bridge and in the water. Once a knight, long ago.",
-      "spawn": "daybreak.22500000",
-      "also": [
-        "ds3.sulyvahns_beast"
-      ]
+      "spawn": "ds3.sulyvahns_beast"
     },
     {
-      "id": "daybreak.13100010",
-      "group": "daybreak",
+      "id": "ds3.boreal_outrider_knight",
+      "group": "ds3",
       "name": "Boreal Outrider Knight",
       "kind": "boss",
       "where": "High Wall of Lothric and other places",
       "text": "A crouching ice knight that moves like an animal and builds up frostbite with every cut.",
-      "spawn": "daybreak.13100010",
-      "also": [
-        "ds3.boreal_outrider_knight"
-      ]
+      "spawn": "ds3.boreal_outrider_knight"
     },
     {
       "id": "ds3.deep_accursed",
@@ -1937,10 +1737,7 @@
       "kind": "boss",
       "where": "Cathedral of the Deep and Anor Londo",
       "text": "A twisted crawling thing with too many limbs that likes to drop down behind visitors.",
-      "spawn": "ds3.deep_accursed",
-      "also": [
-        "daybreak.31100000"
-      ]
+      "spawn": "ds3.deep_accursed"
     },
     {
       "id": "ds3.crystal_lizard",
@@ -1949,10 +1746,7 @@
       "kind": "boss",
       "where": "Cemetery of Ash and other places",
       "text": "The tiny shy lizard grown huge and hungry. It rolls into a ball and grows spikes of crystal.",
-      "spawn": "ds3.crystal_lizard",
-      "also": [
-        "daybreak.82000000"
-      ]
+      "spawn": "ds3.crystal_lizard"
     },
     {
       "id": "ds3.judicator",
@@ -2088,8 +1882,7 @@
       "spawn": "ds3.ringed_knight_sword",
       "also": [
         "ds3.ringed_knight_spear",
-        "ds3.ringed_knight_greatswords",
-        "daybreak.62601000"
+        "ds3.ringed_knight_greatswords"
       ]
     },
     {
@@ -2145,27 +1938,23 @@
       ]
     },
     {
-      "id": "daybreak.31200000",
-      "group": "daybreak",
+      "id": "ds3.elder_ghru",
+      "group": "ds3",
       "name": "Elder Ghru",
       "kind": "enemy",
       "where": "Farron Keep swamp",
       "text": "A huge old ghru that wades through the swamp and swings a tree trunk.",
-      "spawn": "daybreak.31200000",
-      "also": [
-        "ds3.elder_ghru"
-      ]
+      "spawn": "ds3.elder_ghru"
     },
     {
-      "id": "daybreak.62100015",
-      "group": "daybreak",
+      "id": "ds3.corvian_knight_rapier",
+      "group": "ds3",
       "name": "Corvian Knight",
       "kind": "enemy",
       "where": "Painted World of Ariandel (Ashes of Ariandel)",
       "text": "A tall crow knight with a rapier or claws. Quick, aggressive and fond of long leaps.",
-      "spawn": "daybreak.62100015",
+      "spawn": "ds3.corvian_knight_rapier",
       "also": [
-        "ds3.corvian_knight_rapier",
         "ds3.corvian_knight_talons"
       ]
     },
@@ -2240,52 +2029,13 @@
       ]
     },
     {
-      "id": "daybreak.12600020",
-      "group": "daybreak",
-      "name": "Hollow Manservant",
-      "kind": "enemy",
-      "where": "Undead Settlement",
-      "text": "A big hollow that swings a great pot, saw or bundle and can take a beating.",
-      "spawn": "daybreak.12600020"
-    },
-    {
-      "id": "daybreak.54000000",
-      "group": "daybreak",
-      "name": "Moon Presence",
-      "kind": "boss",
-      "where": "Hunter's Dream (true ending)",
-      "text": "The Great One behind the Hunter's Dream. It crawls, leaps and can cut your health to almost nothing.",
-      "spawn": "daybreak.54000000"
-    },
-    {
-      "id": "daybreak.901200010",
-      "group": "daybreak",
-      "name": "Darkbeast Paarl (Darkbeast)",
-      "kind": "boss",
-      "where": "Yahar'gul and Graveyard of the Darkbeast",
-      "text": "A skeletal beast wrapped in blue lightning. Break its legs to switch the lightning off for a while.",
-      "spawn": "daybreak.901200010"
-    },
-    {
-      "id": "daybreak.901300011",
-      "group": "daybreak",
-      "name": "Martyr Logarius (Bloodstained Martyr)",
-      "kind": "boss",
-      "where": "Roof of Forsaken Castle Cainhurst",
-      "text": "The leader of the Executioners, still keeping watch over a queen. Scythe, sword and red skull magic.",
-      "spawn": "daybreak.901300011"
-    },
-    {
-      "id": "daybreak.51050000",
-      "group": "daybreak",
-      "name": "Gyoubu Oniwa (Demon Gatekeeper)",
+      "id": "sekiro.gyoubu",
+      "group": "sekiro",
+      "name": "Gyoubu Oniwa",
       "kind": "boss",
       "where": "Ashina Outskirts, before the castle gate",
       "text": "A loud general on horseback with a huge spear on a chain.",
-      "spawn": "daybreak.51050000",
-      "also": [
-        "sekiro.gyoubu"
-      ]
+      "spawn": "sekiro.gyoubu"
     },
     {
       "id": "sekiro.genichiro",
@@ -2361,16 +2111,13 @@
       ]
     },
     {
-      "id": "daybreak.70200010",
-      "group": "daybreak",
+      "id": "sekiro.demon_of_hatred",
+      "group": "sekiro",
       "name": "Demon of Hatred",
       "kind": "boss",
       "where": "Ashina Outskirts, late in the game",
       "text": "A man consumed by the flames of war. A giant beast with an arm of fire, more Souls than Sekiro.",
-      "spawn": "daybreak.70200010",
-      "also": [
-        "sekiro.demon_of_hatred"
-      ]
+      "spawn": "sekiro.demon_of_hatred"
     },
     {
       "id": "sekiro.chained_ogre",
@@ -4367,14 +4114,14 @@
     {
       "id": "ar_lastword",
       "group": "nightwatch",
-      "name": "Last Word",
+      "name": "Closing Argument",
       "where": "Made for this mod",
       "text": "A heavy anti-armour rifle whose five rounds go through everything in line."
     },
     {
       "id": "ar_kingsfall",
       "group": "nightwatch",
-      "name": "Kingsfall",
+      "name": "Crownbreaker",
       "where": "Made for this mod",
       "text": "A four-tube launcher whose rockets steer to the enemy you have locked on to."
     },

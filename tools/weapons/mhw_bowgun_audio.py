@@ -1,5 +1,5 @@
 """Sound packs of the bowguns from the owner's MHW files -> extracted/mhw/audio/bowgun_pack/mhw_<key>/ (audio.json + wav).
-tools/daybreak/bowgun_stage.py copies them into the addon stream; nothing is written to mod/.
+tools/streams/bowgun_stage.py copies them into the addon stream; nothing is written to mod/.
 
     tools/.venv/Scripts/python.exe tools/weapons/mhw_bowgun_audio.py [lbg hbg]"""
 import json

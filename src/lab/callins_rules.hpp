@@ -80,7 +80,7 @@ inline Spec Sane(Spec s) {
     return s;
 }
 
-// Part of the full damage at levels 1-15: the shape of the bowguns' run curve (daybreak_damage.json 91020000).
+// Part of the full damage at levels 1-15: the shape of the bowguns' run curve (run_damage.json 91020000).
 inline constexpr std::array<float, 15> kLevelCurve{.481f, .661f, .697f, .732f, .762f, .789f, .815f, .841f, .866f, .892f, .918f, .943f, .963f, .983f, 1.f};
 inline float AtLevel(const std::array<float, 15>& curve, int level) { return curve[size_t(std::clamp(level, 1, 15) - 1)]; }
 

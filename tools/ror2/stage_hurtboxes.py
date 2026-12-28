@@ -1,4 +1,4 @@
-"""Prepare Daybreak capsule corrections from matching RoR2 hurt bones. Run from repo root.
+"""Prepare the base build capsule corrections from matching RoR2 hurt bones. Run from repo root.
 --stage also fixes Havok arrays and publishes checked archives (requires Soulstruct).
 """
 import argparse
@@ -12,7 +12,7 @@ from pathlib import Path
 
 from audit_hurtboxes import boxes, ROOT
 
-DB = ROOT / "extracted/daybreak"
+DB = ROOT / "extracted/streams"
 OUT = DB / "ror2"
 TOOL = ROOT / "tools/NrTool/bin/out/NrTool.exe"
 KEYS = ("vagrant", "beetlequeen", "clayboss", "titan", "voidjailer", "parent", "claybruiser")
@@ -78,7 +78,7 @@ def prepare(key, cfg, remap):
 
 
 def pack(original, target, work, donor):
-    sys.path.insert(0, str(ROOT / "tools/daybreak"))
+    sys.path.insert(0, str(ROOT / "tools/streams"))
     from chr_common import open_binder
     from binder_layout import aligned_bytes, require_alignment
     from soulstruct.dcx import DCXType

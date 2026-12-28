@@ -3,7 +3,7 @@
 T lines: map, treasure lot, 1 = in a chest, count. E lines: map, NpcParam, 0, count."""
 import collections, json, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[3]; sys.path.insert(0, str(ROOT/"tools/daybreak"))
+ROOT = Path(__file__).resolve().parents[3]; sys.path.insert(0, str(ROOT/"tools/streams"))
 import regulation as R  # noqa: E402
 from param_codec import schema_for  # noqa: E402
 
@@ -12,7 +12,7 @@ def main(path):
     d, v = R.tables(R.DB); s = schema_for(ROOT, "NR", "NpcParam", v); raw = R.Raw(d["NpcParam"]).by_id
     npc = {i: s.decode(r[2]) for i, r in raw.items()}
     staged = {}
-    for r in json.loads((ROOT/"extracted/daybreak/encounters/rows.json").read_text(encoding="utf-8-sig"))["rows"]:
+    for r in json.loads((ROOT/"extracted/streams/encounters/rows.json").read_text(encoding="utf-8-sig"))["rows"]:
         if r["param"] == "NpcParam": staged[r["id"]] = {**npc.get(r["copy_from"], {}), **r["set"]}
     chest, loose, count = collections.Counter(), set(), collections.Counter()
     for line in Path(path).read_text().splitlines():
@@ -20,6 +20,7 @@ def main(path):
         if kind == "E": count[int(i)] += int(n)
         elif c == "1": chest[int(i)] += int(n)
         else: loose.add(int(i))
+    if len(chest) < 50 or not count: raise SystemExit(f"{path}: {len(chest)} chest lots, {len(count)} enemies: the probe did not run")
     out = {"comment": "written by loot_sources.py; number = placements over all Limveld map variants", "chest": {str(i): n for i, n in sorted(chest.items()) if i not in loose}}
     for key in ("itemLotId_enemy", "itemLotId_map"):
         strong, other = collections.Counter(), set()

@@ -7,13 +7,13 @@ import io, os, struct, sys
 from pathlib import Path
 import numpy as np
 from PIL import Image
-sys.path[:0] = [str(Path(__file__).resolve().parents[1]/"daybreak")]
+sys.path[:0] = [str(Path(__file__).resolve().parents[1]/"streams")]
 from chr_common import ROOT, open_binder
 from chr_files import aligned_bytes
 from soulstruct.containers.tpf import TPF
 import etcpak
 JOBS = {"mod/chr/c9534_h.texbnd.dcx": ("c3469_1", "c3469_2"), "mod/chr/c9534_l.texbnd.dcx": ("c3469_1", "c3469_2"), "mod/chr/c5350_h.texbnd.dcx": ("c5350", "c5350_shield", "c5350_weapon"), "mod/chr/c5350_l.texbnd.dcx": ("c5350", "c5350_shield", "c5350_weapon"),
-        "extracted/daybreak/chr/files/chr/c6908_h.texbnd.dcx": ("c6908", "c6908_shield", "c6908_weapon"), "extracted/daybreak/chr/files/chr/c6908_l.texbnd.dcx": ("c6908", "c6908_shield", "c6908_weapon")}
+        "extracted/streams/chr/files/chr/c6908_h.texbnd.dcx": ("c6908", "c6908_shield", "c6908_weapon"), "extracted/streams/chr/files/chr/c6908_l.texbnd.dcx": ("c6908", "c6908_shield", "c6908_weapon")}
 
 def pixels(d):
     b = bytearray(d)

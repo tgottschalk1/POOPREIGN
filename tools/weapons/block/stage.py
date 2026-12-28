@@ -5,8 +5,8 @@ Runs tools/nightwatch/stage.py first: that one restores clean copies and applies
 MC_STREAM=<folder>: works in that copy of a stream the guns are already in, without the guns' and the Valheim step (offline tests)."""
 import json, os, shutil, subprocess, sys
 from pathlib import Path
-ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/daybreak"), str(ROOT/"tools/weapons/block"), str(ROOT/"tools/weapons")]
-SCRATCH = os.environ.get("MC_STREAM"); FILES, OUT = Path(SCRATCH) if SCRATCH else ROOT/"extracted/daybreak/weapons/files", ROOT/"extracted/block"; WORK = Path(SCRATCH+"_work") if SCRATCH else OUT/"stage_work"
+ROOT = Path(__file__).resolve().parents[3]; sys.path[:0] = [str(ROOT/"tools/streams"), str(ROOT/"tools/weapons/block"), str(ROOT/"tools/weapons")]
+SCRATCH = os.environ.get("MC_STREAM"); FILES, OUT = Path(SCRATCH) if SCRATCH else ROOT/"extracted/streams/weapons/files", ROOT/"extracted/block"; WORK = Path(SCRATCH+"_work") if SCRATCH else OUT/"stage_work"
 TOOL, COPY = ROOT/"tools/NrTool/bin/out/NrTool.exe", ROOT/"tools/NrTool/bin/next/NrTool.exe"
 CLASS, BASE, TAE, GRAPH = 64, 23, 5000000, 7000500
 ANI, BEH, HI = FILES/"chr/c0000.anibnd.dcx", FILES/"chr/c0000.behbnd.dcx", FILES/"chr/c0000_a00_hi.anibnd.dcx"
@@ -27,8 +27,8 @@ DONOR = (2000000, 2040000, 2060000, 2140000)
 BOWS = {"mc_bow_power1": ("Bow (Power I)", 0, 50), "mc_bow_power2": ("Bow (Power II)", 1, 59), "mc_bow_power3": ("Bow (Power III)", 2, 70), "mc_bow_power5": ("Bow (Power V)", 3, 88)}
 BOW_CAPTION = "A simple bow of wood and string from another world.\nDraw it for a full second for its strongest shot. Power makes its arrows hit harder."
 # (name, rarity, attack, bullets shot, goes through bodies, reload speed); attack on the scale of native crossbows of that rarity
-CROSSBOWS = {"mc_crossbow_quick1": ("Crossbow (Quick Charge I)", 0, 140, 1, 0, 1.25), "mc_crossbow_pierce2": ("Crossbow (Piercing II)", 1, 184, 1, 1, 1.),
-             "mc_crossbow_multi": ("Crossbow (Multishot)", 2, 110, 3, 0, 1.), "mc_crossbow_quick3": ("Crossbow (Quick Charge III, Piercing IV)", 3, 190, 1, 1, 2.5)}
+CROSSBOWS = {"mc_crossbow_quick1": ("Crossbow (Quick Charge I)", 0, 108, 1, 0, 1.25), "mc_crossbow_pierce2": ("Crossbow (Piercing II)", 1, 138, 1, 1, 1.),
+             "mc_crossbow_multi": ("Crossbow (Multishot)", 2, 90, 3, 0, 1.), "mc_crossbow_quick3": ("Crossbow (Quick Charge III, Piercing IV)", 3, 144, 1, 1, 2.5)}
 CROSSBOW_CAPTION = {1: "A crossbow from another world that stays loaded until you shoot.\nQuick Charge: it loads faster.", 2: "A crossbow from another world that stays loaded until you shoot.\nPiercing: its bolts fly on through the enemies they hit.",
                     3: "A crossbow from another world that stays loaded until you shoot.\nMultishot: it shoots three bolts at once, in a fan.", 4: "A crossbow from another world that stays loaded until you shoot.\nIt loads much faster, and its bolts fly on through the enemies they hit."}
 # (name, rarity, attack, damage of the throw, Loyalty): Loyalty III on all, Impaling I / II / III / V is what rises. The keys are older than that and
@@ -36,7 +36,7 @@ CROSSBOW_CAPTION = {1: "A crossbow from another world that stays loaded until yo
 TRIDENTS = {"mc_trident_loyalty1": ("Trident (Loyalty III, Impaling I)", 0, 74, 220, 3), "mc_trident_loyalty2": ("Trident (Loyalty III, Impaling II)", 1, 90, 270, 3),
             "mc_trident_loyalty3": ("Trident (Loyalty III, Impaling III)", 2, 108, 330, 3), "mc_trident_impaling5": ("Trident (Loyalty III, Impaling V)", 3, 130, 370, 3)}
 # throw = HP at level 15 without upgrades, thrown again and again from 8 m about as much per second as a native spear's stabs. THROW_UP: by upgrade and
-# rarity, as native weapons grow (tools/daybreak/weapon_balance.py)
+# rarity, as native weapons grow (tools/streams/weapon_balance.py)
 THROW_UP = ((1, 1.23, 1.5, 1.7), (1, 1.21, 1.37), (1, 1.14), (1,))
 TRIDENT_CAPTION = "A three-pronged spear of the deep from another world.\nThe strong attack or the skill button throws it.\nLoyalty: it flies back to your hand. Impaling: stabs and throws hit harder."
 TRIDENT_CLASS, SPEAR, THROW_HOLD, THROW, THROW_AIR = 65, 36, 861050, 861060, 861062
@@ -148,13 +148,13 @@ def moveset():
 
 
 def rows():
-    import regulation as R
+    import loot_merge, regulation as R
     from param_codec import schema_for
     sys.path.insert(0, str(ROOT/"tools/weapons")); from bonus import bonus
     data, version = R.tables(R.DB); wep = R.Raw(data["EquipParamWeapon"]); codec = schema_for(ROOT, "NR", "EquipParamWeapon", version); custom, custom_codec = R.Raw(data["EquipParamCustomWeapon"]), schema_for(ROOT, "NR", "EquipParamCustomWeapon", version)
     empty = {f"lotItem{f}0{j}": 0 for f in ("Id", "Category", "BasePoint", "Num") for j in range(2, 9)}; out = []
     keep = "rarity materialSetId reinforceTypeId reinforceShopCategory levelSyncCorrectId sellValue saleValue reinforcePrice baseChangePrice".split()
-    def add(param, i, src, **v): out.append({"param": param, "id": i, "copy_from": src, "from": "daybreak", "set": v})
+    def add(param, i, src, **v): out.append({"param": param, "id": i, "copy_from": src, "from": "streams", "set": v})
     beh, atk = R.Raw(data["BehaviorParam_PC"]), R.Raw(data["AtkParam_Pc"]); sets = {}
     for k, (var, push) in enumerate(SETS.items()):
         assert not any(100000000+var*1000 <= i < 100000000+var*1000+1000 for i in beh.by_id), var
@@ -175,14 +175,14 @@ def rows():
         add("EquipParamWeapon", d["id"], src, **{k: tier[k] for k in keep}, **origin, **look, attackBasePhysics=attack, equipModelId=d["model"], iconId=d["icon"],
             sortId=d["id"], swordArtsTableId=-1, swordArtsParamId=10, enableSparringGrounds=1, sparringGroundsEventFlagId=0)
         add("EquipParamCustomWeapon", d["id"], src, targetWeaponId=d["id"], swordArtsTableId=-1, **bonus(custom, custom_codec, src, rarity))
-        add("ItemTableParam", d["leaf"], 450000000, itemCategory=6, itemId=d["id"], chanceWeight=100)
+        add("ItemTableParam", d["leaf"], loot_merge.LEAF_ROW, itemCategory=6, itemId=d["id"], chanceWeight=100)
         add("ItemLotParam_map", d["id"], 0, lotItemId01=d["id"], lotItemCategory01=2, lotItemBasePoint01=1000, lotItemNum01=1, getItemFlagId01=0, **empty)
         add("SpEffectParam", d["trigger"], 2, effectEndurance=1.5, vfxId=-1)
         (ROOT/f"data/weapons/{key}.json").write_text(json.dumps({"comment": "Written by tools/weapons/block/stage.py", "runner": "native", "key": key,
             "weapon": {**d, "name": name, "caption": text(kind, key), "tier": rarity}}, indent=1)+"\n", encoding="utf-8")
         if kind == "trident":
             f = ROOT/f"data/weapons/{key}.json"; j = json.loads(f.read_text(encoding="utf-8")); _, _, _, power, loyalty = TRIDENTS[key]
-            j["weapon"]["throw"] = {"attack": round(power*json.loads((ROOT/"data/daybreak/native_share.json").read_text(encoding="utf-8"))["native_share"], 1), "upgrade": THROW_UP[rarity], "loyalty": loyalty, "release": {str(TRIDENT_CLASS*1000000+a): t for a, t in RELEASE.items()}}; f.write_text(json.dumps(j, indent=1)+"\n", encoding="utf-8")
+            j["weapon"]["throw"] = {"attack": round(power*json.loads((ROOT/"data/streams/native_share.json").read_text(encoding="utf-8"))["native_share"], 1), "upgrade": THROW_UP[rarity], "loyalty": loyalty, "release": {str(TRIDENT_CLASS*1000000+a): t for a, t in RELEASE.items()}}; f.write_text(json.dumps(j, indent=1)+"\n", encoding="utf-8")
         if kind == "trident": j["weapon"]["throw"]["away_effect"] = AWAY; j["weapon"]["throw"]["events"] = list(EVENTS); f.write_text(json.dumps(j, indent=1)+"\n", encoding="utf-8")
         if kind == "sword":
             f = ROOT/f"data/weapons/{key}.json"; j = json.loads(f.read_text(encoding="utf-8"))
@@ -202,7 +202,7 @@ def rows():
 
 
 def icons():
-    """the item's own sprite as menu pictures, same file names as the guns' (tools/daybreak/bowgun_icons.py)"""
+    """the item's own sprite as menu pictures, same file names as the guns' (tools/streams/bowgun_icons.py)"""
     import zipfile
     from PIL import Image
     import weapon_mhw, models

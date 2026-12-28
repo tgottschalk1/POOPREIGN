@@ -30,7 +30,7 @@ def main():
     for p in sorted(Path("bosses/Helldivers2").glob("*/hd2.json")):
         d = read(p)
         key = d["unit"]
-        overlay = Path("extracted/daybreak/invasions/root") / p
+        overlay = Path("extracted/streams/invasions/root") / p
         if overlay.exists() and key != "gunship":
             d = read(overlay)
         uid = read(p.with_name("boss.json"))["id"]

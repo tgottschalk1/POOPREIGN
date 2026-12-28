@@ -1,5 +1,5 @@
 ﻿"""Overlay corrected Automaton weapons after invasion_stream.py, before the lead merges.
-Only writes staged data under extracted/. Retain Daybreak NPC edits and the existing sound bank.
+Only writes staged data under extracted/. Retain the base build NPC edits and the existing sound bank.
 """
 import json
 import shutil
@@ -12,7 +12,7 @@ sys.path[:0] = [str(ROOT / "tools"), str(ROOT / "tools/eldenring")]
 import binder_layout
 import death_mist
 
-STREAM = ROOT / "extracted/daybreak/invasions"
+STREAM = ROOT / "extracted/streams/invasions"
 # Its gun did nothing before 2026-12-24: at full damage the first raids of a run hit 32 % harder (limit 25 %).
 DAMAGE = {"shotgun_trooper": 0.7}
 UNITS = ("shotgun_trooper", "pyro_trooper", "hulk_scorcher", "jet_hulk_scorcher", "hulk_firebomber")
@@ -73,7 +73,7 @@ def stage(unit, temp, rows):
 
 
 def main():
-    with tempfile.TemporaryDirectory(dir=ROOT / "extracted/daybreak") as tmp:
+    with tempfile.TemporaryDirectory(dir=ROOT / "extracted/streams") as tmp:
         temp = Path(tmp)
         rows = {}
         units = dict(stage(u, temp, rows) for u in UNITS)

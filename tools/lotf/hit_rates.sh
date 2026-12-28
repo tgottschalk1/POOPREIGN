@@ -1,7 +1,7 @@
 # hit_rates.sh <seconds> key...   each creature alone against the still, invincible player on the Sparring Grounds (flat, no storm, nobody else).
 # No "home" here: the game re-centres its coordinates and the remembered spot ends up under the floor.
-# First: tools/daybreak/test_run.sh hold, then tools/lotf/sparring.sh
-cd C:/GameMashups/PoopreignTest; L=logs/bosslab.log; s=$1; shift
+# First: tools/streams/test_run.sh hold, then tools/lotf/sparring.sh
+cd C:/GameMashups/PoopreignSoloTest; L=logs/bosslab.log; s=$1; shift
 c(){ printf '%s\n' "$1" > logs/lab_cmd.txt; sleep ${2:-2}; }
 for k in "$@"; do
   tasklist | grep -qi nightreign.exe || { echo "game gone"; exit 1; }

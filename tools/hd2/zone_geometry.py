@@ -1,7 +1,7 @@
 """Rest-pose centre and size of every damage zone of the HD2 units, for the controller's hit location.
 
   zone_geometry.py            print the table
-  zone_geometry.py --stage    write "zone_geometry" into the staged hd2.json files (extracted/daybreak/invasions/root)
+  zone_geometry.py --stage    write "zone_geometry" into the staged hd2.json files (extracted/streams/invasions/root)
 
 A zone's actors are joints of the unit's own skeleton (collision joints c_*, hashed ones "j<hash>"). Centre = mean of the
 actors' bind positions in the model frame (forward -Z, right -X, metres), radius = the fitted capsule of a same-named
@@ -14,7 +14,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-STREAM = ROOT / "extracted/daybreak/invasions/root"
+STREAM = ROOT / "extracted/streams/invasions/root"
 # Actors whose hash has no joint of that name. The Hulk's rear vent zone (armour 1, 3600 health): its collision
 # hierarchy holds c_head, c_front and c_back only, so the back plate joint is taken (inferred, not decoded).
 ALIAS = {"2b047266": "c_back"}

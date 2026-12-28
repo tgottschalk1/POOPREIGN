@@ -1,7 +1,7 @@
 using SoulsFormats;
 
-// regulation-replace-params <base regulation> <folder of NAME.param> <output>: raw table replacement for the Daybreak
-// addon (tools/daybreak/regulation.py builds the tables). Every table that is not in the folder keeps its bytes.
+// regulation-replace-params <base regulation> <folder of NAME.param> <output>: raw table replacement for the the base build
+// addon (tools/streams/regulation.py builds the tables). Every table that is not in the folder keeps its bytes.
 static class NrRegulationMerge
 {
     public static int Run(string input, string folder, string output)

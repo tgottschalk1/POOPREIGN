@@ -29,7 +29,7 @@ AMMO = {
     "thunder": dict(label="Thunder", mv=14, speed=110, range=45, radius=0.15, recoil="light", reload="fast"),
     "ice": dict(label="Ice", mv=14, speed=110, range=45, radius=0.15, recoil="light", reload="fast")}
 # special: clips (enter, loop, shot, leave) + ours: rounds, mv, recharge. burst: bullets of one pull (rapid fire), frames apart, mv of each: a burst
-# may do as much per second as the other ammo types, not three times as much (tools/daybreak/weapon_balance.py)
+# may do as much per second as the other ammo types, not three times as much (tools/streams/weapon_balance.py)
 SPECIAL = {
     "mine": dict(label="Mine", clips=(None, None, 200, None), fires=(30,), rounds=1, mv=45, hits=1, speed=0.1, range=0.8, radius=1.2, recharge=40),
     "mounted": dict(label="Mounted fire", clips=(140, 141, 143, 142), fires=(2,), rounds=20, mv=7, hits=1, speed=110, range=45, radius=0.15,

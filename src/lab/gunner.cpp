@@ -167,7 +167,8 @@ void Load(const std::wstring& root) {
             Take(m, "run", s.run); Take(m, "sprint", s.sprint); Take(m, "aim_factor", s.aimFactor); Take(m, "roll_distance", s.rollDistance);
             Take(m, "dive_stamina", g_data.diveStamina);
         }
-        const json sw = ReadJson(data / "weapons/mhw_lbg.json");  // the hand-back clips are shared with the hunter weapons
+        json sw = ReadJson(data / "nightwatch_release.json");  // hand-back clips of a package without the hunter weapons
+        if (!sw.is_object()) sw = ReadJson(data / "weapons/mhw_lbg.json");  // otherwise shared with them
         if (sw.contains("switch_away")) {
             for (const auto& [k, v] : sw["switch_away"].at("anims").items()) g_data.releaseClips[k] = v.at(0).get<int32_t>();
             for (const auto& [k, v] : sw["switch_away"].at("carry").items()) for (int cls : v) g_data.carry[cls] = k;
