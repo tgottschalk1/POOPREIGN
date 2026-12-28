@@ -68,6 +68,7 @@ bool SetYaw(uintptr_t chr, float yaw) { (chr == kBoss ? g_boss : g_player).yaw =
 namespace nbl::lab::audio { void PlaySample(const std::string&, float, float, float) {} }
 namespace nbl::lab::vfx { void Spawn(const Event&, uintptr_t, uintptr_t) {} }
 namespace nbl::lab::mc_fx {
+void Soft(const std::string&, const game::Vec3&, const game::Vec3&, const SoftLook&) {}
 void Beam(const game::Vec3&, const game::Vec3&, float, uint32_t) {}
 void Explosion(const game::Vec3&, float) {}
 void Poof(const game::Vec3&, float, float) {}

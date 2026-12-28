@@ -70,7 +70,7 @@ void Complete(nbl::lab::BossController& c, const nbl::lab::BossDef& d, bool paus
 namespace nbl::platform::log { void Write(std::string_view, std::string_view message) { if (simMode && !simQuiet) std::cout << message << '\n'; } }
 namespace nbl::lab::vfx { void Spawn(const Event&, uintptr_t, uintptr_t) {} }
 namespace nbl::lab::audio { void PlaySample(const std::string&, float, float, float) {} }
-namespace nbl::lab::mc_fx { void Poof(const game::Vec3&, float, float) {} void Explosion(const game::Vec3&, float) {} void Teleport(const game::Vec3&, const game::Vec3&, float, float) {}
+namespace nbl::lab::mc_fx { void Soft(const std::string&, const game::Vec3&, const game::Vec3&, const SoftLook&) {} void Poof(const game::Vec3&, float, float) {} void Explosion(const game::Vec3&, float) {} void Teleport(const game::Vec3&, const game::Vec3&, float, float) {}
                                  void Emit(const std::string&, const game::Vec3&, const game::Vec3&) {} void Arrow(const game::Vec3&, const game::Vec3&, float, uintptr_t, const std::string&, float, float) {}
                                  std::vector<Impact> TakeImpacts(uintptr_t) { auto out = pendingImpacts; pendingImpacts.clear(); return out; }
                                  void Fangs(const game::Vec3&, float, int, uintptr_t) {}

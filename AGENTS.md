@@ -7,7 +7,9 @@
    `bin/` and `backups/` stay out of Git.
 4. Play offline or with Daybreak's own co-op, with Easy Anti-Cheat off. Never connect to the official servers.
 5. Some scripts still contain the original folder `C:/GameMashups/NightreignBossMashup`. Clone there, or adjust them.
-6. Say in your pull request what you tested in the game and what you did not.
+6. A fresh clone builds with `tools\build.bat`. Four CTest tests (boss_registry_load, loop_tables, codex, finales) fail until the
+   import tools have generated their data from your own games; the others should pass.
+7. Say in your pull request what you tested in the game and what you did not.
 
 Everything below is the original agents' handoff log, newest first. It is history, not instructions.
 
