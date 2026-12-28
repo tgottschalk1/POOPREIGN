@@ -1,0 +1,174 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Skeleton_Beast295000 bands9/4/2.5/0. At>=9 Act05 splits40% leap3005/60%3004; at4-9 it always uses3004. Ground four-hit3003 retains all original hit windows. Source 20% idle/30% leave/30% backstep/20% sidestep not expressible exactly by global reposition weights.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 180.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 0,
+      "max": 2.2,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3001
+          ]
+        }
+      ]
+    },
+    "3001": {
+      "min": 0,
+      "max": 2.9,
+      "combo_require_range": false
+    },
+    "3002": {
+      "min": 0,
+      "max": 2.7,
+      "combo_require_range": false
+    },
+    "3003": {
+      "min": 0,
+      "max": 6.1,
+      "combo_require_range": false
+    },
+    "3004": {
+      "min": 0,
+      "max": 6.1,
+      "combo_require_range": false
+    },
+    "3005": {
+      "min": 9,
+      "max": 10.7,
+      "combo_require_range": false
+    },
+    "3006": {
+      "min": 0,
+      "max": 5.8,
+      "combo_require_range": false
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 9,
+      "weights": {
+        "3002": 15,
+        "3000": 15,
+        "3003": 45,
+        "3005": 10,
+        "3004": 15
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3002": 25,
+        "3000": 25,
+        "3003": 25,
+        "3004": 10,
+        "3006": 15
+      }
+    },
+    {
+      "min_dist": 2.5,
+      "weights": {
+        "3002": 40,
+        "3000": 30,
+        "3003": 10,
+        "3006": 20
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3002": 30,
+        "3000": 50,
+        "3003": 10,
+        "3006": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3002": 0,
+    "3003": 0,
+    "3004": 0,
+    "3005": 0,
+    "3006": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 0,
+    "leave_time": 0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2040,
+    2080,
+    2081,
+    2082,
+    2083
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 2.2
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 2.9
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 2.7
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 6.1
+    },
+    "3004": {
+      "min": 4.8,
+      "max": 6.1
+    },
+    "3005": {
+      "min": 9.0,
+      "max": 10.7
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 5.8
+    }
+  }
+}

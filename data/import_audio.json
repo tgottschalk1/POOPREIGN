@@ -1,0 +1,18 @@
+{
+  "master_gain": 0.8,
+  "source_gain": {
+    "Sekiro": 0.3,
+    "Risk of Rain 2": 0.25,
+    "Elden Ring — Base Game": 0.3,
+    "Elden Ring — Shadow of the Erdtree": 0.3,
+    "Dark Souls III": 0.3,
+    "Dark Souls II": 0.3,
+    "Monster Hunter: World": 0.3,
+    "HELLDIVERS 2": 0.6,
+    "Dark Souls 1": 0.3,
+    "Dark Souls Remastered": 0.3,
+    "Valheim": 0.25,
+    "Minecraft": 0.35
+  },
+  "description": "Imported source sounds only (separate from Nightreign's own volume settings). master_gain applies to every import (-1.94 dB); source_gain further scales one source game, by its boss.json source_game: Sekiro and Risk of Rain 2 samples are decoded at full scale without their in-game bus attenuation and were far louder than the game (2026-10-10: Sekiro -10.5 dB, RoR2 -12 dB). Read at game startup. 2026-10-22 owner test: Elden Ring imports (Wwise, decoded at full scale like Sekiro) were far too loud -> 0.3 (-10.5 dB) like Sekiro. 2026-10-26 (Claude): DARK SOULS III FMOD samples measured at median -13.3 dB RMS (Elden Ring imports -14.4 / -13.1 dB), decoded at full scale like ER -> the owner's ER setting 0.3. 2026-10-27 (Claude): DARK SOULS II FSB5 samples median -14.9 dB RMS (DS3 -14.1 dB), decoded at full scale the same way -> 0.3 like DS3. 2026-11-02 (Claude): Monster Hunter: World Wwise samples, decoded at full scale like Elden Ring -> 0.3. 2026-11-08 (Claude): HELLDIVERS 2 0.3 -> 0.6 - the owner found them 'super quiet' (median -24 dB RMS vs MHW -21 dB at the same 0.3). 2026-12-08 owner test (DS1 'sound effects not balanced'): Dark Souls 1 had no entry and played at gain 1 vs 0.3 for DS2/DS3/Sekiro/ER (~10 dB louder); now 0.3 like the other FromSoftware imports. 2026-12-14 owner test (Valheim 'all sound effects too loud', Blob 'so loud'): Valheim had no entry and played at gain 1 (~12 dB over the 0.3 imports) -> 0.25. 2026-12-27 (Claude): Minecraft had no entry either and played at gain 1 (median -18.8 dB, 8 to 15 dB over the other imports) -> 0.35 (-27.9 dB)."
+}

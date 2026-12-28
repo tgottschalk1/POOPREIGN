@@ -1,0 +1,1812 @@
+{
+ "schema": 1,
+ "comment": "Source music identities traced from the owner's original MSB sound entries and EMEVD music events. This catalog is NOT evidence that audio has been installed. See generated music_status.json for decoded file/hash results. Unknown contextual music is reported, never substituted.",
+ "tracks": {
+  "ds1.asylum_demon": {
+   "source": "ds1",
+   "sound": 180100001,
+   "map": "m18_01_00_00",
+   "event": 11815394
+  },
+  "ds1.stray_demon": {
+   "source": "ds1",
+   "sound": 180100002,
+   "map": "m18_01_00_00",
+   "event": 11815384
+  },
+  "ds1.demon_firesage": {
+   "source": "ds1",
+   "sound": 140100003,
+   "map": "m14_01_00_00",
+   "event": 11415344
+  },
+  "ds1.taurus_demon": {
+   "source": "ds1",
+   "sound": 100100001,
+   "map": "m10_01_00_00",
+   "event": 11015384
+  },
+  "ds1.capra_demon": {
+   "source": "ds1",
+   "sound": 100100002,
+   "map": "m10_01_00_00",
+   "event": 11015374
+  },
+  "ds1.bell_gargoyles": {
+   "source": "ds1",
+   "sound": 100100000,
+   "map": "m10_01_00_00",
+   "event": 11015394
+  },
+  "ds1.iron_golem": {
+   "source": "ds1",
+   "sound": 150000000,
+   "map": "m15_00_00_00",
+   "event": 11505394
+  },
+  "ds1.ornstein": {
+   "source": "ds1",
+   "sound": 150100000,
+   "map": "m15_01_00_00",
+   "event": 11515394
+  },
+  "ds1.smough": {
+   "source": "ds1",
+   "sound": 150100000,
+   "map": "m15_01_00_00",
+   "event": 11515394
+  },
+  "ds1.sif": {
+   "source": "ds1",
+   "sound": 120000000,
+   "map": "m12_00_00_00",
+   "event": 11205394
+  },
+  "ds1.artorias": {
+   "source": "ds1",
+   "sound": 120100002,
+   "map": "m12_01_00_00",
+   "event": 11215014
+  },
+  "ds1.manus": {
+   "source": "ds1",
+   "sound": 120100003,
+   "map": "m12_01_00_00",
+   "event": 11215024
+  },
+  "ds1.gwyn": {
+   "source": "ds1",
+   "sound": 180000000,
+   "map": "m18_00_00_00",
+   "event": 11805394
+  },
+  "sekiro.guardian_ape": {
+   "source": "sekiro",
+   "sound": 170000003,
+   "map": "m17_00_00_00",
+   "event": 11705811
+  },
+  "sekiro.guardian_ape_headless": {
+   "source": "sekiro",
+   "sound": 170000004,
+   "map": "m17_00_00_00",
+   "event": 11705811
+  },
+  "sekiro.headless_ape": {
+   "source": "sekiro",
+   "sound": 170000004,
+   "map": "m17_00_00_00",
+   "event": 11705861
+  },
+  "sekiro.brown_ape": {
+   "source": "sekiro",
+   "sound": 170000004,
+   "map": "m17_00_00_00",
+   "event": 11705861,
+   "association": "Companion in the same authored Headless Ape Duo encounter"
+  },
+  "sekiro.isshin_sword_saint": {
+   "source": "sekiro",
+   "sound": 110200002,
+   "map": "m11_02_00_00",
+   "event": 11125871
+  },
+  "sekiro.isshin_phase2": {
+   "source": "sekiro",
+   "sound": 110200003,
+   "map": "m11_02_00_00",
+   "event": 11125871
+  },
+  "sekiro.isshin_phase3": {
+   "source": "sekiro",
+   "sound": 110200003,
+   "map": "m11_02_00_00",
+   "event": 11125871
+  },
+  "sekiro.genichiro": {
+   "source": "sekiro",
+   "sound": 110100001,
+   "map": "m11_01_00_00",
+   "event": 11115811
+  },
+  "sekiro.way_of_tomoe": {
+   "source": "sekiro",
+   "sound": 110100002,
+   "map": "m11_01_00_00",
+   "event": 11115811
+  },
+  "sekiro.gyoubu": {
+   "source": "sekiro",
+   "sound": 110000001,
+   "map": "m11_00_00_00",
+   "event": 11105811
+  },
+  "sekiro.demon_of_hatred": {
+   "source": "sekiro",
+   "sound": 110000007,
+   "map": "m11_00_00_00",
+   "event": 11105911
+  },
+  "sekiro.owl_father": {
+   "source": "sekiro",
+   "sound": 100000005,
+   "map": "m10_00_00_00",
+   "event": 11005911
+  },
+  "sekiro.corrupted_monk": {
+   "source": "sekiro",
+   "sound": 250000001,
+   "map": "m25_00_00_00",
+   "event": 12505999
+  },
+  "sekiro.corrupted_monk_phase2": {
+   "source": "sekiro",
+   "sound": 250000002,
+   "map": "m25_00_00_00",
+   "event": 12505999
+  },
+  "valheim.eikthyr": {
+   "source": "valheim",
+   "asset": "Assets/Audio/Music/boss/Battle 1 - Eikthyr.wav"
+  },
+  "valheim.elder": {
+   "source": "valheim",
+   "asset": "Assets/Audio/Music/boss/Battle 2 - Elder.wav"
+  },
+  "valheim.bonemass": {
+   "source": "valheim",
+   "asset": "Assets/Audio/Music/boss/Boss 3 Bonemass.wav"
+  },
+  "valheim.moder": {
+   "source": "valheim",
+   "asset": "Assets/Audio/Music/boss/Boss 4 Mother.wav"
+  },
+  "ror2.brother": {
+   "source": "ror2",
+   "scene": "moon2",
+   "track": "muSong25",
+   "song": "Song25",
+   "phase": "phase1"
+  },
+  "ror2.brotherhurt": {
+   "source": "ror2",
+   "scene": "moon2",
+   "track": "muSong25",
+   "song": "Song25",
+   "phase": "phase4"
+  },
+  "ror2.voidraidcrab": {
+   "source": "ror2",
+   "scene": "voidraid",
+   "track": "muRaidfightDLC1_07",
+   "song": "DLC1_Song07",
+   "phase": "phase1"
+  },
+  "ror2.voidraidcrab#phase2": {
+   "source": "ror2",
+   "registry": "ror2.voidraidcrab",
+   "below_hp": 0.66,
+   "scene": "voidraid",
+   "track": "muRaidfightDLC1_07",
+   "song": "DLC1_Song07",
+   "phase": "phase2"
+  },
+  "ror2.voidraidcrab#phase3": {
+   "source": "ror2",
+   "registry": "ror2.voidraidcrab",
+   "below_hp": 0.33,
+   "scene": "voidraid",
+   "track": "muRaidfightDLC1_07",
+   "song": "DLC1_Song07",
+   "phase": "phase3"
+  },
+  "ror2.falsesonboss": {
+   "source": "ror2",
+   "scene": "meridian",
+   "track": "DLC2_Song03",
+   "song": "DLC2_Song03",
+   "phase": "phase1"
+  },
+  "ror2.falsesonboss#phase2": {
+   "source": "ror2",
+   "registry": "ror2.falsesonboss",
+   "below_hp": 0.66,
+   "scene": "meridian",
+   "track": "DLC2_Song03",
+   "song": "DLC2_Song03",
+   "phase": "phase2"
+  },
+  "ror2.falsesonboss#phase3": {
+   "source": "ror2",
+   "registry": "ror2.falsesonboss",
+   "below_hp": 0.33,
+   "scene": "meridian",
+   "track": "DLC2_Song03",
+   "song": "DLC2_Song03",
+   "phase": "phase3"
+  },
+  "minecraft.ender_dragon": {
+   "source": "minecraft",
+   "event": "music.dragon"
+  },
+  "er.malenia": {
+   "identity": {
+    "music_node": 1060096791,
+    "source_txtp_sha256": "dc1ed1b548e7eb5b5ac6bb70d90c5b03d00b7f6cb77765cfd49c2d6a7aa02253",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 32578,
+    "loop_end": 5004576
+   },
+   "source": "eldenring",
+   "bgm_id": 212000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/1060096791.wav",
+    "1": "music/eldenring/846806033.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 1060096791,
+   "source_pcm_sha256": "652fb7f764ca7c115482f7da954f4b60712e75de7631a4af5069b10b532f4aa4"
+  },
+  "er.maliketh": {
+   "identity": {
+    "music_node": 765752017,
+    "source_txtp_sha256": "457aefbf3565db6729511bccbf46956ec5d2e98bf43cbf9b7cbc900bf518c4d7",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 35460,
+    "loop_end": 5941976
+   },
+   "source": "eldenring",
+   "bgm_id": 211000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/765752017.wav",
+    "1": "music/eldenring/927286002.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 765752017,
+   "source_pcm_sha256": "76a4a522419def4d219dff539aa2b1a8ba0c99064419d1afb0149e0dcae7c577"
+  },
+  "er.starscourge_radahn": {
+   "identity": {
+    "music_node": 469113114,
+    "source_txtp_sha256": "f2480f962a1bbeef29c3144bf338b92f0c140f3c55fe461d786abbf048a18691",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1430717,
+    "loop_end": 7482717
+   },
+   "source": "eldenring",
+   "bgm_id": 473000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/469113114.wav",
+    "1": "music/eldenring/545185923.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 469113114,
+   "source_pcm_sha256": "9df51d42f1f59f530223125d0252c38d44746145552b3895608a5f16bc01d041"
+  },
+  "er.morgott": {
+   "identity": {
+    "music_node": 165218262,
+    "source_txtp_sha256": "b117fbfbb7c263125a8fdf13d03eb71f0f0d6c8a28c07ef01314f54d2ee1a4d7",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1269316,
+    "loop_end": 5195448
+   },
+   "source": "eldenring",
+   "bgm_id": 213001,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/165218262.wav",
+    "1": "music/eldenring/47101240.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 165218262,
+   "source_pcm_sha256": "6cb10d08b6090cd1c90b870b6088d90987b8af53e9fe4f31366c1fe94c457868"
+  },
+  "er.godfrey": {
+   "identity": {
+    "music_node": 580050855,
+    "source_txtp_sha256": "7c54813cd8d0b06468554e181b568e3978f245d30e5beca1c8b6a41dee0e3ce3",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 436918,
+    "loop_end": 4567363
+   },
+   "source": "eldenring",
+   "bgm_id": 472000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/580050855.wav",
+    "1": "music/eldenring/646479534.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 580050855,
+   "source_pcm_sha256": "d106ce65a51e37e835dd75ba1a72e7db12a02caf40611a60b48e7d0ce29d20ee"
+  },
+  "er.radagon": {
+   "identity": {
+    "music_node": 85038829,
+    "source_txtp_sha256": "6b9e890f5521646a9425062ad5466ef307ea41370859b5fff32f34d5e6d5d73c",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 77323,
+    "loop_end": 4806546
+   },
+   "source": "eldenring",
+   "bgm_id": 219000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/85038829.wav",
+    "1": "music/eldenring/901771723.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 85038829,
+   "source_pcm_sha256": "43668a5e1eb8f967b919c9b69a39958810460c19e54f64eb6f42e85646d1cb16"
+  },
+  "er.rennala": {
+   "identity": {
+    "music_node": 106830646,
+    "source_txtp_sha256": "2b0aad36996a20d0dbbe230bd56c156877e03c9b211a8a35099571aebae4497b",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1367271,
+    "loop_end": 7085502
+   },
+   "source": "eldenring",
+   "bgm_id": 203000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/817557827.wav",
+    "1": "music/eldenring/106830646.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 106830646,
+   "source_pcm_sha256": "03eca3f9a0c1ac91512e39a6331273fe5c189ec722fe2b43fbb22d26d7ba24e4"
+  },
+  "er.rykard": {
+   "identity": {
+    "music_node": 1027167156,
+    "source_txtp_sha256": "d41dca0c50f51933181164fd7f307dbfa58e79f851c2bc6a72be21678cc2a628",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 73562,
+    "loop_end": 5489121
+   },
+   "source": "eldenring",
+   "bgm_id": 471000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/1025540002.wav",
+    "1": "music/eldenring/1027167156.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 1027167156,
+   "source_pcm_sha256": "b94e41f4e473c9aa4e2f6d7b796a1a2d64a25f8a69bbb2bffd1594fed2ca54b2"
+  },
+  "er.fire_giant": {
+   "identity": {
+    "music_node": 844806137,
+    "source_txtp_sha256": "e66e1980f03e0ec87527d0ec1083affffce67aad8cd286b2845500170c8657a1",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 164378,
+    "loop_end": 4729913
+   },
+   "source": "eldenring",
+   "bgm_id": 476000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/844806137.wav",
+    "1": "music/eldenring/341918197.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 844806137,
+   "source_pcm_sha256": "4a630e851d2282bf356b0c9ff0767988f452522eb0ce945605b453a8998da19c"
+  },
+  "er.placidusax": {
+   "identity": {
+    "music_node": 814382990,
+    "source_txtp_sha256": "d807a054c05c3944c09cc01b69baf6f72e9c60f361aa1885f2426108f5cc93b3",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 798491,
+    "loop_end": 4898572
+   },
+   "source": "eldenring",
+   "bgm_id": 452000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/814382990.wav",
+    "1": "music/eldenring/67034615.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 814382990,
+   "source_pcm_sha256": "d83ceca8b30ebfb0ef205c20a7eb86bf95558a72b6fc0abc981d528e23880d1d"
+  },
+  "er.fortissax": {
+   "identity": {
+    "music_node": 829386163,
+    "source_txtp_sha256": "45569f57721b29ffc5f1e34de2eda4164802886e039a326bfb6ff72083eb19d6",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 432709,
+    "loop_end": 4397556
+   },
+   "source": "eldenring",
+   "bgm_id": 451000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/829386163.wav",
+    "1": "music/eldenring/589902470.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 829386163,
+   "source_pcm_sha256": "e432f3b9457f77abbadc39c389f6ba6ee1c05d7708aac1ead0662e2c01d788fd"
+  },
+  "er.consort_radahn": {
+   "identity": {
+    "music_node": 459756581,
+    "source_txtp_sha256": "b2dd93706d9a8e11e7cf86f467954538128b22097170cd404b941b44eaaafc5f",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 782623,
+    "loop_end": 6978066
+   },
+   "source": "eldenring",
+   "bgm_id": 522000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/459756581.wav",
+    "1": "music/eldenring/807988624.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 459756581,
+   "source_pcm_sha256": "d1b341c1566628ca41e9571f608f8dc8730e80db13867d67cf12b76a29368b5c"
+  },
+  "er.messmer": {
+   "identity": {
+    "music_node": 376551824,
+    "source_txtp_sha256": "bcca4204eb55bf8a313e447cfe66134aaf136a466191415abd1201e4d575761d",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 2284,
+    "loop_end": 5537187
+   },
+   "source": "eldenring",
+   "bgm_id": 513000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/376551824.wav",
+    "1": "music/eldenring/179197222.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 376551824,
+   "source_pcm_sha256": "b3dd2dec2dacbf943752ffafb3d498ec2baebee9cfc94738a88c43f8ed051221"
+  },
+  "er.rellana": {
+   "identity": {
+    "music_node": 623998147,
+    "source_txtp_sha256": "38414567d5b71f68b3d088a61758dcf0de5aa0d4b1a3018b9b5dbd196cd32d42",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 388792,
+    "loop_end": 5826114
+   },
+   "source": "eldenring",
+   "bgm_id": 530000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/623998147.wav",
+    "1": "music/eldenring/956591345.wav",
+    "2": "music/eldenring/956591345.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 623998147,
+   "source_pcm_sha256": "7a620ea7e469e8f8035030cd8a308b2d8cb9c601aa2d80b9a048534281b46fa9"
+  },
+  "er.bayle": {
+   "identity": {
+    "music_node": 249407878,
+    "source_txtp_sha256": "aaf733ae01e37314b226eae81da974e043ef800c9a1f95bbc70ef26af011217f",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 18622,
+    "loop_end": 4749956
+   },
+   "source": "eldenring",
+   "bgm_id": 512000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/249407878.wav",
+    "1": "music/eldenring/133219446.wav",
+    "2": "music/eldenring/133219446.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 249407878,
+   "source_pcm_sha256": "527ab919fe15d741d81d33afcac73275127cba9fcf75af22d407d70f839bc88f"
+  },
+  "er.midra": {
+   "identity": {
+    "music_node": 29276334,
+    "source_txtp_sha256": "4e9691d2da9fb491fe516bbee041fecd48f08903a8d7f6de91d3dfc1b56d55a3",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 2320859,
+    "loop_end": 6953656
+   },
+   "source": "eldenring",
+   "bgm_id": 505000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/29276334.wav",
+    "1": "music/eldenring/29276334.wav",
+    "2": "music/eldenring/146238130.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 29276334,
+   "source_pcm_sha256": "c6f54287245dde10cc645923ef3ae5e64501dd2cc7b9357ef071b4a4aa03ab3d"
+  },
+  "er.metyr": {
+   "identity": {
+    "music_node": 27348806,
+    "source_txtp_sha256": "9b0bb2d56e2d439474e4a319eea4b415e426185b6b50b030cf78c139d7d5c045",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 24204,
+    "loop_end": 5612525
+   },
+   "source": "eldenring",
+   "bgm_id": 520000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/27348806.wav",
+    "1": "music/eldenring/714303703.wav",
+    "2": "music/eldenring/714303703.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 27348806,
+   "source_pcm_sha256": "6cc1f9298775f5e8fba53a77c66c958a5eb0d7fcc0b83abaeadb1f869c111439"
+  },
+  "er.romina": {
+   "identity": {
+    "music_node": 401040148,
+    "source_txtp_sha256": "c6acee3b17af18f64677cd1228d4e59c5c3f075d93b4065c48ad3140cda4827b",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 13338,
+    "loop_end": 4334882
+   },
+   "source": "eldenring",
+   "bgm_id": 503000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/401040148.wav",
+    "1": "music/eldenring/618372949.wav",
+    "2": "music/eldenring/618372949.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 401040148,
+   "source_pcm_sha256": "4078cc13808ff26813a4930f004e00fa48e3cdb6bd58b0fe091392cadda31a82"
+  },
+  "er.putrescent_knight": {
+   "identity": {
+    "music_node": 1036448205,
+    "source_txtp_sha256": "8fc58bf2492b7be39067fccbbfabea0bbd118d3e0d00fa1d3f0f272f8ac7c1bf",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 581297,
+    "loop_end": 5899123
+   },
+   "source": "eldenring",
+   "bgm_id": 502000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/1036448205.wav",
+    "1": "music/eldenring/88134188.wav",
+    "2": "music/eldenring/88134188.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 1036448205,
+   "source_pcm_sha256": "14bb77f19a23dcae1c1803fbc77bc9629f46d6630764c78a5cde1fa892cace30"
+  },
+  "er.scadutree_avatar": {
+   "identity": {
+    "music_node": 8368976,
+    "source_txtp_sha256": "2eecddb9f2938088028cfe47c4c1e5a5c99dc3c6ced0ef1fdaf1598e15631c6d",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 121825,
+    "loop_end": 3678894
+   },
+   "source": "eldenring",
+   "bgm_id": 523000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/8368976.wav",
+    "1": "music/eldenring/759770359.wav",
+    "2": "music/eldenring/393050755.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 8368976,
+   "source_pcm_sha256": "aa95e009d2307a565e975061cd558ba102f45bb7221f63106929bf3f785f04ed"
+  },
+  "er.gaius": {
+   "identity": {
+    "music_node": 568609077,
+    "source_txtp_sha256": "90e9c5e25d945fc591eb583d236d712bbd35c630ef4221a90aece67187257adf",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 60399,
+    "loop_end": 2682399
+   },
+   "source": "eldenring",
+   "bgm_id": 950000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/568609077.wav",
+    "1": "music/eldenring/32908445.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 568609077,
+   "source_pcm_sha256": "d3eafd8ab3a4197e86ea06884faea2b540738e0f614a1c060e773bb25f259890"
+  },
+  "er.maliketh.phase2": {
+   "identity": {
+    "music_node": 927286002,
+    "source_txtp_sha256": "16b2be4306f3e30a93cb593b35990cd98744515ee37861e033cc66eef3ac26ec",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 0,
+    "loop_end": 8280880
+   },
+   "source": "eldenring",
+   "bgm_id": 211000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/765752017.wav",
+    "1": "music/eldenring/927286002.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 927286002,
+   "source_pcm_sha256": "284cdf49800cec0cf362adf6f0b716c4b4c2e71a6e0b534f1921ac44f50792a1"
+  },
+  "er.godfrey.hoarah_loux": {
+   "identity": {
+    "music_node": 646479534,
+    "source_txtp_sha256": "90695127401d69e9f9369fc54e7aec46dc3380bba5791d2cfe0306f1c568b4fc",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 96000,
+    "loop_end": 3859234
+   },
+   "source": "eldenring",
+   "bgm_id": 472000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/580050855.wav",
+    "1": "music/eldenring/646479534.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 646479534,
+   "source_pcm_sha256": "b3de34877dd9ef1e2c6fa052246c9f7915b006be786da88028a0d8d0b5550bad"
+  },
+  "er.radagon.elden_beast": {
+   "identity": {
+    "music_node": 901771723,
+    "source_txtp_sha256": "a5345aeb1946a21fee2c17c8986b8d1a221566a814e3821dfb5acf47728b2900",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 13590,
+    "loop_end": 8453689
+   },
+   "source": "eldenring",
+   "bgm_id": 219000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/85038829.wav",
+    "1": "music/eldenring/901771723.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 901771723,
+   "source_pcm_sha256": "70a4a3b4bb698ec685999f14c98fe0c8c3f387606f8d1ba8b66ca0f3ad72a711"
+  },
+  "er.rykard.serpent": {
+   "identity": {
+    "music_node": 1025540002,
+    "source_txtp_sha256": "f116c495bfcee46a9617e7219b7e5aee8487ac175044b1d4b649582d2b2e8a20",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1358861,
+    "loop_end": 6704289
+   },
+   "source": "eldenring",
+   "bgm_id": 471000,
+   "entry_state": 0,
+   "phase_tracks": {
+    "0": "music/eldenring/1025540002.wav",
+    "1": "music/eldenring/1027167156.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 1025540002,
+   "source_pcm_sha256": "567a1de60eaae66eab4f1ca5fa00bcdeb544771a0752feb5e5021d5e4d2736bc"
+  },
+  "er.fire_giant.phase2": {
+   "identity": {
+    "music_node": 341918197,
+    "source_txtp_sha256": "6a36b7aeaf3fd6cc510862fced9b5261f1747d32c9f06ce9acc11b7cd14602f3",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 660196,
+    "loop_end": 4755542
+   },
+   "source": "eldenring",
+   "bgm_id": 476000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/844806137.wav",
+    "1": "music/eldenring/341918197.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 341918197,
+   "source_pcm_sha256": "e45276b511e495f84ed0f9d09dee620176382d8cde0540655c43377189565978"
+  },
+  "er.malenia.music_state1": {
+   "identity": {
+    "music_node": 846806033,
+    "source_txtp_sha256": "e9ffa6a0e1332c30c6320e37dc23ccfdde926160ca1bd26798e57f236ef8c601",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1154319,
+    "loop_end": 4607794
+   },
+   "source": "eldenring",
+   "registry": "er.malenia",
+   "when_sp_effects": [
+    18000
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     18000
+    ],
+    "map": "m15_00_00_00",
+    "event": 15002811,
+    "flag": 15002802,
+    "source_action": "AddSpecialEffect(15000800, 18000)"
+   },
+   "runtime_verified": false,
+   "music_node": 846806033,
+   "source_pcm_sha256": "b857061738afa813213151c00d25459e41866b8944d0b42e0f1260beed5d0fc7"
+  },
+  "er.rellana.music_state1": {
+   "identity": {
+    "music_node": 956591345,
+    "source_txtp_sha256": "8193b7a1b49f46af57a25fb42cd2782e2956e1ca6952525bf5f5c28ff57c77d6",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 140465,
+    "loop_end": 5497318
+   },
+   "source": "eldenring",
+   "registry": "er.rellana",
+   "when_sp_effects": [
+    20012001
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     20012001
+    ],
+    "map": "m61_48_44_00",
+    "event": 2048442811,
+    "flag": 2048442802
+   },
+   "runtime_verified": false,
+   "music_node": 956591345,
+   "source_pcm_sha256": "0be18ef47c8871f2238f5f3dcf761fbc610a6e987521c37e2cc433b3fc1e0ceb"
+  },
+  "er.bayle.music_state1": {
+   "identity": {
+    "music_node": 133219446,
+    "source_txtp_sha256": "aa62f1a18617b43b7039b71dccd5af65aa09233fa22aecf12853d5c7ac583089",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 834906,
+    "loop_end": 5259019
+   },
+   "source": "eldenring",
+   "registry": "er.bayle",
+   "when_sp_effects": [
+    20010826
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     20010826
+    ],
+    "map": "m61_54_39_00",
+    "event": 2054390811,
+    "flag": 2054392802
+   },
+   "runtime_verified": false,
+   "music_node": 133219446,
+   "source_pcm_sha256": "b259bb00da3e1b2e5dc5ed9ff2ec0fc7d9f2be5c3bd7f5bc12f28a4c3b7f3d83"
+  },
+  "er.romina.music_state1": {
+   "identity": {
+    "music_node": 618372949,
+    "source_txtp_sha256": "d3d237c1ccaf18239fc8932c3b15305c8104cb268cdb28ee77be7d3e7d50d6fd",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 40178,
+    "loop_end": 4818999
+   },
+   "source": "eldenring",
+   "registry": "er.romina",
+   "when_sp_effects": [
+    10010050
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     10010050
+    ],
+    "map": "m61_44_45_00",
+    "event": 2044452811,
+    "flag": 2044452802
+   },
+   "runtime_verified": false,
+   "music_node": 618372949,
+   "source_pcm_sha256": "cd7ec904812f0198c1bc32afa8b7281a9d48d7f447faf0ef3efabf406642a060"
+  },
+  "er.metyr.music_state1": {
+   "identity": {
+    "music_node": 714303703,
+    "source_txtp_sha256": "ce486225af252bd69054d47e1d7901538e8a9c46659788e3769553aad4e65848",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 279497,
+    "loop_end": 5442484
+   },
+   "source": "eldenring",
+   "registry": "er.metyr",
+   "when_sp_effects": [
+    20010890
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     20010890
+    ],
+    "map": "m25_00_00_00",
+    "event": 25002812,
+    "flag": 25002802
+   },
+   "runtime_verified": false,
+   "music_node": 714303703,
+   "source_pcm_sha256": "2c670d71a2305d2ff90fb806d04b44205fa77867e3726dbc55b1c66222386a8f"
+  },
+  "er.putrescent_knight.music_state1": {
+   "identity": {
+    "music_node": 88134188,
+    "source_txtp_sha256": "bcf57b562d0f460e537b7c290a24499b485568713815c19cd23b115b6c6a8676",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 27761,
+    "loop_end": 4748954
+   },
+   "source": "eldenring",
+   "registry": "er.putrescent_knight",
+   "when_sp_effects": [
+    20010050
+   ],
+   "max_hp": 0.6499999761581421,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     20010050
+    ],
+    "max_hp": 0.6499999761581421,
+    "map": "m22_00_00_00",
+    "event": 22002811,
+    "flag": 22002802
+   },
+   "runtime_verified": false,
+   "music_node": 88134188,
+   "source_pcm_sha256": "309a947f08efd3135e0e0cd5212dac9ffbef25d47fd4b7a4b2f66678b6839a47"
+  },
+  "er.midra.music_state2": {
+   "identity": {
+    "music_node": 146238130,
+    "source_txtp_sha256": "3023b1e0025c85d6067e9d4f47840a3843deb6ae976aa9cdb879e501000adb79",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1638088,
+    "loop_end": 7930131
+   },
+   "source": "eldenring",
+   "registry": "er.midra",
+   "when_sp_effects": [
+    20010298
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 2,
+    "effects": [
+     20010298
+    ],
+    "map": "m28_00_00_00",
+    "event": 28002823,
+    "flag": 28002823
+   },
+   "runtime_verified": false,
+   "music_node": 146238130,
+   "source_pcm_sha256": "c4a4a587c59b56ae29e1731b7a7113ffff2bb08d93c1bbb49d483a2f22b8d0a4"
+  },
+  "er.starscourge_radahn.music_state1": {
+   "identity": {
+    "music_node": 545185923,
+    "source_txtp_sha256": "a16a61b0094a47ff640b8ac7584ef80c63ee9a394bb93e08b3da34fb7b0f2a91",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1459646,
+    "loop_end": 7733038
+   },
+   "source": "eldenring",
+   "registry": "er.starscourge_radahn",
+   "when_sp_effects": [
+    13906
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     13906
+    ],
+    "map": "m60_52_38_00",
+    "event": 1252382820,
+    "flag": 1252382895
+   },
+   "runtime_verified": false,
+   "music_node": 545185923,
+   "source_pcm_sha256": "9193813da0c5aaccea0063ddc1a39bb8980b82aab9e071976ef0fb842daaaad5"
+  },
+  "er.morgott.music_state1": {
+   "identity": {
+    "music_node": 47101240,
+    "source_txtp_sha256": "fd44d720ae4120ab0d4bffcf265c5a5938bff746d630aa827aaacdae524c246a",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 945026,
+    "loop_end": 5264176
+   },
+   "source": "eldenring",
+   "registry": "er.morgott",
+   "when_sp_effects": [
+    16205
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     16205
+    ],
+    "map": "m11_00_00_00",
+    "event": 11002811,
+    "flag": 11002802
+   },
+   "runtime_verified": false,
+   "music_node": 47101240,
+   "source_pcm_sha256": "8a30272a866e723f029e4535cbfc76afb6f631abb07a0750f586a1eba677b1c0"
+  },
+  "er.placidusax.music_state1": {
+   "identity": {
+    "music_node": 67034615,
+    "source_txtp_sha256": "fcb5fc70d7994343a9f1cf3fdf1def172fc611ce6b659ba39dbb0738e8c02536",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 236081,
+    "loop_end": 5705584
+   },
+   "source": "eldenring",
+   "registry": "er.placidusax",
+   "when_sp_effects": [
+    5029
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     5029
+    ],
+    "map": "m13_00_00_00",
+    "event": 13002840,
+    "flag": 13002832
+   },
+   "runtime_verified": false,
+   "music_node": 67034615,
+   "source_pcm_sha256": "2e8b18ae7126651b48b7d5fcb3dedbb1383790e9be3f5b6c0229845f2cb6212e"
+  },
+  "er.fortissax.music_state1": {
+   "identity": {
+    "music_node": 589902470,
+    "source_txtp_sha256": "f993c01e3aebcb3f5d70e24998bca81f877e05612d91b91239893141b4dbae1e",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1294301,
+    "loop_end": 5519768
+   },
+   "source": "eldenring",
+   "registry": "er.fortissax",
+   "when_sp_effects": [
+    14875
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     14875
+    ],
+    "map": "m12_03_00_00",
+    "event": 12032862,
+    "flag": 12032852
+   },
+   "runtime_verified": false,
+   "music_node": 589902470,
+   "source_pcm_sha256": "e61831386e21804ca98f25104c333ac5770994e8f1d092810bbe005ec6d6ea59"
+  },
+  "er.gaius.music_state1": {
+   "identity": {
+    "music_node": 32908445,
+    "source_txtp_sha256": "a7bd0d7f5cfb8f33a460cd0aa8c3a48cab172df9a36b7d98f442833b68d2d509",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 0,
+    "loop_end": 2496000
+   },
+   "source": "eldenring",
+   "registry": "er.gaius",
+   "when_sp_effects": [
+    10010048
+   ],
+   "max_hp": 1,
+   "original_phase_rule": {
+    "state": 1,
+    "effects": [
+     10010048
+    ],
+    "map": "m61_49_48_00",
+    "event": 2049482811,
+    "flag": 2049482802
+   },
+   "runtime_verified": false,
+   "music_node": 32908445,
+   "source_pcm_sha256": "f306aa0a4880cf65f02b4f3b6dd15a2ec81e6c2dcb7f0258e40b3282e1a528d9"
+  },
+  "er.malenia.phase2": {
+   "identity": {
+    "music_node": 846806033,
+    "source_txtp_sha256": "e9ffa6a0e1332c30c6320e37dc23ccfdde926160ca1bd26798e57f236ef8c601",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 1154319,
+    "loop_end": 4607794
+   },
+   "source": "eldenring",
+   "bgm_id": 212000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/1060096791.wav",
+    "1": "music/eldenring/846806033.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 846806033,
+   "source_pcm_sha256": "b857061738afa813213151c00d25459e41866b8944d0b42e0f1260beed5d0fc7"
+  },
+  "er.consort_radahn.phase2": {
+   "identity": {
+    "music_node": 807988624,
+    "source_txtp_sha256": "167d858335570ab11208c16a909083d3a576171428770e9deebdf720768c71e7",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 2119510,
+    "loop_end": 6970593
+   },
+   "source": "eldenring",
+   "bgm_id": 522000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/459756581.wav",
+    "1": "music/eldenring/807988624.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 807988624,
+   "source_pcm_sha256": "faf08692cb6a15a8236b4fcd0ffe2ccfcaa82597c3c584c4947e1c38adb6d11b"
+  },
+  "er.messmer.phase2": {
+   "identity": {
+    "music_node": 179197222,
+    "source_txtp_sha256": "98beda9946d9507f614ce5b36b8c44200ebc959eefe65165081cf895a83aebb9",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 260559,
+    "loop_end": 5642715
+   },
+   "source": "eldenring",
+   "bgm_id": 513000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/376551824.wav",
+    "1": "music/eldenring/179197222.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 179197222,
+   "source_pcm_sha256": "617c0bb4812b937b2a87556a33f7fd6dc487c54b608087bbb1dfd184724375c4"
+  },
+  "er.scadutree_avatar.body2": {
+   "identity": {
+    "music_node": 759770359,
+    "source_txtp_sha256": "ca0deed71ed03cb50c98099bc28821e50de3423ba077b99f3726abbac9ae6349",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 0,
+    "loop_end": 4075722
+   },
+   "source": "eldenring",
+   "bgm_id": 523000,
+   "entry_state": 1,
+   "phase_tracks": {
+    "0": "music/eldenring/8368976.wav",
+    "1": "music/eldenring/759770359.wav",
+    "2": "music/eldenring/393050755.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 759770359,
+   "source_pcm_sha256": "a9f8fc974a0c135ac0c89f0c3cc4a44a40e89ca823e65e02dc9aff5e4c1fffc4"
+  },
+  "er.scadutree_avatar.body3": {
+   "identity": {
+    "music_node": 393050755,
+    "source_txtp_sha256": "e78851619ef0abcfc754421784846c1338fffd4787559a1d0fd4147b5eda91c3",
+    "source_bank_sha256": "a8724387e861a1a2f1c1e4c17d51d502694ac1d33fbf35081a1f2c8f6ea2110d",
+    "loop_start": 681456,
+    "loop_end": 5282970
+   },
+   "source": "eldenring",
+   "bgm_id": 523000,
+   "entry_state": 2,
+   "phase_tracks": {
+    "0": "music/eldenring/8368976.wav",
+    "1": "music/eldenring/759770359.wav",
+    "2": "music/eldenring/393050755.wav"
+   },
+   "phase_automation": "pending_original_encounter_adapter",
+   "runtime_verified": false,
+   "music_node": 393050755,
+   "source_pcm_sha256": "6e29145420975ba7005ebf5d2b35fdc77f233a3fe8a70793582c0cea3d68108e"
+  },
+  "ds3.iudex_gundyr": {
+   "source": "ds3",
+   "sound": 400000000,
+   "map": "m40_00_00_00"
+  },
+  "ds3.iudex_gundyr#phase2": {
+   "source": "ds3",
+   "sound": 400000001,
+   "map": "m40_00_00_00",
+   "registry": "ds3.iudex_gundyr",
+   "below_hp": 0.55
+  },
+  "ds3.champion_gundyr": {
+   "source": "ds3",
+   "sound": 400000002,
+   "map": "m40_00_00_00"
+  },
+  "ds3.champion_gundyr#phase2": {
+   "source": "ds3",
+   "sound": 400000003,
+   "map": "m40_00_00_00",
+   "registry": "ds3.champion_gundyr",
+   "below_hp": 0.5
+  },
+  "ds3.vordt": {
+   "source": "ds3",
+   "sound": 300100003,
+   "map": "m30_00_00_00"
+  },
+  "ds3.vordt#phase2": {
+   "source": "ds3",
+   "sound": 300100004,
+   "map": "m30_00_00_00",
+   "registry": "ds3.vordt",
+   "below_hp": 0.6
+  },
+  "ds3.old_demon_king": {
+   "source": "ds3",
+   "sound": 380000004,
+   "map": "m38_00_00_00"
+  },
+  "ds3.old_demon_king#phase2": {
+   "source": "ds3",
+   "sound": 380000005,
+   "map": "m38_00_00_00",
+   "registry": "ds3.old_demon_king",
+   "below_hp": 0.5
+  },
+  "ds3.dragonslayer_armour": {
+   "source": "ds3",
+   "sound": 340000002,
+   "map": "m30_01_00_00"
+  },
+  "ds3.dragonslayer_armour#phase2": {
+   "source": "ds3",
+   "sound": 340000003,
+   "map": "m30_01_00_00",
+   "registry": "ds3.dragonslayer_armour",
+   "below_hp": 0.7
+  },
+  "ds3.aldrich": {
+   "source": "ds3",
+   "sound": 370000000,
+   "map": "m37_00_00_00"
+  },
+  "ds3.aldrich#phase2": {
+   "source": "ds3",
+   "sound": 370000001,
+   "map": "m37_00_00_00",
+   "registry": "ds3.aldrich",
+   "below_hp": 0.6
+  },
+  "ds3.yhorm": {
+   "source": "ds3",
+   "sound": 390000000,
+   "map": "m39_00_00_00"
+  },
+  "ds3.yhorm#phase2": {
+   "source": "ds3",
+   "sound": 390000001,
+   "map": "m39_00_00_00",
+   "registry": "ds3.yhorm",
+   "below_hp": 0.4
+  },
+  "ds3.pontiff_sulyvahn": {
+   "source": "ds3",
+   "sound": 370000002,
+   "map": "m37_00_00_00"
+  },
+  "ds3.pontiff_sulyvahn#phase2": {
+   "source": "ds3",
+   "sound": 370000003,
+   "map": "m37_00_00_00",
+   "registry": "ds3.pontiff_sulyvahn",
+   "below_hp": 0.6
+  },
+  "ds3.midir": {
+   "source": "ds3",
+   "sound": 510000003,
+   "map": "m51_00_00_00"
+  },
+  "ds3.midir#phase2": {
+   "source": "ds3",
+   "sound": 510000004,
+   "map": "m51_00_00_00",
+   "registry": "ds3.midir",
+   "below_hp": 0.5
+  },
+  "ds3.slave_knight_gael": {
+   "source": "ds3",
+   "sound": 510000005,
+   "map": "m51_01_00_00"
+  },
+  "ds3.slave_knight_gael_phase2": {
+   "source": "ds3",
+   "sound": 510000006,
+   "map": "m51_01_00_00"
+  },
+  "ds3.slave_knight_gael_phase2#phase2": {
+   "source": "ds3",
+   "sound": 510000007,
+   "map": "m51_01_00_00",
+   "registry": "ds3.slave_knight_gael_phase2",
+   "below_hp": 0.4
+  },
+  "ds3.oceiros": {
+   "source": "ds3",
+   "sound": 300100005,
+   "map": "m30_00_00_00"
+  },
+  "ds3.oceiros#phase2": {
+   "source": "ds3",
+   "sound": 300100006,
+   "map": "m30_00_00_00",
+   "registry": "ds3.oceiros",
+   "below_hp": 0.7
+  },
+  "ds3.abyss_watchers": {
+   "source": "ds3",
+   "sound": 330000000,
+   "map": "m33_00_00_00"
+  },
+  "ds3.abyss_watchers_phase2": {
+   "source": "ds3",
+   "sound": 330000001,
+   "map": "m33_00_00_00"
+  },
+  "ds3.father_ariandel": {
+   "source": "ds3",
+   "sound": 450000002,
+   "map": "m45_00_00_00"
+  },
+  "ds3.crystal_sage": {
+   "source": "ds3",
+   "sound": 330000002,
+   "map": "m33_00_00_00"
+  },
+  "ds3.crystal_sage#phase2": {
+   "source": "ds3",
+   "sound": 330000003,
+   "map": "m33_00_00_00",
+   "registry": "ds3.crystal_sage",
+   "below_hp": 0.6
+  },
+  "ds3.lorian": {
+   "source": "ds3",
+   "sound": 340000004,
+   "map": "m34_01_00_00"
+  },
+  "ds3.lorian_and_lothric": {
+   "source": "ds3",
+   "sound": 340000005,
+   "map": "m34_01_00_00"
+  },
+  "ds3.soul_of_cinder": {
+   "source": "ds3",
+   "sound": 410000000,
+   "map": "m41_00_00_00"
+  },
+  "ds3.soul_of_cinder_phase2": {
+   "source": "ds3",
+   "sound": 410000001,
+   "map": "m41_00_00_00"
+  },
+  "ds3.sister_friede": {
+   "source": "ds3",
+   "sound": 450000001,
+   "map": "m45_00_00_00"
+  },
+  "ds3.blackflame_friede": {
+   "source": "ds3",
+   "sound": 450000002,
+   "map": "m45_00_00_00"
+  },
+  "ds2.pursuer": {
+   "source": "ds2",
+   "sound": 101000002,
+   "map": "m10_10_00_00",
+   "region": "\u30d9\u30a4\u30b0\u30e9\u30f3\u30c8 (Vagrant)"
+  },
+  "ds2.lastgiant": {
+   "source": "ds2",
+   "sound": 101000001,
+   "map": "m10_10_00_00",
+   "region": "\u65b0\u30fb\u5de8\u4eba\u4e0a\u7d1a\u5175\u58eb"
+  },
+  "ds2.ruinsentinels": {
+   "source": "ds2",
+   "sound": 101600002,
+   "map": "m10_16_00_00",
+   "region": "\u93e1\u306e\u4e2d\u306e\u6226\u58eb (the m10_16 boss region that is not the Lost Sinner / Gargoyles)"
+  },
+  "ds2.lostsinner": {
+   "source": "ds2",
+   "sound": 101600001,
+   "map": "m10_16_00_00",
+   "region": "\u5fd8\u308c\u3089\u308c\u305f\u7f6a\u4eba (Forgotten Sinner)"
+  },
+  "ds2.mytha": {
+   "source": "ds2",
+   "sound": 101700001,
+   "map": "m10_17_00_00",
+   "region": "\u30ca\u30fc\u30ac (Naga: Mytha's slithering design)"
+  },
+  "ds2.covetousdemon": {
+   "source": "ds2",
+   "sound": 101700002,
+   "map": "m10_17_00_00",
+   "region": "\u30b7\u30e3\u30d0\u30b6\u30cf\u30c3\u30c8 (the other m10_17 boss region)"
+  },
+  "ds2.najka": {
+   "source": "ds2",
+   "sound": 103200001,
+   "map": "m10_32_00_00",
+   "region": "\u30de\u30f3\u30b9\u30b3\u30fc\u30d4\u30aa\u30f3\u2640 (female man-scorpion)"
+  },
+  "ds2.rotten": {
+   "source": "ds2",
+   "sound": 102500001,
+   "map": "m10_25_00_00",
+   "region": "\u30d6\u30c3\u30c1\u30e3\u30fc (Butcher)"
+  },
+  "ds2.lookingglassknight": {
+   "source": "ds2",
+   "sound": 202100001,
+   "map": "m20_21_00_00",
+   "region": "\u30df\u30e9\u30fc\u30ca\u30a4\u30c8 (Mirror Knight)"
+  },
+  "ds2.demonofsong": {
+   "source": "ds2",
+   "sound": 201100001,
+   "map": "m20_11_00_00",
+   "region": "\u7f8e\u58f0\u30ab\u30a8\u30eb (sweet-voiced frog)"
+  },
+  "ds2.guardiandragon": {
+   "source": "ds2",
+   "sound": 101500001,
+   "map": "m10_15_00_00",
+   "region": "\u30ef\u30a4\u30d0\u30fc\u30f3 (Wyvern)"
+  },
+  "ds2.giantlord": {
+   "source": "ds2",
+   "sound": 201000001,
+   "map": "m20_10_00_00",
+   "region": "\u65b0\u30fb\u5de8\u4eba\u4e0a\u7d1a\u5175\u58eb\uff08\u751f\u8005\uff09"
+  },
+  "ds2.darklurker": {
+   "source": "ds2",
+   "sound": 400300001,
+   "map": "m40_03_00_00",
+   "region": "\u30a2\u30ac\u30c8\u30a5\u30e9\u30f3\u306e\u30b9\u30bf\u30f3\u30c9"
+  },
+  "ds2.siralonne": {
+   "source": "ds2",
+   "sound": 503600002,
+   "map": "m50_36_00_00",
+   "region": "\u6771\u6d0b\u9a0e\u58eb (Eastern Knight)"
+  },
+  "ds2.ludzallen": {
+   "source": "ds2",
+   "sound": 503700002,
+   "map": "m50_37_00_00",
+   "region": "\u30c8\u30e9 (Tiger)"
+  },
+  "ds2.burntivoryking": {
+   "source": "ds2",
+   "sound": 503700001,
+   "map": "m50_37_00_00",
+   "region": "\u9ed2\u9a0e\u58eb\uff0b\u738b (black knights + king)"
+  },
+  "mhw.rajang": {
+   "source": "mhw",
+   "group": "bgm_em_GrB",
+   "state": 1174912653,
+   "theme": "em023 own battle theme (state em023_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(893720556=748895195)(3127243272=748895195)(3738383720=1174912653) {s}=-.txtp"
+  },
+  "mhw.teostra": {
+   "source": "mhw",
+   "group": "bgm_em_GrC",
+   "state": 2337232481,
+   "theme": "em027 own battle theme (state em027_battle)",
+   "txtp": "bgm_ingame_cmn-3614-event (3127243272=748895195)(3738383721=2337232481) {s}=-.txtp"
+  },
+  "mhw.deviljho": {
+   "source": "mhw",
+   "group": "bgm_em_GrD",
+   "state": 2071125727,
+   "theme": "em043 own battle theme (state em043_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(893720556=748895195)(3127243272=748895195)(4225697495=74~0404.txtp"
+  },
+  "mhw.nergigante": {
+   "source": "mhw",
+   "group": "bgm_em_GrA",
+   "state": 3687611968,
+   "theme": "em103 own battle theme (state em103_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(893720556=748895195)(3738383723=3687611968) {s}=-.txtp"
+  },
+  "mhw.xeno_jiiva": {
+   "source": "mhw",
+   "group": "bgm_em105",
+   "state": 277891478,
+   "theme": "em105 own battle theme (state em105_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2122949549=277891478)(2147698440=2002117580) {s}=-.txtp"
+  },
+  "mhw.vaal_hazak": {
+   "source": "mhw",
+   "group": "bgm_em_GrB",
+   "state": 2285655199,
+   "theme": "em115 own battle theme (state em115_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(893720556=748895195)(3127243272=748895195)(3738383720=2285655199) {s}=-.txtp"
+  },
+  "mhw.bazelgeuse": {
+   "source": "mhw",
+   "group": "bgm_em_GrD",
+   "state": 3558844056,
+   "theme": "em118 own battle theme (state em118_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(893720556=748895195)(3127243272=748895195)(4225697495=74~0409.txtp"
+  },
+  "mhw.behemoth": {
+   "source": "mhw",
+   "group": "bgm_em121",
+   "state": 1448828888,
+   "theme": "em121 own battle theme (state em121_battle)",
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2238857076=208122176)(2156504719=1448828888).txtp"
+  },
+  "mhw.rathalos": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1334323894,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=1520225)(2129453634=3838401421)(3127243272=74~0484.txtp",
+   "theme": "Ancient Forest large-monster battle theme (bgm_st_boss index 2; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.great_jagras": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1334323894,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=1520225)(2129453634=3838401421)(3127243272=74~0484.txtp",
+   "theme": "Ancient Forest large-monster battle theme (bgm_st_boss index 2; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.anjanath": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1334323894,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=1520225)(2129453634=3838401421)(3127243272=74~0484.txtp",
+   "theme": "Ancient Forest large-monster battle theme (bgm_st_boss index 2; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.tobi_kadachi": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1334323894,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=1520225)(2129453634=3838401421)(3127243272=74~0484.txtp",
+   "theme": "Ancient Forest large-monster battle theme (bgm_st_boss index 2; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.jyuratodus": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1224311928,
+   "txtp": "bgm_ingame_cmn-4025-event (2281493185=18297808)(2147698440=2002117580)(2998987595=1224311928) {s}=-.txtp",
+   "theme": "Wildspire Waste large-monster battle theme (bgm_st_boss index 3; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.diablos": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1224311928,
+   "txtp": "bgm_ingame_cmn-4025-event (2281493185=18297808)(2147698440=2002117580)(2998987595=1224311928) {s}=-.txtp",
+   "theme": "Wildspire Waste large-monster battle theme (bgm_st_boss index 3; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.paolumu": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 78623008,
+   "txtp": "bgm_ingame_cmn-3619-event (3562858372=491961918)(4164822742=748895195)(2998987595=78623008).txtp",
+   "theme": "Coral Highlands large-monster battle theme (bgm_st_boss index 4; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.radobaan": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1622498212,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=2116235686)(893720556=748895195)(3127243272=7~0500.txtp",
+   "theme": "Rotten Vale large-monster battle theme (bgm_st_boss index 5; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.dodogama": {
+   "source": "mhw",
+   "group": "bgm_st_boss",
+   "state": 1832325285,
+   "txtp": "bgm_ingame_cmn-4025-event (2181107187=1239858980)(2281493185=2116235687)(893720556=748895195)(3127243272=7~0508.txtp",
+   "theme": "Elder's Recess large-monster battle theme (bgm_st_boss index 6; index = MHW stage order st101-st105, an inference: no monster theme of its own in MHW)"
+  },
+  "mhw.barioth": {
+   "source": "mhw",
+   "group": "bgm_stage",
+   "state": 2116235694,
+   "txtp": "wem:111831473",
+   "theme": "Hoarfrost Reach large-monster battle theme (Iceborne bgm_ingame_pg.npck stream 111831473, 131 s intro+loop; Barioth has no theme of its own: its em042 state is in no extracted bank; its txtp renders silent so the stream is decoded directly)"
+  },
+  "ror2.titan": {
+   "source": "ror2",
+   "scene": "golemplains",
+   "track": "muSong05",
+   "song": "Song05",
+   "boss_status": "alive"
+  },
+  "ror2.beetlequeen": {
+   "source": "ror2",
+   "scene": "blackbeach",
+   "track": "muSong05",
+   "song": "Song05",
+   "boss_status": "alive"
+  },
+  "ror2.clayboss": {
+   "source": "ror2",
+   "scene": "wispgraveyard",
+   "track": "muSong22",
+   "song": "Song22",
+   "boss_status": "alive"
+  },
+  "ror2.lemurianbruiser": {
+   "source": "ror2",
+   "scene": "shipgraveyard",
+   "track": "muSong22",
+   "song": "Song22",
+   "boss_status": "alive"
+  },
+  "ror2.impboss": {
+   "source": "ror2",
+   "scene": "frozenwall",
+   "track": "muSong16",
+   "song": "Song16",
+   "boss_status": "alive"
+  },
+  "ror2.magmaworm": {
+   "source": "ror2",
+   "scene": "dampcavesimple",
+   "track": "muSong16",
+   "song": "Song16",
+   "boss_status": "alive"
+  },
+  "ror2.grandparent": {
+   "source": "ror2",
+   "scene": "skymeadow",
+   "track": "muSong23",
+   "song": "Song23",
+   "boss_status": "alive"
+  },
+  "ror2.voidjailer": {
+   "source": "ror2",
+   "scene": "voidstage",
+   "track": "muBossfightDLC1_10",
+   "song": "DLC1_Song10",
+   "boss_status": "alive"
+  },
+  "lotf.pieta": {
+   "source": "lotf",
+   "wwise": "Pieta",
+   "state": "Start_P1",
+   "sound_data": "DA_BOS_Pieta_SoundData"
+  },
+  "lotf.pieta#phase2": {
+   "source": "lotf",
+   "wwise": "Pieta",
+   "state": "Start_P2",
+   "sound_data": "DA_BOS_Pieta_SoundData",
+   "registry": "lotf.pieta",
+   "below_hp": 0.5
+  },
+  "lotf.tancred": {
+   "source": "lotf",
+   "wwise": "Chastener_A",
+   "state": "StartAForm_P1",
+   "sound_data": "DA_ChastenerA_SoundData"
+  },
+  "lotf.tancred#phase2": {
+   "source": "lotf",
+   "wwise": "Chastener_A",
+   "state": "StartAForm_P2",
+   "sound_data": "DA_ChastenerA_SoundData",
+   "registry": "lotf.tancred",
+   "below_hp": 0.5
+  },
+  "lotf.reinhold": {
+   "source": "lotf",
+   "wwise": "Chastener_B",
+   "state": "StartBForm",
+   "sound_data": "DA_ChastenerB_SoundData"
+  },
+  "lotf.spurned": {
+   "source": "lotf",
+   "wwise": "FireGiant",
+   "state": "Start",
+   "sound_data": "DA_BOS_FireGiant_SoundData"
+  },
+  "lotf.hushed": {
+   "source": "lotf",
+   "wwise": "SwampKnight",
+   "state": "Start",
+   "sound_data": "DA_BossSwampKnight_SoundData"
+  },
+  "lotf.hushed#phase3": {
+   "source": "lotf",
+   "wwise": "SwampKnight",
+   "state": "Phase3",
+   "sound_data": "DA_BossSwampKnight_SoundData",
+   "registry": "lotf.hushed",
+   "below_hp": 0.5
+  },
+  "lotf.lightreaper": {
+   "source": "lotf",
+   "wwise": "LampHunter",
+   "state": "Start",
+   "sound_data": "DA_BOS_LampHunter_SoundData"
+  },
+  "lotf.bellman": {
+   "source": "lotf",
+   "wwise": "Minibosses_Attestant_03",
+   "state": "Start",
+   "sound_data": "DA_MiniBossDefault_SoundData_Attestant_3"
+  },
+  "lotf.visage": {
+   "source": "lotf",
+   "wwise": "Minibosses_Umbral_2",
+   "state": "Start",
+   "sound_data": "DA_MiniBossDefault_SoundData_Umbral_2"
+  },
+  "ds1.quelaag": {
+   "source": "ds1",
+   "sound": 140000000,
+   "map": "m14_00_00_00",
+   "region_entity": 1403800
+  },
+  "ds1.pinwheel": {
+   "source": "ds1",
+   "sound": 130100000,
+   "map": "m13_00_00_00",
+   "region_entity": 1303800
+  },
+  "ds1.gravelord_nito": {
+   "source": "ds1",
+   "sound": 130000000,
+   "map": "m13_01_00_00",
+   "region_entity": 1313800
+  },
+  "ds1.four_kings": {
+   "source": "ds1",
+   "sound": 160000000,
+   "map": "m16_00_00_00",
+   "region_entity": 1603800
+  },
+  "ds1.gwyndolin": {
+   "source": "ds1",
+   "sound": 150100001,
+   "map": "m15_01_00_00",
+   "region_entity": 1513802
+  },
+  "ds1.sanctuary_guardian": {
+   "source": "ds1",
+   "sound": 120100001,
+   "map": "m12_01_00_00",
+   "region_entity": 1213800
+  },
+  "ds1.kalameet": {
+   "source": "ds1",
+   "sound": 120100004,
+   "map": "m12_01_00_00",
+   "region_entity": 1213803
+  },
+  "ds1.seath": {
+   "source": "ds1",
+   "sound": 170000000,
+   "map": "m17_00_00_00",
+   "region_entity": 1703800
+  },
+  "ds3.iudex_gundyr_phase2": {
+   "source": "ds3",
+   "sound": 400000001,
+   "map": "m40_00_00_00"
+  },
+  "ror2.vagrant": {
+   "source": "ror2",
+   "scene": "golemplains",
+   "track": "muSong05",
+   "song": "Song05",
+   "boss_status": "alive"
+  }
+ }
+}

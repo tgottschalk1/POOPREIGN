@@ -1,0 +1,27 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_sword_wood",
+ "weapon": {
+  "id": 92710000,
+  "model": 9171,
+  "icon": 29181,
+  "trigger": 66990771,
+  "award_event": 9990771,
+  "leaf": 460000220,
+  "name": "Wooden Sword",
+  "caption": "A blocky sword from another world.\nEvery attack is one quick chop. It needs a short pause to hit at full strength;\nthen it sweeps those beside the target, or lands a critical hit while you fall.",
+  "tier": 0,
+  "chop": {
+   "points": 4,
+   "strength": {
+    "66990820": 0.3,
+    "66990821": 0.45,
+    "66990822": 0.6,
+    "66990823": 0.75,
+    "66990824": 0.88,
+    "66990825": 1.5
+   }
+  }
+ }
+}

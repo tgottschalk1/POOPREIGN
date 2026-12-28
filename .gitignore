@@ -1,0 +1,53 @@
+# build output
+/build/
+/build_*/
+/vcpkg_installed/
+/bin/
+.vs/
+# runtime output
+/logs/
+*.dmp
+# third-party tools (re-download, see docs/TOOLS.md)
+/tools/.venv/
+/tools/me3-0.13.0/
+__pycache__/
+# anything extracted from the games (never committed / redistributed)
+/extracted/
+# save snapshots and backups of game files
+/backups/
+*.sl2
+*.co2
+/tools/smithbox/
+/tools/NrTool/bin/
+/tools/NrTool/obj/
+/mod/
+
+# local credentials (Discord webhook etc.)
+/.local/
+.env
+.env.*
+/tools/ror2/Ror2Scan/bin/
+/tools/ror2/Ror2Scan/obj/
+/tools/vgmstream/
+/tools/reflab/ror2/RefLab/bin/
+/tools/reflab/ror2/RefLab/obj/
+/tools/reflab/ror2/RefLabGuard/bin/
+/tools/reflab/ror2/RefLabGuard/obj/
+/tools/reflab/**/__pycache__/
+/tools/reflab/valheim/VhRefLab/bin/
+/tools/reflab/valheim/VhRefLab/obj/
+# POOPREIGN run state (state/poopreign_run.json)
+/state/
+# Installed native encounter manifest contains generated placement metadata.
+# Recreate from the owner's game archives; keep it out of distributions/git.
+/data/poopreign/native_manifest.json
+/data/poopreign/music_status.json
+/tools/tung/TungExtract/bin/
+/tools/tung/TungExtract/obj/
+/tools/mhw/reflab/MhwRefLab/bin/
+/tools/mhw/reflab/MhwRefLab/obj/
+
+# MHW think tables (the monster's own AI data from the owner's install): local only
+bosses/MHW/*/think.json
+# Claude -> Codex delegated task logs (tools/codex/delegate.sh)
+/.codex-tasks/

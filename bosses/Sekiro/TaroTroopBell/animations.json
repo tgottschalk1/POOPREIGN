@@ -1,0 +1,2419 @@
+{
+ "animations": [
+  {
+   "id": 0,
+   "name": "original Sekiro a000_000000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": 20023
+  },
+  {
+   "id": 411,
+   "name": "original Sekiro a000_000411",
+   "duration": 10.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 412,
+   "name": "original Sekiro a000_000412",
+   "duration": 1.1666666269302368,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 700,
+   "name": "original Sekiro a000_000700",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 710,
+   "name": "original Sekiro a000_000710",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 1040,
+   "name": "original Sekiro a000_001040",
+   "duration": 1.1333333253860474,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3000,
+   "name": "original Sekiro a000_003000",
+   "duration": 3.7333333492279053,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3001,
+   "name": "original Sekiro a000_003001",
+   "duration": 3.5999999046325684,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3002,
+   "name": "original Sekiro a000_003002",
+   "duration": 1.2000000476837158,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3003,
+   "name": "original Sekiro a000_003003",
+   "duration": 0.6666666865348816,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3004,
+   "name": "original Sekiro a000_003004",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3005,
+   "name": "original Sekiro a000_003005",
+   "duration": 4.166666507720947,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3006,
+   "name": "original Sekiro a000_003006",
+   "duration": 3.4000000953674316,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3007,
+   "name": "original Sekiro a000_003007",
+   "duration": 5.400000095367432,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3008,
+   "name": "original Sekiro a000_003008",
+   "duration": 4.433333396911621,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3009,
+   "name": "original Sekiro a000_003009",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3010,
+   "name": "original Sekiro a000_003010",
+   "duration": 4.633333206176758,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3011,
+   "name": "original Sekiro a000_003011",
+   "duration": 3.2333333492279053,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3012,
+   "name": "original Sekiro a000_003012",
+   "duration": 4.300000190734863,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3013,
+   "name": "original Sekiro a000_003013",
+   "duration": 2.4666666984558105,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3014,
+   "name": "original Sekiro a000_003014",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3015,
+   "name": "original Sekiro a000_003015",
+   "duration": 3.2666666507720947,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3020,
+   "name": "original Sekiro a000_003020",
+   "duration": 9.566666603088379,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3021,
+   "name": "original Sekiro a000_003021",
+   "duration": 11.466666221618652,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3100,
+   "name": "original Sekiro a000_003100",
+   "duration": 1.5333333015441895,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 5000,
+   "name": "original Sekiro a000_005000",
+   "duration": 1.7999999523162842,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 5010,
+   "name": "original Sekiro a000_005010",
+   "duration": 1.0333333015441895,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 5400,
+   "name": "original Sekiro a000_005400",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 5401,
+   "name": "original Sekiro a000_005401",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 5402,
+   "name": "original Sekiro a000_005402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 5403,
+   "name": "original Sekiro a000_005403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 7000,
+   "name": "original Sekiro a000_007000",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 7010,
+   "name": "original Sekiro a000_007010",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 7020,
+   "name": "original Sekiro a000_007020",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 7021,
+   "name": "original Sekiro a000_007021",
+   "duration": 3.5,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 7100,
+   "name": "original Sekiro a000_007100",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 7110,
+   "name": "original Sekiro a000_007110",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 7120,
+   "name": "original Sekiro a000_007120",
+   "duration": 3.0999999046325684,
+   "loop": false,
+   "request": 3000
+  },
+  {
+   "id": 7121,
+   "name": "original Sekiro a000_007121",
+   "duration": 3.2333333492279053,
+   "loop": false,
+   "request": 3001
+  },
+  {
+   "id": 7200,
+   "name": "original Sekiro a000_007200",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": 3002
+  },
+  {
+   "id": 7210,
+   "name": "original Sekiro a000_007210",
+   "duration": 1.0,
+   "loop": false,
+   "request": 3003
+  },
+  {
+   "id": 7220,
+   "name": "original Sekiro a000_007220",
+   "duration": 2.433333396911621,
+   "loop": false,
+   "request": 3004
+  },
+  {
+   "id": 7620,
+   "name": "original Sekiro a000_007620",
+   "duration": 2.5,
+   "loop": false,
+   "request": 3005
+  },
+  {
+   "id": 8000,
+   "name": "original Sekiro a000_008000",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3006
+  },
+  {
+   "id": 8001,
+   "name": "original Sekiro a000_008001",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3007
+  },
+  {
+   "id": 8002,
+   "name": "original Sekiro a000_008002",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3008
+  },
+  {
+   "id": 8003,
+   "name": "original Sekiro a000_008003",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3009
+  },
+  {
+   "id": 8010,
+   "name": "original Sekiro a000_008010",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 3010
+  },
+  {
+   "id": 8011,
+   "name": "original Sekiro a000_008011",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 3011
+  },
+  {
+   "id": 8012,
+   "name": "original Sekiro a000_008012",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 3012
+  },
+  {
+   "id": 8013,
+   "name": "original Sekiro a000_008013",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 3013
+  },
+  {
+   "id": 8020,
+   "name": "original Sekiro a000_008020",
+   "duration": 1.5,
+   "loop": false,
+   "request": 3014
+  },
+  {
+   "id": 8021,
+   "name": "original Sekiro a000_008021",
+   "duration": 1.5,
+   "loop": false,
+   "request": 3015
+  },
+  {
+   "id": 8022,
+   "name": "original Sekiro a000_008022",
+   "duration": 1.5,
+   "loop": false,
+   "request": 3016
+  },
+  {
+   "id": 8023,
+   "name": "original Sekiro a000_008023",
+   "duration": 1.5,
+   "loop": false,
+   "request": 3017
+  },
+  {
+   "id": 8050,
+   "name": "original Sekiro a000_008050",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3018
+  },
+  {
+   "id": 8051,
+   "name": "original Sekiro a000_008051",
+   "duration": 2.5333333015441895,
+   "loop": false,
+   "request": 3019
+  },
+  {
+   "id": 8120,
+   "name": "original Sekiro a000_008120",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 3020
+  },
+  {
+   "id": 8121,
+   "name": "original Sekiro a000_008121",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3021
+  },
+  {
+   "id": 8130,
+   "name": "original Sekiro a000_008130",
+   "duration": 4.0,
+   "loop": false,
+   "request": 3022
+  },
+  {
+   "id": 8200,
+   "name": "original Sekiro a000_008200",
+   "duration": 4.766666889190674,
+   "loop": false,
+   "request": 3023
+  },
+  {
+   "id": 8300,
+   "name": "original Sekiro a000_008300",
+   "duration": 3.5,
+   "loop": false,
+   "request": 3024
+  },
+  {
+   "id": 8301,
+   "name": "original Sekiro a000_008301",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 3025
+  },
+  {
+   "id": 8310,
+   "name": "original Sekiro a000_008310",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3026
+  },
+  {
+   "id": 8500,
+   "name": "original Sekiro a000_008500",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": 3027
+  },
+  {
+   "id": 8510,
+   "name": "original Sekiro a000_008510",
+   "duration": 1.5,
+   "loop": false,
+   "request": 3028
+  },
+  {
+   "id": 8550,
+   "name": "original Sekiro a000_008550",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 3029
+  },
+  {
+   "id": 8600,
+   "name": "original Sekiro a000_008600",
+   "duration": 2.1666667461395264,
+   "loop": false,
+   "request": 3030
+  },
+  {
+   "id": 8601,
+   "name": "original Sekiro a000_008601",
+   "duration": 2.1666667461395264,
+   "loop": false,
+   "request": 3031
+  },
+  {
+   "id": 8900,
+   "name": "original Sekiro a000_008900",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3032
+  },
+  {
+   "id": 9200,
+   "name": "original Sekiro a000_009200",
+   "duration": 1.0,
+   "loop": false,
+   "request": 3033
+  },
+  {
+   "id": 9500,
+   "name": "original Sekiro a000_009500",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3034
+  },
+  {
+   "id": 9700,
+   "name": "original Sekiro a000_009700",
+   "duration": 0.5,
+   "loop": false,
+   "request": 3035
+  },
+  {
+   "id": 9999,
+   "name": "original Sekiro a000_009999",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": 3036
+  },
+  {
+   "id": 10000,
+   "name": "original Sekiro a000_010000",
+   "duration": 6.666666507720947,
+   "loop": false,
+   "request": 3037
+  },
+  {
+   "id": 10001,
+   "name": "original Sekiro a000_010001",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": 3038
+  },
+  {
+   "id": 10120,
+   "name": "original Sekiro a000_010120",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 3039
+  },
+  {
+   "id": 10350,
+   "name": "original Sekiro a000_010350",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 12000,
+   "name": "original Sekiro a000_012000",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 12001,
+   "name": "original Sekiro a000_012001",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 12200,
+   "name": "original Sekiro a000_012200",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 12201,
+   "name": "original Sekiro a000_012201",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 12210,
+   "name": "original Sekiro a000_012210",
+   "duration": 4.0,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 12220,
+   "name": "original Sekiro a000_012220",
+   "duration": 6.5,
+   "loop": false,
+   "request": 3201
+  },
+  {
+   "id": 12230,
+   "name": "original Sekiro a000_012230",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 3202
+  },
+  {
+   "id": 12300,
+   "name": "original Sekiro a000_012300",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3203
+  },
+  {
+   "id": 12310,
+   "name": "original Sekiro a000_012310",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": 3204
+  },
+  {
+   "id": 12311,
+   "name": "original Sekiro a000_012311",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": 3500
+  },
+  {
+   "id": 13400,
+   "name": "original Sekiro a000_013400",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3501
+  },
+  {
+   "id": 13900,
+   "name": "original Sekiro a000_013900",
+   "duration": 3.5,
+   "loop": false,
+   "request": 3502
+  },
+  {
+   "id": 14300,
+   "name": "original Sekiro a000_014300",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3503
+  },
+  {
+   "id": 20000,
+   "name": "original Sekiro a000_020000",
+   "duration": 17.0,
+   "loop": false,
+   "request": 3504
+  },
+  {
+   "id": 20001,
+   "name": "original Sekiro a000_020001",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 20039,
+   "name": "original Sekiro a000_020039",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 20100,
+   "name": "original Sekiro a000_020100",
+   "duration": 4.099999904632568,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 20105,
+   "name": "original Sekiro a000_020105",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 20110,
+   "name": "original Sekiro a000_020110",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 20130,
+   "name": "original Sekiro a000_020130",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 41500,
+   "name": "original Sekiro a000_041500",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000,
+   "name": "original Sekiro a000_200000",
+   "duration": 8.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 201000,
+   "name": "original Sekiro a000_201000",
+   "duration": 1.9666666984558105,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 201040,
+   "name": "original Sekiro a000_201040",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 205000,
+   "name": "original Sekiro a000_205000",
+   "duration": 7.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400000,
+   "name": "original Sekiro a000_400000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": -1
+  },
+  {
+   "id": 400600,
+   "name": "original Sekiro a000_400600",
+   "duration": 8.699999809265137,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 401020,
+   "name": "original Sekiro a000_401020",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405000,
+   "name": "original Sekiro a000_405000",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405001,
+   "name": "original Sekiro a000_405001",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405002,
+   "name": "original Sekiro a000_405002",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405003,
+   "name": "original Sekiro a000_405003",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405010,
+   "name": "original Sekiro a000_405010",
+   "duration": 1.0333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405400,
+   "name": "original Sekiro a000_405400",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405401,
+   "name": "original Sekiro a000_405401",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405402,
+   "name": "original Sekiro a000_405402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 405403,
+   "name": "original Sekiro a000_405403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000000,
+   "name": "original Sekiro a200_000000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": -1
+  },
+  {
+   "id": 200000401,
+   "name": "original Sekiro a200_000401",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000402,
+   "name": "original Sekiro a200_000402",
+   "duration": 8.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000411,
+   "name": "original Sekiro a200_000411",
+   "duration": 10.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000412,
+   "name": "original Sekiro a200_000412",
+   "duration": 1.1666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000700,
+   "name": "original Sekiro a200_000700",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200000710,
+   "name": "original Sekiro a200_000710",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200001040,
+   "name": "original Sekiro a200_001040",
+   "duration": 1.7666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200003000,
+   "name": "original Sekiro a200_003000",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 200003001,
+   "name": "original Sekiro a200_003001",
+   "duration": 3.299999952316284,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 200003002,
+   "name": "original Sekiro a200_003002",
+   "duration": 3.5,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 200003003,
+   "name": "original Sekiro a200_003003",
+   "duration": 5.066666603088379,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 200003004,
+   "name": "original Sekiro a200_003004",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 200003006,
+   "name": "original Sekiro a200_003006",
+   "duration": 4.766666889190674,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 200003007,
+   "name": "original Sekiro a200_003007",
+   "duration": 4.199999809265137,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 200003008,
+   "name": "original Sekiro a200_003008",
+   "duration": 5.733333110809326,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 200003009,
+   "name": "original Sekiro a200_003009",
+   "duration": 2.633333444595337,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 200003010,
+   "name": "original Sekiro a200_003010",
+   "duration": 4.800000190734863,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 200003020,
+   "name": "original Sekiro a200_003020",
+   "duration": 11.233333587646484,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 200003030,
+   "name": "original Sekiro a200_003030",
+   "duration": 7.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200004100,
+   "name": "original Sekiro a200_004100",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005000,
+   "name": "original Sekiro a200_005000",
+   "duration": 1.7999999523162842,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005010,
+   "name": "original Sekiro a200_005010",
+   "duration": 1.0333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005400,
+   "name": "original Sekiro a200_005400",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005401,
+   "name": "original Sekiro a200_005401",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005402,
+   "name": "original Sekiro a200_005402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200005403,
+   "name": "original Sekiro a200_005403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007000,
+   "name": "original Sekiro a200_007000",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007010,
+   "name": "original Sekiro a200_007010",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007020,
+   "name": "original Sekiro a200_007020",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007021,
+   "name": "original Sekiro a200_007021",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007100,
+   "name": "original Sekiro a200_007100",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007110,
+   "name": "original Sekiro a200_007110",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007120,
+   "name": "original Sekiro a200_007120",
+   "duration": 3.0999999046325684,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007121,
+   "name": "original Sekiro a200_007121",
+   "duration": 3.2333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007200,
+   "name": "original Sekiro a200_007200",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007210,
+   "name": "original Sekiro a200_007210",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200007220,
+   "name": "original Sekiro a200_007220",
+   "duration": 2.633333444595337,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008000,
+   "name": "original Sekiro a200_008000",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008001,
+   "name": "original Sekiro a200_008001",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008002,
+   "name": "original Sekiro a200_008002",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008003,
+   "name": "original Sekiro a200_008003",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008010,
+   "name": "original Sekiro a200_008010",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008011,
+   "name": "original Sekiro a200_008011",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008012,
+   "name": "original Sekiro a200_008012",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008013,
+   "name": "original Sekiro a200_008013",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008020,
+   "name": "original Sekiro a200_008020",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008021,
+   "name": "original Sekiro a200_008021",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008022,
+   "name": "original Sekiro a200_008022",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008023,
+   "name": "original Sekiro a200_008023",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008050,
+   "name": "original Sekiro a200_008050",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008051,
+   "name": "original Sekiro a200_008051",
+   "duration": 2.5333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008120,
+   "name": "original Sekiro a200_008120",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008121,
+   "name": "original Sekiro a200_008121",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008130,
+   "name": "original Sekiro a200_008130",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008200,
+   "name": "original Sekiro a200_008200",
+   "duration": 4.766666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008300,
+   "name": "original Sekiro a200_008300",
+   "duration": 3.5,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 200008301,
+   "name": "original Sekiro a200_008301",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008310,
+   "name": "original Sekiro a200_008310",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200008900,
+   "name": "original Sekiro a200_008900",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200009200,
+   "name": "original Sekiro a200_009200",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200009500,
+   "name": "original Sekiro a200_009500",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200009700,
+   "name": "original Sekiro a200_009700",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200009999,
+   "name": "original Sekiro a200_009999",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200010000,
+   "name": "original Sekiro a200_010000",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": 20001
+  },
+  {
+   "id": 200010001,
+   "name": "original Sekiro a200_010001",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200010120,
+   "name": "original Sekiro a200_010120",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200010350,
+   "name": "original Sekiro a200_010350",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012000,
+   "name": "original Sekiro a200_012000",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012001,
+   "name": "original Sekiro a200_012001",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012200,
+   "name": "original Sekiro a200_012200",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012201,
+   "name": "original Sekiro a200_012201",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012210,
+   "name": "original Sekiro a200_012210",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012220,
+   "name": "original Sekiro a200_012220",
+   "duration": 8.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012230,
+   "name": "original Sekiro a200_012230",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012300,
+   "name": "original Sekiro a200_012300",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012310,
+   "name": "original Sekiro a200_012310",
+   "duration": 5.866666793823242,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200012311,
+   "name": "original Sekiro a200_012311",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200013400,
+   "name": "original Sekiro a200_013400",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200013900,
+   "name": "original Sekiro a200_013900",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200014300,
+   "name": "original Sekiro a200_014300",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020000,
+   "name": "original Sekiro a200_020000",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020001,
+   "name": "original Sekiro a200_020001",
+   "duration": 3.8333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020002,
+   "name": "original Sekiro a200_020002",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020003,
+   "name": "original Sekiro a200_020003",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020004,
+   "name": "original Sekiro a200_020004",
+   "duration": 4.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020005,
+   "name": "original Sekiro a200_020005",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020006,
+   "name": "original Sekiro a200_020006",
+   "duration": 1.2999999523162842,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020039,
+   "name": "original Sekiro a200_020039",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020100,
+   "name": "original Sekiro a200_020100",
+   "duration": 4.233333110809326,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020105,
+   "name": "original Sekiro a200_020105",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020110,
+   "name": "original Sekiro a200_020110",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200020130,
+   "name": "original Sekiro a200_020130",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021000,
+   "name": "original Sekiro a200_021000",
+   "duration": 6.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021002,
+   "name": "original Sekiro a200_021002",
+   "duration": 5.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021003,
+   "name": "original Sekiro a200_021003",
+   "duration": 5.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021004,
+   "name": "original Sekiro a200_021004",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021005,
+   "name": "original Sekiro a200_021005",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021006,
+   "name": "original Sekiro a200_021006",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021007,
+   "name": "original Sekiro a200_021007",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021008,
+   "name": "original Sekiro a200_021008",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021009,
+   "name": "original Sekiro a200_021009",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200021010,
+   "name": "original Sekiro a200_021010",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200200000,
+   "name": "original Sekiro a200_200000",
+   "duration": 8.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200201000,
+   "name": "original Sekiro a200_201000",
+   "duration": 1.9666666984558105,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200201040,
+   "name": "original Sekiro a200_201040",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200205000,
+   "name": "original Sekiro a200_205000",
+   "duration": 7.0,
+   "loop": false,
+   "request": 20003
+  },
+  {
+   "id": 200400000,
+   "name": "original Sekiro a200_400000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": 20000
+  },
+  {
+   "id": 200400600,
+   "name": "original Sekiro a200_400600",
+   "duration": 8.699999809265137,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200401020,
+   "name": "original Sekiro a200_401020",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200405000,
+   "name": "original Sekiro a200_405000",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20002
+  },
+  {
+   "id": 200405001,
+   "name": "original Sekiro a200_405001",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 200405002,
+   "name": "original Sekiro a200_405002",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 200405003,
+   "name": "original Sekiro a200_405003",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 200405010,
+   "name": "original Sekiro a200_405010",
+   "duration": 1.0333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 200405400,
+   "name": "original Sekiro a200_405400",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20004
+  },
+  {
+   "id": 200405401,
+   "name": "original Sekiro a200_405401",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20005
+  },
+  {
+   "id": 200405402,
+   "name": "original Sekiro a200_405402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 200405403,
+   "name": "original Sekiro a200_405403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 300000200,
+   "name": "original Sekiro a300_000200",
+   "duration": 5.333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300001040,
+   "name": "original Sekiro a300_001040",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300003000,
+   "name": "original Sekiro a300_003000",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300003002,
+   "name": "original Sekiro a300_003002",
+   "duration": 1.0666667222976685,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300005000,
+   "name": "original Sekiro a300_005000",
+   "duration": 6.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300005400,
+   "name": "original Sekiro a300_005400",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300005401,
+   "name": "original Sekiro a300_005401",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300005402,
+   "name": "original Sekiro a300_005402",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 300005403,
+   "name": "original Sekiro a300_005403",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400000000,
+   "name": "original Sekiro a400_000000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": -1
+  },
+  {
+   "id": 400000700,
+   "name": "original Sekiro a400_000700",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400000710,
+   "name": "original Sekiro a400_000710",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400001040,
+   "name": "original Sekiro a400_001040",
+   "duration": 1.7333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003000,
+   "name": "original Sekiro a400_003000",
+   "duration": 3.4666666984558105,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003001,
+   "name": "original Sekiro a400_003001",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003002,
+   "name": "original Sekiro a400_003002",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003005,
+   "name": "original Sekiro a400_003005",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003006,
+   "name": "original Sekiro a400_003006",
+   "duration": 4.0333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003007,
+   "name": "original Sekiro a400_003007",
+   "duration": 7.766666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003008,
+   "name": "original Sekiro a400_003008",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003010,
+   "name": "original Sekiro a400_003010",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003011,
+   "name": "original Sekiro a400_003011",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003015,
+   "name": "original Sekiro a400_003015",
+   "duration": 5.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003016,
+   "name": "original Sekiro a400_003016",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003017,
+   "name": "original Sekiro a400_003017",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003018,
+   "name": "original Sekiro a400_003018",
+   "duration": 4.300000190734863,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003020,
+   "name": "original Sekiro a400_003020",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003021,
+   "name": "original Sekiro a400_003021",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003022,
+   "name": "original Sekiro a400_003022",
+   "duration": 2.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003060,
+   "name": "original Sekiro a400_003060",
+   "duration": 3.8333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003061,
+   "name": "original Sekiro a400_003061",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003065,
+   "name": "original Sekiro a400_003065",
+   "duration": 3.8333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400003066,
+   "name": "original Sekiro a400_003066",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005000,
+   "name": "original Sekiro a400_005000",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005010,
+   "name": "original Sekiro a400_005010",
+   "duration": 0.9333333373069763,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005400,
+   "name": "original Sekiro a400_005400",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005401,
+   "name": "original Sekiro a400_005401",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005402,
+   "name": "original Sekiro a400_005402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400005403,
+   "name": "original Sekiro a400_005403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007000,
+   "name": "original Sekiro a400_007000",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007010,
+   "name": "original Sekiro a400_007010",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007020,
+   "name": "original Sekiro a400_007020",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007021,
+   "name": "original Sekiro a400_007021",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007100,
+   "name": "original Sekiro a400_007100",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007110,
+   "name": "original Sekiro a400_007110",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007120,
+   "name": "original Sekiro a400_007120",
+   "duration": 3.0999999046325684,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007121,
+   "name": "original Sekiro a400_007121",
+   "duration": 3.2333333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007200,
+   "name": "original Sekiro a400_007200",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007210,
+   "name": "original Sekiro a400_007210",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400007220,
+   "name": "original Sekiro a400_007220",
+   "duration": 2.433333396911621,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008010,
+   "name": "original Sekiro a400_008010",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008011,
+   "name": "original Sekiro a400_008011",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008012,
+   "name": "original Sekiro a400_008012",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008013,
+   "name": "original Sekiro a400_008013",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008020,
+   "name": "original Sekiro a400_008020",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008021,
+   "name": "original Sekiro a400_008021",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008022,
+   "name": "original Sekiro a400_008022",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008023,
+   "name": "original Sekiro a400_008023",
+   "duration": 1.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008130,
+   "name": "original Sekiro a400_008130",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008300,
+   "name": "original Sekiro a400_008300",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008301,
+   "name": "original Sekiro a400_008301",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008310,
+   "name": "original Sekiro a400_008310",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008500,
+   "name": "original Sekiro a400_008500",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008600,
+   "name": "original Sekiro a400_008600",
+   "duration": 4.166666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008601,
+   "name": "original Sekiro a400_008601",
+   "duration": 4.166666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400008900,
+   "name": "original Sekiro a400_008900",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400009200,
+   "name": "original Sekiro a400_009200",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400009500,
+   "name": "original Sekiro a400_009500",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400009700,
+   "name": "original Sekiro a400_009700",
+   "duration": 0.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400009999,
+   "name": "original Sekiro a400_009999",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400010000,
+   "name": "original Sekiro a400_010000",
+   "duration": 5.0333333015441895,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400010001,
+   "name": "original Sekiro a400_010001",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400010120,
+   "name": "original Sekiro a400_010120",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400010350,
+   "name": "original Sekiro a400_010350",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012000,
+   "name": "original Sekiro a400_012000",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012001,
+   "name": "original Sekiro a400_012001",
+   "duration": 3.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012200,
+   "name": "original Sekiro a400_012200",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012201,
+   "name": "original Sekiro a400_012201",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012210,
+   "name": "original Sekiro a400_012210",
+   "duration": 4.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012220,
+   "name": "original Sekiro a400_012220",
+   "duration": 6.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012230,
+   "name": "original Sekiro a400_012230",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012300,
+   "name": "original Sekiro a400_012300",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012310,
+   "name": "original Sekiro a400_012310",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400012311,
+   "name": "original Sekiro a400_012311",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400013400,
+   "name": "original Sekiro a400_013400",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400013900,
+   "name": "original Sekiro a400_013900",
+   "duration": 3.5,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400014300,
+   "name": "original Sekiro a400_014300",
+   "duration": 3.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400020038,
+   "name": "original Sekiro a400_020038",
+   "duration": 3.566666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400020100,
+   "name": "original Sekiro a400_020100",
+   "duration": 4.099999904632568,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400020105,
+   "name": "original Sekiro a400_020105",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400020110,
+   "name": "original Sekiro a400_020110",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400021000,
+   "name": "original Sekiro a400_021000",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400201000,
+   "name": "original Sekiro a400_201000",
+   "duration": 1.9666666984558105,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400201040,
+   "name": "original Sekiro a400_201040",
+   "duration": 1.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400205000,
+   "name": "original Sekiro a400_205000",
+   "duration": 7.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400400000,
+   "name": "original Sekiro a400_400000",
+   "duration": 4.333333492279053,
+   "loop": true,
+   "request": -1
+  },
+  {
+   "id": 400400600,
+   "name": "original Sekiro a400_400600",
+   "duration": 8.699999809265137,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400401020,
+   "name": "original Sekiro a400_401020",
+   "duration": 0.3333333432674408,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405000,
+   "name": "original Sekiro a400_405000",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405001,
+   "name": "original Sekiro a400_405001",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405002,
+   "name": "original Sekiro a400_405002",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405003,
+   "name": "original Sekiro a400_405003",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405010,
+   "name": "original Sekiro a400_405010",
+   "duration": 0.9333333373069763,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405400,
+   "name": "original Sekiro a400_405400",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405401,
+   "name": "original Sekiro a400_405401",
+   "duration": 2.0,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405402,
+   "name": "original Sekiro a400_405402",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 400405403,
+   "name": "original Sekiro a400_405403",
+   "duration": 2.066666603088379,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 4100,
+   "name": "native paired state 4100 (original 200004100)",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 4101,
+   "name": "native paired state 4101 (original 200004100)",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 4102,
+   "name": "native paired state 4102 (original 200004100)",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": -1
+  },
+  {
+   "id": 4103,
+   "name": "native paired state 4103 (original 200004100)",
+   "duration": 4.266666889190674,
+   "loop": false,
+   "request": -1
+  }
+ ]
+}

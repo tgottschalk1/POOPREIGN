@@ -1,0 +1,36 @@
+{
+  "comment": "Persistent sword flame: native looping fire FFX4500 (common effects) spawned by TAE event96 (follow+restrict to dummy) at blade dummies300/301/302 in every animation except death/critical death. Template c4350 anim1701 FFX1651 dummy960.",
+  "template_animation": 1701,
+  "template_ffx": 1651,
+  "template_dummy": 960,
+  "effects": [
+    {
+      "ffx": 4500,
+      "dummy": 300
+    },
+    {
+      "ffx": 4500,
+      "dummy": 301
+    },
+    {
+      "ffx": 4500,
+      "dummy": 302
+    }
+  ],
+  "exclude_animations": [
+    2200,
+    2202,
+    2203,
+    2204,
+    2205,
+    2207,
+    2209,
+    2250,
+    2252,
+    2253,
+    2255,
+    2257,
+    2259,
+    2511
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ds3.lothric",
+  "display_name": "Lothric, Younger Prince",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6314",
+    "npc_param": 66314000,
+    "think_param": 66314000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lothric, Younger Prince",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5251",
+    "npc_param": 525100,
+    "think_param": 525100,
+    "battle_goal": 525100,
+    "goal_name": "GOAL_DarknessSmallBrother_525100_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m34_01 placement 3410831 (NpcParam 525100, think / goal 525100 GOAL_DarknessSmallBrother), boss bar 905251 slot 1; spells and teleports from his own goal. He has no standalone idle / turn / death clips (always carried): reviewed loco = 2001 (still pose), death 1010000 (the only clip with jump table 12). His Activate sets every weight to 0 (map events request his spells while he rides Lorian): reviewed activate_weights = Act01 3000 / Act02 3001 spells 40 / 40, Act20 6 s wait 20."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 5799,
+    "source_hp": 1318,
+    "area_scaling": {
+      "id": 7135,
+      "hp": 4.4,
+      "atkPhys": 2.308,
+      "atkMag": 2.308,
+      "atkFire": 2.308,
+      "atkThun": 2.308,
+      "atkDark": 2.308
+    },
+    "statuses": {},
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": [
+      "physics: native capsule preview (skin-fitted ragdoll failed)"
+    ]
+  },
+  "notes": "Original model / textures / skeleton / 49 clips; AI from GOAL_DarknessSmallBrother_525100_Battle (2 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "support"
+}

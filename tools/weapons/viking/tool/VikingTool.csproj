@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- The Valheim weapons' own animation sections (tools/weapons/viking/moves.py builds it into extracted/viking/bin). Libraries as in tools/NrTool/NrTool.csproj -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CS8600;CS8602;CS8604</NoWarn>
+    <Root>$(MSBuildThisFileDirectory)..\..\..\..\</Root>
+    <SmithboxDir>$(Root)tools\smithbox\</SmithboxDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="all" />
+    <Publicize Include="Havok.HKLib.Reflection" />
+    <Compile Include="$(Root)tools\NrTool\NrHavok.cs" />
+    <Compile Include="$(Root)tools\NrTool\BehInfo.cs" />
+    <Reference Include="$(SmithboxDir)Andre*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Havok*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)DotNext*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)CommunityToolkit.HighPerformance.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)BouncyCastle.Cryptography.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Microsoft.Extensions.Logging*.dll" Private="true" />
+    <None Include="$(SmithboxDir)oo2core_*.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <None Include="$(SmithboxDir)Res\HavokTypeRegistry20180100.xml" CopyToOutputDirectory="PreserveNewest" Link="Res\HavokTypeRegistry20180100.xml" />
+  </ItemGroup>
+</Project>

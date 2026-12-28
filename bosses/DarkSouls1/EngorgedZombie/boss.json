@@ -1,0 +1,48 @@
+{
+  "id": "ds1.engorged_zombie",
+  "display_name": "Engorged Zombie",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2840",
+    "npc_param": 28400000,
+    "think_param": 28400000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Engorged Zombie",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2840",
+    "npc_param": 284000,
+    "think_param": 284000,
+    "battle_goal": 284000,
+    "behavior_variation": 28400,
+    "variant": "torch284000; other NPC variants pending"
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Build c2840-20261005-092308-123609 finished before curated scope switch; preserved existing package, runtime pending; no further out-of-list import work. Reviewed torch NPC/think/battle284000 only; fist284001 and specialdrop284002 excluded. Normal source bands4.4/2/0, commonAct02 30%single70%3001 andAct09 30%single70%3004 (source double threshold100 after single30). Source HumanCommon postspacing50%none10%compoundback+side15%back15%wait10%step:35%movement approximates compound withback, normalized71%leave29%step; source wait timing and side compound pending. Native guarding/ladder/interrupts and torchfire effects/audio/VFX incomplete. Native critical gameplay: parry/riposte and backstab verified with paired receiver, damage, and natural recovery/death. Detailed alignment and other weapon families remain pending.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "dummy_copies": "dummy_copies.json",
+    "resident_speffects": "resident_speffects.json",
+    "texture_sources": [
+      "c2509"
+    ],
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json"
+  },
+  "spawnable": true
+}

@@ -1,0 +1,109 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Fly Forward",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Fly Forward Alerted",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Idle",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Idle Alerted",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Turn L",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Turn L Alerted",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Turn R",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3007,
+   "name": "Valheim Turn R Alerted",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20015
+  },
+  {
+   "id": 3008,
+   "name": "Valheim Attack Swipe",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3009,
+   "name": "Valheim Stagger",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3010,
+   "name": "Valheim Sleeping",
+   "duration": 0.3333333333333333,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3011,
+   "name": "Valheim Spawn",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3012,
+   "name": "Valheim Loco Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Loco Run",
+   "duration": 1.2666666666666666,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

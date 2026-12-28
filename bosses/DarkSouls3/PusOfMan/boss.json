@@ -1,0 +1,54 @@
+{
+  "id": "ds3.pus_of_man",
+  "display_name": "Pus of Man",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6322",
+    "npc_param": 66322000,
+    "think_param": 66322000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pus of Man",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c1090",
+    "npc_param": 109000,
+    "think_param": 109000,
+    "battle_goal": 109000,
+    "goal_name": "GOAL_MoujaSoldier_Gunda_109000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_00_00_00 placement(s) of NpcParam 109000 ('Pus of Man - High Wall of Lothric'), think 109000 -> goal 109000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 842,
+    "source_hp": 526,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 46 clips; AI from GOAL_MoujaSoldier_Gunda_109000_Battle (5 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

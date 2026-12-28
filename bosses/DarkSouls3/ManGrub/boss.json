@@ -1,0 +1,58 @@
+{
+  "id": "ds3.man_grub",
+  "display_name": "Man-Grub",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6329",
+    "npc_param": 66329000,
+    "think_param": 66329000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Man-Grub",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2180",
+    "npc_param": 218000,
+    "think_param": 218000,
+    "battle_goal": 218000,
+    "goal_name": "GOAL_MaggotMan_218000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 218000 ('Grub - Yellowfinger Heysel'), think 218000 -> goal 218000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 314,
+    "source_hp": 196,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3004": [
+        40
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 106 clips; AI from GOAL_MaggotMan_218000_Battle (5 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

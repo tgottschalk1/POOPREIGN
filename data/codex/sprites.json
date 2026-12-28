@@ -1,0 +1,1346 @@
+{
+ "hollow_knight_absolute_radiance": {
+  "file": "mod/hollow_knight/absolute_radiance/world/textures/tex_0012.etdi",
+  "uv": [
+   0.22876,
+   0.689942,
+   0.434082,
+   0.838867
+  ],
+  "rotated": false,
+  "size": [
+   841,
+   610
+  ],
+  "quad": [
+   [
+    0.22876,
+    0.689942
+   ],
+   [
+    0.434082,
+    0.689942
+   ],
+   [
+    0.434082,
+    0.838867
+   ],
+   [
+    0.22876,
+    0.838867
+   ]
+  ]
+ },
+ "hollow_knight_failed_champion": {
+  "file": "mod/hollow_knight/failed_champion/world/textures/tex_0007.etdi",
+  "uv": [
+   0.161377,
+   0.677735,
+   0.311035,
+   0.773193
+  ],
+  "rotated": false,
+  "size": [
+   613,
+   391
+  ],
+  "quad": [
+   [
+    0.161377,
+    0.677735
+   ],
+   [
+    0.311035,
+    0.677735
+   ],
+   [
+    0.311035,
+    0.773193
+   ],
+   [
+    0.161377,
+    0.773193
+   ]
+  ]
+ },
+ "hollow_knight_god_tamer": {
+  "file": "mod/hollow_knight/god_tamer/world/textures/tex_0003.etdi",
+  "uv": [
+   0.15918,
+   0.802246,
+   0.263427,
+   0.888672
+  ],
+  "rotated": false,
+  "size": [
+   427,
+   354
+  ],
+  "quad": [
+   [
+    0.15918,
+    0.802246
+   ],
+   [
+    0.263427,
+    0.802246
+   ],
+   [
+    0.263427,
+    0.888672
+   ],
+   [
+    0.15918,
+    0.888672
+   ]
+  ]
+ },
+ "hollow_knight_great_nailsage_sly": {
+  "file": "mod/hollow_knight/great_nailsage_sly/world/textures/tex_0004.etdi",
+  "uv": [
+   0.16626,
+   0.233399,
+   0.248047,
+   0.26709
+  ],
+  "rotated": false,
+  "size": [
+   335,
+   138
+  ],
+  "quad": [
+   [
+    0.16626,
+    0.233399
+   ],
+   [
+    0.248047,
+    0.233399
+   ],
+   [
+    0.248047,
+    0.26709
+   ],
+   [
+    0.16626,
+    0.26709
+   ]
+  ]
+ },
+ "hollow_knight_grey_prince_zote": {
+  "file": "mod/hollow_knight/grey_prince_zote/world/textures/tex_0005.etdi",
+  "uv": [
+   0.229004,
+   0.437256,
+   0.304687,
+   0.500976
+  ],
+  "rotated": true,
+  "size": [
+   261,
+   310
+  ],
+  "quad": [
+   [
+    0.304687,
+    0.500976
+   ],
+   [
+    0.304687,
+    0.437256
+   ],
+   [
+    0.229004,
+    0.437256
+   ],
+   [
+    0.229004,
+    0.500976
+   ]
+  ]
+ },
+ "hollow_knight_hornet_sentinel": {
+  "file": "mod/hollow_knight/hornet_sentinel/world/textures/tex_0007.etdi",
+  "uv": [
+   0.50293,
+   0.331543,
+   0.547607,
+   0.384033
+  ],
+  "rotated": false,
+  "size": [
+   183,
+   215
+  ],
+  "quad": [
+   [
+    0.50293,
+    0.331543
+   ],
+   [
+    0.547607,
+    0.331543
+   ],
+   [
+    0.547607,
+    0.384033
+   ],
+   [
+    0.50293,
+    0.384033
+   ]
+  ]
+ },
+ "hollow_knight_lost_kin": {
+  "file": "mod/hollow_knight/lost_kin/world/textures/tex_0005.etdi",
+  "uv": [
+   0.075196,
+   0.243408,
+   0.18164,
+   0.280273
+  ],
+  "rotated": false,
+  "size": [
+   218,
+   151
+  ],
+  "quad": [
+   [
+    0.075196,
+    0.243408
+   ],
+   [
+    0.18164,
+    0.243408
+   ],
+   [
+    0.18164,
+    0.280273
+   ],
+   [
+    0.075196,
+    0.280273
+   ]
+  ]
+ },
+ "hollow_knight_nightmare_king_grimm": {
+  "file": "mod/hollow_knight/nightmare_king_grimm/world/textures/tex_0009.etdi",
+  "uv": [
+   0.309815,
+   0.652344,
+   0.421631,
+   0.720215
+  ],
+  "rotated": true,
+  "size": [
+   278,
+   458
+  ],
+  "quad": [
+   [
+    0.421631,
+    0.720215
+   ],
+   [
+    0.421631,
+    0.652344
+   ],
+   [
+    0.309815,
+    0.652344
+   ],
+   [
+    0.309815,
+    0.720215
+   ]
+  ]
+ },
+ "hollow_knight_paintmaster_sheo": {
+  "file": "mod/hollow_knight/paintmaster_sheo/world/textures/tex_0000.etdi",
+  "uv": [
+   0.86377,
+   0.357666,
+   0.950439,
+   0.397827
+  ],
+  "rotated": true,
+  "size": [
+   164,
+   177
+  ],
+  "quad": [
+   [
+    0.950439,
+    0.397827
+   ],
+   [
+    0.950439,
+    0.357666
+   ],
+   [
+    0.86377,
+    0.357666
+   ],
+   [
+    0.86377,
+    0.397827
+   ]
+  ]
+ },
+ "hollow_knight_pure_vessel": {
+  "file": "mod/hollow_knight/pure_vessel/world/textures/tex_0012.etdi",
+  "uv": [
+   0.312378,
+   0.570191,
+   0.372436,
+   0.611938
+  ],
+  "rotated": true,
+  "size": [
+   171,
+   246
+  ],
+  "quad": [
+   [
+    0.372436,
+    0.611938
+   ],
+   [
+    0.372436,
+    0.570191
+   ],
+   [
+    0.312378,
+    0.570191
+   ],
+   [
+    0.312378,
+    0.611938
+   ]
+  ]
+ },
+ "hollow_knight_silksong_cogwork_dancers": {
+  "file": "mod/hollow_knight/silksong_cogwork_dancers/world/textures/tex_0031.etdi",
+  "uv": [
+   0.402588,
+   0.598145,
+   0.472168,
+   0.659424
+  ],
+  "rotated": true,
+  "size": [
+   251,
+   285
+  ],
+  "quad": [
+   [
+    0.472168,
+    0.659424
+   ],
+   [
+    0.472168,
+    0.598145
+   ],
+   [
+    0.402588,
+    0.598145
+   ],
+   [
+    0.402588,
+    0.659424
+   ]
+  ]
+ },
+ "hollow_knight_silksong_grand_mother_silk": {
+  "file": "mod/hollow_knight/silksong_grand_mother_silk/world/textures/tex_0033.etdi",
+  "uv": [
+   0.428467,
+   0.266114,
+   0.658935,
+   0.352783
+  ],
+  "rotated": true,
+  "size": [
+   355,
+   944
+  ],
+  "quad": [
+   [
+    0.658935,
+    0.352783
+   ],
+   [
+    0.658935,
+    0.266114
+   ],
+   [
+    0.428467,
+    0.266114
+   ],
+   [
+    0.428467,
+    0.352783
+   ]
+  ]
+ },
+ "hollow_knight_silksong_karmelita": {
+  "file": "mod/hollow_knight/silksong_karmelita/world/textures/tex_0016.etdi",
+  "uv": [
+   0.444336,
+   0.000733,
+   0.484375,
+   0.063232
+  ],
+  "rotated": false,
+  "size": [
+   164,
+   256
+  ],
+  "quad": [
+   [
+    0.444336,
+    0.000733
+   ],
+   [
+    0.484375,
+    0.000733
+   ],
+   [
+    0.484375,
+    0.063232
+   ],
+   [
+    0.444336,
+    0.063232
+   ]
+  ]
+ },
+ "hollow_knight_silksong_last_judge": {
+  "file": "mod/hollow_knight/silksong_last_judge/world/textures/tex_0002.etdi",
+  "uv": [
+   0.481446,
+   0.192139,
+   0.574463,
+   0.324219
+  ],
+  "rotated": false,
+  "size": [
+   381,
+   541
+  ],
+  "quad": [
+   [
+    0.481446,
+    0.192139
+   ],
+   [
+    0.574463,
+    0.192139
+   ],
+   [
+    0.574463,
+    0.324219
+   ],
+   [
+    0.481446,
+    0.324219
+   ]
+  ]
+ },
+ "hollow_knight_silksong_lost_lace": {
+  "file": "mod/hollow_knight/silksong_lost_lace/world/textures/tex_0040.etdi",
+  "uv": [
+   0.23169,
+   0.013184,
+   0.278564,
+   0.060302
+  ],
+  "rotated": true,
+  "size": [
+   193,
+   192
+  ],
+  "quad": [
+   [
+    0.278564,
+    0.060302
+   ],
+   [
+    0.278564,
+    0.013184
+   ],
+   [
+    0.23169,
+    0.013184
+   ],
+   [
+    0.23169,
+    0.060302
+   ]
+  ]
+ },
+ "hollow_knight_silksong_moorwing": {
+  "file": "mod/hollow_knight/silksong_moorwing/world/textures/tex_0027.etdi",
+  "uv": [
+   0.000489,
+   0.477051,
+   0.102539,
+   0.608642
+  ],
+  "rotated": true,
+  "size": [
+   539,
+   418
+  ],
+  "quad": [
+   [
+    0.102539,
+    0.608642
+   ],
+   [
+    0.102539,
+    0.477051
+   ],
+   [
+    0.000489,
+    0.477051
+   ],
+   [
+    0.000489,
+    0.608642
+   ]
+  ]
+ },
+ "hollow_knight_silksong_savage_beastfly": {
+  "file": "mod/hollow_knight/silksong_savage_beastfly/world/textures/tex_0045.etdi",
+  "uv": [
+   0.252442,
+   0.726075,
+   0.402832,
+   0.875976
+  ],
+  "rotated": false,
+  "size": [
+   308,
+   307
+  ],
+  "quad": [
+   [
+    0.252442,
+    0.726075
+   ],
+   [
+    0.402832,
+    0.726075
+   ],
+   [
+    0.402832,
+    0.875976
+   ],
+   [
+    0.252442,
+    0.875976
+   ]
+  ]
+ },
+ "hollow_knight_silksong_seth": {
+  "file": "mod/hollow_knight/silksong_seth/world/textures/tex_0009.etdi",
+  "uv": [
+   0.840332,
+   0.298828,
+   0.90747,
+   0.350097
+  ],
+  "rotated": true,
+  "size": [
+   210,
+   275
+  ],
+  "quad": [
+   [
+    0.90747,
+    0.350097
+   ],
+   [
+    0.90747,
+    0.298828
+   ],
+   [
+    0.840332,
+    0.298828
+   ],
+   [
+    0.840332,
+    0.350097
+   ]
+  ]
+ },
+ "hollow_knight_silksong_trobbio": {
+  "file": "mod/hollow_knight/silksong_trobbio/world/textures/tex_0008.etdi",
+  "uv": [
+   0.499512,
+   0.944092,
+   0.563965,
+   0.999511
+  ],
+  "rotated": true,
+  "size": [
+   227,
+   264
+  ],
+  "quad": [
+   [
+    0.563965,
+    0.999511
+   ],
+   [
+    0.563965,
+    0.944092
+   ],
+   [
+    0.499512,
+    0.944092
+   ],
+   [
+    0.499512,
+    0.999511
+   ]
+  ]
+ },
+ "hollow_knight_silksong_widow": {
+  "file": "mod/hollow_knight/silksong_widow/world/textures/tex_0012.etdi",
+  "uv": [
+   0.901856,
+   0.257813,
+   0.986816,
+   0.311035
+  ],
+  "rotated": true,
+  "size": [
+   218,
+   348
+  ],
+  "quad": [
+   [
+    0.986816,
+    0.311035
+   ],
+   [
+    0.986816,
+    0.257813
+   ],
+   [
+    0.901856,
+    0.257813
+   ],
+   [
+    0.901856,
+    0.311035
+   ]
+  ]
+ },
+ "hollow_knight_sisters_of_battle": {
+  "file": "mod/hollow_knight/sisters_of_battle/world/textures/tex_0002.etdi",
+  "uv": [
+   0.656006,
+   0.205811,
+   0.737304,
+   0.231689
+  ],
+  "rotated": true,
+  "size": [
+   106,
+   333
+  ],
+  "quad": [
+   [
+    0.737304,
+    0.231689
+   ],
+   [
+    0.737304,
+    0.205811
+   ],
+   [
+    0.656006,
+    0.205811
+   ],
+   [
+    0.656006,
+    0.231689
+   ]
+  ]
+ },
+ "hollow_knight_soul_tyrant": {
+  "file": "mod/hollow_knight/soul_tyrant/world/textures/tex_0003.etdi",
+  "uv": [
+   0.160645,
+   0.425537,
+   0.311035,
+   0.493652
+  ],
+  "rotated": false,
+  "size": [
+   308,
+   279
+  ],
+  "quad": [
+   [
+    0.160645,
+    0.425537
+   ],
+   [
+    0.311035,
+    0.425537
+   ],
+   [
+    0.311035,
+    0.493652
+   ],
+   [
+    0.160645,
+    0.493652
+   ]
+  ]
+ },
+ "hollow_knight_watcher_knights": {
+  "file": "mod/hollow_knight/watcher_knights/world/textures/tex_0003.etdi",
+  "uv": [
+   0.53418,
+   0.276612,
+   0.703613,
+   0.3479
+  ],
+  "rotated": true,
+  "size": [
+   292,
+   347
+  ],
+  "quad": [
+   [
+    0.703613,
+    0.3479
+   ],
+   [
+    0.703613,
+    0.276612
+   ],
+   [
+    0.53418,
+    0.276612
+   ],
+   [
+    0.53418,
+    0.3479
+   ]
+  ]
+ },
+ "hollow_knight_white_defender": {
+  "file": "mod/hollow_knight/white_defender/world/textures/tex_0010.etdi",
+  "uv": [
+   0.649414,
+   0.721924,
+   0.732422,
+   0.781494
+  ],
+  "rotated": true,
+  "size": [
+   244,
+   340
+  ],
+  "quad": [
+   [
+    0.732422,
+    0.781494
+   ],
+   [
+    0.732422,
+    0.721924
+   ],
+   [
+    0.649414,
+    0.721924
+   ],
+   [
+    0.649414,
+    0.781494
+   ]
+  ]
+ },
+ "hollow_knight_winged_nosk": {
+  "file": "mod/hollow_knight/winged_nosk/world/textures/tex_0006.etdi",
+  "uv": [
+   0.258301,
+   0.820313,
+   0.482421,
+   0.909424
+  ],
+  "rotated": true,
+  "size": [
+   365,
+   459
+  ],
+  "quad": [
+   [
+    0.482421,
+    0.909424
+   ],
+   [
+    0.482421,
+    0.820313
+   ],
+   [
+    0.258301,
+    0.820313
+   ],
+   [
+    0.258301,
+    0.909424
+   ]
+  ]
+ },
+ "terraria_brain_of_cthulhu": {
+  "file": "terraria_worker/cache/textures/NPC_266.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.125
+  ],
+  "rotated": false,
+  "size": [
+   200,
+   182
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.125
+   ],
+   [
+    0.0,
+    0.125
+   ]
+  ]
+ },
+ "terraria_deerclops": {
+  "file": "terraria_worker/cache/textures/NPC_668.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   0.2,
+   0.2
+  ],
+  "rotated": false,
+  "size": [
+   218,
+   240
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.2,
+    0.0
+   ],
+   [
+    0.2,
+    0.2
+   ],
+   [
+    0.0,
+    0.2
+   ]
+  ]
+ },
+ "terraria_duke_fishron": {
+  "file": "terraria_worker/cache/textures/NPC_370.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.125
+  ],
+  "rotated": false,
+  "size": [
+   202,
+   162
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.125
+   ],
+   [
+    0.0,
+    0.125
+   ]
+  ]
+ },
+ "terraria_eater_of_worlds": {
+  "file": "terraria_worker/cache/textures/NPC_13.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "rotated": false,
+  "size": [
+   46,
+   90
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "terraria_empress_of_light": {
+  "file": "terraria_worker/cache/textures/NPC_636.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.5
+  ],
+  "rotated": false,
+  "size": [
+   166,
+   176
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.5
+   ],
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "terraria_eye_of_cthulhu": {
+  "file": "terraria_worker/cache/textures/NPC_4.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.166667
+  ],
+  "rotated": false,
+  "size": [
+   110,
+   166
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.166667
+   ],
+   [
+    0.0,
+    0.166667
+   ]
+  ]
+ },
+ "terraria_golem": {
+  "file": "terraria_worker/cache/textures/NPC_245.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.142857
+  ],
+  "rotated": false,
+  "size": [
+   186,
+   174
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.142857
+   ],
+   [
+    0.0,
+    0.142857
+   ]
+  ]
+ },
+ "terraria_king_slime": {
+  "file": "terraria_worker/cache/textures/NPC_50.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.166667
+  ],
+  "rotated": false,
+  "size": [
+   174,
+   120
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.166667
+   ],
+   [
+    0.0,
+    0.166667
+   ]
+  ]
+ },
+ "terraria_lunatic_cultist": {
+  "file": "terraria_worker/cache/textures/NPC_439.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.0625
+  ],
+  "rotated": false,
+  "size": [
+   46,
+   64
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0625
+   ],
+   [
+    0.0,
+    0.0625
+   ]
+  ]
+ },
+ "terraria_moon_lord": {
+  "file": "terraria_worker/cache/textures/NPC_396.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   0.333333,
+   0.333333
+  ],
+  "rotated": false,
+  "size": [
+   191,
+   268
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.333333,
+    0.0
+   ],
+   [
+    0.333333,
+    0.333333
+   ],
+   [
+    0.0,
+    0.333333
+   ]
+  ]
+ },
+ "terraria_plantera": {
+  "file": "terraria_worker/cache/textures/NPC_262.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.125
+  ],
+  "rotated": false,
+  "size": [
+   116,
+   154
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.125
+   ],
+   [
+    0.0,
+    0.125
+   ]
+  ]
+ },
+ "terraria_queen_bee": {
+  "file": "terraria_worker/cache/textures/NPC_222.etdi",
+  "uv": [
+   0.0,
+   0.333333,
+   1.0,
+   0.416667
+  ],
+  "rotated": false,
+  "size": [
+   172,
+   152
+  ],
+  "quad": [
+   [
+    0.0,
+    0.333333
+   ],
+   [
+    1.0,
+    0.333333
+   ],
+   [
+    1.0,
+    0.416667
+   ],
+   [
+    0.0,
+    0.416667
+   ]
+  ]
+ },
+ "terraria_queen_slime": {
+  "file": "terraria_worker/cache/textures/NPC_657_gel.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   0.5,
+   0.0625
+  ],
+  "rotated": false,
+  "size": [
+   180,
+   122
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    0.5,
+    0.0
+   ],
+   [
+    0.5,
+    0.0625
+   ],
+   [
+    0.0,
+    0.0625
+   ]
+  ]
+ },
+ "terraria_skeletron": {
+  "file": "terraria_worker/cache/textures/NPC_35.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.5
+  ],
+  "rotated": false,
+  "size": [
+   114,
+   132
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.5
+   ],
+   [
+    0.0,
+    0.5
+   ]
+  ]
+ },
+ "terraria_skeletron_prime": {
+  "file": "terraria_worker/cache/textures/NPC_127.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.166667
+  ],
+  "rotated": false,
+  "size": [
+   140,
+   157
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.166667
+   ],
+   [
+    0.0,
+    0.166667
+   ]
+  ]
+ },
+ "terraria_the_destroyer": {
+  "file": "terraria_worker/cache/textures/NPC_134.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "rotated": false,
+  "size": [
+   50,
+   102
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    1.0
+   ],
+   [
+    0.0,
+    1.0
+   ]
+  ]
+ },
+ "terraria_the_twins": {
+  "file": "terraria_worker/cache/textures/NPC_125.etdi",
+  "uv": [
+   0.0,
+   0.0,
+   1.0,
+   0.166667
+  ],
+  "rotated": false,
+  "size": [
+   110,
+   200
+  ],
+  "quad": [
+   [
+    0.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.0
+   ],
+   [
+    1.0,
+    0.166667
+   ],
+   [
+    0.0,
+    0.166667
+   ]
+  ]
+ }
+}

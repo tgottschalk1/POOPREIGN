@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_crossbow_multi",
+ "weapon": {
+  "id": 92840000,
+  "model": 9182,
+  "icon": 29194,
+  "trigger": 66990784,
+  "award_event": 9990784,
+  "leaf": 460000233,
+  "name": "Crossbow (Multishot)",
+  "caption": "A crossbow from another world that stays loaded until you shoot.\nMultishot: it shoots three bolts at once, in a fan.",
+  "tier": 2,
+  "reload_speed": 1.0
+ }
+}

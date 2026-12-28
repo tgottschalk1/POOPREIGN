@@ -1,0 +1,47 @@
+{
+  "id": "er.placidusax",
+  "display_name": "Dragonlord Placidusax",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4520",
+  "health_bar_name": "Dragonlord Placidusax",
+  "spawn": {
+    "model": "c8800",
+    "npc_param": 1145200072,
+    "think_param": 1145200000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 30.0
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.placidusax",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 13000830,
+    "model": "c4520",
+    "npc_param": 45200072,
+    "think_param": 45200000
+  },
+  "source_events": [
+    {
+      "event": 13002835,
+      "steps": [
+        {
+          "animation": 20000
+        }
+      ]
+    }
+  ],
+  "native_ai": true,
+  "open_arena": true
+}

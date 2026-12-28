@@ -1,0 +1,6 @@
+{
+  "template_binder": "/sfx/sfxbnd_c7500.ffxbnd.dcx",
+  "source_binder": "/sfx/sfxbnd_commoneffects.ffxbnd.dcx",
+  "effects": [412000],
+  "evidence": "Native Gladius body blade TAE118 effect412000. Copy exact native FXR/resource-list and the three listed texture dependencies s26001_a/s26051_a/s64002_n into character-scoped Gwyn bundle. Five files hash/readback verified. Appearance and lifecycle remain unverified."
+}

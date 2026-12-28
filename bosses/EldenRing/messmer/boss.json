@@ -1,0 +1,54 @@
+{
+  "id": "er.messmer",
+  "display_name": "Messmer the Impaler",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5130",
+  "health_bar_name": "Messmer the Impaler",
+  "spawn": {
+    "model": "c8900",
+    "npc_param": 1151300099,
+    "think_param": 1151300000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.messmer",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 21010801,
+    "model": "c5130",
+    "npc_param": 51300099,
+    "think_param": 51300000
+  },
+  "successor": {
+    "id": "er.messmer.phase2",
+    "delay_s": 0.0,
+    "skip_death": false,
+    "source_event": 21012811,
+    "at_hp_ratio": 0.5,
+    "animation": 20003
+  },
+  "source_events": [
+    {
+      "event": 21012810,
+      "steps": [
+        {
+          "animation": 20025
+        }
+      ]
+    }
+  ],
+  "native_ai": true
+}

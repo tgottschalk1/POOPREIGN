@@ -1,0 +1,44 @@
+{
+  "id": "er.fire_giant",
+  "display_name": "Fire Giant",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4760",
+  "health_bar_name": "Fire Giant",
+  "spawn": {
+    "model": "c8840",
+    "npc_param": 1147600050,
+    "think_param": 1147600900,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 30.0
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.fire_giant",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 1052520801,
+    "model": "c4760",
+    "npc_param": 47600050,
+    "think_param": 47600900
+  },
+  "successor": {
+    "id": "er.fire_giant.phase2",
+    "delay_s": 0.0,
+    "skip_death": true,
+    "source_event": 1052522811,
+    "animation": 20000
+  },
+  "native_ai": true,
+  "open_arena": true
+}

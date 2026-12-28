@@ -1,0 +1,1523 @@
+{
+ "mob": "pillager",
+ "entity": "pillager",
+ "source": "McRefLab (Minecraft 26.3 dedicated server, superflat, Normal)",
+ "scenarios": {
+  "stand": {
+   "ticks": 300,
+   "travel_bps_median": 4.518,
+   "travel_bps_max": 5.372,
+   "first_target_tick": 10,
+   "hits": [
+    {
+     "t": 81,
+     "damage": 3.0,
+     "distance": 7.576,
+     "knockback": [
+      0.0009,
+      0.0,
+      -0.4
+     ]
+    },
+    {
+     "t": 134,
+     "damage": 4.0,
+     "distance": 7.576,
+     "knockback": [
+      0.0133,
+      0.0,
+      -0.5998
+     ]
+    },
+    {
+     "t": 184,
+     "damage": 4.0,
+     "distance": 7.576,
+     "knockback": [
+      -0.0054,
+      0.0,
+      -0.6997
+     ]
+    },
+    {
+     "t": 249,
+     "damage": 3.0,
+     "distance": 7.576,
+     "knockback": [
+      -0.013,
+      0.0,
+      -0.7497
+     ]
+    }
+   ],
+   "hit_interval_ticks": 53,
+   "swing_ticks": null,
+   "goal_timeline": [
+    {
+     "t": 0,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 1,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 2,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 3,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 4,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 5,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 6,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 7,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 8,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 9,
+     "state": [
+      [
+       "LookAtPlayerGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 10,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 11,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 12,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 13,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 14,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 15,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 16,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 17,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 18,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 19,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 20,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 21,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 22,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 23,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 24,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 25,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 26,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 27,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 28,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 29,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 30,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 31,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 32,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 33,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 34,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 35,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 36,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 37,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 38,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 39,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    }
+   ]
+  },
+  "kite": {
+   "ticks": 240,
+   "travel_bps_median": 5.247,
+   "travel_bps_max": 5.398,
+   "first_target_tick": 1,
+   "hits": [],
+   "swing_ticks": null,
+   "goal_timeline": [
+    {
+     "t": 0,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 1,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 2,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 3,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 4,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 5,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 6,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 7,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 8,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 9,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 10,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 11,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 12,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 13,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 14,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 15,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 16,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 17,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 18,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 19,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 20,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 21,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 22,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 23,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 24,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 25,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 26,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 27,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 28,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 29,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 30,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 31,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 32,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 33,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 34,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 35,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 36,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 37,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 38,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 39,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    }
+   ]
+  },
+  "far": {
+   "ticks": 300,
+   "travel_bps_median": 5.396,
+   "travel_bps_max": 5.398,
+   "first_target_tick": 1,
+   "hits": [
+    {
+     "t": 132,
+     "damage": 3.0,
+     "distance": 7.593,
+     "knockback": [
+      -0.0192,
+      0.0,
+      -0.3995
+     ]
+    },
+    {
+     "t": 180,
+     "damage": 4.0,
+     "distance": 7.593,
+     "knockback": [
+      -0.0043,
+      0.0,
+      -0.5997
+     ]
+    },
+    {
+     "t": 238,
+     "damage": 4.0,
+     "distance": 7.593,
+     "knockback": [
+      -0.0035,
+      0.0,
+      -0.6999
+     ]
+    }
+   ],
+   "hit_interval_ticks": 58,
+   "swing_ticks": null,
+   "goal_timeline": [
+    {
+     "t": 0,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 1,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 2,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 3,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 4,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 5,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 6,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 7,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 8,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 9,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 10,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 11,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 12,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 13,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 14,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 15,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 16,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 17,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 18,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 19,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 20,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 21,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 22,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 23,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 24,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 25,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 26,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 27,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 28,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 29,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 30,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 31,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 32,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 33,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 34,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 35,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 36,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 37,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 38,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 39,
+     "state": [
+      [
+       "RangedCrossbowAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    }
+   ]
+  }
+ }
+}

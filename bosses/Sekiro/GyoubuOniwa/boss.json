@@ -1,0 +1,78 @@
+{
+  "id": "sekiro.gyoubu",
+  "display_name": "Gyoubu Masataka Oniwa",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c5089",
+    "npc_param": 65089000,
+    "think_param": 65089000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Gyoubu Masataka Oniwa",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c5080",
+    "npc_param": 50800000,
+    "think_param": 50800000,
+    "battle_goal": 508000,
+    "behavior_variation": 85080,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "large",
+    "physics": "native-preview",
+    "critical": "stance-break only (native throwType 24/25 in SpEffect36 window)",
+    "hp": 3828,
+    "source_hp": 2552,
+    "poise": 540,
+    "skipped_judges": [
+      {
+        "judge": 20,
+        "reason": "missing attack"
+      },
+      {
+        "judge": 320,
+        "reason": "missing attack"
+      },
+      {
+        "judge": 321,
+        "reason": "missing attack"
+      },
+      {
+        "judge": 322,
+        "reason": "missing attack"
+      },
+      {
+        "judge": 323,
+        "reason": "missing attack"
+      }
+    ],
+    "projectile_events": {
+      "3002": [
+        980
+      ],
+      "3009": [
+        981
+      ],
+      "3018": [
+        980
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/108 clips; AI from source goal 508000 (59 acts); source hitboxes/damage; native-preview physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    964
+  ]
+}

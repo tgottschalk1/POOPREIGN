@@ -1,0 +1,67 @@
+{
+  "id": "sekiro.guardian_ape_headless",
+  "display_name": "Guardian Ape (Headless)",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c5101",
+    "npc_param": 65101000,
+    "think_param": 65101000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Guardian Ape (Headless)",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c5100",
+    "npc_param": 51000000,
+    "think_param": 51000000,
+    "battle_goal": 510010,
+    "behavior_variation": 51000,
+    "anim_group": 100
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "large",
+    "physics": "source",
+    "critical": "stance-break only (native throwType 24/25 in SpEffect36 window)",
+    "hp": 5280,
+    "source_hp": 3520,
+    "poise": 600,
+    "skipped_judges": [],
+    "projectile_events": {
+      "100003005": [
+        980
+      ],
+      "100003007": [
+        580,
+        980
+      ],
+      "100003009": [
+        980
+      ],
+      "100003050": [
+        630,
+        980
+      ],
+      "100003068": [
+        980
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/154 clips; AI from source goal 510010 (24 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    963,
+    964
+  ]
+}

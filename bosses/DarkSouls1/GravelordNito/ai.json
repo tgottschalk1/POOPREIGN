@@ -1,0 +1,161 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Hakaoh522000 original melee weights retained without rescaling; magic3006 (ESD700/710) and explosion3007 excluded until supported. Thus probabilities are conditional on the available melee subset. Range constants rechecked against original Activate instructions19-34; pre-declaration Randam_Int argument registers are not attack ranges. Magic3006/3007 remains unavailable. Inactive reposition durations are positive schema values; every reposition action has zero selection probability, preserving the source subset.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 45.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 4.7,
+      "max": 6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 3.6,
+      "max": 5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 5.3,
+      "max": 7,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 5.3,
+      "max": 7,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 6.9,
+      "max": 9.3,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 4.4,
+      "max": 5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 10,
+      "weights": {
+        "3000": 10,
+        "3001": 5,
+        "3002": 20,
+        "3003": 20,
+        "3004": 5,
+        "3005": 5
+      }
+    },
+    {
+      "min_dist": 6,
+      "weights": {
+        "3000": 10,
+        "3001": 5,
+        "3002": 5,
+        "3003": 20,
+        "3004": 20,
+        "3005": 20
+      }
+    },
+    {
+      "min_dist": 3.5,
+      "weights": {
+        "3000": 10,
+        "3001": 25,
+        "3002": 25,
+        "3003": 10,
+        "3004": 10,
+        "3005": 10
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3001": 20,
+        "3002": 20,
+        "3003": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3002": 0,
+    "3003": 0,
+    "3004": 0,
+    "3005": 0
+  },
+  "reposition": {
+    "step_back": 201,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 1,
+    "leave_time": 1
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 4,
+      "max": 6
+    },
+    "3001": {
+      "min": 2,
+      "max": 5
+    },
+    "3002": {
+      "min": 2,
+      "max": 7
+    },
+    "3003": {
+      "min": 4,
+      "max": 7
+    },
+    "3004": {
+      "min": 3,
+      "max": 9.3
+    },
+    "3005": {
+      "min": 4,
+      "max": 5
+    },
+    "3006": {
+      "min": -4,
+      "max": 20
+    },
+    "3007": {
+      "min": -4,
+      "max": 3
+    }
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

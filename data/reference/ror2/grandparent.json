@@ -1,0 +1,1208 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 0,
+    "base_acceleration": 0,
+    "moving_fraction": 0.0,
+    "speed_median": null,
+    "speed_p90": null,
+    "speed_max": null,
+    "speed_mean_moving": null,
+    "locomotion_speed_mean": null,
+    "locomotion_seconds": 0.0,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 0.0,
+    "turn_rate_max_deg_s": 0.0,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": -1.79,
+    "lockon_vs_body_horizontal_median": 2.319,
+    "locomotion_clips": [],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": null,
+    "is_flying": true,
+    "motor": null,
+    "idle_clips": [
+     "GrandparentArmature|IdlePose",
+     "GrandparentArmature|Ability01",
+     "GrandparentArmature|Attack01_Alt"
+    ],
+    "recorded_seconds": 48.06
+   },
+   "spacing": {
+    "distance_median_after_approach": 82.321,
+    "distance_min": 44.298,
+    "height_above_target_median": 1.891
+   },
+   "ai_timeline": [
+    {
+     "t": 0.52,
+     "driver": "RotateToEnemyPriority",
+     "dist": 45.07
+    },
+    {
+     "t": 4.53,
+     "driver": "FireSecondaryProjectile",
+     "dist": 45.07
+    },
+    {
+     "t": 4.73,
+     "driver": "RotateToEnemyPriority",
+     "dist": 45.07
+    },
+    {
+     "t": 8.75,
+     "driver": "FireSecondaryProjectile",
+     "dist": 45.07
+    },
+    {
+     "t": 8.93,
+     "driver": "RotateToEnemyPriority",
+     "dist": 45.07
+    },
+    {
+     "t": 12.96,
+     "driver": "GroundSwipe",
+     "dist": 48.63
+    },
+    {
+     "t": 13.14,
+     "driver": "RotateToEnemyPriority",
+     "dist": 50.33
+    },
+    {
+     "t": 17.16,
+     "driver": "RotateToEnemy",
+     "dist": 79.58
+    },
+    {
+     "t": 21.17,
+     "driver": "RotateToEnemyPriority",
+     "dist": 79.58
+    },
+    {
+     "t": 25.19,
+     "driver": "FireSecondaryProjectile",
+     "dist": 79.58
+    },
+    {
+     "t": 25.39,
+     "driver": "RotateToEnemyPriority",
+     "dist": 79.58
+    },
+    {
+     "t": 29.42,
+     "driver": "GroundSwipe",
+     "dist": 79.58
+    },
+    {
+     "t": 29.6,
+     "driver": "RotateToEnemyPriority",
+     "dist": 79.58
+    },
+    {
+     "t": 33.62,
+     "driver": "RotateToEnemy",
+     "dist": 87.4
+    },
+    {
+     "t": 37.65,
+     "driver": "RotateToEnemyPriority",
+     "dist": 87.4
+    },
+    {
+     "t": 41.69,
+     "driver": "FireSecondaryProjectile",
+     "dist": 87.4
+    },
+    {
+     "t": 41.89,
+     "driver": "RotateToEnemyPriority",
+     "dist": 87.4
+    },
+    {
+     "t": 45.92,
+     "driver": "GroundSwipe",
+     "dist": 87.4
+    },
+    {
+     "t": 46.12,
+     "driver": "RotateToEnemyPriority",
+     "dist": 87.4
+    }
+   ],
+   "damage_events_to_player": 5
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 0,
+    "base_acceleration": 0,
+    "moving_fraction": 0.0,
+    "speed_median": null,
+    "speed_p90": null,
+    "speed_max": null,
+    "speed_mean_moving": null,
+    "locomotion_speed_mean": null,
+    "locomotion_seconds": 0.0,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 61.762,
+    "turn_rate_max_deg_s": 86.448,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": -1.79,
+    "lockon_vs_body_horizontal_median": 3.472,
+    "locomotion_clips": [],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": null,
+    "is_flying": true,
+    "motor": null,
+    "idle_clips": [
+     "GrandparentArmature|Turn135_L",
+     "GrandparentArmature|Turn90_L",
+     "GrandparentArmature|Turn135_R"
+    ],
+    "recorded_seconds": 40.13
+   },
+   "spacing": {
+    "distance_median_after_approach": 21.451,
+    "distance_min": 1.466,
+    "height_above_target_median": -3.56
+   },
+   "ai_timeline": [
+    {
+     "t": 0.55,
+     "driver": "RotateToEnemyPriority",
+     "dist": 45.07
+    },
+    {
+     "t": 4.58,
+     "driver": "FireSecondaryProjectile",
+     "dist": 2.49
+    },
+    {
+     "t": 4.77,
+     "driver": "RotateToEnemyPriority",
+     "dist": 2.47
+    },
+    {
+     "t": 8.79,
+     "driver": "FireSecondaryProjectile",
+     "dist": 24.14
+    },
+    {
+     "t": 8.99,
+     "driver": "RotateToEnemyPriority",
+     "dist": 24.41
+    },
+    {
+     "t": 13.02,
+     "driver": "GroundSwipe",
+     "dist": 22.67
+    },
+    {
+     "t": 13.2,
+     "driver": "RotateToEnemyPriority",
+     "dist": 23.58
+    },
+    {
+     "t": 17.24,
+     "driver": "RotateToEnemy",
+     "dist": 7.89
+    },
+    {
+     "t": 21.27,
+     "driver": "RotateToEnemyPriority",
+     "dist": 15.78
+    },
+    {
+     "t": 25.3,
+     "driver": "FireSecondaryProjectile",
+     "dist": 34.62
+    },
+    {
+     "t": 25.48,
+     "driver": "RotateToEnemyPriority",
+     "dist": 34.59
+    },
+    {
+     "t": 29.51,
+     "driver": "GroundSwipe",
+     "dist": 33.51
+    },
+    {
+     "t": 29.71,
+     "driver": "RotateToEnemyPriority",
+     "dist": 32.89
+    },
+    {
+     "t": 33.74,
+     "driver": "RotateToEnemy",
+     "dist": 11.85
+    },
+    {
+     "t": 37.77,
+     "driver": "RotateToEnemyPriority",
+     "dist": 15.85
+    }
+   ],
+   "damage_events_to_player": 2
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 0,
+    "base_acceleration": 0,
+    "moving_fraction": 0.0,
+    "speed_median": null,
+    "speed_p90": null,
+    "speed_max": null,
+    "speed_mean_moving": null,
+    "locomotion_speed_mean": null,
+    "locomotion_seconds": 0.0,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 22.657,
+    "turn_rate_max_deg_s": 73.55,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": -1.79,
+    "lockon_vs_body_horizontal_median": 2.333,
+    "locomotion_clips": [],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": null,
+    "is_flying": true,
+    "motor": null,
+    "idle_clips": [
+     "GrandparentArmature|IdlePose",
+     "GrandparentArmature|Turn45_R",
+     "GrandparentArmature|Turn45_L"
+    ],
+    "recorded_seconds": 40.14
+   },
+   "spacing": {
+    "distance_median_after_approach": 68.218,
+    "distance_min": 44.838,
+    "height_above_target_median": 1.971
+   },
+   "ai_timeline": [
+    {
+     "t": 0.47,
+     "driver": "RotateToEnemyPriority",
+     "dist": 45.07
+    },
+    {
+     "t": 4.5,
+     "driver": "FireSecondaryProjectile",
+     "dist": 83.55
+    },
+    {
+     "t": 4.7,
+     "driver": "RotateToEnemyPriority",
+     "dist": 82.16
+    },
+    {
+     "t": 8.73,
+     "driver": "FireSecondaryProjectile",
+     "dist": 54.37
+    },
+    {
+     "t": 8.93,
+     "driver": "RotateToEnemyPriority",
+     "dist": 52.98
+    },
+    {
+     "t": 12.96,
+     "driver": "GroundSwipe",
+     "dist": 65.12
+    },
+    {
+     "t": 13.16,
+     "driver": "RotateToEnemyPriority",
+     "dist": 66.46
+    },
+    {
+     "t": 17.19,
+     "driver": "RotateToEnemy",
+     "dist": 85.11
+    },
+    {
+     "t": 21.23,
+     "driver": "RotateToEnemyPriority",
+     "dist": 56.85
+    },
+    {
+     "t": 25.25,
+     "driver": "FireSecondaryProjectile",
+     "dist": 61.2
+    },
+    {
+     "t": 25.45,
+     "driver": "RotateToEnemyPriority",
+     "dist": 62.6
+    },
+    {
+     "t": 29.5,
+     "driver": "GroundSwipe",
+     "dist": 88.05
+    },
+    {
+     "t": 29.66,
+     "driver": "RotateToEnemyPriority",
+     "dist": 87.74
+    },
+    {
+     "t": 33.69,
+     "driver": "RotateToEnemy",
+     "dist": 59.98
+    },
+    {
+     "t": 37.73,
+     "driver": "RotateToEnemyPriority",
+     "dist": 58.27
+    }
+   ],
+   "damage_events_to_player": 2
+  }
+ },
+ "body": "GrandParentBody",
+ "master": "GrandparentMaster",
+ "ai_drivers": [
+  {
+   "name": "RotateToEnemyPriority",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 4,
+   "noRepeat": true,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChannelSun",
+   "skillSlot": "Special",
+   "minDistance": 0,
+   "maxDistance": 300,
+   "movementType": "Stop",
+   "aimType": "None",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 20,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "FireSecondaryProjectile",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "GroundSwipe",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 300,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "RotateToEnemy",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 4,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 60,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "Ground Swipe",
+   "state": "EntityStates.GrandParentBoss.GroundSwipe",
+   "machine": "Body",
+   "recharge": 2,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Secondary",
+   "state": "EntityStates.GrandParentBoss.FireSecondaryProjectile",
+   "machine": "Body",
+   "recharge": 10,
+   "maxStock": 1
+  },
+  {
+   "slot": "Utility",
+   "skill": "CaptainDummy",
+   "state": "EntityStates.Idle",
+   "machine": "Weapon",
+   "recharge": 0,
+   "maxStock": 0
+  },
+  {
+   "slot": "Special",
+   "skill": "ChannelSun",
+   "state": "EntityStates.GrandParent.ChannelSunStart",
+   "machine": "Body",
+   "recharge": 30,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 0,
+  "driveFromRootRotation": true,
+  "modelAnimator": "mdlGrandparent"
+ },
+ "hit_boxes": [
+  {
+   "group": "GroundSwipeLeft",
+   "boxes": [
+    {
+     "name": "GroundSwipeHitBoxHandLeft",
+     "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/hand.l/GroundSwipeHitBoxHandLeft",
+     "local": [
+      13.4903,
+      -1.5289,
+      16.5438
+     ],
+     "scale": [
+      7.2634,
+      9.0792,
+      7.2634
+     ]
+    },
+    {
+     "name": "GroundSwipeHitBoxLowerArmLeft",
+     "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/GroundSwipeHitBoxLowerArmLeft",
+     "local": [
+      4.7882,
+      0.6121,
+      17.5966
+     ],
+     "scale": [
+      3.6317,
+      10.8951,
+      3.6317
+     ]
+    }
+   ]
+  },
+  {
+   "group": "GroundSwipeRight",
+   "boxes": [
+    {
+     "name": "GroundSwipeHitBoxHandRight",
+     "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/hand.r/GroundSwipeHitBoxHandRight",
+     "local": [
+      22.5479,
+      -1.8488,
+      3.5829
+     ],
+     "scale": [
+      7.2634,
+      9.0792,
+      7.2634
+     ]
+    },
+    {
+     "name": "GroundSwipeHitBoxLowerArmRight",
+     "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/GroundSwipeHitBoxLowerArmRight",
+     "local": [
+      16.9081,
+      1.1946,
+      -4.8554
+     ],
+     "scale": [
+      3.6317,
+      10.8951,
+      3.6317
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/hand.l/Hurtbox",
+   "bullseye": true,
+   "local": [
+    13.7962,
+    -1.0919,
+    15.9886
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8158
+   ],
+   "shape": "sphere",
+   "r": 1.77,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    7.3294,
+    0.6195,
+    16.5666
+   ],
+   "scale": [
+    1.8158,
+    1.8158,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1.75,
+   "h": 8.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.4912,
+    8.1257,
+    11.8068
+   ],
+   "scale": [
+    1.8158,
+    1.8158,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1.75,
+   "h": 8.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/hand.r/Hurtbox",
+   "bullseye": true,
+   "local": [
+    20.8867,
+    -1.0444,
+    3.483
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "sphere",
+   "r": 1.77,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    17.8447,
+    0.8823,
+    -1.6065
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1.75,
+   "h": 8.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    9.269,
+    9.877,
+    -5.842
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1.75,
+   "h": 8.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Right",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/head.3/head.4/HurtboxHead, Right",
+   "bullseye": true,
+   "local": [
+    31.7,
+    30.1278,
+    12.5871
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Left",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/head.3/head.4/HurtboxHead, Left",
+   "bullseye": true,
+   "local": [
+    27.3367,
+    30.1343,
+    20.3414
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Right",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/head.3/HurtboxHead, Right",
+   "bullseye": true,
+   "local": [
+    29.9399,
+    26.6198,
+    3.9321
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Left",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/head.3/HurtboxHead, Left",
+   "bullseye": true,
+   "local": [
+    19.0228,
+    26.6361,
+    23.3339
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Right",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/HurtboxHead, Right",
+   "bullseye": true,
+   "local": [
+    24.07,
+    20.335,
+    0.4678
+   ],
+   "scale": [
+    1.8158,
+    1.8158,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Left",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/head.2/HurtboxHead, Left",
+   "bullseye": true,
+   "local": [
+    13.0104,
+    20.3516,
+    20.1227
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Right",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/HurtboxHead, Right",
+   "bullseye": true,
+   "local": [
+    15.9063,
+    15.0892,
+    2.8169
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8158
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtboxHead, Left",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/head.1/HurtboxHead, Left",
+   "bullseye": true,
+   "local": [
+    10.7772,
+    15.0969,
+    11.9323
+   ],
+   "scale": [
+    1.8159,
+    1.8158,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 1,
+   "h": 6.92,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/chest/Hurtbox",
+   "bullseye": true,
+   "local": [
+    4.7892,
+    9.8112,
+    2.6164
+   ],
+   "scale": [
+    1.8158,
+    1.8158,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 3.57,
+   "h": 10.9,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GrandparentArmature/ROOT/base/stomach/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -2.1646,
+    9.3076,
+    -1.1514
+   ],
+   "scale": [
+    1.8159,
+    1.8159,
+    1.8159
+   ],
+   "shape": "capsule",
+   "r": 3.22,
+   "h": 9.82,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox",
+ "states": {
+  "Body/FireSecondaryProjectile": {
+   "state": "EntityStates.GrandParentBoss.FireSecondaryProjectile",
+   "count": 3,
+   "duration_median": 3.021,
+   "events": {
+    "anim:Body,FireSecondaryProjectile,FireSecondaryProjectile.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_grandParent_idle_VO": {
+     "t_median": 0.692,
+     "per_run": 0.67
+    },
+    "fx:GrandParentSunSpawn": {
+     "t_median": 1.0,
+     "per_run": 1.0
+    },
+    "projectile:GrandparentGravSphere": {
+     "t_median": 1.0,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 0.118,
+   "facing_error_during_p90_deg": 0.949,
+   "aim_error_during_median_deg": 0.002,
+   "fields": {
+    "baseDuration": 3,
+    "projectilePrefab": "GrandparentGravSphere",
+    "muzzleEffectPrefab": "GrandParentSunSpawn",
+    "damageCoefficient": 1,
+    "force": 5000,
+    "muzzleName": "FireSecondaryProjectileMuzzle",
+    "animationStateName": "FireSecondaryProjectile",
+    "playbackRateParam": "FireSecondaryProjectile.playbackRate",
+    "animationLayerName": "Body",
+    "baseFireDelay": 1,
+    "duration": 3,
+    "fireDelay": 1,
+    "attackSpeedStat": 1,
+    "damageStat": 26,
+    "critStat": 0,
+    "moveSpeedStat": 0
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 0.0,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "GrandparentArmature|IdlePose"
+     ],
+     [
+      0.217,
+      "GrandparentArmature|Ability01"
+     ]
+    ]
+   },
+   "first_hit": 1.0
+  },
+  "Body/GroundSwipe": {
+   "state": "EntityStates.GrandParentBoss.GroundSwipe",
+   "count": 2,
+   "duration_median": 6.006,
+   "events": {
+    "sound:Play_grandparent_attack1_windUp": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Body,GroundSwipe_Alt,GroundSwipe.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_grandparent_attack1_throw": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_grandparent_rotate": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "attach:GroundSwipeMuzzleLeft": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "attach:GrandparentChargeBoulder(Clone)": {
+     "t_median": 0.017,
+     "per_run": 8.0
+    },
+    "sound:Play_grandParent_idle_VO": {
+     "t_median": 0.853,
+     "per_run": 1.0
+    },
+    "projectile:GrandparentBoulder": {
+     "t_median": 2.303,
+     "per_run": 1.0
+    },
+    "damage_to_player": {
+     "t_median": 3.776,
+     "per_run": 2.0
+    },
+    "blast:r20": {
+     "t_median": 3.702,
+     "per_run": 1.0
+    },
+    "blast:r3": {
+     "t_median": 4.162,
+     "per_run": 4.0
+    },
+    "overlap_active:GroundSwipeLeft": {
+     "first": 6.0,
+     "last": 6.013,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 0.118,
+   "facing_error_during_p90_deg": 0.949,
+   "aim_error_during_median_deg": 0.005,
+   "fields": {
+    "chargeEffectPrefab": "GrandparentChargeBoulder",
+    "projectilePrefab": "GrandparentBoulder",
+    "baseChargeStartDelay": 0,
+    "baseFireProjectileDelay": 2.3,
+    "projectileDamageCoefficient": 3,
+    "projectileForce": 5000,
+    "maxBullseyeDistance": 9999,
+    "maxBullseyeAngle": 30,
+    "minProjectileDistance": 5,
+    "maxProjectileDistance": 99999,
+    "projectileHorizontalSpeed": 60,
+    "chargeSoundName": "Play_grandparent_attack1_throw",
+    "hitBoxGroupNameLeft": "GroundSwipeLeft",
+    "animationLayerName": "Body",
+    "muzzleNameLeft": "GroundSwipeMuzzleLeft",
+    "muzzleNameRight": "GroundSwipeMuzzleRight",
+    "animationStateNameLeft": "GroundSwipe_Alt",
+    "animationStateNameRight": "GroundSwipe",
+    "playbackRateParam": "GroundSwipe.playbackRate",
+    "chargeStartDelay": 0,
+    "fireProjectileDelay": 2.3,
+    "step": 0,
+    "baseDuration": 6,
+    "damageCoefficient": 1,
+    "hitBoxGroupName": "GroundSwipeRight",
+    "procCoefficient": 1,
+    "pushAwayForce": 5000,
+    "hitPauseDuration": 0.1,
+    "swingEffectMuzzleString": "SwingEffectMuzzle",
+    "mecanimHitboxActiveParameter": "GroundSwipe.hitboxActive",
+    "shorthopVelocityFromHit": 50,
+    "beginStateSoundString": "Play_grandparent_attack1_windUp",
+    "beginSwingSoundString": "",
+    "duration": 6,
+    "hitBoxGroup": "mdlGrandparent",
+    "animator": "mdlGrandparent",
+    "hitPauseTimer": 0,
+    "meleeAttackTicks": 0,
+    "attackSpeedStat": 1,
+    "damageStat": 26,
+    "critStat": 0,
+    "moveSpeedStat": 0
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 0.0,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "GrandparentArmature|IdlePose"
+     ],
+     [
+      1.017,
+      "GrandparentArmature|Attack01_Alt"
+     ]
+    ]
+   },
+   "first_hit": 2.3
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "GrandparentGravSphere": {
+   "count": 2,
+   "speed_median": 14.95,
+   "lifetime_median": 10.022,
+   "ghost": "GrandparentGravSphereGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "TeamFilter",
+    "RadialForce",
+    "TetherVfxOrigin",
+    "AkGameObj",
+    "DetachParticleOnDestroyAndEndEmission",
+    "DetachParticleOnDestroyAndEndEmission",
+    "DetachParticleOnDestroyAndEndEmission"
+   ]
+  },
+  "GrandparentBoulder": {
+   "count": 2,
+   "speed_median": 61.159,
+   "lifetime_median": 1.547,
+   "ghost": "GrandparentBoulderGhost",
+   "components": [
+    "VFXAttributes",
+    "NetworkIdentity",
+    "TeamFilter",
+    "ProjectileController",
+    "ProjectileImpactExplosion",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "AkGameObj"
+   ]
+  },
+  "GrandparentMiniBoulder": {
+   "count": 10,
+   "speed_median": 37.356,
+   "lifetime_median": 0.552,
+   "ghost": "GrandparentMiniBoulderGhost",
+   "components": [
+    "VFXAttributes",
+    "NetworkIdentity",
+    "TeamFilter",
+    "ProjectileController",
+    "ProjectileImpactExplosion",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "ApplyTorqueOnStart",
+    "AkGameObj"
+   ]
+  }
+ },
+ "effects": {
+  "GrandparentSpawnImpact": 3,
+  "GrandParentSunSpawn": 7,
+  "GrandparentTurnImpact": 7
+ },
+ "attached_effects": {
+  "GroundSwipeMuzzleLeft": 7,
+  "GrandparentChargeBoulder(Clone)": 56
+ }
+}

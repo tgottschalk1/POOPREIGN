@@ -1,0 +1,57 @@
+{
+  "id": "hd2.shotgun_trooper",
+  "display_name": "Shotgun Trooper",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6809",
+    "npc_param": 66809000,
+    "think_param": 66809000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Shotgun Trooper",
+  "test_arena": {
+    "spawn_distance_m": 18.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/cha_conscript/cha_conscript_tier_2",
+    "entity": "content/fac_cyborgs/cha_conscript/cha_conscript_shotgun",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 500,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 2.5,
+    "role": "enemy",
+    "weight": 2,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton light infantry: from Medium (2) up",
+    "basis": "125 HP, short-range blaster shotgun. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Automatons"
+    ],
+    "research_date": "2026-11-07"
+  },
+  "notes": "HELLDIVERS 2 Shotgun Trooper: the game's own model, baked LUT material and clips (36); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

@@ -1,0 +1,1415 @@
+{
+ "comment": "Measured balance for the DARK SOULS II roster, on Nightreign's own effective scale.",
+ "native": {
+  "field_boss": {
+   "n": 25,
+   "effective_hp": {
+    "min": 119,
+    "p25": 2166,
+    "median": 3405,
+    "p75": 5198,
+    "max": 6907
+   },
+   "authored_hp": {
+    "min": 119,
+    "p25": 1152,
+    "median": 1747,
+    "p75": 2264,
+    "max": 2854
+   },
+   "poise": {
+    "min": 30,
+    "p25": 80,
+    "median": 80,
+    "p75": 120,
+    "max": 120
+   },
+   "tiers": {
+    "7703": 1,
+    "7713": 1,
+    "7743": 12,
+    "7753": 7,
+    "7758": 4
+   }
+  },
+  "night_boss": {
+   "n": 42,
+   "effective_hp": {
+    "min": 703,
+    "p25": 2793,
+    "median": 4246,
+    "p75": 5600,
+    "max": 7965
+   },
+   "authored_hp": {
+    "min": 384,
+    "p25": 1457,
+    "median": 1781,
+    "p75": 2284,
+    "max": 3731
+   },
+   "poise": {
+    "min": 65,
+    "p25": 80,
+    "median": 92,
+    "p75": 120,
+    "max": 150
+   },
+   "tiers": {
+    "0": 1,
+    "7736": 2,
+    "7745": 8,
+    "7746": 2,
+    "7755": 12,
+    "7756": 17
+   }
+  },
+  "nightlord": {
+   "n": 12,
+   "effective_hp": {
+    "min": 566,
+    "p25": 11328,
+    "median": 11724,
+    "p75": 13027,
+    "max": 13140
+   },
+   "authored_hp": {
+    "min": 160,
+    "p25": 3200,
+    "median": 3312,
+    "p75": 3680,
+    "max": 3712
+   },
+   "poise": {
+    "min": 30,
+    "p25": 120,
+    "median": 140,
+    "p75": 150,
+    "max": 160
+   },
+   "tiers": {
+    "7760": 3,
+    "7767": 9
+   }
+  },
+  "roundtable": {
+   "n": 0,
+   "effective_hp": {},
+   "authored_hp": {},
+   "poise": {},
+   "tiers": {}
+  },
+  "poi_enemy": {
+   "n": 273,
+   "effective_hp": {
+    "min": 28,
+    "p25": 219,
+    "median": 493,
+    "p75": 973,
+    "max": 13922
+   },
+   "authored_hp": {
+    "min": 28,
+    "p25": 162,
+    "median": 352,
+    "p75": 662,
+    "max": 5753
+   },
+   "poise": {
+    "min": -1,
+    "p25": 30,
+    "median": 55,
+    "p75": 65,
+    "max": 240
+   },
+   "tiers": {
+    "7700": 32,
+    "7701": 10,
+    "7709": 1,
+    "7710": 47,
+    "7711": 21,
+    "7714": 1,
+    "7719": 5,
+    "7720": 35,
+    "7721": 12,
+    "7724": 4,
+    "7729": 4,
+    "7730": 41,
+    "7731": 12,
+    "7734": 6,
+    "7739": 2,
+    "7740": 26,
+    "7741": 1,
+    "7743": 4,
+    "7744": 3,
+    "7749": 2,
+    "7753": 4
+   }
+  }
+ },
+ "native_excluded": {
+  "field_boss": {
+   "unwired": 0,
+   "name": 0,
+   "duplicate": 2,
+   "boss_body_in_poi": 0,
+   "no_hp": 0
+  },
+  "night_boss": {
+   "unwired": 0,
+   "name": 2,
+   "duplicate": 4,
+   "boss_body_in_poi": 0,
+   "no_hp": 0
+  },
+  "nightlord": {
+   "unwired": 1,
+   "name": 24,
+   "duplicate": 2,
+   "boss_body_in_poi": 0,
+   "no_hp": 0
+  },
+  "roundtable": {
+   "unwired": 10,
+   "name": 0,
+   "duplicate": 0,
+   "boss_body_in_poi": 0,
+   "no_hp": 0
+  },
+  "poi_enemy": {
+   "unwired": 70,
+   "name": 46,
+   "duplicate": 1183,
+   "boss_body_in_poi": 273,
+   "no_hp": 0
+  }
+ },
+ "native_comparators": {
+  "field_boss": {
+   "npc": 46900010,
+   "name": "Grafted Scion (Field Boss)",
+   "hp": 1811,
+   "poise": 80,
+   "tier": 7743,
+   "rate": 1.88,
+   "effective_hp": 3405
+  },
+  "night_boss": {
+   "npc": 50110020,
+   "name": "Golden Hippopotamus (Night Boss)",
+   "hp": 1600,
+   "poise": 80,
+   "tier": 7746,
+   "rate": 2.7,
+   "effective_hp": 4320
+  },
+  "nightlord": {
+   "npc": 76000010,
+   "name": "Fulghor - Champion of Nightglow (Boss)",
+   "hp": 3360,
+   "poise": 155,
+   "tier": 7767,
+   "rate": 3.54,
+   "effective_hp": 11894
+  },
+  "poi_enemy": {
+   "npc": 30601050,
+   "name": "",
+   "hp": 365,
+   "poise": 55,
+   "tier": 7720,
+   "rate": 1.35,
+   "effective_hp": 493
+  }
+ },
+ "tiers": {
+  "7730": {
+   "hp": 1.47,
+   "attack": 1.33,
+   "party": {
+    "client1SpEffectId": 1.1,
+    "client2SpEffectId": 1.2
+   },
+   "npc_fields": {
+    "spEffectID3": 7730,
+    "multiPlayCorrectionParamId": 7730,
+    "chaosMatchingCorrectParamId": 7730,
+    "day2SpEffectID": 7430
+   }
+  },
+  "7755": {
+   "hp": 1.83,
+   "attack": 1.75,
+   "party": {
+    "client1SpEffectId": 2,
+    "client2SpEffectId": 3
+   },
+   "npc_fields": {
+    "spEffectID3": 7755,
+    "multiPlayCorrectionParamId": 7755,
+    "chaosMatchingCorrectParamId": 7755,
+    "day2SpEffectID": 7450
+   }
+  }
+ },
+ "band": {
+  "boss_effective": [
+   4246,
+   11724
+  ],
+  "enemy_effective": [
+   493,
+   973
+  ]
+ },
+ "scenarios": [
+  {
+   "encounter": "ds2.pursuer",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 6698,
+    "1p_day2": 8038,
+    "2p_day1": 13396,
+    "2p_day2": 16075,
+    "3p_day1": 20094,
+    "3p_day2": 24113
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.lastgiant",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 4246,
+    "1p_day2": 5095,
+    "2p_day1": 8492,
+    "2p_day2": 10190,
+    "3p_day1": 12738,
+    "3p_day2": 15286
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.ruinsentinels",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 7653,
+    "1p_day2": 9184,
+    "2p_day1": 15306,
+    "2p_day2": 18367,
+    "3p_day1": 22959,
+    "3p_day2": 27551
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.lostsinner",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 5033,
+    "1p_day2": 6040,
+    "2p_day1": 10066,
+    "2p_day2": 12079,
+    "3p_day1": 15099,
+    "3p_day2": 18119
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.covetousdemon",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 5705,
+    "1p_day2": 6846,
+    "2p_day1": 11410,
+    "2p_day2": 13692,
+    "3p_day1": 17115,
+    "3p_day2": 20538
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.mytha",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 5040,
+    "1p_day2": 6048,
+    "2p_day1": 10080,
+    "2p_day2": 12096,
+    "3p_day1": 15120,
+    "3p_day2": 18144
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.najka",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 6828,
+    "1p_day2": 8194,
+    "2p_day1": 13656,
+    "2p_day2": 16387,
+    "3p_day1": 20484,
+    "3p_day2": 24581
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.rotten",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 7721,
+    "1p_day2": 9265,
+    "2p_day1": 15442,
+    "2p_day2": 18530,
+    "3p_day1": 23163,
+    "3p_day2": 27796
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.lookingglassknight",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 8974,
+    "1p_day2": 10769,
+    "2p_day1": 17948,
+    "2p_day2": 21538,
+    "3p_day1": 26922,
+    "3p_day2": 32306
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.demonofsong",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 7034,
+    "1p_day2": 8441,
+    "2p_day1": 14068,
+    "2p_day2": 16882,
+    "3p_day1": 21102,
+    "3p_day2": 25322
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.guardiandragon",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 6339,
+    "1p_day2": 7607,
+    "2p_day1": 12678,
+    "2p_day2": 15214,
+    "3p_day1": 19017,
+    "3p_day2": 22820
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.giantlord",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 6874,
+    "1p_day2": 8249,
+    "2p_day1": 13748,
+    "2p_day2": 16498,
+    "3p_day1": 20622,
+    "3p_day2": 24746
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.darklurker",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 11510,
+    "1p_day2": 13812,
+    "2p_day1": 23020,
+    "2p_day2": 27624,
+    "3p_day1": 34530,
+    "3p_day2": 41436
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.siralonne",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 10059,
+    "1p_day2": 12071,
+    "2p_day1": 20118,
+    "2p_day2": 24142,
+    "3p_day1": 30177,
+    "3p_day2": 36212
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.ludzallen",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 10059,
+    "1p_day2": 12071,
+    "2p_day1": 20118,
+    "2p_day2": 24142,
+    "3p_day1": 30177,
+    "3p_day2": 36212
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "ds2.burntivoryking",
+   "tier": 7755,
+   "effective_hp": {
+    "1p_day1": 11724,
+    "1p_day2": 14069,
+    "2p_day1": 23448,
+    "2p_day2": 28138,
+    "3p_day1": 35172,
+    "3p_day2": 42206
+   },
+   "attack_rate": 1.75
+  },
+  {
+   "encounter": "NATIVE night_boss: Golden Hippopotamus (Night Boss)",
+   "tier": 7746,
+   "effective_hp": {
+    "1p_day1": 4320,
+    "1p_day2": 5184,
+    "2p_day1": 8640,
+    "2p_day2": 10368,
+    "3p_day1": 12960,
+    "3p_day2": 15552
+   },
+   "attack_rate": 2.8
+  },
+  {
+   "encounter": "NATIVE nightlord: Fulghor - Champion of Nightglow (Boss)",
+   "tier": 7767,
+   "effective_hp": {
+    "1p_day1": 11894,
+    "1p_day2": 14273,
+    "2p_day1": 23788,
+    "2p_day2": 28546,
+    "3p_day1": 35682,
+    "3p_day2": 42818
+   },
+   "attack_rate": 3.36
+  },
+  {
+   "encounter": "NATIVE field_boss: Grafted Scion (Field Boss)",
+   "tier": 7743,
+   "effective_hp": {
+    "1p_day1": 3405,
+    "1p_day2": 4086,
+    "2p_day1": 6810,
+    "2p_day2": 8172,
+    "3p_day1": 10215,
+    "3p_day2": 12258
+   },
+   "attack_rate": 1.9
+  }
+ ],
+ "encounters": [
+  {
+   "lead": "ds2.pursuer",
+   "members": [
+    "ds2.pursuer"
+   ],
+   "counts": {
+    "ds2.pursuer": 1
+   },
+   "ds2_total_hp": 5740,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 6698,
+   "target_authored_hp": 3660
+  },
+  {
+   "lead": "ds2.lastgiant",
+   "members": [
+    "ds2.lastgiant"
+   ],
+   "counts": {
+    "ds2.lastgiant": 1
+   },
+   "ds2_total_hp": 2530,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 4246,
+   "target_authored_hp": 2320
+  },
+  {
+   "lead": "ds2.ruinsentinels",
+   "members": [
+    "ds2.ruinsentinels",
+    "ds2.ruinsentinels_b",
+    "ds2.ruinsentinels_c"
+   ],
+   "counts": {
+    "ds2.ruinsentinels": 1,
+    "ds2.ruinsentinels_b": 1,
+    "ds2.ruinsentinels_c": 1
+   },
+   "ds2_total_hp": 6990,
+   "actors": 3,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 7653,
+   "target_authored_hp": 4182
+  },
+  {
+   "lead": "ds2.lostsinner",
+   "members": [
+    "ds2.lostsinner"
+   ],
+   "counts": {
+    "ds2.lostsinner": 1
+   },
+   "ds2_total_hp": 3560,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 5033,
+   "target_authored_hp": 2750
+  },
+  {
+   "lead": "ds2.covetousdemon",
+   "members": [
+    "ds2.covetousdemon"
+   ],
+   "counts": {
+    "ds2.covetousdemon": 1
+   },
+   "ds2_total_hp": 4440,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 5705,
+   "target_authored_hp": 3117
+  },
+  {
+   "lead": "ds2.mytha",
+   "members": [
+    "ds2.mytha"
+   ],
+   "counts": {
+    "ds2.mytha": 1
+   },
+   "ds2_total_hp": 3570,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 5040,
+   "target_authored_hp": 2754
+  },
+  {
+   "lead": "ds2.najka",
+   "members": [
+    "ds2.najka"
+   ],
+   "counts": {
+    "ds2.najka": 1
+   },
+   "ds2_total_hp": 5910,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 6828,
+   "target_authored_hp": 3731
+  },
+  {
+   "lead": "ds2.rotten",
+   "members": [
+    "ds2.rotten"
+   ],
+   "counts": {
+    "ds2.rotten": 1
+   },
+   "ds2_total_hp": 7080,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 7721,
+   "target_authored_hp": 4219
+  },
+  {
+   "lead": "ds2.lookingglassknight",
+   "members": [
+    "ds2.lookingglassknight",
+    "ds2.lookingglassphantomugs",
+    "ds2.lookingglassphantomhalberd"
+   ],
+   "counts": {
+    "ds2.lookingglassknight": 1,
+    "ds2.lookingglassphantomugs": 1,
+    "ds2.lookingglassphantomhalberd": 1
+   },
+   "ds2_total_hp": 8720,
+   "actors": 3,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 8974,
+   "target_authored_hp": 4904
+  },
+  {
+   "lead": "ds2.demonofsong",
+   "members": [
+    "ds2.demonofsong"
+   ],
+   "counts": {
+    "ds2.demonofsong": 1
+   },
+   "ds2_total_hp": 6180,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 7034,
+   "target_authored_hp": 3844
+  },
+  {
+   "lead": "ds2.guardiandragon",
+   "members": [
+    "ds2.guardiandragon"
+   ],
+   "counts": {
+    "ds2.guardiandragon": 1
+   },
+   "ds2_total_hp": 5270,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 6339,
+   "target_authored_hp": 3464
+  },
+  {
+   "lead": "ds2.giantlord",
+   "members": [
+    "ds2.giantlord"
+   ],
+   "counts": {
+    "ds2.giantlord": 1
+   },
+   "ds2_total_hp": 5970,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 6874,
+   "target_authored_hp": 3756
+  },
+  {
+   "lead": "ds2.darklurker",
+   "members": [
+    "ds2.darklurker",
+    "ds2.darklurkerclone"
+   ],
+   "counts": {
+    "ds2.darklurker": 1,
+    "ds2.darklurkerclone": 1
+   },
+   "ds2_total_hp": 12040,
+   "actors": 2,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 11510,
+   "target_authored_hp": 6290
+  },
+  {
+   "lead": "ds2.siralonne",
+   "members": [
+    "ds2.siralonne"
+   ],
+   "counts": {
+    "ds2.siralonne": 1
+   },
+   "ds2_total_hp": 10140,
+   "actors": 1,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 10059,
+   "target_authored_hp": 5497
+  },
+  {
+   "lead": "ds2.ludzallen",
+   "members": [
+    "ds2.ludzallen",
+    "ds2.zallen"
+   ],
+   "counts": {
+    "ds2.ludzallen": 1,
+    "ds2.zallen": 1
+   },
+   "ds2_total_hp": 10140,
+   "actors": 2,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 10059,
+   "target_authored_hp": 5497
+  },
+  {
+   "lead": "ds2.burntivoryking",
+   "members": [
+    "ds2.burntivoryking",
+    "ds2.charredloyceknight"
+   ],
+   "counts": {
+    "ds2.burntivoryking": 1,
+    "ds2.charredloyceknight": 2
+   },
+   "ds2_total_hp": 12320,
+   "actors": 3,
+   "tier": 7755,
+   "tier_hp_rate": 1.83,
+   "tier_attack_rate": 1.75,
+   "target_effective_hp": 11724,
+   "target_authored_hp": 6407
+  }
+ ],
+ "ds2": [
+  {
+   "id": "ds2.siralonne",
+   "chr": "c6800",
+   "dst": "c6413",
+   "npc": 680000,
+   "kind": "boss",
+   "size": "human",
+   "source_hp": 10140,
+   "source_poise": 440,
+   "poise_sentinel": false,
+   "damage_adjust": 1.127,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 10059,
+   "target_hp": 5497,
+   "hp_scale": 0.5421,
+   "encounter": "ds2.siralonne",
+   "poise": 140
+  },
+  {
+   "id": "ds2.burntivoryking",
+   "chr": "c6900",
+   "dst": "c6415",
+   "npc": 690000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 8040,
+   "source_poise": 550,
+   "poise_sentinel": false,
+   "damage_adjust": 1.038,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 7651,
+   "target_hp": 4181,
+   "hp_scale": 0.52,
+   "encounter": "ds2.burntivoryking",
+   "poise": 160
+  },
+  {
+   "id": "ds2.rotten",
+   "chr": "c3260",
+   "dst": "c6407",
+   "npc": 326000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 7080,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 7721,
+   "target_hp": 4219,
+   "hp_scale": 0.5959,
+   "encounter": "ds2.rotten",
+   "poise": 160
+  },
+  {
+   "id": "ds2.lookingglassknight",
+   "chr": "c5040",
+   "dst": "c6408",
+   "npc": 504000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 6540,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 6731,
+   "target_hp": 3678,
+   "hp_scale": 0.5624,
+   "encounter": "ds2.lookingglassknight",
+   "poise": 160
+  },
+  {
+   "id": "ds2.darklurkerclone",
+   "chr": "c5061",
+   "dst": "c6412",
+   "npc": 506200,
+   "kind": "miniboss",
+   "size": "human",
+   "source_hp": 6270,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": true,
+   "tier": 7755,
+   "target_effective_hp": 5994,
+   "target_hp": 3275,
+   "hp_scale": 0.5223,
+   "encounter": "ds2.darklurker",
+   "poise": 112
+  },
+  {
+   "id": "ds2.demonofsong",
+   "chr": "c6020",
+   "dst": "c6409",
+   "npc": 602000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 6180,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 7034,
+   "target_hp": 3844,
+   "hp_scale": 0.622,
+   "encounter": "ds2.demonofsong",
+   "poise": 160
+  },
+  {
+   "id": "ds2.giantlord",
+   "chr": "c3097",
+   "dst": "c6411",
+   "npc": 309700,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5970,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 6874,
+   "target_hp": 3756,
+   "hp_scale": 0.6291,
+   "encounter": "ds2.giantlord",
+   "poise": 160
+  },
+  {
+   "id": "ds2.najka",
+   "chr": "c5030",
+   "dst": "c6406",
+   "npc": 503000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5910,
+   "source_poise": 264,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 6828,
+   "target_hp": 3731,
+   "hp_scale": 0.6313,
+   "encounter": "ds2.najka",
+   "poise": 108
+  },
+  {
+   "id": "ds2.darklurker",
+   "chr": "c5061",
+   "dst": "c6412",
+   "npc": 506100,
+   "kind": "boss",
+   "size": "human",
+   "source_hp": 5770,
+   "source_poise": 264,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5516,
+   "target_hp": 3014,
+   "hp_scale": 0.5224,
+   "encounter": "ds2.darklurker",
+   "poise": 108
+  },
+  {
+   "id": "ds2.pursuer",
+   "chr": "c3180",
+   "dst": "c6400",
+   "npc": 318020,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5740,
+   "source_poise": 264,
+   "poise_sentinel": false,
+   "damage_adjust": 1.646,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 6698,
+   "target_hp": 3660,
+   "hp_scale": 0.6376,
+   "encounter": "ds2.pursuer",
+   "poise": 108
+  },
+  {
+   "id": "ds2.guardiandragon",
+   "chr": "c2120",
+   "dst": "c6410",
+   "npc": 212000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5270,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 6339,
+   "target_hp": 3464,
+   "hp_scale": 0.6573,
+   "encounter": "ds2.guardiandragon",
+   "poise": 160
+  },
+  {
+   "id": "ds2.ludzallen",
+   "chr": "c6790",
+   "dst": "c6414",
+   "npc": 679000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5070,
+   "source_poise": 550,
+   "poise_sentinel": false,
+   "damage_adjust": 1.127,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5029,
+   "target_hp": 2748,
+   "hp_scale": 0.542,
+   "encounter": "ds2.ludzallen",
+   "poise": 160
+  },
+  {
+   "id": "ds2.zallen",
+   "chr": "c6790",
+   "dst": "c6414",
+   "npc": 679002,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 5070,
+   "source_poise": 550,
+   "poise_sentinel": false,
+   "damage_adjust": 1.127,
+   "companion": true,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5029,
+   "target_hp": 2748,
+   "hp_scale": 0.542,
+   "encounter": "ds2.ludzallen",
+   "poise": 112
+  },
+  {
+   "id": "ds2.covetousdemon",
+   "chr": "c5000",
+   "dst": "c6404",
+   "npc": 500000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 4440,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5705,
+   "target_hp": 3117,
+   "hp_scale": 0.702,
+   "encounter": "ds2.covetousdemon",
+   "poise": 160
+  },
+  {
+   "id": "ds2.mytha",
+   "chr": "c5010",
+   "dst": "c6405",
+   "npc": 501000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 3570,
+   "source_poise": 176,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5040,
+   "target_hp": 2754,
+   "hp_scale": 0.7714,
+   "encounter": "ds2.mytha",
+   "poise": 92
+  },
+  {
+   "id": "ds2.lostsinner",
+   "chr": "c6260",
+   "dst": "c6403",
+   "npc": 626000,
+   "kind": "boss",
+   "size": "human",
+   "source_hp": 3560,
+   "source_poise": 264,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 5033,
+   "target_hp": 2750,
+   "hp_scale": 0.7725,
+   "encounter": "ds2.lostsinner",
+   "poise": 108
+  },
+  {
+   "id": "ds2.ogre_strong",
+   "chr": "c3000",
+   "dst": "c6416",
+   "npc": 300002,
+   "kind": "enemy",
+   "size": "large",
+   "source_hp": 2760,
+   "source_poise": 4400,
+   "poise_sentinel": false,
+   "damage_adjust": 1.029,
+   "companion": false,
+   "summon": false,
+   "tier": 7730,
+   "encounter": null,
+   "target_effective_hp": 973,
+   "target_hp": 662,
+   "hp_scale": 0.2399,
+   "poise": 64
+  },
+  {
+   "id": "ds2.lastgiant",
+   "chr": "c3096",
+   "dst": "c6401",
+   "npc": 309600,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 2530,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 4246,
+   "target_hp": 2320,
+   "hp_scale": 0.917,
+   "encounter": "ds2.lastgiant",
+   "poise": 160
+  },
+  {
+   "id": "ds2.ruinsentinels",
+   "chr": "c3250",
+   "dst": "c6402",
+   "npc": 325000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 2330,
+   "source_poise": 176,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 2551,
+   "target_hp": 1394,
+   "hp_scale": 0.5983,
+   "encounter": "ds2.ruinsentinels",
+   "poise": 92
+  },
+  {
+   "id": "ds2.ruinsentinels_b",
+   "chr": "c3250",
+   "dst": "c6402",
+   "npc": 325000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 2330,
+   "source_poise": 176,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": true,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 2551,
+   "target_hp": 1394,
+   "hp_scale": 0.5983,
+   "encounter": "ds2.ruinsentinels",
+   "poise": 64
+  },
+  {
+   "id": "ds2.ruinsentinels_c",
+   "chr": "c3250",
+   "dst": "c6402",
+   "npc": 325000,
+   "kind": "boss",
+   "size": "large",
+   "source_hp": 2330,
+   "source_poise": 176,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": true,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 2551,
+   "target_hp": 1394,
+   "hp_scale": 0.5983,
+   "encounter": "ds2.ruinsentinels",
+   "poise": 64
+  },
+  {
+   "id": "ds2.charredloyceknight",
+   "chr": "c6890",
+   "dst": "c6417",
+   "npc": 689000,
+   "kind": "enemy",
+   "size": "human",
+   "source_hp": 2140,
+   "source_poise": 21978,
+   "poise_sentinel": true,
+   "damage_adjust": 1.038,
+   "companion": true,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 2036,
+   "target_hp": 1113,
+   "hp_scale": 0.5201,
+   "encounter": "ds2.burntivoryking",
+   "poise": 80
+  },
+  {
+   "id": "ds2.ogre",
+   "chr": "c3000",
+   "dst": "c6416",
+   "npc": 300000,
+   "kind": "enemy",
+   "size": "large",
+   "source_hp": 1300,
+   "source_poise": 4400,
+   "poise_sentinel": false,
+   "damage_adjust": 0.534,
+   "companion": false,
+   "summon": false,
+   "tier": 7730,
+   "encounter": null,
+   "target_effective_hp": 493,
+   "target_hp": 335,
+   "hp_scale": 0.2577,
+   "poise": 64
+  },
+  {
+   "id": "ds2.lookingglassphantomugs",
+   "chr": "c7300",
+   "dst": "c6419",
+   "npc": 730000,
+   "kind": "enemy",
+   "size": "human",
+   "source_hp": 1090,
+   "source_poise": 4400,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 1122,
+   "target_hp": 613,
+   "hp_scale": 0.5624,
+   "encounter": "ds2.lookingglassknight",
+   "poise": 64
+  },
+  {
+   "id": "ds2.lookingglassphantomhalberd",
+   "chr": "c7310",
+   "dst": "c6420",
+   "npc": 731010,
+   "kind": "enemy",
+   "size": "human",
+   "source_hp": 1090,
+   "source_poise": 4400,
+   "poise_sentinel": false,
+   "damage_adjust": 1,
+   "companion": false,
+   "summon": false,
+   "tier": 7755,
+   "target_effective_hp": 1122,
+   "target_hp": 613,
+   "hp_scale": 0.5624,
+   "encounter": "ds2.lookingglassknight",
+   "poise": 64
+  }
+ ],
+ "overrides": {
+  "ds2.siralonne": {
+   "hp_scale": 0.5421,
+   "poise": 140,
+   "tier": 7755
+  },
+  "ds2.burntivoryking": {
+   "hp_scale": 0.52,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.rotten": {
+   "hp_scale": 0.5959,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.lookingglassknight": {
+   "hp_scale": 0.5624,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.darklurkerclone": {
+   "hp_scale": 0.5223,
+   "poise": 112,
+   "tier": 7755
+  },
+  "ds2.demonofsong": {
+   "hp_scale": 0.622,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.giantlord": {
+   "hp_scale": 0.6291,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.najka": {
+   "hp_scale": 0.6313,
+   "poise": 108,
+   "tier": 7755
+  },
+  "ds2.darklurker": {
+   "hp_scale": 0.5224,
+   "poise": 108,
+   "tier": 7755
+  },
+  "ds2.pursuer": {
+   "hp_scale": 0.6376,
+   "poise": 108,
+   "tier": 7755
+  },
+  "ds2.guardiandragon": {
+   "hp_scale": 0.6573,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.ludzallen": {
+   "hp_scale": 0.542,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.zallen": {
+   "hp_scale": 0.542,
+   "poise": 112,
+   "tier": 7755
+  },
+  "ds2.covetousdemon": {
+   "hp_scale": 0.702,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.mytha": {
+   "hp_scale": 0.7714,
+   "poise": 92,
+   "tier": 7755
+  },
+  "ds2.lostsinner": {
+   "hp_scale": 0.7725,
+   "poise": 108,
+   "tier": 7755
+  },
+  "ds2.ogre_strong": {
+   "hp_scale": 0.2399,
+   "poise": 64,
+   "tier": 7730
+  },
+  "ds2.lastgiant": {
+   "hp_scale": 0.917,
+   "poise": 160,
+   "tier": 7755
+  },
+  "ds2.ruinsentinels": {
+   "hp_scale": 0.5983,
+   "poise": 92,
+   "tier": 7755
+  },
+  "ds2.ruinsentinels_b": {
+   "hp_scale": 0.5983,
+   "poise": 64,
+   "tier": 7755
+  },
+  "ds2.ruinsentinels_c": {
+   "hp_scale": 0.5983,
+   "poise": 64,
+   "tier": 7755
+  },
+  "ds2.charredloyceknight": {
+   "hp_scale": 0.5201,
+   "poise": 80,
+   "tier": 7755
+  },
+  "ds2.ogre": {
+   "hp_scale": 0.2577,
+   "poise": 64,
+   "tier": 7730
+  },
+  "ds2.lookingglassphantomugs": {
+   "hp_scale": 0.5624,
+   "poise": 64,
+   "tier": 7755
+  },
+  "ds2.lookingglassphantomhalberd": {
+   "hp_scale": 0.5624,
+   "poise": 64,
+   "tier": 7755
+  }
+ }
+}

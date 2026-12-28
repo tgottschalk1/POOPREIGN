@@ -1,0 +1,91 @@
+{
+  "id": "ds3.massive_giant_slave",
+  "display_name": "Massive Giant Slave",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6328",
+    "npc_param": 66328000,
+    "think_param": 66328000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Massive Giant Slave",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c3021",
+    "npc_param": 302100,
+    "think_param": 302100,
+    "battle_goal": 302100,
+    "goal_name": "GOAL_GiantGolem_Default_Battle",
+    "anim_group": 3,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 302100 ('Massive Giant Slave - Cathedral of the Deep'), think 302100 -> goal 302100 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 1874,
+    "source_hp": 1171,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3000": [
+        900
+      ],
+      "3001": [
+        910
+      ],
+      "3002": [
+        910
+      ],
+      "3003": [
+        910
+      ],
+      "3015": [
+        200
+      ],
+      "3003000": [
+        900
+      ],
+      "3003001": [
+        900
+      ],
+      "3003002": [
+        900
+      ],
+      "3003005": [
+        900
+      ],
+      "3003006": [
+        900
+      ],
+      "3003013": [
+        900
+      ],
+      "3003015": [
+        900
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 79 clips; AI from GOAL_GiantGolem_Default_Battle (23 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

@@ -1,0 +1,42 @@
+{
+  "id": "hollow_knight.hornet_sentinel",
+  "name": "Hornet Sentinel",
+  "source_game": "Hollow Knight",
+  "source_scene": "GG_Hornet_2.unity",
+  "scenery_model": "c8424",
+  "scenery_npc_param": 68424000,
+  "scenery_think_param": 68424000,
+  "half_width": 5.175,
+  "source_world_scale": 0.45,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 509.31,
+  "return_floor_height": 9.31,
+  "spawn_x": 0.0,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 14.885743705771672,
+    "height": 1.8140625000000001,
+    "follow_horizontal": false,
+    "follow_limit": 0,
+    "follow_vertical": false
+  },
+  "keyboard_left": 65,
+  "keyboard_right": 68,
+  "keyboard_forward": 87,
+  "keyboard_back": 83,
+  "keyboard_aim_left": 74,
+  "keyboard_aim_right": 76,
+  "notes": "Arena scenery is baked from the named refight scene. A separate arena host and native sky collision bound the 2D play plane.",
+  "boss_key": "hornet_sentinel",
+  "source_visual_scale": 0.45,
+  "source_center_x": 26.5,
+  "source_floor_y": 26.995091915130615,
+  "visual_bounds": [
+    -5.625,
+    -1.35,
+    5.625,
+    4.978125
+  ],
+  "source_hazards": []
+}

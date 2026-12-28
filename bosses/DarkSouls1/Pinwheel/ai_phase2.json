@@ -1,0 +1,202 @@
+{
+  "comment": "Source battle332000 (single selection function): weights r11..r16 = 3000 / 3001 / 3003 / 3006 / 3007 / evasive SpinStep: >=8 m 60/40/-/-/-; >=6.5 30/30/40; >=4 20/20/35/10/10/+5 step; <4 -/-/10/15/15/+60 step (close attacks renormalised, the step becomes 60% post-attack back step 701). Clone roles (Kankyaku / Torimaki) and teleport unsupported. track_until = release time (source GOAL_COMMON_AttackTunableSpin turns toward the target through the windup).",
+  "walk": 200,
+  "run": 200,
+  "run_distance": 9999,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120.0,
+  "death": 2200,
+  "attacks": {
+    "3003": {
+      "min": 0,
+      "max": 6.5,
+      "combo_require_range": false,
+      "track_until": 2.2,
+      "aim_tolerance_deg": 5
+    },
+    "3000": {
+      "min": 0,
+      "max": 50.0,
+      "combo_require_range": false,
+      "track_until": 2.5,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0,
+      "max": 50.0,
+      "combo_require_range": false,
+      "track_until": 2.5,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 0,
+      "max": 10.0,
+      "combo_require_range": false,
+      "track_until": 1.4,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 0,
+      "max": 10.0,
+      "combo_require_range": false,
+      "track_until": 1.4,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0,
+      "max": 99.0,
+      "combo_require_range": false,
+      "close_ok": true,
+      "effects": [
+        {
+          "kind": "teleport",
+          "at": 3.33,
+          "distance": 8,
+          "random": true
+        },
+        {
+          "kind": "summon",
+          "id": "ds1.pinwheel_clone",
+          "at": 3.4,
+          "count": 2
+        }
+      ]
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8,
+      "weights": {
+        "3000": 60,
+        "3001": 40
+      }
+    },
+    {
+      "min_dist": 6.5,
+      "weights": {
+        "3000": 30,
+        "3001": 30,
+        "3003": 40
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3000": 20,
+        "3001": 20,
+        "3003": 35,
+        "3006": 10,
+        "3007": 10
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3003": 25,
+        "3006": 37,
+        "3007": 38
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3003": 60,
+    "3006": 60,
+    "3007": 60
+  },
+  "reposition": {
+    "step_back": 701,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 100,
+    "strafe_weight": 0,
+    "leave_weight": 0,
+    "strafe_time": 1.67,
+    "leave_time": 1.67
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2030,
+    2031,
+    2032,
+    2040,
+    2050,
+    2051,
+    2052,
+    2053,
+    2080,
+    2081,
+    2082,
+    2083
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 50.0
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 50.0
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 6.5
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 99.0
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 8.0
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 99.0
+    }
+  },
+  "hit_escape": {
+    "clip": 3008,
+    "chance": 50,
+    "cooldown": 5.0
+  },
+  "hit_escape_source": "332000_battle Interupt: IsInterupt(INTERUPT_Damaged) and IsFinishTimer and rand<=50 -> SetTimer 5, ClearSubGoal, NonspinningAttack 3008. TAE 3008: opacity 1->0 at 2.23-2.73 s, lock-on off from 2.6 s, EzState request 600 at 3.33 s (the map event's warp). The clones arriving with the warp is the project's reading of the three-in-one-coat event (DSR NpcParam 332001 '3-person coat (clone)', 1 HP); the map event itself is not decoded.",
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

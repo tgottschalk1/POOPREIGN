@@ -1,0 +1,1367 @@
+{
+ "comment": "Risk of Rain 2 batch (tools/ror2). bundles = ror2-<dlc>-<name>_* Addressables bundles (model/animation/gameplay sources); body/master = prefab names; mdl = the Animator model under ModelBase; dst = Nightreign model id (c82xx/c83xx are unused natively).",
+ "world_scale": 0.65,
+ "height_policy": "Use measured rest height per model. Lemurian and Templar match the player. Beetle enlarged from 0.55 m for speed and readability.",
+ "world_scale_comment": "Fallback only for models without a height_m target.",
+ "models": {
+  "lemurian": {
+   "name": "Lemurian",
+   "folder": "Lemurian",
+   "bundles": [
+    "lemurian"
+   ],
+   "body": "LemurianBody",
+   "master": "LemurianMaster",
+   "mdl": "mdlLemurian",
+   "dst": "c8200",
+   "size": "human",
+   "kind": "enemy",
+   "height_m": 1.75,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "beetle": {
+   "name": "Beetle",
+   "folder": "Beetle",
+   "bundles": [
+    "beetle"
+   ],
+   "body": "BeetleBody",
+   "master": "BeetleMaster",
+   "mdl": "mdlBeetle",
+   "dst": "c8210",
+   "size": "human",
+   "kind": "enemy",
+   "height_m": 1.0,
+   "source_attacks": true
+  },
+  "golem": {
+   "name": "Stone Golem",
+   "folder": "StoneGolem",
+   "bundles": [
+    "golem"
+   ],
+   "body": "GolemBody",
+   "master": "GolemMaster",
+   "mdl": "mdlGolem",
+   "dst": "c8220",
+   "size": "large",
+   "kind": "enemy",
+   "height_m": 2.8,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "wisp": {
+   "name": "Lesser Wisp",
+   "folder": "LesserWisp",
+   "bundles": [
+    "wisp"
+   ],
+   "body": "WispBody",
+   "master": "WispMaster",
+   "mdl": "mdlWisp1Mouth",
+   "dst": "c8230",
+   "size": "human",
+   "kind": "enemy",
+   "flying": true,
+   "hover_m": 1.8,
+   "capsule": {
+    "radius": 0.8,
+    "height": 3.0
+   },
+   "resident_fx": [
+    {
+     "ffx": 300125,
+     "dummy": "Head"
+    }
+   ],
+   "height_m": 0.8,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "greaterwisp": {
+   "name": "Greater Wisp",
+   "folder": "GreaterWisp",
+   "bundles": [
+    "greaterwisp"
+   ],
+   "body": "GreaterWispBody",
+   "master": "GreaterWispMaster",
+   "mdl": "mdlGreaterWisp",
+   "dst": "c8240",
+   "size": "large",
+   "kind": "enemy",
+   "flying": true,
+   "hover_m": 3.0,
+   "capsule": {
+    "radius": 1.5,
+    "height": 5.5
+   },
+   "resident_fx": [
+    {
+     "ffx": 300125,
+     "dummy": "Mask"
+    },
+    {
+     "ffx": 300125,
+     "dummy": "MuzzleLeft"
+    },
+    {
+     "ffx": 300125,
+     "dummy": "MuzzleRight"
+    }
+   ],
+   "height_m": 2.2,
+   "hover_bottom_m": 1.2,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "lemurianbruiser": {
+   "name": "Elder Lemurian",
+   "folder": "ElderLemurian",
+   "bundles": [
+    "lemurianbruiser",
+    "lemurian"
+   ],
+   "body": "LemurianBruiserBody",
+   "master": "LemurianBruiserMaster",
+   "mdl": "mdlLemurianBruiser",
+   "dst": "c8250",
+   "size": "large",
+   "kind": "miniboss",
+   "attack_overrides": {"Flamebreath": {"at": 0.45, "duration": 0.85}},
+   "height_m": 3.2,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "claybruiser": {
+   "name": "Clay Templar",
+   "folder": "ClayTemplar",
+   "source_hits": {"MinigunFire": {"hitscan": {"spread": 8.0}}},
+   "bundles": [
+    "claybruiser"
+   ],
+   "body": "ClayBruiserBody",
+   "master": "ClayBruiserMaster",
+   "mdl": "mdlClayBruiser",
+   "dst": "c8260",
+   "size": "human",
+   "kind": "miniboss",
+   "attack_overrides": {
+    "MinigunSpinUp": {
+     "muzzle": "Muzzle"
+    },
+    "MinigunFire": {
+     "repeat": 4,
+     "muzzle": "Muzzle"
+    },
+    "FireSonicBoom": {
+     "kind": "blast",
+     "fire_in": "OnEnter",
+     "radius": 8.0,
+     "coef": 1.0,
+     "muzzle": "Muzzle",
+     "at": 0.3
+    }
+   },
+   "banks": [
+    "Mob_clayBruiser"
+   ],
+   "height_m": 1.75,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "titan": {
+   "name": "Stone Titan",
+   "folder": "StoneTitan",
+   "bundles": [
+    "titan"
+   ],
+   "body": "TitanBody",
+   "master": "TitanMaster",
+   "mdl": "mdlTitan",
+   "dst": "c8270",
+   "size": "large",
+   "kind": "boss",
+   "spawn_distance_m": 22,
+   "attack_overrides": {
+    "FireFist": {
+     "slam_clip": "|FireFist",
+     "slam_at": 0.1,
+     "blast": 7.0,
+     "coef": 2.0,
+     "at_target": true,
+     "fuse": 1.0,
+     "comment_2026_10_12": "RoR2 TitanPreFistProjectile: placed at the target, 1 s fuse, 7 m blast with the rising fist (user: 'ground attack not really doing anything')"
+    },
+    "ChargeMegaLaser": {},
+    "FireMegaLaser": {
+     "duration": 3.0,
+     "max_ticks": 24,
+     "coef": 0.6,
+     "speed": 200.0,
+     "range": 120.0,
+     "element": "fire",
+     "main": "FireLaserLoop"
+    },
+    "RechargeRocks": {
+     "kind": "projectile",
+     "fire_in": "FixedUpdate",
+     "at": 1.5,
+     "interval": 0.6,
+     "duration": 3.6,
+     "count": 1,
+     "coef": 0.6,
+     "speed": 50.0,
+     "blast": 2.0,
+     "projectile": "TitanRockProjectile",
+     "muzzle": "LeftFist"
+    }
+   },
+   "height_m": 7.0,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "beetlequeen": {
+   "name": "Beetle Queen",
+   "folder": "BeetleQueen",
+   "bundles": [
+    "beetlequeen"
+   ],
+   "body": "BeetleQueen2Body",
+   "master": "BeetleQueenMaster",
+   "mdl": "mdlBeetleQueen",
+   "dst": "c8280",
+   "size": "large",
+   "kind": "boss",
+   "driver_overrides": {"Chase": {"min_gap": 6.0}},
+   "spawn_distance_m": 20,
+   "attack_overrides": {
+    "SpawnWards": {
+     "kind": "projectile",
+     "fire_in": "FixedUpdate",
+     "at": 1.5,
+     "count": 4,
+     "spread": 80,
+     "speed": 20.0,
+     "homing": 60,
+     "coef": 1.0,
+     "blast": 5.0,
+     "projectile": "BeetleQueenAcid",
+     "element": "magic"
+    },
+    "SummonEggs": {
+     "effects": [
+      {
+       "kind": "summon",
+       "id": "ror2.beetle",
+       "count": 2,
+       "at": 2.0
+      }
+     ]
+    }
+   },
+   "height_m": 3.6,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "impboss": {
+   "turn_speed_deg": 180,
+   "turn_review_2026_12_14": "Port compensation: source 40 deg/s assumes independent motor steering; heading-locked moving gestures circled the target.",
+   "name": "Imp Overlord",
+   "folder": "ImpOverlord",
+   "bundles": [
+    "impboss",
+    "imp"
+   ],
+   "body": "ImpBossBody",
+   "master": "ImpBossMaster",
+   "mdl": "mdlImpBoss",
+   "dst": "c8290",
+   "size": "large",
+   "kind": "boss",
+   "spawn_distance_m": 16,
+   "attack_overrides": {
+    "GroundPound": {"radius": 4.5},
+    "FireVoidspikes": {
+     "secondary": {
+      "count": 6,
+      "spread": 50,
+      "speed": 60,
+      "coef": 0.3,
+      "element": "magic",
+      "projectile": "ImpVoidspikeProjectile"
+     }
+    },
+    "BlinkState": {
+     "radius": 5.0,
+     "coef": 4.0,
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.05,
+       "distance": 4.0
+      }
+     ]
+    }
+   },
+   "height_m": 4.5,
+   "companions_removed_2026_12_14": "owner: the Overlord does not need to start with Imps (two Imp companions removed)",
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "clayboss": {
+   "name": "Clay Dunestrider",
+   "folder": "ClayDunestrider",
+   "bundles": [
+    "clayboss"
+   ],
+   "body": "ClayBossBody",
+   "master": "ClayBossMaster",
+   "mdl": "mdlClayBoss",
+   "dst": "c8300",
+   "size": "large",
+   "kind": "boss",
+   "driver_overrides": {"PotsAndStrafe": {"move_scale": 0.7}, "Tarball": {"min_gap": 8.0, "max_hp": 2.0}, "PotsAndChase": {"min_gap": 12.0}},
+   "spawn_distance_m": 18,
+   "heal": {
+    "state": "Recover",
+    "below_hp": 0.3,
+    "amount": 0.2,
+    "at": 2.0,
+    "cooldown": 40,
+    "chance": 100
+   },
+   "attack_overrides": {
+    "Recover": {
+     "kind": "blast",
+     "fire_in": "FixedUpdate",
+     "radius": 20.0,
+     "coef": 0.3,
+     "interval": 0.5,
+     "duration": 4.0,
+     "max_ticks": 12,
+     "muzzle": "MuzzleMulch",
+     "at": 0.5,
+     "main": "ChannelSiphon"
+    }
+   },
+   "height_m": 5.0,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "grandparent": {
+   "name": "Grandparent",
+   "folder": "Grandparent",
+   "bundles": [
+    "grandparent"
+   ],
+   "body": "GrandParentBody",
+   "master": "GrandparentMaster",
+   "mdl": "mdlGrandparent",
+   "dst": "c8310",
+   "size": "large",
+   "kind": "boss",
+   "spawn_distance_m": 30,
+   "criticals": "none",
+   "attack_overrides": {
+    "GroundSwipe": {
+     "anim_state": "GroundSwipe",
+     "kind": "melee",
+     "at": 1.9,
+     "coef": 1.0,
+     "secondary": {
+      "count": 1,
+      "speed": 60,
+      "coef": 3.0,
+      "projectile": "GrandparentBoulder",
+      "at": 2.3,
+      "element": "none"
+     }
+    },
+    "FireSecondaryProjectile": {
+     "at": 1.0
+    },
+    "ChannelSun": {
+     "kind": "projectile",
+     "fire_in": "FixedUpdate",
+     "at": 0.3,
+     "coef": 0.3,
+     "repeat": 4,
+     "sun": {
+      "radius": 18.0,
+      "life": 12.0,
+      "interval": 1.0
+     },
+     "element": "fire",
+     "muzzle": "EndPoint"
+    },
+    "PortalJump": {
+     "anim_state": "Spawn1",
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.1,
+       "distance": 12.0
+      }
+     ],
+     "comment": "PortalJump has no clip of its own (portal effects + emerge): warp 12 m from the target, then the emerge clip"
+    }
+   },
+   "banks": [
+    "Boss_Grandparent"
+   ],
+   "height_m": 12.0,
+   "extra_attacks": [
+    {
+     "state": "EntityStates.GrandParentBoss.PortalJump",
+     "min": 35.0,
+     "max": 1000.0,
+     "cooldown": 12.0,
+     "comment": "RoR2 GrandParentBoss.PortalJump (body component, not an AISkillDriver): it travels by portals instead of walking"
+    }
+   ],
+   "extra_sounds": [
+    {
+     "state": "spawn",
+     "event": "Play_grandParent_spawn",
+     "t": 0.0
+    },
+    {
+     "state": "idle",
+     "event": "Play_grandParent_idle_VO",
+     "t": 1.0
+    },
+    {
+     "state": "FireSecondaryProjectile",
+     "event": "Play_grandParent_attack1_windUp",
+     "t": 0.0
+    },
+    {
+     "state": "FireSecondaryProjectile",
+     "event": "Play_grandParent_attack1_throw",
+     "t": 1.4
+    },
+    {
+     "state": "GroundSwipe",
+     "event": "Play_grandParent_impact",
+     "t": 2.0
+    },
+    {
+     "state": "ChannelSunStart",
+     "event": "Play_grandParent_attack3_sun_spawn",
+     "t": 0.5
+    },
+    {
+     "state": "ChannelSunEnd",
+     "event": "Play_grandParent_attack3_sun_destroy",
+     "t": 0.0
+    },
+    {
+     "state": "PortalJump",
+     "event": "Play_grandParent_spawn",
+     "t": 0.1
+    },
+    {
+     "comment": "RoR2 plays these from body components, not entity states (they were missing): source events, times approximate"
+    }
+   ],
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "brother": {
+   "name": "Mithrix, King of Nothing",
+   "folder": "Mithrix",
+   "bundles": [
+    "brother"
+   ],
+   "body": "BrotherBody",
+   "master": "BrotherMaster",
+   "mdl": "mdlBrother",
+   "dst": "c8320",
+   "size": "human",
+   "kind": "boss",
+   "hp_scale": 3.0,
+   "criticals": "riposte",
+   "spawn_distance_m": 14,
+   "successor": {
+    "id": "ror2.brotherhurt",
+    "delay_s": 0.0,
+    "skip_death": true
+   },
+   "attack_overrides": {
+    "WeaponSlam": {
+     "coef": 8.0,
+     "secondary": {
+      "count": 3,
+      "spread": 120,
+      "speed": 30,
+      "coef": 2.0,
+      "projectile": "BrotherSunderWave",
+      "element": "magic"
+     }
+    },
+    "SlideIntroState": {
+     "skip": true
+    },
+    "SlideLeftState": {
+     "skip": true
+    },
+    "SlideRightState": {
+     "skip": true
+    },
+    "SlideBackwardState": {
+     "skip": true
+    },
+    "HoldSkyLeap": {
+     "skip": true
+    },
+    "ExitSkyLeap": {
+     "count": 12,
+     "spread": 360,
+     "speed": 25.0,
+     "coef": 4.0,
+     "projectile": "BrotherSunderWave",
+     "element": "magic",
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.0,
+       "distance": 0.5
+      }
+     ]
+    },
+    "UltChannelState": {
+     "anim_state": "UltChannel",
+     "count": 9,
+     "spread": 360,
+     "speed": 22.0,
+     "coef": 3.0,
+     "interval": 1.6,
+     "duration": 6.4,
+     "projectile": "BrotherUltLineProjectile",
+     "element": "magic",
+     "muzzle": "MuzzleUlt"
+    },
+    "FireLunarShards": {
+     "interval": 0.15,
+     "duration": 1.5,
+     "coef": 0.6,
+     "speed": 50.0,
+     "homing": 40,
+     "element": "magic",
+     "repeat": 6
+    }
+   },
+   "extra_attacks": [
+    {
+     "state": "EntityStates.BrotherMonster.UltEnterState",
+     "min": 0,
+     "max": 60,
+     "below_hp": 0.8,
+     "weight": 45
+    },
+    {
+     "state": "EntityStates.BrotherMonster.Weapon.FireLunarShards",
+     "min": 15,
+     "max": 60,
+     "below_hp": 0.8,
+     "weight": 50
+    }
+   ],
+   "banks": [
+    "Boss_Brother"
+   ],
+   "height_m": 4.8,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "vagrant": {
+   "name": "Wandering Vagrant",
+   "folder": "WanderingVagrant",
+   "source_hits": {"FireTrackingBomb": {"projectile": {"blast": 15.0}}},
+   "bundles": [
+    "vagrant"
+   ],
+   "body": "VagrantBody",
+   "master": "VagrantMaster",
+   "mdl": "mdlVagrant",
+   "dst": "c8330",
+   "size": "large",
+   "kind": "boss",
+   "flying": true,
+   "spawn_distance_m": 20,
+   "criticals": "none",
+   "attack_overrides": {
+    "JellyBarrage": {
+     "interval": 0.33,
+     "duration": 2.0,
+     "homing": 45,
+     "speed": 20.0,
+     "coef": 1.5,
+     "element": "lightning",
+     "projectile": "VagrantCannon"
+    },
+    "FireTrackingBomb": {
+     "speed": 8.0,
+     "homing": 120,
+     "blast": 10.0,
+     "coef": 6.0,
+     "element": "lightning"
+    },
+    "FireMegaNova": {
+     "radius": 35.0,
+     "coef": 12.0,
+     "muzzle": "NovaCenter"
+    }
+   },
+   "hover_m": 10.0,
+   "capsule": {
+    "radius": 4.0,
+    "height": 12.0
+   },
+   "resident_fx": [
+    {
+     "ffx": 525502,
+     "dummy": "HullCenter"
+    }
+   ],
+   "height_m": 8.0,
+   "companions": [
+    {
+     "id": "ror2.jellyfish",
+     "offset_m": [
+      4.0,
+      -2.0
+     ]
+    },
+    {
+     "id": "ror2.jellyfish",
+     "offset_m": [
+      -4.0,
+      -2.0
+     ]
+    },
+    {
+     "id": "ror2.jellyfish",
+     "offset_m": [
+      0.0,
+      4.0
+     ]
+    }
+   ],
+   "review_2026_10_10": "user: Vagrant too small and not floating; its Jellyfish escorts added as companions",
+   "hover_bottom_m": 1.5,
+   "review_2026_10_12": "user: partially in the ground, no animation, does not fly around -> lifted by its lowest point (hover_bottom_m), travel on the additive sway idle",
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "magmaworm": {
+   "name": "Magma Worm",
+   "folder": "MagmaWorm",
+   "bundles": [
+    "magmaworm"
+   ],
+   "body": "MagmaWormBody",
+   "master": "MagmaWormMaster",
+   "mdl": "mdlMagmaWorm",
+   "dst": "c8340",
+   "size": "large",
+   "kind": "boss",
+   "worm": {
+    "chain": [
+     "Head",
+     "Neck1",
+     "Neck2",
+     "Neck3",
+     "Neck4",
+     "Neck5",
+     "Neck6",
+     "Neck7",
+     "Neck8",
+     "Neck9",
+     "Neck10",
+     "Neck11",
+     "Neck12",
+     "Neck13",
+     "Neck14",
+     "Neck15",
+     "Neck16"
+    ],
+    "speed": 14.0,
+    "wavelength": 26.0,
+    "amplitude": 3.5,
+    "depth": -1.5,
+    "roll_deg": 180.0
+   },
+   "loco": {
+    "idle": "WormIdle",
+    "walk": "WormTravel",
+    "run": "WormTravel",
+    "death": "WormDeath",
+    "spawn": "WormSpawn",
+    "hurt": "WormIdle",
+    "stun": "WormIdle"
+   },
+   "capsule": {
+    "radius": 6.0,
+    "height": 10.0
+   },
+   "criticals": "none",
+   "resident_fx": [
+    {
+     "ffx": 300125,
+     "dummy": "HeadCenter"
+    }
+   ],
+   "attack_overrides": {
+    "SteerAtTarget": {
+     "skip": true
+    },
+    "SwitchStance": {
+     "anim_state": "WormLeap",
+     "kind": "blast",
+     "fire_in": "Impact",
+     "marker": "impact",
+     "radius": 6.0,
+     "coef": 3.0,
+     "muzzle": "HeadCenter",
+     "meatballs": {
+      "count": 6,
+      "spread": 300,
+      "speed": 16,
+      "coef": 1.0
+     },
+     "vfx": [
+      {
+       "type": "flash",
+       "fx": "MagmaWormBurrow",
+       "marker": "breach",
+       "muzzle": "HeadCenter"
+      },
+      {
+       "type": "flash",
+       "fx": "MagmaWormImpactExplosion",
+       "marker": "impact",
+       "muzzle": "HeadCenter"
+      },
+      {
+       "type": "projectile",
+       "projectile": "MagmaOrbProjectile",
+       "marker": "impact",
+       "muzzle": "HeadCenter",
+       "count": 6,
+       "spread": 300,
+       "speed": 16
+      }
+     ]
+    },
+    "BlinkState": {
+     "anim_state": "WormBlink",
+     "kind": "blast",
+     "marker": "impact",
+     "radius": 6.0,
+     "coef": 3.0,
+     "muzzle": "HeadCenter",
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 1.8,
+       "distance": -10.0
+      }
+     ],
+     "vfx": [
+      {
+       "type": "flash",
+       "fx": "MagmaWormBurrow",
+       "marker": "teleport",
+       "muzzle": "HeadCenter"
+      },
+      {
+       "type": "flash",
+       "fx": "MagmaWormBurrow",
+       "marker": "breach",
+       "muzzle": "HeadCenter"
+      },
+      {
+       "type": "flash",
+       "fx": "MagmaWormImpactExplosion",
+       "marker": "impact",
+       "muzzle": "HeadCenter"
+      }
+     ],
+     "comment_2026_10_12": "user: teleporting is disorienting when locked on -> resurfaces 10 m from the player on the side it burrowed from (negative distance), so the lock-on view does not swing across the player"
+    }
+   },
+   "height_m": 2.5,
+   "extra_vfx": [
+    "MagmaWormBurrow",
+    "MagmaWormImpactExplosion"
+   ],
+   "extra_projectiles": [
+    "MagmaOrbProjectile"
+   ],
+   "skill_overrides": {
+    "MagmaWormBodyStanceSwitch": {"cooldown": 5.0, "comment": "RoR2 SteerAtTarget (primary, cd 1, skipped here) steers the head at the target so the worm keeps breaching and arcing; the baked leap stands in for it"}
+   },
+   "worm_roll_comment": "2026-10-10 in-game check: segments were belly-up (spines under the head); RoR2 orients them from the path + world up",
+   "extra_sounds": [
+    {
+     "state": "spawn",
+     "event": "Play_magmaWorm_spawn_VO",
+     "t": 0.0
+    },
+    {
+     "state": "idle",
+     "event": "Play_magmaWorm_idle_VO",
+     "t": 0.5
+    },
+    {
+     "state": "SwitchStance",
+     "event": "Play_magmaWorm_M1",
+     "t": 0.3
+    },
+    {
+     "state": "BlinkState",
+     "event": "Play_magmaWorm_dive",
+     "t": 0.0
+    },
+    {
+     "state": "BlinkState",
+     "event": "Play_magmaWorm_impact",
+     "t": 1.8
+    },
+    {
+     "comment": "RoR2 plays these from body components, not entity states (they were missing): source events, times approximate"
+    }
+   ],
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "voidraidcrab": {
+   "name": "Voidling",
+   "folder": "Voidling",
+   "bundles": [
+    "voidraidcrab"
+   ],
+   "body": "MiniVoidRaidCrabBodyPhase1",
+   "flyer": true,
+   "master": "MiniVoidRaidCrabMasterPhase1",
+   "mdl": "mdlVoidRaidCrab",
+   "dst": "c8350",
+   "size": "large",
+   "kind": "boss",
+   "hp_scale": 2.0,
+   "spawn_distance_m": 40,
+   "phase_hp": [
+    0.66,
+    0.33
+   ],
+   "phase_transitions": {
+    "0.66": [
+     "Spawn"
+    ],
+    "0.33": [
+     "Spawn"
+    ]
+   },
+   "attack_overrides": {
+    "FireMissiles": {
+     "element": "magic"
+    },
+    "FireMultiBeamSmall": {
+     "repeat": 4
+    },
+    "SpinBeamAttack": {
+     "kind": "beam",
+     "muzzle": "EyeMuzzle",
+     "radius": 8.0,
+     "interval": 0.25,
+     "duration": 8.0,
+     "max_ticks": 32,
+     "coef": 2.0,
+     "element": "magic",
+     "comment": "RoR2: beamRadius 8, 30 ticks/s, beamDpsCoefficient 40 from EyeMuzzle while the head spins twice; here a capsule along the beam, 2.0x per 0.25 s tick (8x/s: must be avoided, survivable for a moment); the body turns 2 revolutions over the 8 s (RoR2 turns the head by revolutionsCurve 0->2) so the beam and its capsule sweep",
+     "effects": [
+      {
+       "kind": "spin",
+       "at": 0.0,
+       "until": 8.0,
+       "amount": 2.0
+      }
+     ]
+    },
+    "VacuumEnter": {
+     "anim_state": "SuckEnter"
+    },
+    "VacuumWindUp": {
+     "skip": true
+    },
+    "VacuumWindDown": {
+     "skip": true
+    },
+    "VacuumAttack": {
+     "anim_state": "SuckLoop",
+     "kind": "blast",
+     "fire_in": "FixedUpdate",
+     "radius": 10.0,
+     "coef": 0.5,
+     "interval": 0.5,
+     "duration": 5.0,
+     "effects": [
+      {
+       "kind": "pull",
+       "at": 0.0,
+       "until": 6.0,
+       "distance": 6.0,
+       "strength": 7.0
+      }
+     ]
+    },
+    "VacuumExit": {
+     "anim_state": "SuckExit"
+    },
+    "ChargeWardWipe": {},
+    "FireWardWipe": {
+     "kind": "blast",
+     "fire_in": "FixedUpdate",
+     "at": 1.0,
+     "radius": 30.0,
+     "coef": 3.0,
+     "muzzle": "Root"
+    },
+    "FireGravityBump": {
+     "kind": "blast",
+     "fire_in": "OnEnter",
+     "at": 0.8,
+     "radius": 12.0,
+     "coef": 1.5,
+     "muzzle": "Pupil"
+    }
+   },
+   "extra_attacks": [
+    {
+     "state": "EntityStates.VoidRaidCrab.Weapon.ChargeGravityBump",
+     "cooldown": 15.0,
+     "min": 0,
+     "max": 80,
+     "below_hp": 0.66,
+     "weight": 40
+    },
+    {
+     "state": "EntityStates.VoidRaidCrab.VacuumEnter",
+     "cooldown": 30.0,
+     "min": 0,
+     "max": 80,
+     "below_hp": 0.33,
+     "weight": 45
+    },
+    {
+     "state": "EntityStates.VoidRaidCrab.ChargeWardWipe",
+     "cooldown": 40.0,
+     "min": 0,
+     "max": 80,
+     "below_hp": 0.33,
+     "weight": 30
+    }
+   ],
+   "banks": [
+    "Boss_voidRaidCrab"
+   ],
+   "height_m": 12.0,
+   "strider_walk": {
+    "speed": 20.0,
+    "stride": 16.0,
+    "swing": 0.4,
+    "lift": 10.0,
+    "comment": "RoR2 walks the Voidling with StriderLegController + CCD IK (no walk clip); baked tripod gait, tools/ror2/ror2_strider_walk.py. Speed in RoR2 m/s (baseMoveSpeed 45 is a RigidbodyMotor force target; 20 reads right for the stride)"
+   },
+   "loco": {
+    "walk": "StriderWalk",
+    "run": "StriderWalk"
+   },
+   "beam_dummies": {
+    "EyeMuzzle": 80.0
+   },
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "voidjailer": {
+   "name": "Void Jailer",
+   "folder": "VoidJailer",
+   "bundles": [
+    "voidjailer"
+   ],
+   "body": "VoidJailerBody",
+   "master": "VoidJailerMaster",
+   "mdl": "mdlVoidJailer",
+   "dst": "c8360",
+   "size": "large",
+   "kind": "miniboss",
+   "spawn_distance_m": 14,
+   "criticals": "stance",
+   "death_blast": {
+    "radius": 12.0,
+    "coef": 3.0,
+    "at": 1.0
+   },
+   "attack_overrides": {
+    "Fire": {
+     "count": 12,
+     "spread": 30,
+     "speed": 60.0,
+     "element": "magic",
+     "at": 0.1
+    },
+    "Capture2": {
+     "kind": "projectile",
+     "fire_in": "OnEnter",
+     "coef": 0.3,
+     "speed": 120.0,
+     "element": "magic",
+     "effects": [
+      {
+       "kind": "pull",
+       "at": 0.0,
+       "until": 1.0,
+       "distance": 5.0,
+       "strength": 35.0
+      }
+     ]
+    }
+   },
+   "banks": [
+    "Mob_voidJailer"
+   ],
+   "hp_scale": 1.0,
+   "height_m": 3.4,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "falsesonboss": {
+   "name": "False Son",
+   "folder": "FalseSon",
+   "bundles": [
+    "falsesonboss",
+    "falseson"
+   ],
+   "body": "FalseSonBossBody",
+   "master": "FalseSonBossMaster",
+   "mdl": "mdlFalseSon",
+   "dst": "c8370",
+   "size": "large",
+   "kind": "boss",
+   "hp_scale": 3.0,
+   "spawn_distance_m": 16,
+   "phase_hp": [
+    0.66,
+    0.33
+   ],
+   "phase_transitions": {
+    "0.66": [
+     "Phase1Death",
+     "Phase2Spawn"
+    ],
+    "0.33": [
+     "Phase2Death",
+     "Phase3Spawn"
+    ]
+   },
+   "attack_overrides": {
+    "FissureSlam": {
+     "kind": "melee",
+     "at": 0.4,
+     "coef": 3.0,
+     "secondary": {
+      "count": 5,
+      "spread": 40,
+      "speed": 30,
+      "coef": 4.0,
+      "projectile": "FalseSonFissurePillar",
+      "element": "magic",
+      "at": 0.7
+     }
+    },
+    "LunarRain": {
+     "kind": "projectile",
+     "fire_in": "FixedUpdate",
+     "at": 1.0,
+     "count": 8,
+     "spread": 360,
+     "speed": 15.0,
+     "homing": 90,
+     "blast": 6.0,
+     "coef": 1.0,
+     "element": "magic"
+    },
+    "CorruptedPathsDash": {
+     "kind": "melee",
+     "at": 0.8,
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.7,
+       "distance": -2.0
+      }
+     ]
+    },
+    "TaintedOffering": {
+     "count": 10,
+     "spread": 30,
+     "speed": 60.0,
+     "element": "magic"
+    },
+    "LunarGazeLeap": {
+     "skip": true
+    },
+    "LunarGazeHoldLeap": {
+     "skip": true
+    },
+    "LunarGazeLaserCharge": {
+     "anim_state": "LunarGazeStart"
+    },
+    "LunarGazeLaserFire": {
+     "anim_state": "LunarGazeLoop",
+     "interval": 0.5,
+     "duration": 6.0,
+     "max_ticks": 12,
+     "coef": 2.0,
+     "speed": 200.0,
+     "range": 120.0,
+     "element": "magic"
+    },
+    "PrimeDevastator": {
+     "blast": 10.0,
+     "coef": 3.0,
+     "speed": 40.0,
+     "element": "lightning"
+    },
+    "LunarGazeLaserChargePlus": {
+     "skip": true
+    },
+    "LunarGazeLaserFirePlus": {
+     "skip": true
+    }
+   },
+   "extra_attacks": [
+    {
+     "state": "EntityStates.FalseSonBoss.SwatAwayPlayersWindup",
+     "min": 0,
+     "max": 15,
+     "cooldown": 8.0,
+     "comment": "RoR2 FalseSonBossSwatAwayPlayers SkillDef (alternate primary, cd 8). FalseSonBossStateHelper.TrySwitchToMeleeSwing (2 s) has no callers in RoR2: a 2 s swat made him spam it"
+    },
+    {
+     "state": "EntityStates.FalseSonBoss.LunarGazeLeap",
+     "min": 10,
+     "max": 80,
+     "below_hp": 0.66,
+     "cooldown": 25.0,
+     "weight": 45
+    },
+    {
+     "state": "EntityStates.FalseSonBoss.PrimeDevastator",
+     "min": 0,
+     "max": 30,
+     "below_hp": 0.33,
+     "cooldown": 15.0,
+     "weight": 40
+    }
+   ],
+   "banks": [
+    "Boss_FalseSon",
+    "char_falseson"
+   ],
+   "height_m": 5.2,
+   "shelved": true,
+   "source_fx": true,
+   "lab_partial": true,
+   "source_attacks": true
+  },
+  "brotherhurt": {
+   "name": "Mithrix, King of Nothing (Phase 4)",
+   "folder": "MithrixPhase4",
+   "bundles": [
+    "brother"
+   ],
+   "body": "BrotherHurtBody",
+   "master": "BrotherHurtMaster",
+   "mdl": "mdlBrother",
+   "dst": "c8321",
+   "size": "human",
+   "kind": "boss",
+   "spawnable": false,
+   "hp_scale": 1.5,
+   "criticals": "riposte",
+   "spawn_distance_m": 14,
+   "attack_overrides": {
+    "FireLunarShardsHurt": {
+     "interval": 0.15,
+     "duration": 1.5,
+     "coef": 0.6,
+     "speed": 50.0,
+     "homing": 40,
+     "element": "magic",
+     "repeat": 6
+    },
+    "FistSlam": {
+     "secondary": {
+      "count": 8,
+      "spread": 360,
+      "speed": 25,
+      "coef": 4.0,
+      "projectile": "BrotherSunderWave",
+      "element": "magic"
+     }
+    },
+    "SlideIntroState": {
+     "skip": true
+    },
+    "SlideLeftState": {
+     "skip": true
+    },
+    "SlideRightState": {
+     "skip": true
+    },
+    "SlideBackwardState": {
+     "skip": true
+    },
+    "HoldSkyLeap": {
+     "skip": true
+    },
+    "ExitSkyLeap": {
+     "count": 12,
+     "spread": 360,
+     "speed": 25.0,
+     "coef": 4.0,
+     "projectile": "BrotherSunderWave",
+     "element": "magic",
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.0,
+       "distance": 0.5
+      }
+     ]
+    }
+   },
+   "skin": [
+    "skinBrotherBodyDefault_params",
+    "skinBrotherHurtBodyDefault_params"
+   ],
+   "intro": [
+    "SpellChannelExit"
+   ],
+   "banks": [
+    "Boss_Brother"
+   ],
+   "damage_stat": 38.4,
+   "hide_renderers": ["BrotherHammerConcrete", "BrotherHammerStib"],
+   "skill_overrides": {
+    "FireLunarShardsHurt": {"stock": 1, "cooldown": 6.0}
+   },
+   "height_m": 4.8,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "parent": {
+   "name": "Parent",
+   "folder": "Parent",
+   "bundles": [
+    "parent"
+   ],
+   "body": "ParentBody",
+   "master": "ParentMaster",
+   "mdl": "mdlParent",
+   "dst": "c8380",
+   "size": "large",
+   "kind": "enemy",
+   "spawn_distance_m": 14,
+   "banks": [
+    "Mob_parent"
+   ],
+   "attack_overrides": {
+    "LoomingPresence": {
+     "anim_state": "Spawn",
+     "effects": [
+      {
+       "kind": "teleport",
+       "at": 0.05,
+       "distance": 4.0
+      }
+     ],
+     "comment": "PhaseOut/PhaseIn have no clips (material dissolve in RoR2): blink, then the emerge clip"
+    }
+   },
+   "extra_attacks": [
+    {
+     "state": "EntityStates.ParentMonster.LoomingPresence",
+     "min": 20.0,
+     "max": 200.0,
+     "below_hp": 0.8,
+     "cooldown": 4.0
+    }
+   ],
+   "height_m": 3.6,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "jellyfish": {
+   "bake_fresnel_average": true,
+   "name": "Jellyfish",
+   "folder": "Jellyfish",
+   "source_hits": {"JellyNova": {"blast": {"radius": 5.05}}},
+   "bundles": [
+    "jellyfish"
+   ],
+   "body": "JellyfishBody",
+   "master": "JellyfishMaster",
+   "mdl": "mdlJellyfish",
+   "dst": "c8390",
+   "size": "human",
+   "kind": "enemy",
+   "flying": true,
+   "hover_m": 3.0,
+   "height_m": 1.4,
+   "spawn_distance_m": 8,
+   "hover_bottom_m": 1.3,
+   "swim_pulse": true,
+   "review_2026_10_12": "user: glides at the player at a constant speed -> travels on its swim cycle (Swim + Idle additive layers) with one thrust per stroke",
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "beetleguard": {
+   "name": "Beetle Guard",
+   "folder": "BeetleGuard",
+   "bundles": [
+    "beetleguard"
+   ],
+   "body": "BeetleGuardBody",
+   "master": "BeetleGuardMaster",
+   "mdl": "mdlBeetleGuard",
+   "dst": "c8400",
+   "size": "human",
+   "kind": "enemy",
+   "spawn_distance_m": 10,
+   "height_m": 1.3,
+   "source_fx": true,
+   "source_attacks": true
+  },
+  "imp": {
+   "name": "Imp",
+   "folder": "Imp",
+   "bundles": [
+    "imp"
+   ],
+   "body": "ImpBody",
+   "master": "ImpMaster",
+   "mdl": "mdlImp",
+   "dst": "c8410",
+   "size": "human",
+   "kind": "enemy",
+   "height_m": 1.6,
+   "source_fx": true,
+   "source_attacks": true
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "granny.granny",
+  "display_name": "Granny",
+  "source_game": "Granny",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6610",
+    "npc_param": 66610000,
+    "think_param": 66610000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Granny",
+  "test_arena": {
+    "spawn_distance_m": 20.0
+  },
+  "source": {
+    "prefab": "GrannyParent (level3)",
+    "version": "Granny (Unity 6000.0.58f2, IL2CPP)"
+  },
+  "controller": {
+    "type": "granny",
+    "config": "granny.json"
+  },
+  "pipeline": {
+    "tool": "tools/granny/build_granny.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 3948,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 900
+      }
+    ]
+  },
+  "notes": "Granny: the game's own mesh, bat, textures and legacy clips; EnemyAIGranny port (patrol / sight / chase / swing), her voice lines, hunt and background music, her jumpscare on a killing hit (DLL). Gameplay testing by user pending."
+}

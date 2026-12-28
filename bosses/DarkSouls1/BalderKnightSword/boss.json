@@ -1,0 +1,44 @@
+{
+  "id": "ds1.balder_knight_sword",
+  "display_name": "Balder Knight (Sword)",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2560",
+    "npc_param": 25600000,
+    "think_param": 25600000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Balder Knight (Sword)",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2560",
+    "npc_param": 256000,
+    "think_param": 256000,
+    "battle_goal": 256000,
+    "behavior_variation": 25600,
+    "variant": "longsword NPC256000/think256000/battle256000; rapier/crossbow variants pending"
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "Runtime textured armor/sword/shield; outgoing123-147; incoming104/18/48; natural170->0 sword kill (noF6),2200->2250 death, reset/despawn;3000->3001->3002 verified. Native reaction absent active; paused hit not secured. Healing/parry/guard/ladder/interrupts/audio/VFX incomplete. Fresh source build passed; reviewed normal unguarded distance bands and 10/30/60 percent combo lengths. Runtime pending. Healing, parry, guarding, ladder and interrupts incomplete. Native critical gameplay: parry/riposte and backstab verified with paired receiver, damage, and natural recovery/death. Detailed alignment and other weapon families remain pending.",
+  "import": {
+    "lossless_skin_indices": true,
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json"
+  },
+  "spawnable": true
+}

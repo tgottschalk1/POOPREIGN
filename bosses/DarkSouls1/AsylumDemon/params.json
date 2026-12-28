@@ -1,0 +1,15 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Asylum Demon",
+  "npc_id": 22320000,
+  "think_id": 22320000,
+  "donor_think": 46000000,
+  "behavior_variation": 22320,
+  "atk_base": 2232000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1500,
+  "poise": 100,
+  "damage_scale": 1.0
+}

@@ -1,0 +1,56 @@
+{
+  "id": "ds2.lookingglassknight",
+  "display_name": "Looking Glass Knight",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6408",
+    "npc_param": 66408000,
+    "think_param": 66408000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Looking Glass Knight",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c5040",
+    "enemy_param": 504000,
+    "behaviour": 504000,
+    "evidence": "m20_21_00_0 generator 50400000 -> EnemyParam 504000 (hp 6540), logic 504010/504000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3678,
+    "source_hp": 6540,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65011050": [
+        4
+      ],
+      "65051050": [
+        7
+      ],
+      "65061050": [
+        10
+      ],
+      "65071050": [
+        13
+      ]
+    },
+    "limitations": [
+      "source effects: 3 of 4 DS2 effect(s) converted as DLsE billboards / lights; not converted: point sprite; 1 source effect(s) unavailable",
+      "EzState attack weights not read (no resolvable distance/roll table): every attack is equally likely"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 127 clips (clean-room NSA decoder); 14 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

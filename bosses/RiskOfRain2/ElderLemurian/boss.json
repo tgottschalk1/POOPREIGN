@@ -1,0 +1,66 @@
+{
+  "id": "ror2.lemurianbruiser",
+  "display_name": "Elder Lemurian",
+  "source_game": "Risk of Rain 2",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8250",
+    "npc_param": 68250000,
+    "think_param": 68250000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Elder Lemurian",
+  "test_arena": {
+    "spawn_distance_m": 9.4
+  },
+  "source": {
+    "body": "LemurianBruiserBody",
+    "master": "LemurianBruiserMaster",
+    "bundles": [
+      "lemurianbruiser",
+      "lemurian"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "stance",
+    "hp": 5580,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 102,
+        "kind": "blast",
+        "damage": 32
+      },
+      {
+        "judge": 101,
+        "kind": "bullet",
+        "damage": 32,
+        "projectile": null,
+        "speed": 256.0,
+        "blast": null
+      },
+      {
+        "judge": 103,
+        "kind": "projectile",
+        "damage": 77,
+        "projectile": "LemurianBigFireball",
+        "speed": 28.8,
+        "blast": 6.0
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/93 clips; RoR2 BaseAI port over 4 skill drivers and 2 skills; RoR2 effects drawn by the Boss Lab; height 3.20 m. Gameplay testing by user pending.",
+  "intro": [
+    3007
+  ]
+}

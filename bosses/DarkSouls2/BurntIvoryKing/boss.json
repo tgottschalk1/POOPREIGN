@@ -1,0 +1,64 @@
+{
+  "id": "ds2.burntivoryking",
+  "display_name": "Burnt Ivory King",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6415",
+    "npc_param": 66415000,
+    "think_param": 66415000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Burnt Ivory King",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6900",
+    "enemy_param": 690000,
+    "behaviour": 690000,
+    "evidence": "m50_37_00_0 generator 80000020 -> EnemyParam 690000 (hp 8040), logic 690010/690001 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 4181,
+    "source_hp": 8040,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 1 of 1 DS2 effect(s) converted as DLsE billboards / lights",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 10 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "2 attack(s) are not in the source EzState table and were given weight 1: 90013, 90018",
+      "EzState motion group(s) with no converted attack head: [20]",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002] (machine 2147483641 state 19): not read, the unconditional one is used",
+      "EzState: action ids outside the motion-group (<30) and combo (50+) ranges are not mapped: see 'unmapped'"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 85 clips (clean-room NSA decoder); 12 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending.",
+  "companions": [
+    {
+      "id": "ds2.charredloyceknight",
+      "offset_m": [
+        4.0,
+        -3.0
+      ]
+    },
+    {
+      "id": "ds2.charredloyceknight",
+      "offset_m": [
+        -4.0,
+        -3.0
+      ]
+    }
+  ]
+}

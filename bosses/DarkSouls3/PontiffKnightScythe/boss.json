@@ -1,0 +1,174 @@
+{
+  "id": "ds3.pontiff_knight_scythe",
+  "display_name": "Pontiff Knight (scythe)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6344",
+    "npc_param": 66344010,
+    "think_param": 66344010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pontiff Knight (scythe)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2030",
+    "npc_param": 203010,
+    "think_param": 203010,
+    "battle_goal": 203010,
+    "goal_name": "GOAL_DeathGodOfSullivan_scythe_203010_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement(s) of NpcParam 203010 ('Pontiff Knight - Scythe'), think 203010 -> goal 203010 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 685,
+    "source_hp": 262,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {
+      "2030300": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030301": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030310": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030311": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030320": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030321": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030330": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030331": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030340": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030341": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030350": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030351": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030360": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030361": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030370": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030371": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030420": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030421": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030430": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030431": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030450": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030451": {
+        "ds3": 24003,
+        "native": 24003,
+        "freezeAttackPower": 40
+      },
+      "2030701": {
+        "ds3": 24005,
+        "native": 24005,
+        "freezeAttackPower": 60
+      }
+    },
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "1003014": [
+        701
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 208 clips; AI from GOAL_DeathGodOfSullivan_scythe_203010_Battle (8 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

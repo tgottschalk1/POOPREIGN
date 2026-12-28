@@ -1,0 +1,43 @@
+{
+  "id": "valheim.elder",
+  "display_name": "The Elder",
+  "source_game": "Valheim",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8613",
+    "npc_param": 68613000,
+    "think_param": 68613000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "The Elder",
+  "test_arena": {
+    "spawn_distance_m": 18.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Greydwarf_king/gd_king.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 11250,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 420
+      }
+    ]
+  },
+  "notes": "Valheim The Elder: the game's own model, textures and clips (14, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

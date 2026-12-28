@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "purpose": "Manual Boss Lab actor access. Original encounter scripts and automatic phase transitions remain unfinished.",
+  "entry_overrides": {
+    "malenia": {"entity_id": 15000800, "name": "Malenia, Blade of Miquella"},
+    "maliketh": {"entity_id": 13000801, "name": "Beast Clergyman"},
+    "godfrey": {"entity_id": 11050801, "name": "Godfrey, First Elden Lord"},
+    "radagon": {"entity_id": 19000810, "name": "Radagon of the Golden Order"},
+    "rennala": {"entity_id": 14000800, "name": "Rennala, Queen of the Full Moon (combat phase)"},
+    "rykard": {"entity_id": 16000800, "name": "Rykard, Lord of Blasphemy"},
+    "midra": {"entity_id": 28000800, "name": "Midra, Lord of Frenzied Flame"},
+    "messmer": {"entity_id": 21010801, "name": "Messmer the Impaler"}
+  },
+  "additional_actors": [
+    {"encounter": "maliketh", "id": "er.maliketh.phase2", "entity_id": 13000800, "name": "Maliketh, the Black Blade"},
+    {"encounter": "godfrey", "id": "er.godfrey.hoarah_loux", "entity_id": 11050800, "name": "Hoarah Loux, Warrior"},
+    {"encounter": "radagon", "id": "er.radagon.elden_beast", "entity_id": 19000800, "name": "Elden Beast"},
+    {"encounter": "rykard", "id": "er.rykard.serpent", "entity_id": 16000801, "name": "God-Devouring Serpent"},
+    {"encounter": "fire_giant", "id": "er.fire_giant.phase2", "entity_id": 1052520800, "name": "Fire Giant (second source actor)"}
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": 1,
+  "entries": {
+    "poi_group.deep_cult": {
+      "placement": "assign_boss",
+      "boss_idea": "Massive Giant Slave",
+      "notes": "take massive giant slave out of the enmies list and make it the boss "
+    },
+    "poi_group.minecraft.end": {
+      "placement": "assign_boss",
+      "boss_idea": "Enderman Elites",
+      "notes": "make a few of the endermen have a bit more health and be the boss kind of like how some of the vanilla ones are Owner confirmed 3 tougher Endermen at 1.5x normal HP."
+    },
+    "poi_group.frozen_court": {
+      "placement": "assign_boss",
+      "boss_idea": "Pontiff Sulyvahn (castle only)",
+      "notes": "its gotta be pontiff sullyvan (although i feel this works mainy as a castle boss not really a poi) Owner chose Castle-only. Frozen Court remains an approved castle guard theme; no ordinary Frozen Court POI. Pontiff joins independent castle elite leaders without changing his night design."
+    },
+    "poi_group.valheim.plains": {
+      "placement": "assign_boss",
+      "boss_idea": "Silly Goblin Time (50 Fulings)",
+      "notes": "silly goblin party needs to be the boss (as in the big group of goblins) "
+    },
+    "poi_group.minecraft.settlement": {
+      "placement": "assign_boss",
+      "boss_idea": "Evoker and Ravager",
+      "notes": "take evoker and ravager out the pool and the boss should be one of each (also take out iron golems that only works as the castle location) "
+    },
+    "poi_group.minecraft.overworld": {
+      "placement": "assign_boss",
+      "boss_idea": "Iron Golem Trio",
+      "notes": "the boss should just be a few iron golems Owner confirmed 3 Iron Golems."
+    },
+    "poi_group.petrichor_swarms": {
+      "placement": "assign_boss",
+      "boss_idea": "Beetle Queen",
+      "notes": "definitely beetle queen "
+    },
+    "poi_group.ror2_fire": {
+      "placement": "assign_boss",
+      "boss_idea": "Elder Lemurian",
+      "notes": "Split the RoR2 fire enemies from Demon Ruins and use Elder Lemurian as their boss."
+    }
+  }
+}

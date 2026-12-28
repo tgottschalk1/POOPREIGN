@@ -1,0 +1,42 @@
+{
+  "id": "hollow_knight.watcher_knights",
+  "name": "Watcher Knights",
+  "source_game": "Hollow Knight",
+  "source_scene": "GG_Watcher_Knights.unity",
+  "scenery_model": "c8426",
+  "scenery_npc_param": 68426000,
+  "scenery_think_param": 68426000,
+  "half_width": 8.775,
+  "source_world_scale": 0.45,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 509.31,
+  "return_floor_height": 9.31,
+  "spawn_x": 0.0,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 24.41261967746554,
+    "height": 3.8390625,
+    "follow_horizontal": false,
+    "follow_limit": 0,
+    "follow_vertical": false
+  },
+  "keyboard_left": 65,
+  "keyboard_right": 68,
+  "keyboard_forward": 87,
+  "keyboard_back": 83,
+  "keyboard_aim_left": 74,
+  "keyboard_aim_right": 76,
+  "notes": "Arena scenery is baked from the named refight scene. A separate arena host and native sky collision bound the 2D play plane.",
+  "boss_key": "watcher_knights",
+  "source_visual_scale": 0.45,
+  "source_center_x": 43.5,
+  "source_floor_y": 68.98509168624878,
+  "visual_bounds": [
+    -9.225,
+    -1.35,
+    9.225,
+    9.028125000000001
+  ],
+  "source_hazards": []
+}

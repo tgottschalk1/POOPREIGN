@@ -1,0 +1,38 @@
+{
+  "id": "minecraft.pillager",
+  "display_name": "Pillager",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8505",
+    "npc_param": 68505000,
+    "think_param": 68505000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pillager",
+  "test_arena": {
+    "spawn_distance_m": 12.0
+  },
+  "source": {
+    "entity": "net.minecraft.world.entity.monster.illager.Pillager",
+    "layer": "minecraft:pillager#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 600,
+    "poise": 60,
+    "attacks": []
+  },
+  "notes": "Minecraft Pillager: the game's own model, texture and setupAnim clips (13), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

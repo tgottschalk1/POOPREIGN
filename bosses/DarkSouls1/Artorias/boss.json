@@ -1,0 +1,43 @@
+{
+  "id": "ds1.artorias",
+  "display_name": "Artorias",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c9410",
+    "npc_param": 94100000,
+    "think_param": 94100000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Artorias",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c4100",
+    "npc_param": 410000,
+    "think_param": 410000,
+    "battle_goal": 410000,
+    "behavior_variation": 41000
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Fresh fullbuild c9410-20261005-130017-938475 passed; PARTIAL reviewed frontalmelee subset, model/animations/params installed, runtime verification pending. Source abyssbuff/charge, conditionalcombos and spacing incomplete. No COMPLETE certification. Gameplay polish check: normal incoming104/87, outgoing108-127, natural dagger kill2370->0 with source2200 death and disappearance verified. F4 reset and F3/F2 despawn/respawn restored2370HP. Reviewed melee AI approaches, turns and combos; buff/charge, interrupts/stagger and VFX/audio remain pending. Full polish is not certified.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "lab_hidden": true,
+  "lab_hidden_reason": "owner 2026-12-08: 'unnecessary since the night reign version exists' - hidden from the Boss Lab list only; encounters that use ds1.artorias keep working"
+}

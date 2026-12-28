@@ -1,0 +1,652 @@
+{
+  "schema": 1,
+  "note": "Original ER phase transitions reproduced by the Boss Lab successor hand-off. Each rule is checked against the extracted source EMEVD (evidence strings must occur in the named event). Cutscenes, camera changes and arena relocation are not reproduced: the next source actor appears where the previous one stood and plays the source ForceAnimation. Effects the source event adds to the next actor (and never removes) become resident effects on its private NPC row.",
+  "actors": [
+    {
+      "id": "er.malenia.phase2",
+      "encounter": "malenia",
+      "entity_id": 15000800,
+      "name": "Malenia, Goddess of Rot",
+      "private_npc": {
+        "id": 1121200057,
+        "copy_from": 1121200056,
+        "replace_effects": {
+          "18015": 18016
+        },
+        "add_effects": [
+          18000,
+          18001,
+          18002
+        ],
+        "evidence_event": 15002811,
+        "why": "Same source entity 15000800 after event 15002811 (RemoveSpecialEffect 18015, AddSpecialEffect 18000/18001/18002/18016). The source revives the same actor; Boss Lab spawns a private clone carrying the post-event effects. Display masks 10 on / 11 off / 12 on already match the source row."
+      }
+    },
+    {
+      "id": "er.consort_radahn.phase2",
+      "encounter": "consort_radahn",
+      "entity_id": 20010800,
+      "name": "Promised Consort Radahn (second phase)"
+    },
+    {
+      "id": "er.messmer.phase2",
+      "encounter": "messmer",
+      "entity_id": 21010800,
+      "name": "Messmer the Impaler (second phase)",
+      "row_amendment": {
+        "add_effects": [
+          20010612
+        ],
+        "display_masks": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "20": 1,
+          "21": 0
+        },
+        "evidence_event": 21012811
+      }
+    },
+    {
+      "id": "er.scadutree_avatar.body2",
+      "encounter": "scadutree_avatar",
+      "entity_id": 2050480801,
+      "name": "Scadutree Avatar (second body)",
+      "row_amendment": {
+        "add_effects": [
+          20011443
+        ],
+        "evidence_event": 2050482811
+      }
+    },
+    {
+      "id": "er.scadutree_avatar.body3",
+      "encounter": "scadutree_avatar",
+      "entity_id": 2050480800,
+      "name": "Scadutree Avatar (third body)",
+      "row_amendment": {
+        "add_effects": [
+          20011443
+        ],
+        "evidence_event": 2050482812
+      }
+    }
+  ],
+  "music_entry_states": {
+    "er.malenia.phase2": 1,
+    "er.consort_radahn.phase2": 1,
+    "er.messmer.phase2": 1,
+    "er.scadutree_avatar.body2": 1,
+    "er.scadutree_avatar.body3": 2
+  },
+  "handoffs": [
+    {
+      "from": "er.maliketh",
+      "to": "er.maliketh.phase2",
+      "map": "maliketh",
+      "event": 13002811,
+      "at_hp_ratio": 0.550000011920929,
+      "carry_hp": true,
+      "animation": 20015,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthRatio(13000801) <= 0.550000011920929",
+        "ForceAnimation(13000800, 20015)",
+        "DisableCharacter(13000801)"
+      ],
+      "shared_pool_evidence": {
+        "event": 13002810,
+        "text": "ReferDamageToEntity(13000801, target_entity=13000800)"
+      }
+    },
+    {
+      "from": "er.godfrey",
+      "to": "er.godfrey.hoarah_loux",
+      "map": "godfrey",
+      "event": 11052811,
+      "on_death": true,
+      "skip_death": true,
+      "animation": 20020,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthValue(11050801) <= 1",
+        "EnableCharacter(11050800)",
+        "ForceAnimation(11050800, 20020)"
+      ]
+    },
+    {
+      "from": "er.rykard.serpent",
+      "to": "er.rykard",
+      "map": "rykard",
+      "event": 16002811,
+      "at_hp_ratio": 0.009999999776482582,
+      "animation": 20002,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthRatio(16000801) <= 0.009999999776482582",
+        "EnableCharacter(16000800)",
+        "ForceAnimation(16000800, 20002, wait_for_completion=True)"
+      ]
+    },
+    {
+      "from": "er.fire_giant",
+      "to": "er.fire_giant.phase2",
+      "map": "fire_giant",
+      "event": 1052522811,
+      "on_death": true,
+      "skip_death": true,
+      "animation": 20000,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthRatio(1052520801) <= 0.0",
+        "EnableCharacter(1052520800)",
+        "ForceAnimation(1052520800, 20000)"
+      ]
+    },
+    {
+      "from": "er.consort_radahn",
+      "to": "er.consort_radahn.phase2",
+      "map": "consort_radahn",
+      "event": 20012811,
+      "at_hp_ratio": 0.6499999761581421,
+      "animation": 20011,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthRatio(20010801) <= 0.6499999761581421",
+        "EnableCharacter(20010800)",
+        "ForceAnimation(20010800, 20011)"
+      ]
+    },
+    {
+      "from": "er.messmer",
+      "to": "er.messmer.phase2",
+      "map": "messmer",
+      "event": 21012811,
+      "at_hp_ratio": 0.5,
+      "animation": 20003,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthRatio(21010801) <= 0.5",
+        "EnableCharacter(21010800)",
+        "AddSpecialEffect(21010800, 20010612)",
+        "ForceAnimation(21010800, 20003)"
+      ]
+    },
+    {
+      "from": "er.malenia",
+      "to": "er.malenia.phase2",
+      "map": "malenia",
+      "event": 15002811,
+      "on_death": true,
+      "skip_death": true,
+      "animation": 20002,
+      "delay_s": 0.0,
+      "evidence": [
+        "HealthValue(15000800) <= 1",
+        "AddSpecialEffect(15000800, 18000)",
+        "AddSpecialEffect(15000800, 18001)",
+        "AddSpecialEffect(15000800, 18002)",
+        "RemoveSpecialEffect(15000800, 18015)",
+        "AddSpecialEffect(15000800, 18016)",
+        "ForceAnimation(15000800, 20002)"
+      ]
+    },
+    {
+      "from": "er.scadutree_avatar",
+      "to": "er.scadutree_avatar.body2",
+      "map": "scadutree_avatar",
+      "event": 2050482811,
+      "on_death": true,
+      "skip_death": true,
+      "delay_s": 5.0,
+      "evidence": [
+        "HealthValue(2050480812) <= 0",
+        "EnableCharacter(2050480801)",
+        "Wait(2.0)",
+        "Wait(3.0)",
+        "AddSpecialEffect(2050480801, 20011443)"
+      ],
+      "downed": {
+        "clip": 20004,
+        "window_s": 9.2,
+        "margin": 0.05,
+        "critical_effect": 20011445,
+        "carry_effect": 4403,
+        "carry_hp_rate": 0.3,
+        "evidence": [
+          {
+            "event": 2050482811,
+            "text": "ForceAnimation(2050480802, 20004)"
+          },
+          {
+            "event": 2050482815,
+            "text": "EnableImmortality(character)"
+          },
+          {
+            "event": 2050482820,
+            "text": "CharacterHasSpecialEffect(2050480802, 20011445)"
+          },
+          {
+            "event": 2050482820,
+            "text": "AddSpecialEffect(2050480801, 4403)"
+          }
+        ],
+        "why": "Owner 2026-12-13: time for a critical between bodies, its damage carried on. Source: the body is immortal (2050482815) until its HP tracker empties, then 20004 (stance-broken collapse, critical-able, Death State at 9.1 s); a critical while down (receiver effect 20011445) gives the next body SpEffect 4403 (changeHpRate 30 = -30 % HP)."
+      }
+    },
+    {
+      "from": "er.scadutree_avatar.body2",
+      "to": "er.scadutree_avatar.body3",
+      "map": "scadutree_avatar",
+      "event": 2050482812,
+      "on_death": true,
+      "skip_death": true,
+      "delay_s": 5.0,
+      "evidence": [
+        "HealthValue(2050480811) <= 0",
+        "EnableCharacter(2050480800)",
+        "Wait(2.0)",
+        "Wait(3.0)",
+        "AddSpecialEffect(2050480800, 20011443)"
+      ],
+      "downed": {
+        "clip": 20004,
+        "window_s": 9.2,
+        "margin": 0.05,
+        "critical_effect": 20011445,
+        "carry_effect": 4403,
+        "carry_hp_rate": 0.3,
+        "evidence": [
+          {
+            "event": 2050482812,
+            "text": "ForceAnimation(2050480801, 20004)"
+          },
+          {
+            "event": 2050482815,
+            "text": "EnableImmortality(character)"
+          },
+          {
+            "event": 2050482821,
+            "text": "CharacterHasSpecialEffect(2050480801, 20011445)"
+          },
+          {
+            "event": 2050482821,
+            "text": "AddSpecialEffect(2050480800, 4403)"
+          }
+        ],
+        "why": "Owner 2026-12-13: time for a critical between bodies, its damage carried on. Source: the body is immortal (2050482815) until its HP tracker empties, then 20004 (stance-broken collapse, critical-able, Death State at 9.1 s); a critical while down (receiver effect 20011445) gives the next body SpEffect 4403 (changeHpRate 30 = -30 % HP)."
+      }
+    }
+  ],
+  "source_events_note": "Self-only EMEVD rules run by the DLL (src/lab/source_events.*) once the encounter starts. Steps are validated against the named source event for the actor's own entity. Post-cutscene intro animations are kept; cutscenes, map VFX (CreateVFX), map-object ShootProjectile and player effects are not reproduced.",
+  "source_events": {
+    "er.godfrey": [
+      {
+        "event": 11052810,
+        "steps": [
+          {
+            "animation": 20020
+          }
+        ]
+      }
+    ],
+    "er.consort_radahn": [
+      {
+        "event": 20012810,
+        "steps": [
+          {
+            "animation": 20010
+          }
+        ]
+      }
+    ],
+    "er.messmer": [
+      {
+        "event": 21012810,
+        "steps": [
+          {
+            "animation": 20025
+          }
+        ]
+      }
+    ],
+    "er.rennala": [
+      {
+        "event": 14002811,
+        "steps": [
+          {
+            "animation": 20005
+          }
+        ]
+      }
+    ],
+    "er.radagon": [
+      {
+        "event": 19002810,
+        "steps": [
+          {
+            "animation": 20010
+          }
+        ]
+      }
+    ],
+    "er.placidusax": [
+      {
+        "event": 13002835,
+        "steps": [
+          {
+            "animation": 20000
+          }
+        ]
+      }
+    ],
+    "er.bayle": [
+      {
+        "event": 2054392810,
+        "steps": [
+          {
+            "animation": 20000
+          },
+          {
+            "wait": 7.0
+          }
+        ]
+      }
+    ],
+    "er.putrescent_knight": [
+      {
+        "event": 22002810,
+        "steps": [
+          {
+            "wait": 1.5
+          },
+          {
+            "animation": 20010
+          },
+          {
+            "wait": 2.5999999046325684
+          },
+          {
+            "add": 20010097
+          }
+        ]
+      }
+    ],
+    "er.scadutree_avatar": [
+      {
+        "event": 2050482810,
+        "steps": [
+          {
+            "animation": 20010
+          },
+          {
+            "wait": 4.0
+          }
+        ]
+      }
+    ],
+    "er.rykard.serpent": [
+      {
+        "event": 16002810,
+        "steps": [
+          {
+            "animation": 20002
+          }
+        ]
+      }
+    ],
+    "er.gaius": [
+      {
+        "event": 2049482810,
+        "steps": [
+          {
+            "add": 5000
+          }
+        ]
+      }
+    ],
+    "er.starscourge_radahn": [
+      {
+        "event": 1252382810,
+        "steps": [
+          {
+            "add": 13918
+          }
+        ]
+      },
+      {
+        "event": 1252382820,
+        "has": [
+          13906
+        ],
+        "restart": true,
+        "steps": [
+          {
+            "add": 13918
+          },
+          {
+            "wait": 5.0
+          },
+          {
+            "wait": 1.0
+          },
+          {
+            "move_to_player": 0.0
+          },
+          {
+            "animation": 3037
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "omitted": "Owner 2026-12-13 (flew away, never crashed down, invisible). Source: 3036's Havok throw launches Radahn and adds 13906; the event disables him, waits 5 s, then (single player, outside region 1052382298) waits 1 s, moves him to the player (c0000 dummy 235 = the player's root) and plays the meteor dive 3037. DisableAI/DisableCharacter during the wait, the in-region helper path (1052380899 face/animation) and weather are not reproduced."
+      }
+    ],
+    "er.fire_giant.phase2": [
+      {
+        "event": 1052522812,
+        "steps": [
+          {
+            "add": 12780
+          }
+        ]
+      }
+    ],
+    "er.rykard": [
+      {
+        "event": 16002812,
+        "steps": [
+          {
+            "add": 11902
+          }
+        ],
+        "hp_ratio_le": 0.5
+      },
+      {
+        "event": 16002822,
+        "steps": [
+          {
+            "wait": 3.0
+          },
+          {
+            "add": 11930
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "any": [
+          11901,
+          11902
+        ],
+        "has": [
+          11940
+        ],
+        "lacks": [
+          11930,
+          11931,
+          11941,
+          11946,
+          11947
+        ],
+        "restart": true
+      },
+      {
+        "event": 16002824,
+        "steps": [
+          {
+            "wait": 3.0
+          },
+          {
+            "add": 11931
+          },
+          {
+            "remove": 11930
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "any": [
+          11901,
+          11902
+        ],
+        "has": [
+          11940,
+          11930
+        ],
+        "lacks": [
+          11931,
+          11941,
+          11946,
+          11947
+        ],
+        "restart": true
+      },
+      {
+        "event": 16002826,
+        "steps": [
+          {
+            "wait": 3.0
+          },
+          {
+            "add": 11941
+          },
+          {
+            "remove": 11931
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "any": [
+          11901,
+          11902
+        ],
+        "has": [
+          11940,
+          11931
+        ],
+        "lacks": [
+          11930,
+          11941,
+          11946,
+          11947
+        ],
+        "restart": true
+      },
+      {
+        "event": 16002830,
+        "steps": [
+          {
+            "remove": 11941
+          },
+          {
+            "add": 11947
+          },
+          {
+            "wait": 25.0
+          },
+          {
+            "add": 11945
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "has": [
+          11942
+        ],
+        "restart": true,
+        "omitted": "four ShootProjectile calls from map object 16001800 (Bullet 247100510/810/820/830) need a native bullet emitter"
+      },
+      {
+        "event": 16002832,
+        "steps": [
+          {
+            "remove": 11941
+          },
+          {
+            "remove": 11945
+          },
+          {
+            "remove": 11947
+          },
+          {
+            "remove": 11946
+          },
+          {
+            "wait": 1.0
+          }
+        ],
+        "has": [
+          11946
+        ],
+        "restart": true
+      }
+    ],
+    "er.radagon.elden_beast": [
+      {
+        "event": 19002812,
+        "steps": [
+          {
+            "animation": 20000
+          }
+        ]
+      }
+    ]
+  },
+  "registry": {
+    "status": "IMPLEMENTED_PENDING_USER_TEST",
+    "open_arena_radius_m": 3.0,
+    "limitations": [
+      "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+      "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+      "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+      "Owner gameplay test pending; multiplayer is not certified."
+    ]
+  },
+  "retired_handoffs": [
+    {
+      "from": "er.radagon",
+      "to": "er.radagon.elden_beast",
+      "event": 19002811,
+      "why": "Owner 2026-12-13: keep Radagon and Elden Beast separate. Radagon ends at his own death; Elden Beast is its own spawnable entry and plays its source entry animation 20000 (event 19002812)."
+    },
+    {
+      "registry": "er.morgott",
+      "source_events": [
+        {
+          "event": 11002810,
+          "steps": [
+            {
+              "animation": 20000
+            }
+          ]
+        }
+      ],
+      "why": "Owner 2026-12-13: er.morgott now spawns Nightreign's native Morgott (c2130 / 21300510); the ER import intro rule no longer applies."
+    }
+  ]
+}

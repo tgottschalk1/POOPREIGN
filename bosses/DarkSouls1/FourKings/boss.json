@@ -1,0 +1,59 @@
+{
+  "id": "ds1.four_kings",
+  "display_name": "The Four Kings",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9527",
+    "npc_param": 95270000,
+    "think_param": 95270000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "The Four Kings",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5390",
+    "npc_param": 539001,
+    "think_param": 539000,
+    "battle_goal": 539000,
+    "behavior_variation": 53900
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9527-20261116-105757-968972"
+  },
+  "notes": "Experimental source King (individual NPC539001): original model/rig/clips and FMOD cues, source sword attacks with the 20/80 and 40/60 combo branches, dark magic 3008 / 3009 / 3010 with source physics/damage and native dark visuals. Four-King encounter (owner 2026-12-08): the Lab spawns one King and another every 40 s (m16_00 event 11605396, emerge clip 6200) up to four, on one shared bar that counts Kings not yet arrived at full HP (DS1's hidden 4320 HP entity). Not implemented: grabs 3003/3007, the 30-60 s magic cooldown and original FXR1 visuals are not implemented.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawn_difficulty": {
+    "rating": 8.0,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "The Abyss; Lord Soul boss after New Londo, requires the Covenant of Artorias",
+    "basis": "Primary DSR map m16_00_00_00 and source NPC539001 / think539000 in extracted/ds1_expansion/source/c5390. Project source-progression estimate; single King until the four-King encounter adapter exists.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true,
+  "reinforcements": {
+    "count": 3,
+    "every_s": 40,
+    "radius_m": 7,
+    "clip": 6200
+  }
+}

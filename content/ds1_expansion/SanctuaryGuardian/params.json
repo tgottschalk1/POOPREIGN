@@ -1,0 +1,15 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign.",
+  "name": "Sanctuary Guardian",
+  "npc_id": 87040000,
+  "think_id": 87040000,
+  "donor_think": 46000000,
+  "behavior_variation": 87040,
+  "atk_base": 8704000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1024,
+  "poise": 90,
+  "damage_scale": 1.0
+}

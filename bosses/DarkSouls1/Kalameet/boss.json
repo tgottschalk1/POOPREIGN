@@ -1,0 +1,54 @@
+{
+  "id": "ds1.kalameet",
+  "display_name": "Black Dragon Kalameet",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9523",
+    "npc_param": 95230000,
+    "think_param": 95230000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Black Dragon Kalameet",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c4510",
+    "npc_param": 451001,
+    "think_param": 451000,
+    "battle_goal": 451000,
+    "behavior_variation": 45100
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9523-20261116-091116-924676",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Kalameet (ground fight, damaged-wing NPC451001): original model/rig/43 clips, ground melee 3003/3004/3005/3006/3009/3010/3011 + 75% 3004->3014, original FMOD cues. Breath streams/fireball/fire line use source bullets with native visual donors (Dragonfire, Fire Pot blast). Flight/landing, tail cut, telekinetic grab, Calamity and original FXR1 effects are not implemented. Not a complete Kalameet fight.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawn_difficulty": {
+    "rating": 9.0,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Royal Wood (Artorias of the Abyss DLC); optional DLC dragon, among the hardest DS1 bosses",
+    "basis": "Primary DSR DLC map m12_01_00_00 and source NPC451001 / think451000 in extracted/ds1_expansion/source/c4510. Project source-progression estimate; ground-fight subset only until breath/flight adapters exist.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true
+}

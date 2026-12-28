@@ -1,0 +1,56 @@
+{
+  "id": "ds1.giantskeleton",
+  "display_name": "Giant Skeleton",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9535",
+    "npc_param": 95350000,
+    "think_param": 95350000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Giant Skeleton",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c2910",
+    "npc_param": 291000,
+    "think_param": 291000,
+    "battle_goal": 291000,
+    "behavior_variation": 29100
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9535-20261116-112443-231895",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Giant Skeleton: original model/rig/clips and FMOD cues, source attack clips with reviewed ranges and provisional weights. Built 2026-11-16, not yet tested in game; original FXR1 visuals missing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "texture_sources": [
+      "c2909"
+    ]
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 5.5,
+    "role": "enemy",
+    "weight": 1,
+    "source_progression": "Tomb of the Giants; giant skeleton archers / swordsmen",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "enemy",
+  "origin": "import",
+  "open_arena": false
+}

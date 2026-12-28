@@ -1,0 +1,43 @@
+{
+  "id": "ds1.armored_hollow",
+  "display_name": "Armored Hollow",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2540",
+    "npc_param": 25400000,
+    "think_param": 25400000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Armored Hollow",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2540",
+    "npc_param": 254000,
+    "think_param": 254000,
+    "battle_goal": 254000,
+    "behavior_variation": 25400,
+    "variant": "sword/shield NPC254000, think254000, battle254000"
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "PLAYABLE sword/shield variant: visible armor, sword and shield; normal incoming damage104/87, outgoing75-111, natural474->0 sword kill, death2200/2250, reset/despawn. Both 3000->3001->3002 and 3003->3004->3009 observed. Native hit reactions absent with AI active and paused; guard/interrupts/audio/VFX and extra context clips remain incomplete. Native critical gameplay: parry/riposte and backstab verified with paired receiver, damage, and natural recovery/death. Detailed alignment and other weapon families remain pending.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json"
+  },
+  "spawnable": true
+}

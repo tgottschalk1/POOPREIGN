@@ -1,0 +1,114 @@
+{
+  "id": "sekiro.owl_father",
+  "display_name": "Owl (Father)",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c5060",
+    "npc_param": 65060000,
+    "think_param": 65060000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Owl (Father)",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5060",
+    "npc_param": 50601010,
+    "think_param": 50600000,
+    "battle_goal": 506000,
+    "behavior_variation": 50600,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 3828,
+    "source_hp": 2552,
+    "poise": 250,
+    "skipped_judges": [
+      {
+        "judge": 191,
+        "reason": "source Bullet 50600191 absent in source params"
+      },
+      {
+        "judge": 192,
+        "reason": "source Bullet 50600192 absent in source params"
+      },
+      {
+        "judge": 193,
+        "reason": "source Bullet 50600193 absent in source params"
+      },
+      {
+        "judge": 194,
+        "reason": "source Bullet 50600194 absent in source params"
+      }
+    ],
+    "projectile_events": {
+      "3004": [
+        980
+      ],
+      "3009": [
+        150
+      ],
+      "3010": [
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "3014": [
+        150
+      ],
+      "3017": [
+        250,
+        251,
+        252,
+        253,
+        254
+      ],
+      "3018": [
+        150
+      ],
+      "3024": [
+        985
+      ],
+      "3025": [
+        150
+      ],
+      "3031": [
+        710
+      ],
+      "3033": [
+        987
+      ],
+      "3064": [
+        190,
+        191,
+        192,
+        193,
+        194
+      ],
+      "3090": [
+        986
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/155 clips; AI from source goal 506000 (39 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    950,
+    964
+  ]
+}

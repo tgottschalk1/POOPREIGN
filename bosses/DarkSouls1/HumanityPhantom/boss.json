@@ -1,0 +1,54 @@
+{
+  "id": "ds1.humanityphantom",
+  "display_name": "Humanity Phantom",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9537",
+    "npc_param": 95370000,
+    "think_param": 95370000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Humanity Phantom",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c4170",
+    "npc_param": 417000,
+    "think_param": 417000,
+    "battle_goal": 417000,
+    "behavior_variation": 41700
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9537-20261116-112027-903198",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Humanity Phantom: original model/rig/clips and FMOD cues, source attack clips with reviewed ranges and provisional weights (damaging touch aura, Night Shard hit effect). Built 2026-11-16, not yet tested in game; original FXR1 visuals missing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 4.0,
+    "role": "enemy",
+    "weight": 1,
+    "source_progression": "Chasm of the Abyss (DLC); humanity phantom",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "enemy",
+  "origin": "import",
+  "open_arena": false
+}

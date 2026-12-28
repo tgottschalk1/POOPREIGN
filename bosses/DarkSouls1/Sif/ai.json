@@ -1,0 +1,268 @@
+{
+  "comment": "PARTIAL normal frontal subset battle521000: bands13.5/10/5.2/1.5/0;3000 source10%single30%double60%triple;3003->3004 and3009->3010 at70%. Source distant finalbranch uses3009 with3011 approach range, represented independentaction19009 animation3009 range8..12. Selected701 retreat retained. Source normal postspacing30%none10%leave40%backstep20%sidestep approximated70%spacing weights14/57/29, side60/40 approximated50/50. SpEffect5401 limp state/10000offset clips and rear nonspinning3007/3008 excluded; native interrupts/audio/VFX pending. Large radius3.3 means short3006/3009 source spacing needs runtime capsule-distance review; no full source certification. Rear attacks 3007/3008 restored via controller rear selection. Limp state restored via low_hp_variant (offset1000000 clips).",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120,
+  "attacks": {
+    "3000": {
+      "min": 0.0,
+      "max": 5.2,
+      "combo_branches": [
+        {
+          "chance": 30,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 60,
+          "clips": [
+            3001,
+            3002
+          ]
+        }
+      ],
+      "combo_require_range": false
+    },
+    "3003": {
+      "min": 12.9,
+      "max": 13.5,
+      "combo": 3004,
+      "combo_chance": 70,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 1.6,
+      "max": 4.1,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 2.4,
+      "max": 3.9,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 2.0,
+      "combo": 3010,
+      "combo_chance": 70,
+      "combo_require_range": false
+    },
+    "3001": {
+      "min": 5.0,
+      "max": 5.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 5.8,
+      "max": 11.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 5.5,
+      "max": 11.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 0,
+      "max": 2.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "19009": {
+      "animation": 3009,
+      "min": 8,
+      "max": 12
+    },
+    "701": {
+      "min": 0,
+      "max": 5.2
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 4.6,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 6.2
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 13.5,
+      "weights": {
+        "3000": 10,
+        "3003": 60,
+        "3005": 10,
+        "3006": 0,
+        "701": 0,
+        "3009": 0,
+        "19009": 20
+      }
+    },
+    {
+      "min_dist": 10,
+      "weights": {
+        "3000": 20,
+        "3003": 0,
+        "3005": 25,
+        "3006": 5,
+        "701": 0,
+        "3009": 0,
+        "19009": 50
+      }
+    },
+    {
+      "min_dist": 5.2,
+      "weights": {
+        "3000": 40,
+        "3003": 0,
+        "3005": 35,
+        "3006": 20,
+        "701": 5,
+        "3009": 0,
+        "19009": 0
+      }
+    },
+    {
+      "min_dist": 1.5,
+      "weights": {
+        "3000": 35,
+        "3003": 0,
+        "3005": 35,
+        "3006": 5,
+        "701": 25,
+        "3009": 0,
+        "19009": 0
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 15,
+        "3003": 0,
+        "3005": 15,
+        "3006": 30,
+        "701": 10,
+        "3009": 30,
+        "19009": 0
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 70,
+    "3003": 70,
+    "3005": 70,
+    "3006": 70,
+    "3009": 70,
+    "3001": 70,
+    "3002": 70,
+    "3004": 70,
+    "3010": 70,
+    "19009": 70,
+    "701": 70,
+    "3007": 0,
+    "3008": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 57,
+    "strafe_left": 702,
+    "strafe_right": 703,
+    "strafe_weight": 29,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 14,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "death": 2200,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 5.2
+    },
+    "3003": {
+      "min": 8.0,
+      "max": 13.5
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 4.1
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 1.5
+    },
+    "3007": {
+      "min": 3.1,
+      "max": 4.6
+    },
+    "3008": {
+      "min": 3.2,
+      "max": 6.2
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 2.0
+    },
+    "3011": {
+      "min": 8.0,
+      "max": 12.0
+    },
+    "13000": {
+      "min": 0.0,
+      "max": 4.2
+    },
+    "13002": {
+      "min": 0.0,
+      "max": 3.5
+    },
+    "13003": {
+      "min": 0.0,
+      "max": 2.6
+    },
+    "13004": {
+      "min": 0.0,
+      "max": 3.8
+    }
+  },
+  "reposition_from_root": true,
+  "rear_attacks": {
+    "weights": {
+      "3007": 10,
+      "3008": 10
+    },
+    "max_dist": 7.2,
+    "chance": 60,
+    "comment": "Source rear attacks (signed/rear ranges); equal weights approximate source rear-only acts. Chosen instead of turning when target is behind (>120deg) and within max_dist."
+  },
+  "low_hp_variant": {
+    "below_hp": 0.3,
+    "offset": 1000000,
+    "comment": "Source SpEffect5401 limp state: converted limp clips 1000000/1000200-203/1000602-605/1003000-1003004 replace normal clips below 30% HP (threshold approximated); limp never runs."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

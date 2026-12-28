@@ -1,0 +1,61 @@
+{
+  "id": "ds1.armoredtusk",
+  "display_name": "Armored Tusk",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9534",
+    "npc_param": 95340000,
+    "think_param": 95340000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Armored Tusk",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c3460",
+    "npc_param": 346000,
+    "think_param": 346000,
+    "battle_goal": 346000,
+    "behavior_variation": 34600
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9534-20261116-111403-509654",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Armored Tusk: original model/rig/clips and FMOD cues, source attack clips with reviewed ranges and provisional weights (charge 3008 at range). Built 2026-11-16, not yet tested in game; original FXR1 visuals missing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "texture_sources": [
+      "c3469"
+    ]
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 5.0,
+    "role": "enemy",
+    "weight": 1,
+    "source_progression": "Anor Londo approach / Duke's Archives gate; armored boar",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "enemy",
+  "origin": "import",
+  "open_arena": false,
+  "weak_rear": {
+    "arc_deg": 120,
+    "other_rate": 0.3333,
+    "comment": "DSR NpcParam 346000 weakPartsDamageRate 3.0 (rear) with def_phys 248 armour elsewhere; owner 2026-12-08: little damage unless you hit its butt"
+  }
+}

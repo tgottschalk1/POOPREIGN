@@ -1,0 +1,3737 @@
+{
+  "comment": "Minecraft import roster (MINECRAFT_IMPORT_PROGRESS.md). Reference: Java Edition 26.3 (owner's install). Model/texture/state names are the game's own classes and resources; clips are sampled from the model's setupAnim by tools/minecraft/mc_extract.py.",
+  "version": "26.3",
+  "mobs": {
+    "zombie": {
+      "name": "Zombie",
+      "dst": "c8500",
+      "folder": "Zombie",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.zombie.Zombie",
+      "layer": "minecraft:zombie#main",
+      "model_class": "net.minecraft.client.model.monster.zombie.ZombieModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.ZombieRenderState",
+      "texture": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "humanoid": true,
+      "wander_speed_bt": 0.1166,
+      "chase_speed_bt": 0.1166,
+      "swing_ticks": 6,
+      "spawn_distance_m": 8.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Zombie.createAttributes / EntityType (McLab entity), MeleeAttackGoal + ZombieAttackGoal bytecode; measured in McRefLab (data/reference/minecraft/zombie.json): 2.33 b/s, first hit at 1.29 m, 20-tick interval, knockback 0.4 b/t",
+        "health": 20,
+        "damage": 3,
+        "armor": 2,
+        "width": 0.6,
+        "height": 1.95,
+        "eye_height": 1.74,
+        "follow_range": 35,
+        "movement_speed": 0.23,
+        "speed_bt": 0.1166,
+        "attack_reach": 0.8283,
+        "reach_m": 1.43,
+        "attack_interval_ticks": 20,
+        "swing_ticks": 6,
+        "target_interval": 10,
+        "look_at_player_range": 8,
+        "stroll_interval": 120,
+        "knockback_m": 0.9,
+        "turn_deg_s": 360
+      },
+      "sounds": {
+        "ambient": "entity.zombie.ambient",
+        "hurt": "entity.zombie.hurt",
+        "death": "entity.zombie.death",
+        "step": "entity.zombie.step"
+      },
+      "reference_fields": [],
+      "clip_plan": "humanoid",
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 3,
+          "forward": 0.715,
+          "radius": 0.86,
+          "knockback": 0.9
+        }
+      ]
+    },
+    "creeper": {
+      "name": "Creeper",
+      "dst": "c8501",
+      "folder": "Creeper",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.Creeper",
+      "layer": "minecraft:creeper#main",
+      "model_class": "net.minecraft.client.model.monster.creeper.CreeperModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.CreeperRenderState",
+      "texture": "assets/minecraft/textures/entity/creeper/creeper.png",
+      "clip_plan": "creeper",
+      "wander_speed_bt": 0.0881,
+      "chase_speed_bt": 0.1376,
+      "spawn_distance_m": 10.0,
+      "sounds": {
+        "hurt": "entity.creeper.hurt",
+        "death": "entity.creeper.death",
+        "primed": "entity.creeper.primed",
+        "explode": "entity.generic.explode"
+      },
+      "sound_pitch": {
+        "primed": [
+          0.5,
+          0.5
+        ],
+        "explode": [
+          0.56,
+          0.84
+        ]
+      },
+      "sound_volume": {
+        "explode": 1.0
+      },
+      "attacks": [
+        {
+          "name": "explosion tier 0",
+          "judge": 110,
+          "clips": [
+            "Explode0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 35.45,
+          "forward": 0.0,
+          "radius": 1.5,
+          "knockback": 2.5
+        },
+        {
+          "name": "explosion tier 1",
+          "judge": 111,
+          "clips": [
+            "Explode1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 22.33,
+          "forward": 0.0,
+          "radius": 3.0,
+          "knockback": 1.8
+        },
+        {
+          "name": "explosion tier 2",
+          "judge": 112,
+          "clips": [
+            "Explode2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 11.83,
+          "forward": 0.0,
+          "radius": 4.5,
+          "knockback": 1.0
+        },
+        {
+          "name": "explosion tier 3",
+          "judge": 113,
+          "clips": [
+            "Explode3"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 3.95,
+          "forward": 0.0,
+          "radius": 6.0,
+          "knockback": 0.4
+        }
+      ],
+      "reference_fields": [
+        "swell",
+        "oldSwell",
+        "maxSwell",
+        "explosionRadius"
+      ],
+      "gameplay": {
+        "comment": "Minecraft 26.3: Creeper.registerGoals / SwellGoal / tick / explodeCreeper, CreeperRenderer, ExplosionDamageCalculator bytecode; McLab entity; measured (data/reference/minecraft/creeper.json): chase 2.75 b/s, stroll 1.76 b/s, swell starts < 3 m, explodes 29 ticks later",
+        "health": 20,
+        "width": 0.6,
+        "height": 1.7,
+        "follow_range": 16,
+        "movement_speed": 0.25,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 20,
+        "swing_ticks": 6,
+        "look_at_player_range": 8,
+        "stroll_interval": 120,
+        "max_swell": 30,
+        "explosion_radius": 3,
+        "swell_start_sq": 9,
+        "swell_stop_sq": 49,
+        "turn_deg_s": 360,
+        "explode_tiers": [
+          1.5,
+          3.0,
+          4.5,
+          6.0
+        ],
+        "damage": 0
+      }
+    },
+    "skeleton": {
+      "name": "Skeleton",
+      "dst": "c8502",
+      "folder": "Skeleton",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.skeleton.Skeleton",
+      "layer": "minecraft:skeleton#main",
+      "model_class": "net.minecraft.client.model.monster.skeleton.SkeletonModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.SkeletonRenderState",
+      "texture": "assets/minecraft/textures/entity/skeleton/skeleton.png",
+      "clip_plan": "skeleton",
+      "reference_fields": [
+        "useItemRemaining"
+      ],
+      "wander_speed_bt": 0.1376,
+      "chase_speed_bt": 0.1376,
+      "strafe_speed_bt": 0.0973,
+      "spawn_distance_m": 10.0,
+      "held": [
+        {
+          "part": "right_arm",
+          "hand": "right",
+          "variants": [
+            "bow",
+            "bow_pulling_0",
+            "bow_pulling_1",
+            "bow_pulling_2"
+          ]
+        }
+      ],
+      "sounds": {
+        "ambient": "entity.skeleton.ambient",
+        "hurt": "entity.skeleton.hurt",
+        "death": "entity.skeleton.death",
+        "step": "entity.skeleton.step",
+        "shoot": "entity.skeleton.shoot"
+      },
+      "sound_pitch": {
+        "shoot": [
+          0.833,
+          1.25
+        ]
+      },
+      "attacks": [
+        {
+          "name": "arrow",
+          "kind": "impact",
+          "projectile": "arrow",
+          "impact": "arrow",
+          "damage": 3.5,
+          "comment": "AbstractSkeleton.performRangedAttack -> AbstractArrow (base damage 2 x speed 1.6, measured 3-4 on Normal): flies in lab::mc_fx, the impact host delivers the native hit; owner 2026-12-13: no homing (Elden Ring arrow behaviour: aimed at release, straight ballistic flight, dodgeable)"
+        }
+      ],
+      "gameplay": {
+        "comment": "Minecraft 26.3: AbstractSkeleton.registerGoals / reassessWeaponGoal / performRangedAttack, RangedBowAttackGoal, AbstractArrow; measured (data/reference/minecraft/skeleton.json): chase 2.75 b/s, strafe 1.95 b/s, draw 20 ticks then 40-tick interval, arrows 1.6 b/t, 3-4 damage",
+        "health": 20,
+        "width": 0.6,
+        "height": 1.99,
+        "follow_range": 16,
+        "movement_speed": 0.25,
+        "attack_reach": 0.8283,
+        "look_at_player_range": 8,
+        "stroll_interval": 120,
+        "attack_radius": 15,
+        "attack_interval_ticks": 40,
+        "draw_ticks": 20,
+        "arrow_speed": 1.6,
+        "arrow_inaccuracy": 6,
+        "turn_deg_s": 360,
+        "damage": 0,
+        "eye_height": 1.74
+      }
+    },
+    "impact": {
+      "name": "Minecraft Impact",
+      "dst": "c8519",
+      "folder": "Impact",
+      "kind": "enemy",
+      "size": "human",
+      "host": true,
+      "entity": "(Boss Lab helper)",
+      "layer": "minecraft:zombie#main",
+      "texture": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "comment": "Invisible native damage host for Minecraft projectiles (tools/minecraft/mc_impact_host.py): the DLL sets it down where a projectile meets the player and plays that projectile's strike clip.",
+      "spawn_distance_m": 8.0,
+      "gameplay": {
+        "comment": "host body: no lock-on, not hittable; it stands stand_off_m back along the flight (its 0.3 m fitted capsules shoved the player when it was set down on them, 2026-10-18) and its attack spheres sit that far in front of its chest",
+        "health": 40000,
+        "width": 0.002,
+        "height": 0.002,
+        "turn_deg_s": 0,
+        "eye_height": 1.0,
+        "stand_off_m": 1.6
+      },
+      "sounds": {},
+      "attacks": [
+        {
+          "name": "arrow",
+          "judge": 10,
+          "kind": "melee",
+          "clips": [
+            "StrikeArrow"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 3.5,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "comment": "AbstractArrow.onHitEntity: ceil(2.0 x 1.6 b/t) on Normal, measured 3-4 (data/reference/minecraft/skeleton.json)",
+          "forward": 1.6
+        },
+        {
+          "name": "bolt",
+          "judge": 11,
+          "kind": "melee",
+          "clips": [
+            "StrikeBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 4,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "comment": "Pillager crossbow arrow (CrossbowItem power 1.6, base 2): 3-5 on Normal",
+          "forward": 1.6
+        },
+        {
+          "name": "fang",
+          "judge": 12,
+          "kind": "melee",
+          "clips": [
+            "StrikeFang"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 6,
+          "radius": 0.6,
+          "knockback": 0.2,
+          "comment": "EvokerFangs.dealDamageTo: 6 magic",
+          "forward": 1.6
+        },
+        {
+          "name": "wither_skull",
+          "judge": 13,
+          "kind": "melee",
+          "clips": [
+            "StrikeWitherSkull"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 8,
+          "radius": 0.7,
+          "knockback": 0.6,
+          "comment": "WitherSkull.onHitEntity: 8 on Normal (+ Wither II 10 s, not ported)",
+          "forward": 1.6
+        },
+        {
+          "name": "dragon_breath_strong",
+          "judge": 14,
+          "kind": "melee",
+          "clips": [
+            "StrikeDragonBreathStrong"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 12,
+          "radius": 0.7,
+          "knockback": 0.0,
+          "forward": 1.6,
+          "comment": "DragonFireball cloud: Harming II (12) every 20 ticks"
+        },
+        {
+          "name": "dragon_breath",
+          "judge": 15,
+          "kind": "melee",
+          "clips": [
+            "StrikeDragonBreath"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 6,
+          "radius": 0.7,
+          "knockback": 0.0,
+          "forward": 1.6,
+          "comment": "SittingFlaming breath cloud: Harming (6) every 20 ticks"
+        },
+        {
+          "name": "dragon_head",
+          "judge": 16,
+          "kind": "melee",
+          "clips": [
+            "StrikeDragonHead"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 10,
+          "radius": 0.7,
+          "knockback": 1.5,
+          "forward": 1.6,
+          "comment": "EnderDragon head contact: 10"
+        },
+        {
+          "name": "dragon_wing",
+          "judge": 17,
+          "kind": "melee",
+          "clips": [
+            "StrikeDragonWing"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage": 5,
+          "radius": 0.7,
+          "knockback": 2.5,
+          "forward": 1.6,
+          "comment": "EnderDragon wings: knock back + 5 while not sitting"
+        },
+        {
+          "name": "vh_troll_throw_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhTrollThrowProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 350,
+          "element": "physical",
+          "radius": 0.65,
+          "knockback": 1.5,
+          "forward": 1.6,
+          "comment": "Valheim troll_throw (Troll): weapon damage x7",
+          "judge": 18
+        },
+        {
+          "name": "vh_greydwarf_throw_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhGreydwarfThrowProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 70,
+          "element": "physical",
+          "radius": 0.65,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "Valheim Greydwarf_throw (Greydwarf): weapon damage x7",
+          "judge": 19
+        },
+        {
+          "name": "vh_draugr_bow_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhDraugrBowProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 288,
+          "element": "physical",
+          "radius": 0.65,
+          "knockback": 0.45,
+          "forward": 1.6,
+          "comment": "Valheim draugr_bow (Draugr Archer): weapon damage x6",
+          "judge": 20
+        },
+        {
+          "name": "vh_dragon_ice_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhDragonIceProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1150,
+          "element": "magic",
+          "radius": 0.65,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "Valheim dragon_spit_shotgun (Moder): weapon damage x5",
+          "judge": 21
+        },
+        {
+          "name": "vh_gdking_root_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhGdkingRootProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 245,
+          "element": "physical",
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Valheim gd_king_shoot (The Elder): weapon damage x7",
+          "judge": 22
+        },
+        {
+          "name": "vh_bonemass_aoe",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhBonemassAoe"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 78,
+          "element": "physical",
+          "radius": 0.7,
+          "knockback": 0.0,
+          "forward": 1.6,
+          "comment": "Valheim bonemass_attack_aoe (Bonemass) area: x6 per hit",
+          "judge": 23
+        },
+        {
+          "name": "vh_bonemass_throw_projectile",
+          "kind": "melee",
+          "clips": [
+            "StrikeVhBonemassThrowProjectile"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 0,
+          "element": "physical",
+          "radius": 0.65,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "Valheim bonemass_attack_throw (Bonemass): weapon damage x6",
+          "judge": 24
+        },
+        {
+          "name": "hd2_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2TrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Trooper conscript_smg: projectile 35 x5",
+          "judge": 25
+        },
+        {
+          "name": "hd2_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2TrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Trooper HE grenade: 200 x1 x5",
+          "judge": 26
+        },
+        {
+          "name": "hd2_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2TrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Trooper HE grenade: 200 x0.55 x5",
+          "judge": 27
+        },
+        {
+          "name": "hd2_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2TrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Trooper HE grenade: 200 x0.25 x5",
+          "judge": 28
+        },
+        {
+          "name": "hd2_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2DevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Devastator soldier_standard_rifle: projectile 35 x5",
+          "judge": 29
+        },
+        {
+          "name": "hd2_rocket_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2RocketDevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Rocket Devastator soldier_standard_rifle: projectile 35 x5",
+          "judge": 30
+        },
+        {
+          "name": "hd2_heavy_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HeavyDevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Heavy Devastator soldier_machinegun: projectile 35 x5",
+          "judge": 31
+        },
+        {
+          "name": "hd2_commissar_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CommissarBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Commissar conscript_handgun: projectile 35 x5",
+          "judge": 32
+        },
+        {
+          "name": "hd2_commissar_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CommissarGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Commissar HE grenade: 200 x1 x5",
+          "judge": 33
+        },
+        {
+          "name": "hd2_commissar_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CommissarGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Commissar HE grenade: 200 x0.55 x5",
+          "judge": 34
+        },
+        {
+          "name": "hd2_commissar_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CommissarGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Commissar HE grenade: 200 x0.25 x5",
+          "judge": 35
+        },
+        {
+          "name": "hd2_hulk_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HulkBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Hulk Bruiser 0x5b596a4d21bc91a3: projectile 60 x5",
+          "judge": 36
+        },
+        {
+          "name": "hd2_claw_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ClawTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Claw Trooper HE grenade: 200 x1 x5",
+          "judge": 37
+        },
+        {
+          "name": "hd2_claw_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ClawTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Claw Trooper HE grenade: 200 x0.55 x5",
+          "judge": 38
+        },
+        {
+          "name": "hd2_claw_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ClawTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Claw Trooper HE grenade: 200 x0.25 x5",
+          "judge": 39
+        },
+        {
+          "name": "hd2_shotgun_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ShotgunTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 200,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.1,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Shotgun Trooper 0x8f3a6de385966f9e: projectile 40 x5",
+          "judge": 40
+        },
+        {
+          "name": "hd2_shotgun_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ShotgunTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Shotgun Trooper HE grenade: 200 x1 x5",
+          "judge": 41
+        },
+        {
+          "name": "hd2_shotgun_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ShotgunTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Shotgun Trooper HE grenade: 200 x0.55 x5",
+          "judge": 42
+        },
+        {
+          "name": "hd2_shotgun_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ShotgunTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Shotgun Trooper HE grenade: 200 x0.25 x5",
+          "judge": 43
+        },
+        {
+          "name": "hd2_scout_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ScoutTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Scout Trooper conscript_smg: projectile 35 x5",
+          "judge": 44
+        },
+        {
+          "name": "hd2_scout_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ScoutTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Scout Trooper HE grenade: 200 x1 x5",
+          "judge": 45
+        },
+        {
+          "name": "hd2_scout_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ScoutTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Scout Trooper HE grenade: 200 x0.55 x5",
+          "judge": 46
+        },
+        {
+          "name": "hd2_scout_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ScoutTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Scout Trooper HE grenade: 200 x0.25 x5",
+          "judge": 47
+        },
+        {
+          "name": "hd2_pyro_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2PyroTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Pyro Trooper HE grenade: 200 x1 x5",
+          "judge": 48
+        },
+        {
+          "name": "hd2_pyro_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2PyroTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Pyro Trooper HE grenade: 200 x0.55 x5",
+          "judge": 49
+        },
+        {
+          "name": "hd2_pyro_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2PyroTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Pyro Trooper HE grenade: 200 x0.25 x5",
+          "judge": 50
+        },
+        {
+          "name": "hd2_jet_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Trooper conscript_smg: projectile 35 x5",
+          "judge": 51
+        },
+        {
+          "name": "hd2_jet_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Trooper HE grenade: 200 x1 x5",
+          "judge": 52
+        },
+        {
+          "name": "hd2_jet_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Trooper HE grenade: 200 x0.55 x5",
+          "judge": 53
+        },
+        {
+          "name": "hd2_jet_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Trooper HE grenade: 200 x0.25 x5",
+          "judge": 54
+        },
+        {
+          "name": "hd2_pyro_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2PyroTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "fire",
+          "radius": 0.6,
+          "knockback": 0.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Pyro Trooper conscript_flamer: projectile 60 x5",
+          "judge": 55
+        },
+        {
+          "name": "hd2_scout_strider_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ScoutStriderBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Scout Strider 0x2a346bf4552997e2: projectile 60 x5",
+          "judge": 56
+        },
+        {
+          "name": "hd2_hulk_scorcher_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HulkScorcherBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "fire",
+          "radius": 0.6,
+          "knockback": 0.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Hulk Assault (saw) 0xf2b4a99d1b0e40c8: projectile 60 x5",
+          "judge": 57
+        },
+        {
+          "name": "hd2_hulk_bruiser_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HulkBruiserBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Hulk Bruiser 0x5b596a4d21bc91a3: projectile 60 x5",
+          "judge": 58
+        },
+        {
+          "name": "hd2_hulk_obliterator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HulkObliteratorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 1.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Hulk Obliterator 0x8a4de24951a1726d: projectile 30 x5",
+          "judge": 59
+        },
+        {
+          "name": "hd2_hulk_firebomber_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HulkFirebomberBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "fire",
+          "radius": 0.6,
+          "knockback": 0.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Hulk Firebomber 0xf2b4a99d1b0e40c8: projectile 60 x5",
+          "judge": 60
+        },
+        {
+          "name": "hd2_jet_berserker_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetBerserkerGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 650,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Berserker HE grenade: 130 x1 x5",
+          "judge": 61
+        },
+        {
+          "name": "hd2_jet_berserker_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetBerserkerGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 358,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Berserker HE grenade: 130 x0.55 x5",
+          "judge": 62
+        },
+        {
+          "name": "hd2_jet_berserker_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetBerserkerGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 162,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Berserker HE grenade: 130 x0.25 x5",
+          "judge": 63
+        },
+        {
+          "name": "hd2_jet_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetDevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Devastator soldier_standard_rifle: projectile 35 x5",
+          "judge": 64
+        },
+        {
+          "name": "hd2_jet_devastator_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetDevastatorGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 650,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Devastator HE grenade: 130 x1 x5",
+          "judge": 65
+        },
+        {
+          "name": "hd2_jet_devastator_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetDevastatorGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 358,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Devastator HE grenade: 130 x0.55 x5",
+          "judge": 66
+        },
+        {
+          "name": "hd2_jet_devastator_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetDevastatorGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 162,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Devastator HE grenade: 130 x0.25 x5",
+          "judge": 67
+        },
+        {
+          "name": "hd2_jet_commissar_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetCommissarBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Commissar conscript_handgun: projectile 35 x5",
+          "judge": 68
+        },
+        {
+          "name": "hd2_jet_commissar_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetCommissarGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Commissar HE grenade: 200 x1 x5",
+          "judge": 69
+        },
+        {
+          "name": "hd2_jet_commissar_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetCommissarGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Commissar HE grenade: 200 x0.55 x5",
+          "judge": 70
+        },
+        {
+          "name": "hd2_jet_commissar_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetCommissarGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Commissar HE grenade: 200 x0.25 x5",
+          "judge": 71
+        },
+        {
+          "name": "hd2_jet_claw_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetClawTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Claw Trooper conscript_handgun: projectile 35 x5",
+          "judge": 72
+        },
+        {
+          "name": "hd2_jet_claw_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetClawTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Claw Trooper HE grenade: 200 x1 x5",
+          "judge": 73
+        },
+        {
+          "name": "hd2_jet_claw_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetClawTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Claw Trooper HE grenade: 200 x0.55 x5",
+          "judge": 74
+        },
+        {
+          "name": "hd2_jet_claw_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetClawTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Claw Trooper HE grenade: 200 x0.25 x5",
+          "judge": 75
+        },
+        {
+          "name": "hd2_jet_hulk_bruiser_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkBruiserBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Bruiser 0x5b596a4d21bc91a3: projectile 60 x5",
+          "judge": 76
+        },
+        {
+          "name": "hd2_jet_hulk_bruiser_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkBruiserGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 2500,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Bruiser HE grenade: 500 x1 x5",
+          "judge": 77
+        },
+        {
+          "name": "hd2_jet_hulk_bruiser_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkBruiserGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1375,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Bruiser HE grenade: 500 x0.55 x5",
+          "judge": 78
+        },
+        {
+          "name": "hd2_jet_hulk_bruiser_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkBruiserGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 625,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Bruiser HE grenade: 500 x0.25 x5",
+          "judge": 79
+        },
+        {
+          "name": "hd2_jet_hulk_scorcher_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkScorcherBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "fire",
+          "radius": 0.6,
+          "knockback": 0.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Scorcher 0xf2b4a99d1b0e40c8: projectile 60 x5",
+          "judge": 80
+        },
+        {
+          "name": "hd2_jet_hulk_scorcher_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkScorcherGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 2500,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Scorcher HE grenade: 500 x1 x5",
+          "judge": 81
+        },
+        {
+          "name": "hd2_jet_hulk_scorcher_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkScorcherGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1375,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Scorcher HE grenade: 500 x0.55 x5",
+          "judge": 82
+        },
+        {
+          "name": "hd2_jet_hulk_scorcher_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2JetHulkScorcherGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 625,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Jet Brigade Hulk Scorcher HE grenade: 500 x0.25 x5",
+          "judge": 83
+        },
+        {
+          "name": "hd2_incineration_trooper_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2IncinerationTrooperBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Incineration Corps Trooper conscript_smg: projectile 35 x5",
+          "judge": 84
+        },
+        {
+          "name": "hd2_incineration_trooper_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2IncinerationTrooperGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1500,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Incineration Corps Trooper HE grenade: 300 x1 x5",
+          "judge": 85
+        },
+        {
+          "name": "hd2_incineration_trooper_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2IncinerationTrooperGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 825,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.55,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Incineration Corps Trooper HE grenade: 300 x0.55 x5",
+          "judge": 86
+        },
+        {
+          "name": "hd2_incineration_trooper_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2IncinerationTrooperGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 375,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.25,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Incineration Corps Trooper HE grenade: 300 x0.25 x5",
+          "judge": 87
+        },
+        {
+          "name": "hd2_conflagration_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ConflagrationDevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 150,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Conflagration Devastator soldier_machinegun_flm: projectile 30 x5",
+          "judge": 88
+        },
+        {
+          "name": "hd2_ic_shield_devastator_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2IcShieldDevastatorBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 60,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.1,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Incineration Corps Shield Devastator 0x0db407ede5603524: projectile 12 x5",
+          "judge": 89
+        },
+        {
+          "name": "hd2_cyborg_elite_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CyborgEliteBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 225,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Cyborg Elite 0x67381f685e9b69a8: projectile 45 x5",
+          "judge": 90
+        },
+        {
+          "name": "hd2_cyborg_elite_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CyborgEliteGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Cyborg Elite HE grenade: 200 x1 x5",
+          "judge": 91
+        },
+        {
+          "name": "hd2_cyborg_elite_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CyborgEliteGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Cyborg Elite HE grenade: 200 x0.55 x5",
+          "judge": 92
+        },
+        {
+          "name": "hd2_cyborg_elite_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CyborgEliteGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Cyborg Elite HE grenade: 200 x0.25 x5",
+          "judge": 93
+        },
+        {
+          "name": "hd2_rocket_strider_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2RocketStriderBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Rocket Strider 0x2a346bf4552997e2: projectile 60 x5",
+          "judge": 94
+        },
+        {
+          "name": "hd2_cyborg_rusher_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2CyborgRusherBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 50,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.1,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Cyborg Rusher 0x543ad246bcb333d4: projectile 10 x5",
+          "judge": 95
+        },
+        {
+          "name": "hd2_war_strider_grenade_0",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2WarStriderGrenade0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 1000,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 2.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 War Strider HE grenade: 200 x1 x5",
+          "judge": 96
+        },
+        {
+          "name": "hd2_war_strider_grenade_1",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2WarStriderGrenade1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 550,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 1.47,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 War Strider HE grenade: 200 x0.55 x5",
+          "judge": 97
+        },
+        {
+          "name": "hd2_war_strider_grenade_2",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2WarStriderGrenade2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 250,
+          "element": "fire",
+          "radius": 0.9,
+          "knockback": 0.67,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 War Strider HE grenade: 200 x0.25 x5",
+          "judge": 98
+        },
+        {
+          "name": "hd2_factory_strider_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2FactoryStriderBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 100,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Factory Strider 0x356de4a7808ef3e3: projectile 20 x5",
+          "judge": 99
+        },
+        {
+          "name": "hd2_annihilator_tank_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2AnnihilatorTankBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 7500,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 1.5,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Annihilator Tank cyborg_tank_turret_heavycannon: projectile 1500 x5",
+          "judge": 100
+        },
+        {
+          "name": "hd2_shredder_tank_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2ShredderTankBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Shredder Tank cyborg_tank_turret_autocannons: projectile 60 x5",
+          "judge": 101
+        },
+        {
+          "name": "hd2_gunship_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2GunshipBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Gunship 0x2d62a25f36c08f33: projectile 60 x5",
+          "judge": 102
+        },
+        {
+          "name": "hd2_aa_emplacement_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2AaEmplacementBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 400,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Anti-Air Emplacement cyborg_turret_autocannons: projectile 80 x5",
+          "judge": 103
+        },
+        {
+          "name": "hd2_hmg_emplacement_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2HmgEmplacementBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 HMG Emplacement cyborg_emplacement_hmg: projectile 60 x5",
+          "judge": 104
+        },
+        {
+          "name": "hd2_mg_emplacement_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2MgEmplacementBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 175,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 MG Emplacement cyborg_emplacement_mg: projectile 35 x5",
+          "judge": 105
+        },
+        {
+          "name": "hd2_bunker_hmg_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2BunkerHmgBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 300,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 0.75,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 Bunker HMG Turret cyborg_turret_command_bunker_hmg: projectile 60 x5",
+          "judge": 106
+        },
+        {
+          "name": "hd2_war_strider_bolt",
+          "kind": "melee",
+          "clips": [
+            "StrikeHd2WarStriderBolt"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 400,
+          "element": "physical",
+          "radius": 0.6,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "HELLDIVERS 2 War Strider 0x9ab036439f74c115: projectile 80 x5",
+          "judge": 107
+        }
+      ]
+    },
+    "spider": {
+      "name": "Spider",
+      "dst": "c8503",
+      "folder": "Spider",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.spider.Spider",
+      "layer": "minecraft:spider#main",
+      "model_class": "net.minecraft.client.model.monster.spider.SpiderModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.LivingEntityRenderState",
+      "texture": "assets/minecraft/textures/entity/spider/spider.png",
+      "eyes": "assets/minecraft/textures/entity/spider/spider_eyes.png",
+      "clip_plan": "spider",
+      "death_flip": 180.0,
+      "wander_speed_bt": 0.127,
+      "chase_speed_bt": 0.1984,
+      "swing_ticks": 8,
+      "spawn_distance_m": 9.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Spider.registerGoals (3 LeapAtTargetGoal 0.4, 4 SpiderAttackGoal = MeleeAttackGoal(1.0), 5 stroll 0.8, 6 look; targets HurtBy, SpiderTargetGoal = nearest player while dark), Spider.createAttributes; measured (data/reference/minecraft/spider.json): chase max 3.97 b/s (= 2.204 x (0.3 x 1.0)^2 b/t, the median 2.50 includes leaps and stops), 2 damage, 30-tick hits, swing 8",
+        "health": 16,
+        "damage": 2,
+        "width": 1.4,
+        "height": 0.9,
+        "eye_height": 0.65,
+        "follow_range": 16,
+        "movement_speed": 0.3,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 20,
+        "swing_ticks": 8,
+        "look_at_player_range": 8,
+        "stroll_interval": 120,
+        "leap_min_sq": 4,
+        "leap_max_sq": 16,
+        "turn_deg_s": 360,
+        "leap_ticks": 11
+      },
+      "sounds": {
+        "ambient": "entity.spider.ambient",
+        "hurt": "entity.spider.hurt",
+        "death": "entity.spider.death",
+        "step": "entity.spider.step"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 2,
+          "forward": 1.0,
+          "radius": 0.9,
+          "knockback": 0.9
+        }
+      ]
+    },
+    "enderman": {
+      "name": "Enderman",
+      "dst": "c8504",
+      "folder": "Enderman",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.Enderman",
+      "layer": "minecraft:enderman#main",
+      "model_class": "net.minecraft.client.model.monster.enderman.EndermanModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.EndermanRenderState",
+      "texture": "assets/minecraft/textures/entity/enderman/enderman.png",
+      "eyes": "assets/minecraft/textures/entity/enderman/enderman_eyes.png",
+      "clip_plan": "enderman",
+      "wander_speed_bt": 0.1984,
+      "chase_speed_bt": 0.446,
+      "swing_ticks": 8,
+      "spawn_distance_m": 10.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Enderman.registerGoals (1 FreezeWhenLookedAt, 2 MeleeAttack(1.0), 7 stroll, 8 look; targets 1 LookForPlayer (stare 0.025 / distance, aggro after adjustedTickDelay(5), teleport away when stared at inside 4 blocks, teleportTowards beyond 16 every 30), 2 HurtByTarget), setTarget (+0.15 speed, creepy), teleport (+-32 x/z, +-32 y) / teleportTowards (16 toward, +-4), hurtServer (projectiles teleport; melee does not), anger toward a player does not time out; measured (data/reference/minecraft/enderman.json): angry chase 8.24-8.92 b/s (= 2.204 x 0.45^2 b/t), 7 damage, 20-tick hits, swing 8",
+        "health": 40,
+        "damage": 7,
+        "width": 0.6,
+        "height": 2.9,
+        "eye_height": 2.55,
+        "follow_range": 64,
+        "movement_speed": 0.3,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 20,
+        "swing_ticks": 8,
+        "look_at_player_range": 8,
+        "stroll_interval": 120,
+        "stare_threshold": 0.025,
+        "teleport_range": 32,
+        "teleport_arena_m": 20,
+        "turn_deg_s": 360,
+        "lock_radius_m": 0.45,
+        "lock_radius_per_m": 0.01
+      },
+      "sounds": {
+        "ambient": "entity.enderman.ambient",
+        "scream": "entity.enderman.scream",
+        "stare": "entity.enderman.stare",
+        "hurt": "entity.enderman.hurt",
+        "death": "entity.enderman.death",
+        "teleport": "entity.enderman.teleport"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 7,
+          "forward": 0.715,
+          "radius": 0.86,
+          "knockback": 0.9
+        }
+      ]
+    },
+    "vindicator": {
+      "name": "Vindicator",
+      "dst": "c8506",
+      "folder": "Vindicator",
+      "model_class": "net.minecraft.client.model.monster.illager.IllagerModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.IllagerRenderState",
+      "clip_plan": "illager",
+      "size": "human",
+      "kind": "enemy",
+      "illager": "vindicator",
+      "entity": "net.minecraft.world.entity.monster.illager.Vindicator",
+      "layer": "minecraft:vindicator#main",
+      "texture": "assets/minecraft/textures/entity/illager/vindicator.png",
+      "held": [
+        {
+          "part": "right_arm",
+          "hand": "right",
+          "variants": [
+            "iron_axe"
+          ]
+        }
+      ],
+      "wander_speed_bt": 0.0972,
+      "chase_speed_bt": 0.27,
+      "swing_ticks": 8,
+      "spawn_distance_m": 10.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Vindicator.registerGoals (4 VindicatorMeleeAttackGoal = MeleeAttackGoal(1.0), 8 stroll 0.6, 9 LookAtPlayer(3), 10 LookAtPlayer(Mob 8); targets HurtBy(Raider), NearestAttackableTarget(Player)), getArmPose (ATTACKING while aggressive, else CROSSED), the axe drawn only while aggressive; measured (data/reference/minecraft/vindicator.json): chase 5.40 b/s (= 2.204 x 0.35^2 b/t), 13 damage (5 + iron axe), swing 8",
+        "health": 24,
+        "damage": 13,
+        "width": 0.6,
+        "height": 1.95,
+        "eye_height": 1.6575,
+        "follow_range": 12,
+        "movement_speed": 0.35,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 30,
+        "swing_ticks": 8,
+        "look_at_player_range": 3,
+        "stroll_interval": 120,
+        "turn_deg_s": 360,
+        "attack_windup_ticks": 10
+      },
+      "sounds": {
+        "ambient": "entity.vindicator.ambient",
+        "hurt": "entity.vindicator.hurt",
+        "death": "entity.vindicator.death"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 13,
+          "forward": 0.715,
+          "radius": 0.86,
+          "knockback": 0.9
+        }
+      ]
+    },
+    "pillager": {
+      "name": "Pillager",
+      "dst": "c8505",
+      "folder": "Pillager",
+      "model_class": "net.minecraft.client.model.monster.illager.IllagerModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.IllagerRenderState",
+      "clip_plan": "illager",
+      "size": "human",
+      "kind": "enemy",
+      "illager": "pillager",
+      "entity": "net.minecraft.world.entity.monster.illager.Pillager",
+      "layer": "minecraft:pillager#main",
+      "texture": "assets/minecraft/textures/entity/illager/pillager.png",
+      "held": [
+        {
+          "part": "right_arm",
+          "hand": "right",
+          "variants": [
+            "crossbow",
+            "crossbow_pulling_0",
+            "crossbow_pulling_1",
+            "crossbow_pulling_2",
+            "crossbow_arrow"
+          ]
+        }
+      ],
+      "wander_speed_bt": 0.0972,
+      "chase_speed_bt": 0.27,
+      "charge_ticks": 25,
+      "spawn_distance_m": 12.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Pillager.registerGoals (3 RangedCrossbowAttackGoal(1.0, 8): approach beyond 8 blocks or unseen < 5 ticks, path every 20-40 ticks, charge 25 ticks (CrossbowItem.getChargeDuration), hold 20 + random 20, shoot; 8 stroll 0.6, 9 LookAtPlayer(15)), getArmPose (CROSSBOW_CHARGE / CROSSBOW_HOLD), performCrossbowAttack(power 1.6, inaccuracy 14 - 4 x 2); measured (data/reference/minecraft/pillager.json): chase 5.40 b/s, shots from 7.6 m every 50-58 ticks, 3-4 damage",
+        "health": 24,
+        "width": 0.6,
+        "height": 1.95,
+        "eye_height": 1.6575,
+        "follow_range": 32,
+        "movement_speed": 0.35,
+        "attack_radius": 8,
+        "charge_ticks": 25,
+        "bolt_speed": 1.6,
+        "arrow_inaccuracy": 6,
+        "look_at_player_range": 15,
+        "stroll_interval": 120,
+        "turn_deg_s": 360,
+        "damage": 0
+      },
+      "sounds": {
+        "ambient": "entity.pillager.ambient",
+        "hurt": "entity.pillager.hurt",
+        "death": "entity.pillager.death",
+        "load_start": "item.crossbow.loading_start",
+        "load_middle": "item.crossbow.loading_middle",
+        "load_end": "item.crossbow.loading_end",
+        "shoot": "item.crossbow.shoot"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "bolt",
+          "kind": "impact",
+          "impact": "bolt",
+          "projectile": "arrow",
+          "damage": 4,
+          "comment": "crossbow arrow (power 1.6, base 2, 3-5 on Normal): flies in lab::mc_fx, the impact host delivers the native hit; owner 2026-12-13: no homing (Elden Ring arrow behaviour: aimed at release, straight ballistic flight, dodgeable)"
+        }
+      ]
+    },
+    "evoker": {
+      "name": "Evoker",
+      "dst": "c8507",
+      "folder": "Evoker",
+      "model_class": "net.minecraft.client.model.monster.illager.IllagerModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.IllagerRenderState",
+      "clip_plan": "illager",
+      "size": "human",
+      "kind": "enemy",
+      "illager": "evoker",
+      "entity": "net.minecraft.world.entity.monster.illager.Evoker",
+      "layer": "minecraft:evoker#main",
+      "texture": "assets/minecraft/textures/entity/illager/evoker.png",
+      "wander_speed_bt": 0.1984,
+      "chase_speed_bt": 0.551,
+      "spawn_distance_m": 10.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Evoker.registerGoals (1 EvokerCastingSpellGoal, 2 AvoidEntityGoal(Player, 8, 0.6, 1.0), 4 EvokerSummonSpellGoal (warmup 20, casting 100, interval 340, 3 vexes while random(8) + 1 > vexes around), 5 EvokerAttackSpellGoal (warmup 5, casting 40, interval 100: 16 fangs in a line 1.25 apart toward the target, or 5 at 1.5 + 8 at 2.5 around itself inside 3 blocks), 8 stroll 0.6, 9 LookAtPlayer(3)), EvokerFangs (warmup, bite 8 ticks later, 6 magic), SpellcasterIllager (casting arm pose, spell particles); measured (data/reference/minecraft/evoker.json): stroll 3.94 b/s (= 2.204 x (0.5 x 0.6)^2 b/t)",
+        "health": 24,
+        "width": 0.6,
+        "height": 1.95,
+        "eye_height": 1.6575,
+        "follow_range": 12,
+        "movement_speed": 0.5,
+        "avoid_range": 8,
+        "look_at_player_range": 3,
+        "stroll_interval": 120,
+        "turn_deg_s": 360,
+        "damage": 0,
+        "fangs_warmup": 5,
+        "fangs_casting": 40,
+        "fangs_interval": 100,
+        "summon_warmup": 20,
+        "summon_casting": 100,
+        "summon_interval": 340
+      },
+      "sounds": {
+        "ambient": "entity.evoker.ambient",
+        "hurt": "entity.evoker.hurt",
+        "death": "entity.evoker.death",
+        "prepare_attack": "entity.evoker.prepare_attack",
+        "prepare_summon": "entity.evoker.prepare_summon",
+        "cast": "entity.evoker.cast_spell",
+        "fangs": "entity.evoker_fangs.attack"
+      },
+      "summons": {
+        "vex": "minecraft.vex"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "fang",
+          "kind": "impact",
+          "impact": "fang",
+          "damage": 6,
+          "comment": "EvokerFangs (lab::mc_fx): damage when the player stands in a fang's box at its bite; the impact host delivers it"
+        }
+      ]
+    },
+    "vex": {
+      "name": "Vex",
+      "dst": "c8513",
+      "folder": "Vex",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.monster.Vex",
+      "layer": "minecraft:vex#main",
+      "model_class": "net.minecraft.client.model.monster.vex.VexModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.VexRenderState",
+      "texture": "assets/minecraft/textures/entity/illager/vex.png",
+      "clip_plan": "vex",
+      "hover_m": 1.0,
+      "held": [
+        {
+          "part": "right_arm",
+          "hand": "right",
+          "variants": [
+            "iron_sword"
+          ]
+        }
+      ],
+      "wander_speed_bt": 0.139,
+      "chase_speed_bt": 0.556,
+      "spawn_distance_m": 6.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Vex.registerGoals (4 VexChargeAttackGoal: 1 in reducedTickDelay(7), charge at the target's eyes at speed 1.0, hit on touch; 8 VexRandomMoveGoal: a point within 7 blocks of the bound origin at speed 0.25, 9 LookAtPlayer(3); targets HurtBy, VexCopyOwnerTarget, NearestAttackableTarget(Player)), VexMoveControl (0.05 x speed a tick, drag 0.91 -> 0.139 / 0.556 b/t), limited life 20 x (30 + random 90) ticks then 1 damage a tick; flies through blocks (held 1 m above the ground here); measured (data/reference/minecraft/evoker.json): 9 damage (4 + iron sword)",
+        "health": 14,
+        "damage": 9,
+        "width": 0.4,
+        "height": 0.8,
+        "eye_height": 0.51875,
+        "follow_range": 16,
+        "movement_speed": 0.25,
+        "attack_interval_ticks": 1,
+        "look_at_player_range": 3,
+        "turn_deg_s": 720,
+        "bound_range": 7
+      },
+      "sounds": {
+        "ambient": "entity.vex.ambient",
+        "hurt": "entity.vex.hurt",
+        "death": "entity.vex.death",
+        "charge": "entity.vex.charge"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Strike"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 9,
+          "forward": 0.3,
+          "radius": 0.7,
+          "knockback": 0.6
+        }
+      ],
+      "skins": [
+        {
+          "tag": "c",
+          "texture": "assets/minecraft/textures/entity/illager/vex_charging.png"
+        }
+      ]
+    },
+    "iron_golem": {
+      "name": "Iron Golem",
+      "dst": "c8510",
+      "folder": "IronGolem",
+      "kind": "enemy",
+      "size": "large",
+      "entity": "net.minecraft.world.entity.animal.golem.IronGolem",
+      "layer": "minecraft:iron_golem#main",
+      "model_class": "net.minecraft.client.model.animal.golem.IronGolemModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.IronGolemRenderState",
+      "texture": "assets/minecraft/textures/entity/iron_golem/iron_golem.png",
+      "clip_plan": "golem",
+      "health_skins": [
+        {
+          "tag": "c1",
+          "texture": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_low.png",
+          "below": 0.75
+        },
+        {
+          "tag": "c2",
+          "texture": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_medium.png",
+          "below": 0.5
+        },
+        {
+          "tag": "c3",
+          "texture": "assets/minecraft/textures/entity/iron_golem/iron_golem_crackiness_high.png",
+          "below": 0.25
+        }
+      ],
+      "wander_speed_bt": 0.0496,
+      "chase_speed_bt": 0.1378,
+      "attack_anim_ticks": 10,
+      "spawn_distance_m": 9.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: IronGolem.registerGoals (1 MeleeAttackGoal(1.0, true), 2 MoveTowardsTarget(0.9, 32), 4 village stroll 0.6, 7 LookAtPlayer(6), 8 RandomLookAround; targets 1 DefendVillage, 2 HurtByTarget, 3 monsters) - neutral to a player until hurt by one; doHurtTarget (attackAnimationTick 10, 7.5 + random(15) damage, +0.4 up), getCrackiness (75 / 50 / 25 %); measured (data/reference/minecraft/iron_golem.json): 2.67-2.75 b/s (= 2.204 x 0.25^2 b/t), 16.5 / 20 damage, 20-tick hits",
+        "health": 100,
+        "width": 1.4,
+        "height": 2.7,
+        "eye_height": 2.295,
+        "follow_range": 16,
+        "movement_speed": 0.25,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 40,
+        "swing_ticks": 10,
+        "look_at_player_range": 6,
+        "stroll_interval": 120,
+        "turn_deg_s": 360,
+        "crack_below": [
+          0.75,
+          0.5,
+          0.25
+        ],
+        "attack_windup_ticks": 12,
+        "chr_hit_width": 0.8
+      },
+      "sounds": {
+        "hurt": "entity.iron_golem.hurt",
+        "death": "entity.iron_golem.death",
+        "attack": "entity.iron_golem.attack",
+        "step": "entity.iron_golem.step"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 14.5,
+          "forward": 1.2,
+          "radius": 1.1,
+          "knockback": 1.2,
+          "comment": "7.5 + random(15) per hit (mean 14.5) - one native AtkParam carries the mean"
+        }
+      ]
+    },
+    "ravager": {
+      "name": "Ravager",
+      "dst": "c8509",
+      "folder": "Ravager",
+      "kind": "enemy",
+      "size": "large",
+      "entity": "net.minecraft.world.entity.monster.Ravager",
+      "layer": "minecraft:ravager#main",
+      "model_class": "net.minecraft.client.model.monster.ravager.RavagerModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.RavagerRenderState",
+      "texture": "assets/minecraft/textures/entity/illager/ravager.png",
+      "clip_plan": "ravager",
+      "wander_speed_bt": 0.0317,
+      "chase_speed_bt": 0.26,
+      "attack_anim_ticks": 10,
+      "spawn_distance_m": 12.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: Ravager.registerGoals (4 MeleeAttackGoal(1.0, true), 5 stroll 0.4, 6 LookAtPlayer(6), 10 LookAtPlayer(Mob 8); targets 2 HurtBy(Raider), 3 NearestAttackableTarget(Player), 4 villagers / golems), doHurtTarget (attackTick 10, 12 damage, attack knockback 1.5); stun / roar only after a shield block (no shields here); measured (data/reference/minecraft/ravager.json): chase 5.2-5.4 b/s, 12 damage every 29 ticks from 1.3-1.6 m",
+        "health": 100,
+        "width": 1.95,
+        "height": 2.2,
+        "eye_height": 2.1,
+        "follow_range": 32,
+        "movement_speed": 0.3,
+        "attack_reach": 0.8283,
+        "attack_interval_ticks": 20,
+        "swing_ticks": 10,
+        "look_at_player_range": 6,
+        "stroll_interval": 120,
+        "turn_deg_s": 360,
+        "chr_hit_width": 1.0
+      },
+      "sounds": {
+        "ambient": "entity.ravager.ambient",
+        "hurt": "entity.ravager.hurt",
+        "death": "entity.ravager.death",
+        "attack": "entity.ravager.attack",
+        "step": "entity.ravager.step"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "melee",
+          "judge": 101,
+          "clips": [
+            "Attack",
+            "AttackMoving"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "melee",
+          "damage": 12,
+          "forward": 1.5,
+          "radius": 1.1,
+          "knockback": 1.5
+        }
+      ]
+    },
+    "wither": {
+      "name": "Wither",
+      "dst": "c8511",
+      "folder": "Wither",
+      "kind": "boss",
+      "size": "large",
+      "entity": "net.minecraft.world.entity.boss.wither.WitherBoss",
+      "layer": "minecraft:wither#main",
+      "model_class": "net.minecraft.client.model.monster.wither.WitherBossModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.WitherRenderState",
+      "texture": "assets/minecraft/textures/entity/wither/wither.png",
+      "clip_plan": "wither",
+      "render_scale": 2.0,
+      "skins": [
+        {
+          "tag": "i",
+          "texture": "assets/minecraft/textures/entity/wither/wither_invulnerable.png"
+        },
+        {
+          "tag": "a",
+          "texture": "assets/minecraft/textures/entity/wither/wither_armor.png"
+        }
+      ],
+      "hover_high": 1.5,
+      "hover_low": 0.5,
+      "chase_speed_bt": 0.36,
+      "spawn_distance_m": 14.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: WitherBoss (invulnerable 220 ticks after it is built: heals, grows, then explode(power 7) and the spawn sound; aiStep: rises to its target's y + 5 while not powered, flies toward it while more than 3 blocks away; customServerAiStep: heals 1 a second, side heads fire at their targets every 40 + random 20 ticks (within 30 blocks), idle heads random blue skulls; powered (armour) at half health), registerGoals (0 WitherDoNothing, 2 RangedAttackGoal(1.0, 40, 20) = the main head every 40 ticks, 5 random flying, 6 LookAtPlayer(8), 7 RandomLookAround; targets HurtBy, NearestAttackableTarget(living, not undead)), WitherSkull (AbstractHurtingProjectile: +0.1 a tick along its flight, inertia 0.95 / 0.73 dangerous; 8 damage on Normal, explode(1)); measured (data/reference/minecraft/wither.json): flies 7.1 b/s (max 9.4), 8-damage skull hits every 12-25 ticks; owner 2026-10-18: flyers at Nightreign bat height so swords reach them - hover 1.5 m (0.5 m powered) instead of 5 blocks",
+        "health": 300,
+        "width": 0.9,
+        "height": 3.5,
+        "eye_height": 2.975,
+        "follow_range": 40,
+        "movement_speed": 0.6,
+        "invulnerable_ticks": 220,
+        "hover_high": 1.5,
+        "hover_low": 0.5,
+        "approach_m": 3.0,
+        "skull_accel": 0.1,
+        "skull_inertia": 0.95,
+        "blue_inertia": 0.73,
+        "main_interval": 40,
+        "side_interval": 40,
+        "side_random": 20,
+        "side_range": 30,
+        "turn_deg_s": 360,
+        "explode_tiers": [
+          2.0,
+          5.0,
+          8.0,
+          11.0,
+          14.0
+        ],
+        "damage": 0,
+        "ranged_mode_ticks": 160,
+        "melee_mode_ticks": 140,
+        "melee_first_ticks": 30,
+        "melee_interval": 50,
+        "melee_reach_m": 3.0,
+        "melee_approach_m": 1.6
+      },
+      "sounds": {
+        "ambient": "entity.wither.ambient",
+        "hurt": "entity.wither.hurt",
+        "death": "entity.wither.death",
+        "shoot": "entity.wither.shoot",
+        "spawn": "entity.wither.spawn",
+        "explode": "entity.generic.explode"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "spawn explosion tier 0",
+          "judge": 110,
+          "clips": [
+            "Explode0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 88.7,
+          "forward": 0.0,
+          "radius": 2.0,
+          "knockback": 3.0
+        },
+        {
+          "name": "spawn explosion tier 1",
+          "judge": 111,
+          "clips": [
+            "Explode1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 65.3,
+          "forward": 0.0,
+          "radius": 5.0,
+          "knockback": 2.6
+        },
+        {
+          "name": "spawn explosion tier 2",
+          "judge": 112,
+          "clips": [
+            "Explode2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 41.3,
+          "forward": 0.0,
+          "radius": 8.0,
+          "knockback": 2.0
+        },
+        {
+          "name": "spawn explosion tier 3",
+          "judge": 113,
+          "clips": [
+            "Explode3"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 21.8,
+          "forward": 0.0,
+          "radius": 11.0,
+          "knockback": 1.3
+        },
+        {
+          "name": "spawn explosion tier 4",
+          "judge": 114,
+          "clips": [
+            "Explode4"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 6.8,
+          "forward": 0.0,
+          "radius": 14.0,
+          "knockback": 0.6
+        },
+        {
+          "name": "skull",
+          "kind": "impact",
+          "impact": "wither_skull",
+          "damage": 8,
+          "comment": "WitherSkull (lab::mc_fx hurting projectile): 8 on Normal; the impact host delivers the native hit"
+        }
+      ],
+      "loco": {
+        "idle": "Hover",
+        "walk": "Fly",
+        "run": "Fly"
+      }
+    },
+    "ender_dragon": {
+      "name": "Ender Dragon",
+      "dst": "c8512",
+      "folder": "EnderDragon",
+      "kind": "boss",
+      "size": "large",
+      "entity": "net.minecraft.world.entity.boss.enderdragon.EnderDragon",
+      "layer": "minecraft:ender_dragon#main",
+      "model_class": "net.minecraft.client.model.monster.dragon.EnderDragonModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.EnderDragonRenderState",
+      "texture": "assets/minecraft/textures/entity/enderdragon/dragon.png",
+      "eyes": "assets/minecraft/textures/entity/enderdragon/dragon_eyes.png",
+      "clip_plan": "dragon",
+      "fly_high": 3.0,
+      "fly_low": 1.2,
+      "chase_speed_bt": 0.45,
+      "spawn_distance_m": 16.0,
+      "loco": {
+        "idle": "Perch",
+        "walk": "FlyHigh",
+        "run": "FlyLow"
+      },
+      "gameplay": {
+        "comment": "Minecraft 26.3: EnderDragon + phases - HoldingPattern (circle nodes around the fountain; at each node: landing approach 1 in crystals + 3, strafe 1 in (player distance^2 / 512 + 2) or 1 in crystals + 2), StrafePlayer (dive at the player, fireball within 64 blocks once aimed within 10 deg), LandingApproach / Landing, SittingScanning (player within 20: roar after 25 ticks, else take off after 100 - charging a player within 150), SittingAttacking (roar 40 ticks), SittingFlaming (breath cloud radius 5 for 200 ticks, back to scanning, take off after 4), Takeoff, ChargingPlayer; aiStep collisions (head 10, wings knock back + 5 while not sitting), DragonFireball (AreaEffectCloud radius 3 -> 7 over 600 ticks, Harming II), crystals heal 1 every 10 ticks, the 200-tick death rise. Scaled to the arena: the circle (60 blocks in Minecraft) is `hold_radius`, the flight heights fly_high / fly_low; the body's capsule is `capsule_width` (it flies through blocks in Minecraft).; owner 2026-10-18: flies at sword height (3 m / 1.2 m)",
+        "health": 200,
+        "width": 16.0,
+        "height": 8.0,
+        "capsule_width": 3.0,
+        "capsule_height": 4.0,
+        "eye_height": 6.0,
+        "follow_range": 150,
+        "movement_speed": 0.45,
+        "hold_radius": 12.0,
+        "hold_nodes": 12,
+        "fly_high": 3.0,
+        "fly_low": 1.2,
+        "turn_deg_s": 80,
+        "strafe_range": 64,
+        "scan_range": 20,
+        "charge_range": 150,
+        "breath_radius": 5.0,
+        "breath_ticks": 200,
+        "roar_ticks": 40,
+        "scan_ticks": 100,
+        "flames_before_takeoff": 2,
+        "fireball_cloud_radius": 3.0,
+        "fireball_cloud_ticks": 600,
+        "head_reach": 3.0,
+        "wing_reach": 6.0,
+        "damage": 0,
+        "crystals": 4,
+        "summon_ring": 14.0,
+        "sit_takeoff_damage": 0.25,
+        "breath_min_ticks": 60
+      },
+      "sounds": {
+        "ambient": "entity.ender_dragon.ambient",
+        "hurt": "entity.ender_dragon.hurt",
+        "death": "entity.ender_dragon.death",
+        "flap": "entity.ender_dragon.flap",
+        "growl": "entity.ender_dragon.growl",
+        "shoot": "entity.ender_dragon.shoot",
+        "explode": "entity.generic.explode"
+      },
+      "summons": {
+        "crystal": "minecraft.end_crystal"
+      },
+      "crystals": 4,
+      "crystal_radius": 12.0,
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "fireball",
+          "kind": "impact",
+          "impact": "dragon_breath_strong",
+          "damage": 12
+        },
+        {
+          "name": "breath",
+          "kind": "impact",
+          "impact": "dragon_breath",
+          "damage": 6
+        },
+        {
+          "name": "head",
+          "kind": "impact",
+          "impact": "dragon_head",
+          "damage": 10
+        },
+        {
+          "name": "wing",
+          "kind": "impact",
+          "impact": "dragon_wing",
+          "damage": 5
+        }
+      ]
+    },
+    "end_crystal": {
+      "name": "End Crystal",
+      "dst": "c8514",
+      "folder": "EndCrystal",
+      "kind": "enemy",
+      "size": "human",
+      "entity": "net.minecraft.world.entity.boss.enderdragon.EndCrystal",
+      "layer": "minecraft:end_crystal#main",
+      "model_class": "net.minecraft.client.model.object.crystal.EndCrystalModel",
+      "state_class": "net.minecraft.client.renderer.entity.state.EndCrystalRenderState",
+      "texture": "assets/minecraft/textures/entity/end_crystal/end_crystal.png",
+      "clip_plan": "crystal",
+      "spawn_distance_m": 6.0,
+      "gameplay": {
+        "comment": "Minecraft 26.3: EndCrystal (2 x 2, not alive: any damage destroys it with explode(power 6); while it lives the nearest dragon within 32 blocks heals 1 every 10 ticks and the healing beam is drawn); native HP is only a buffer here - the first damage destroys it (health 40 so a hit never kills it natively first)",
+        "health": 40,
+        "width": 2.0,
+        "height": 2.0,
+        "eye_height": 1.0,
+        "follow_range": 0,
+        "turn_deg_s": 0,
+        "explode_tiers": [
+          2.0,
+          4.5,
+          7.0,
+          9.5,
+          12.0
+        ],
+        "damage": 0,
+        "explosion_radius": 6.0
+      },
+      "sounds": {
+        "explode": "entity.generic.explode"
+      },
+      "reference_fields": [],
+      "attacks": [
+        {
+          "name": "explosion tier 0",
+          "judge": 110,
+          "clips": [
+            "Explode0"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 74.6,
+          "forward": 0.0,
+          "radius": 2.0,
+          "knockback": 3.0
+        },
+        {
+          "name": "explosion tier 1",
+          "judge": 111,
+          "clips": [
+            "Explode1"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 53.2,
+          "forward": 0.0,
+          "radius": 4.5,
+          "knockback": 2.4
+        },
+        {
+          "name": "explosion tier 2",
+          "judge": 112,
+          "clips": [
+            "Explode2"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 32.4,
+          "forward": 0.0,
+          "radius": 7.0,
+          "knockback": 1.8
+        },
+        {
+          "name": "explosion tier 3",
+          "judge": 113,
+          "clips": [
+            "Explode3"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 15.6,
+          "forward": 0.0,
+          "radius": 9.5,
+          "knockback": 1.0
+        },
+        {
+          "name": "explosion tier 4",
+          "judge": 114,
+          "clips": [
+            "Explode4"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "kind": "blast",
+          "damage": 4.0,
+          "forward": 0.0,
+          "radius": 12.0,
+          "knockback": 0.5
+        }
+      ],
+      "health_bar": false
+    },
+    "impact_ror2": {
+      "name": "Risk of Rain 2 Impact",
+      "dst": "c8518",
+      "folder": "ImpactRoR2",
+      "kind": "enemy",
+      "size": "human",
+      "host": true,
+      "entity": "(Boss Lab helper)",
+      "layer": "minecraft:zombie#main",
+      "texture": "assets/minecraft/textures/entity/zombie/zombie.png",
+      "comment": "Invisible native damage host for the Risk of Rain 2 hit runtime (lab::Ror2Controller, tools/ror2 source_attacks): the DLL sets it down where a RoR2 attack meets the player and plays that attack's strike clip. Separate from minecraft.impact: one host's animation graph has ~110 request slots.",
+      "spawn_distance_m": 8.0,
+      "gameplay": {
+        "comment": "host body: no lock-on, not hittable; it stands stand_off_m back along the flight (its 0.3 m fitted capsules shoved the player when it was set down on them, 2026-10-18) and its attack spheres sit that far in front of its chest",
+        "health": 40000,
+        "width": 0.002,
+        "height": 0.002,
+        "turn_deg_s": 0,
+        "eye_height": 1.0,
+        "stand_off_m": 1.6
+      },
+      "sounds": {},
+      "attacks": [
+        {
+          "name": "ror2_d59p2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D59P2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 59,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 59 physical lv2 kb0.5",
+          "judge": 10
+        },
+        {
+          "name": "ror2_d30f2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D30F2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 30,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 30 fire lv2 kb1.0",
+          "judge": 11
+        },
+        {
+          "name": "ror2_d19f2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D19F2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 19,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 19 fire lv2 kb0.5",
+          "judge": 12
+        },
+        {
+          "name": "ror2_d74f2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74F2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 fire lv2 kb0.5",
+          "judge": 13
+        },
+        {
+          "name": "ror2_d149p2k25",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D149P2K25"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 149,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 2.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 149 physical lv2 kb2.5",
+          "judge": 14
+        },
+        {
+          "name": "ror2_d118m2k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D118M2K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 118,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 118 magic lv2 kb6.0",
+          "judge": 15
+        },
+        {
+          "name": "ror2_d13m2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D13M2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 13,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 13 magic lv2 kb0.5",
+          "judge": 16
+        },
+        {
+          "name": "ror2_d109m2k55",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D109M2K55"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 109,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 5.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 109 magic lv2 kb5.5",
+          "judge": 17
+        },
+        {
+          "name": "ror2_d37p2k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D37P2K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 37,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 37 physical lv2 kb6.0",
+          "judge": 18
+        },
+        {
+          "name": "ror2_d25p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D25P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 25,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 25 physical lv2 kb1.0",
+          "judge": 19
+        },
+        {
+          "name": "ror2_d59f2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D59F2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 59,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 59 fire lv2 kb1.0",
+          "judge": 20
+        },
+        {
+          "name": "ror2_d59p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D59P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 59,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 59 physical lv2 kb1.0",
+          "judge": 21
+        },
+        {
+          "name": "ror2_d187p3k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D187P3K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 187,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 187 physical lv3 kb0.5",
+          "judge": 22
+        },
+        {
+          "name": "ror2_d59m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D59M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 59,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 59 magic lv2 kb1.0",
+          "judge": 23
+        },
+        {
+          "name": "ror2_d80p2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D80P2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 80,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 80 physical lv2 kb0.5",
+          "judge": 24
+        },
+        {
+          "name": "ror2_d74p2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74P2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 physical lv2 kb0.5",
+          "judge": 25
+        },
+        {
+          "name": "ror2_d149p3k40",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D149P3K40"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 149,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 4.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 149 physical lv3 kb4.0",
+          "judge": 26
+        },
+        {
+          "name": "ror2_d74m2k25",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74M2K25"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 2.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 magic lv2 kb2.5",
+          "judge": 27
+        },
+        {
+          "name": "ror2_d12m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D12M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 12,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 12 magic lv2 kb1.0",
+          "judge": 28
+        },
+        {
+          "name": "ror2_d14p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D14P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 14,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 14 physical lv2 kb1.0",
+          "judge": 29
+        },
+        {
+          "name": "ror2_d94p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D94P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 94,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 94 physical lv2 kb1.0",
+          "judge": 30
+        },
+        {
+          "name": "ror2_d47p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D47P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 47,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 47 physical lv2 kb1.0",
+          "judge": 31
+        },
+        {
+          "name": "ror2_d19f2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D19F2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 19,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 19 fire lv2 kb1.0",
+          "judge": 32
+        },
+        {
+          "name": "ror2_d64p2k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D64P2K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 64,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 64 physical lv2 kb6.0",
+          "judge": 33
+        },
+        {
+          "name": "ror2_d187p3k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D187P3K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 187,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 187 physical lv3 kb1.0",
+          "judge": 34
+        },
+        {
+          "name": "ror2_d149m3k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D149M3K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 149,
+          "element": "magic",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 149 magic lv3 kb1.0",
+          "judge": 35
+        },
+        {
+          "name": "ror2_d74p2k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74P2K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 physical lv2 kb6.0",
+          "judge": 36
+        },
+        {
+          "name": "ror2_d297p3k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D297P3K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 297,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 297 physical lv3 kb6.0",
+          "judge": 37
+        },
+        {
+          "name": "ror2_d74m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 magic lv2 kb1.0",
+          "judge": 38
+        },
+        {
+          "name": "ror2_d118m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D118M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 118,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 118 magic lv2 kb1.0",
+          "judge": 39
+        },
+        {
+          "name": "ror2_d23m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D23M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 23,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 23 magic lv2 kb1.0",
+          "judge": 40
+        },
+        {
+          "name": "ror2_d187m3k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D187M3K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 187,
+          "element": "magic",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 187 magic lv3 kb1.0",
+          "judge": 41
+        },
+        {
+          "name": "ror2_d94l2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D94L2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 94,
+          "element": "lightning",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 94 lightning lv2 kb1.0",
+          "judge": 42
+        },
+        {
+          "name": "ror2_d23l2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D23L2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 23,
+          "element": "lightning",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 23 lightning lv2 kb1.0",
+          "judge": 43
+        },
+        {
+          "name": "ror2_d74f2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D74F2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 74,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 74 fire lv2 kb1.0",
+          "judge": 44
+        },
+        {
+          "name": "ror2_d23f2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D23F2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 23,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 23 fire lv2 kb1.0",
+          "judge": 45
+        },
+        {
+          "name": "ror2_d37m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D37M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 37,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 37 magic lv2 kb1.0",
+          "judge": 46
+        },
+        {
+          "name": "ror2_d11m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D11M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 11,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 11 magic lv2 kb1.0",
+          "judge": 47
+        },
+        {
+          "name": "ror2_d55m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D55M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 55,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 55 magic lv2 kb1.0",
+          "judge": 48
+        },
+        {
+          "name": "ror2_d19m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D19M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 19,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 19 magic lv2 kb1.0",
+          "judge": 49
+        },
+        {
+          "name": "ror2_d109m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D109M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 109,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 109 magic lv2 kb1.0",
+          "judge": 50
+        },
+        {
+          "name": "ror2_d10m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D10M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 10,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 10 magic lv2 kb1.0",
+          "judge": 51
+        },
+        {
+          "name": "ror2_d69m2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D69M2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 69,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 69 magic lv2 kb0.5",
+          "judge": 52
+        },
+        {
+          "name": "ror2_d87p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D87P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 87,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 87 physical lv2 kb1.0",
+          "judge": 53
+        },
+        {
+          "name": "ror2_d128p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D128P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 128,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 128 physical lv2 kb1.0",
+          "judge": 54
+        },
+        {
+          "name": "ror2_d174m3k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D174M3K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 174,
+          "element": "magic",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 174 magic lv3 kb1.0",
+          "judge": 55
+        },
+        {
+          "name": "ror2_d87m2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D87M2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 87,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 87 magic lv2 kb0.5",
+          "judge": 56
+        },
+        {
+          "name": "ror2_d43m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D43M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 43,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 43 magic lv2 kb1.0",
+          "judge": 57
+        },
+        {
+          "name": "ror2_d43p2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D43P2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 43,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 43 physical lv2 kb1.0",
+          "judge": 58
+        },
+        {
+          "name": "ror2_d87m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D87M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 87,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 87 magic lv2 kb1.0",
+          "judge": 59
+        },
+        {
+          "name": "ror2_d128l2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D128L2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 128,
+          "element": "lightning",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 128 lightning lv2 kb1.0",
+          "judge": 60
+        },
+        {
+          "name": "ror2_d236p3k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D236P3K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 236,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 236 physical lv3 kb6.0",
+          "judge": 61
+        },
+        {
+          "name": "ror2_d149p3k60",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D149P3K60"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 149,
+          "element": "physical",
+          "dmg_level": 3,
+          "radius": 0.65,
+          "knockback": 6.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 149 physical lv3 kb6.0",
+          "judge": 62
+        },
+        {
+          "name": "ror2_d149m2k10",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D149M2K10"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 149,
+          "element": "magic",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.0,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 149 magic lv2 kb1.0",
+          "judge": 63
+        },
+        {
+          "name": "ror2_d128p2k15",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D128P2K15"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 128,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 1.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 128 physical lv2 kb1.5",
+          "judge": 64
+        },
+        {
+          "name": "ror2_d37p2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D37P2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 37,
+          "element": "physical",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 37 physical lv2 kb0.5",
+          "judge": 65
+        },
+        {
+          "name": "ror2_d32f2k5",
+          "kind": "melee",
+          "clips": [
+            "StrikeRor2D32F2K5"
+          ],
+          "start": 0.0,
+          "end": 0.1,
+          "damage_nr": 32,
+          "element": "fire",
+          "dmg_level": 2,
+          "radius": 0.65,
+          "knockback": 0.5,
+          "forward": 1.6,
+          "comment": "Risk of Rain 2 strike 32 fire lv2 kb0.5",
+          "judge": 66
+        }
+      ]
+    }
+  }
+}

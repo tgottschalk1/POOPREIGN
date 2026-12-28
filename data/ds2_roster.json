@@ -1,0 +1,686 @@
+{
+ "comment": "DARK SOULS II import roster (tools/ds2, IMPORT_PROGRESS.md). One entry per destination model; dst c6400-c6499. Boss rows are the EnemyParam each fight's map generator places (extracted/ds2/identify/placements.json, from generatorregistparam_<map>).",
+ "dst_block": [
+  6400,
+  6499
+ ],
+ "models": [
+  {
+   "key": "c3180",
+   "chr": "c3180",
+   "dst": "c6400",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.pursuer",
+     "folder": "Pursuer",
+     "name": "The Pursuer",
+     "kind": "boss",
+     "npc": 318020,
+     "spawn_distance_m": 10,
+     "source": "m10_19_00_0 generator 31801000 -> EnemyParam 318020 (hp 5740), logic 318010/318000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 101000002,
+       "map": "m10_10_00_00",
+       "region": "ベイグラント (Vagrant)"
+      }
+     ]
+    }
+   ],
+   "emissive_gain": {
+    "c3180_02_em": 0.15
+   },
+   "emissive_note": "blade glow is state driven in DS2 (EnemyEquipWeaponParam 3180x000 emissiveType 3); full strength lit the whole sword white (agent test 2026-10-27)"
+  },
+  {
+   "key": "c3096",
+   "chr": "c3096",
+   "dst": "c6401",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.lastgiant",
+     "folder": "LastGiant",
+     "name": "The Last Giant",
+     "kind": "boss",
+     "npc": 309600,
+     "spawn_distance_m": 10,
+     "source": "m10_10_00_0 generator 30960000 -> EnemyParam 309600 (hp 2530), logic 309610/309600 (extracted/ds2/identify/placements.json)",
+     "weapon_phases": true,
+     "weapon_phase_transition": {
+      "2": [
+       75017101
+      ]
+     },
+     "draw_masks": {
+      "10": 1,
+      "11": 0,
+      "12": 0
+     },
+     "music": [
+      {
+       "sound": 101000001,
+       "map": "m10_10_00_00",
+       "region": "新・巨人上級兵士"
+      }
+     ]
+    }
+   ],
+   "weapon_locomotion_copies": {
+    "2": {
+     "37002": 37001,
+     "47002": 47001,
+     "67021": 67011,
+     "67022": 67012,
+     "67023": 67013,
+     "67024": 67014
+    }
+   },
+   "material_masks": {
+    "BD_ARM_21": 10,
+    "WP_ARM_20": 11,
+    "BD_ARM_22": 12
+   },
+   "clip_draw_masks": [
+    {
+     "clips": "Wep01|^a65_\\d\\d_1",
+     "masks": {
+      "10": 1,
+      "11": 0,
+      "12": 0
+     }
+    },
+    {
+     "clips": "Wep02|^a65_\\d\\d_2",
+     "masks": {
+      "10": 0,
+      "11": 1,
+      "12": 1
+     }
+    },
+    {
+     "clips": "^a75_01_7101",
+     "start": 3.0333333,
+     "masks": {
+      "10": 0,
+      "11": 1,
+      "12": 1
+     }
+    }
+   ]
+  },
+  {
+   "key": "c3250",
+   "chr": "c3250",
+   "dst": "c6402",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.ruinsentinels",
+     "folder": "RuinSentinels",
+     "name": "Ruin Sentinel (Yahim)",
+     "kind": "boss",
+     "npc": 325000,
+     "spawn_distance_m": 10,
+     "source": "m10_16_00_0 generator 32500000 -> EnemyParam 325000 (hp 2330), logic 325010/325000 (extracted/ds2/identify/placements.json)",
+     "boss_overrides": {
+      "companions": [
+       {
+        "id": "ds2.ruinsentinels_b",
+        "offset_m": [
+         3.0,
+         -2.0
+        ]
+       },
+       {
+        "id": "ds2.ruinsentinels_c",
+        "offset_m": [
+         -3.0,
+         -2.0
+        ]
+       }
+      ]
+     },
+     "multi_note": "DS2's fight is three Ruin Sentinels (Yahim, Alessia, Ricce; m10_16): the lab spawns all three together; the source's staggered drops from the ledges are an arena event, not reproduced",
+     "music": [
+      {
+       "sound": 101600002,
+       "map": "m10_16_00_00",
+       "region": "鏡の中の戦士 (the m10_16 boss region that is not the Lost Sinner / Gargoyles)"
+      }
+     ]
+    },
+    {
+     "id": "ds2.ruinsentinels_b",
+     "folder": "RuinSentinels_b",
+     "name": "Ruin Sentinel (Alessia)",
+     "kind": "boss",
+     "npc": 325000,
+     "spawn_distance_m": 10,
+     "spawnable": false,
+     "source": "second / third Ruin Sentinel of the m10_16 fight (same EnemyParam 325000)"
+    },
+    {
+     "id": "ds2.ruinsentinels_c",
+     "folder": "RuinSentinels_c",
+     "name": "Ruin Sentinel (Ricce)",
+     "kind": "boss",
+     "npc": 325000,
+     "spawn_distance_m": 10,
+     "spawnable": false,
+     "source": "second / third Ruin Sentinel of the m10_16 fight (same EnemyParam 325000)"
+    }
+   ]
+  },
+  {
+   "key": "c6260",
+   "chr": "c6260",
+   "dst": "c6403",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.lostsinner",
+     "folder": "LostSinner",
+     "name": "The Lost Sinner",
+     "kind": "boss",
+     "npc": 626000,
+     "spawn_distance_m": 6,
+     "source": "m10_16_00_0 generator 62600000 -> EnemyParam 626000 (hp 3560), logic 626010/626000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 101600001,
+       "map": "m10_16_00_00",
+       "region": "忘れられた罪人 (Forgotten Sinner)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c5000",
+   "chr": "c5000",
+   "dst": "c6404",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.covetousdemon",
+     "folder": "CovetousDemon",
+     "name": "Covetous Demon",
+     "kind": "boss",
+     "npc": 500000,
+     "spawn_distance_m": 10,
+     "source": "m10_17_00_0 generator 50000000 -> EnemyParam 500000 (hp 4440), logic 500010/500000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 101700002,
+       "map": "m10_17_00_00",
+       "region": "シャバザハット (the other m10_17 boss region)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c5010",
+   "chr": "c5010",
+   "dst": "c6405",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.mytha",
+     "folder": "Mytha",
+     "name": "Mytha, the Baneful Queen",
+     "kind": "boss",
+     "npc": 501000,
+     "spawn_distance_m": 10,
+     "source": "m10_17_00_0 generator 50100000 -> EnemyParam 501000 (hp 3570), logic 501010/501000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 101700001,
+       "map": "m10_17_00_00",
+       "region": "ナーガ (Naga: Mytha's slithering design)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c5030",
+   "chr": "c5030",
+   "dst": "c6406",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.najka",
+     "folder": "Najka",
+     "name": "Scorpioness Najka",
+     "kind": "boss",
+     "npc": 503000,
+     "spawn_distance_m": 10,
+     "source": "m10_32_00_0 generator 50300000 -> EnemyParam 503000 (hp 5910), logic 503010/503000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 103200001,
+       "map": "m10_32_00_00",
+       "region": "マンスコーピオン♀ (female man-scorpion)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c3260",
+   "chr": "c3260",
+   "dst": "c6407",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.rotten",
+     "folder": "Rotten",
+     "name": "The Rotten",
+     "kind": "boss",
+     "npc": 326000,
+     "spawn_distance_m": 10,
+     "source": "m10_25_00_0 generator 32600000 -> EnemyParam 326000 (hp 7080), logic 326010/326000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 102500001,
+       "map": "m10_25_00_00",
+       "region": "ブッチャー (Butcher)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c5040",
+   "chr": "c5040",
+   "dst": "c6408",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.lookingglassknight",
+     "folder": "LookingGlassKnight",
+     "name": "Looking Glass Knight",
+     "kind": "boss",
+     "npc": 504000,
+     "spawn_distance_m": 10,
+     "source": "m20_21_00_0 generator 50400000 -> EnemyParam 504000 (hp 6540), logic 504010/504000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 202100001,
+       "map": "m20_21_00_00",
+       "region": "ミラーナイト (Mirror Knight)"
+      }
+     ]
+    }
+   ],
+   "attack_effects": {
+    "65011050": [
+     {
+      "kind": "summon",
+      "at": 11.333333,
+      "ids": [
+       "ds2.lookingglassphantomugs",
+       "ds2.lookingglassphantomhalberd"
+      ],
+      "count": 1,
+      "max": 2
+     }
+    ]
+   },
+   "mechanics_source": "Source shield-plant ritual 65011050 (offline posed frame 180); TAE bullet/script cue at 11.333333 s. Summon one of the two original mirror phantoms from the shield action, replacing unrelated HP-threshold spawns."
+  },
+  {
+   "key": "c6020",
+   "chr": "c6020",
+   "dst": "c6409",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.demonofsong",
+     "folder": "DemonOfSong",
+     "name": "Demon of Song",
+     "kind": "boss",
+     "npc": 602000,
+     "spawn_distance_m": 10,
+     "source": "m20_11_00_0 generator 60200000 -> EnemyParam 602000 (hp 6180), logic 602010/602000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 201100001,
+       "map": "m20_11_00_00",
+       "region": "美声カエル (sweet-voiced frog)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c2120",
+   "chr": "c2120",
+   "dst": "c6410",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.guardiandragon",
+     "folder": "GuardianDragon",
+     "name": "Guardian Dragon",
+     "kind": "boss",
+     "npc": 212000,
+     "spawn_distance_m": 10,
+     "source": "m10_15_00_0 generator 21200000 -> EnemyParam 212000 (hp 5270), logic 212010/212000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 101500001,
+       "map": "m10_15_00_00",
+       "region": "ワイバーン (Wyvern)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c3097",
+   "chr": "c3097",
+   "dst": "c6411",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.giantlord",
+     "folder": "GiantLord",
+     "name": "Giant Lord",
+     "kind": "boss",
+     "npc": 309700,
+     "spawn_distance_m": 10,
+     "source": "m20_10_00_0 generator 30970000 -> EnemyParam 309700 (hp 5970), logic 309710/309700 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 201000001,
+       "map": "m20_10_00_00",
+       "region": "新・巨人上級兵士（生者）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c5061",
+   "chr": "c5061",
+   "dst": "c6412",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.darklurker",
+     "folder": "Darklurker",
+     "name": "Darklurker",
+     "kind": "boss",
+     "npc": 506100,
+     "spawn_distance_m": 6,
+     "source": "m40_03_00_0 generator 50610000 -> EnemyParam 506100 (hp 5770), logic 506110/506100 (extracted/ds2/identify/placements.json)",
+     "phases": [
+      {
+       "below_hp": 0.5,
+       "summons": [
+        {
+         "id": "ds2.darklurkerclone",
+         "count": 1
+        }
+       ],
+       "source": "DS2: the Darklurker splits into two at about half health"
+      }
+     ],
+     "music": [
+      {
+       "sound": 400300001,
+       "map": "m40_03_00_00",
+       "region": "アガトゥランのスタンド"
+      }
+     ]
+    },
+    {
+     "id": "ds2.darklurkerclone",
+     "folder": "DarklurkerClone",
+     "name": "Darklurker (clone)",
+     "kind": "miniboss",
+     "npc": 506200,
+     "spawn_distance_m": 6,
+     "source": "EnemyParam 506200 (hp 6270): the Darklurker's split copy (m40_03 generator 50620000); model c5062 / its morpheme binder are stubs (1.8 / 6 KB): the clone is the Darklurker's own model",
+     "spawnable": false
+    }
+   ],
+   "sound_chr": "c5060",
+   "sound_note": "the Darklurker family bank is /sound/frpg2_c5060.bnd (no frpg2_c5061)"
+  },
+  {
+   "key": "c6800",
+   "chr": "c6800",
+   "dst": "c6413",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.siralonne",
+     "folder": "SirAlonne",
+     "name": "Sir Alonne",
+     "kind": "boss",
+     "npc": 680000,
+     "spawn_distance_m": 10,
+     "source": "m50_36_00_0 generator 68000000 -> EnemyParam 680000 (hp 10140), logic 680010/680000 (extracted/ds2/identify/placements.json)",
+     "music": [
+      {
+       "sound": 503600002,
+       "map": "m50_36_00_00",
+       "region": "東洋騎士 (Eastern Knight)"
+      }
+     ]
+    }
+   ],
+   "size_note": "human-sized swordsman: EnemyCommonParam fHitHeight 2.7 is only his generous body capsule"
+  },
+  {
+   "key": "c6790",
+   "chr": "c6790",
+   "dst": "c6414",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.ludzallen",
+     "folder": "LudZallen",
+     "name": "Lud, the King's Pet",
+     "kind": "boss",
+     "npc": 679000,
+     "spawn_distance_m": 10,
+     "source": "m50_37_00_0 generator 67900100 -> EnemyParam 679000 (hp 5070), logic 679010/679000 (extracted/ds2/identify/placements.json)",
+     "boss_overrides": {
+      "companions": [
+       {
+        "id": "ds2.zallen",
+        "offset_m": [
+         3.5,
+         0.0
+        ]
+       }
+      ]
+     },
+     "music": [
+      {
+       "sound": 503700002,
+       "map": "m50_37_00_00",
+       "region": "トラ (Tiger)"
+      }
+     ]
+    },
+    {
+     "id": "ds2.zallen",
+     "folder": "Zallen",
+     "name": "Zallen, the King's Pet",
+     "kind": "boss",
+     "npc": 679002,
+     "spawn_distance_m": 10,
+     "spawnable": false,
+     "source": "m50_37 generator 67900200 -> EnemyParam 679002 (Lud's partner)"
+    }
+   ]
+  },
+  {
+   "key": "c6900",
+   "chr": "c6900",
+   "dst": "c6415",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.burntivoryking",
+     "folder": "BurntIvoryKing",
+     "name": "Burnt Ivory King",
+     "kind": "boss",
+     "npc": 690000,
+     "spawn_distance_m": 10,
+     "source": "m50_37_00_0 generator 80000020 -> EnemyParam 690000 (hp 8040), logic 690010/690001 (extracted/ds2/identify/placements.json)",
+     "boss_overrides": {
+      "companions": [
+       {
+        "id": "ds2.charredloyceknight",
+        "offset_m": [
+         4.0,
+         -3.0
+        ]
+       },
+       {
+        "id": "ds2.charredloyceknight",
+        "offset_m": [
+         -4.0,
+         -3.0
+        ]
+       }
+      ]
+     },
+     "multi_note": "DS2: Charred Loyce Knights pour out of six portals during the fight (arena event); the lab starts two at the King's side",
+     "music": [
+      {
+       "sound": 503700001,
+       "map": "m50_37_00_00",
+       "region": "黒騎士＋王 (black knights + king)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c3000",
+   "chr": "c3000",
+   "dst": "c6416",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds2.ogre",
+     "folder": "Ogre",
+     "name": "Ogre",
+     "kind": "enemy",
+     "npc": 300000,
+     "spawn_distance_m": 10,
+     "source": "m10_02_00_0 generator 30000000 -> EnemyParam 300000 (hp 1300), logic 300030/300000 (extracted/ds2/identify/placements.json)"
+    },
+    {
+     "id": "ds2.ogre_strong",
+     "folder": "OgreStrong",
+     "name": "Ogre (Forest / Huntsman's Copse)",
+     "kind": "enemy",
+     "npc": 300002,
+     "spawn_distance_m": 8,
+     "source": "m10_15 / m10_32 generators -> EnemyParam 300002 (hp 2760); the owner's 'hippo ogre' is this same DS2 Ogre family (c3000 is DS2's only ogre model)"
+    }
+   ]
+  },
+  {
+   "key": "c6890",
+   "chr": "c6890",
+   "dst": "c6417",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.charredloyceknight",
+     "folder": "CharredLoyceKnight",
+     "name": "Charred Loyce Knight",
+     "kind": "enemy",
+     "npc": 689000,
+     "spawn_distance_m": 6,
+     "source": "EnemyParam 689000 (hp 2140): Burnt Ivory King's summoned knights (m50_37 generators 80000030-34)"
+    }
+   ]
+  },
+  {
+   "key": "c7300",
+   "chr": "c7300",
+   "dst": "c6419",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.lookingglassphantomugs",
+     "folder": "LookingGlassPhantomUGS",
+     "name": "Looking Glass Phantom (halberd)",
+     "kind": "enemy",
+     "npc": 730000,
+     "spawn_distance_m": 6,
+     "source": "EnemyParam 730000 (hp 1090): phantoms the Looking Glass Knight summons from his mirror (m20_21 generator 73000000)",
+     "draw_masks": {
+      "10": 0,
+      "11": 1,
+      "12": 0
+     },
+     "name_note": "names swapped after the owner's test 2026-10-28 (the WP_3310 phantom carries the halberd, WP_5210 the ultra greatsword); ids kept"
+    }
+   ],
+   "texture_sources": [
+    "/model/parts/face/fc_8110_m.bnd"
+   ],
+   "texture_aliases": {
+    "FG_2001_A_d": "FC_8110_M_d",
+    "FG_2001_A_n": "FC_8110_M_n"
+   },
+   "texture_note": "the phantoms are player-style NPCs assembled from DS2 parts (materials name the part, textures t_dummy_*); their FaceGen face texture is generated at run time -> a stock DS2 face (fc_8110_m)",
+   "material_masks": {
+    "WP_1220_M": 10,
+    "WP_3310_M": 11,
+    "WP_5210_M": 12
+   },
+   "mask_note": "weapon parts: WP_3310 (mask 11, defaultEquipWeapon 0), WP_5210 (mask 12, default slot 1), WP_1220 (mask 10, slot 2). Measured blade lengths were 2.65 m / 2.44 m / 1.12 m, which is why the parts were first read as ultra greatsword / halberd / straight sword; the owner's 2026-10-28 in-game test showed the opposite pairing and the display names follow that observation, not the measurement (see name_note). Registry ids were kept."
+  },
+  {
+   "key": "c7310",
+   "chr": "c7310",
+   "dst": "c6420",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds2.lookingglassphantomhalberd",
+     "folder": "LookingGlassPhantomHalberd",
+     "name": "Looking Glass Phantom (ultra greatsword)",
+     "kind": "enemy",
+     "npc": 731010,
+     "spawn_distance_m": 6,
+     "source": "EnemyParam 731010 (hp 1090): phantoms the Looking Glass Knight summons (m20_21 generator 73101000)",
+     "draw_masks": {
+      "10": 0,
+      "11": 0,
+      "12": 1
+     },
+     "name_note": "names swapped after the owner's test 2026-10-28 (the WP_3310 phantom carries the halberd, WP_5210 the ultra greatsword); ids kept"
+    }
+   ],
+   "texture_sources": [
+    "/model/parts/face/fc_8110_m.bnd"
+   ],
+   "texture_aliases": {
+    "FG_2001_A_d": "FC_8110_M_d",
+    "FG_2001_A_n": "FC_8110_M_n"
+   },
+   "texture_note": "the phantoms are player-style NPCs assembled from DS2 parts (materials name the part, textures t_dummy_*); their FaceGen face texture is generated at run time -> a stock DS2 face (fc_8110_m)",
+   "material_masks": {
+    "WP_1220_M": 10,
+    "WP_3310_M": 11,
+    "WP_5210_M": 12
+   },
+   "mask_note": "weapon parts: WP_3310 (mask 11, defaultEquipWeapon 0), WP_5210 (mask 12, default slot 1), WP_1220 (mask 10, slot 2). Measured blade lengths were 2.65 m / 2.44 m / 1.12 m, which is why the parts were first read as ultra greatsword / halberd / straight sword; the owner's 2026-10-28 in-game test showed the opposite pairing and the display names follow that observation, not the measurement (see name_note). Registry ids were kept."
+  }
+ ]
+}

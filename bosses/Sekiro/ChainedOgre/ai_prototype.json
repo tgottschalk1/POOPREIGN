@@ -1,0 +1,28 @@
+{
+  "comment": "First ordinary-combat subset derived from source502000 AI approach ranges. Completion gate NOT passed: grabs/reactions/sounds/VFX/physics and complete-fight validation remain required.",
+  "idle": 100000000,
+  "death": 100010000,
+  "walk": 100405000,
+  "run": 100205000,
+  "run_distance": 9.0,
+  "turn_speed_deg": 135.0,
+  "turn": {"left90":100005400,"right90":100005401,"left180":100005402,"right180":100005403},
+  "attacks": {
+    "3000":{"animation":100003000,"min":0,"max":4,"combo":3015,"combo_chance":50},
+    "3001":{"animation":100003001,"min":0,"max":4},
+    "3002":{"animation":100003002,"min":0,"max":3.8},
+    "3003":{"animation":100003003,"min":0,"max":5.9},
+    "3004":{"animation":100003004,"min":0,"max":9.6},
+    "3015":{"animation":100003015,"min":0,"max":4}
+  },
+  "bands":[
+    {"min_dist":6,"weights":{"3004":100}},
+    {"min_dist":4,"weights":{"3003":60,"3004":40}},
+    {"min_dist":0,"weights":{"3000":30,"3001":25,"3002":25,"3003":20}}
+  ],
+  "reposition":{"step_back":100405001,"strafe_left":100405002,"strafe_right":100405003,"leave":100405001,"step_back_weight":50,"strafe_weight":50,"leave_weight":0,"strafe_time":1},
+  "reposition_odds":{},
+  "track_time":0.5,
+  "recover_time":[0.3,0.8],
+  "reactions":[]
+}

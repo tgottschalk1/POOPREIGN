@@ -1,0 +1,61 @@
+{
+  "id": "ds2.mytha",
+  "display_name": "Mytha, the Baneful Queen",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6405",
+    "npc_param": 66405000,
+    "think_param": 66405000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Mytha, the Baneful Queen",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c5010",
+    "enemy_param": 501000,
+    "behaviour": 501000,
+    "evidence": "m10_17_00_0 generator 50100000 -> EnemyParam 501000 (hp 3570), logic 501010/501000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 2754,
+    "source_hp": 3570,
+    "poise": 92,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65201010": [
+        13
+      ],
+      "65211010": [
+        14
+      ],
+      "65221010": [
+        15
+      ]
+    },
+    "limitations": [
+      "critical receivers: critical plays the character's own DS2 CatchParryBreakSlash (79030010); it has no CatchGuardBreakSlash",
+      "source effects: 7 of 8 DS2 effect(s) converted as DLsE billboards / lights; not converted: model particle, point sprite, tracer; 1 source effect(s) unavailable",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 12 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65131010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "1 attack(s) are not in the source EzState table and were given weight 1: 90010",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002] (machine 2147483642 state 11): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002] (machine 2147483642 state 13): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [5014] (machine 2147483642 state 9): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [5014] (machine 2147483642 state 8): not read, the unconditional one is used",
+      "EzState: unresolved game-state tests gating some branches: [5091, 5093] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 85 clips (clean-room NSA decoder); 13 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

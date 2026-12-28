@@ -1,0 +1,54 @@
+{
+  "id": "ds3.darkwraith",
+  "display_name": "Darkwraith",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6342",
+    "npc_param": 66342000,
+    "think_param": 66342000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Darkwraith",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c3170",
+    "npc_param": 317000,
+    "think_param": 317000,
+    "battle_goal": 317000,
+    "goal_name": "GOAL_DarkWraith_317000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_00_00_00 placement(s) of NpcParam 317000 ('Darkwraith - Farron Keep'), think 317000 -> goal 317000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 692,
+    "source_hp": 371,
+    "area_scaling": {
+      "id": 7045,
+      "hp": 1.866,
+      "atkPhys": 1.569,
+      "atkMag": 1.569,
+      "atkFire": 1.569,
+      "atkThun": 1.569,
+      "atkDark": 1.569
+    },
+    "statuses": {},
+    "poise": 75,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 101 clips; AI from GOAL_DarkWraith_317000_Battle (12 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

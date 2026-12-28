@@ -1,0 +1,43 @@
+{
+  "id": "valheim.skeleton",
+  "display_name": "Skeleton",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8604",
+    "npc_param": 68604000,
+    "think_param": 68604000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Skeleton",
+  "test_arena": {
+    "spawn_distance_m": 8.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Skeleton/Skeleton.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 180,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "notes": "Valheim Skeleton: the game's own model, textures and clips (16, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

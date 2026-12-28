@@ -1,0 +1,15 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign.",
+  "name": "Mushroom Parent",
+  "npc_id": 95320000,
+  "think_id": 95320000,
+  "donor_think": 46000000,
+  "behavior_variation": 95320,
+  "atk_base": 9532000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1080,
+  "poise": 120,
+  "damage_scale": 1.0
+}

@@ -1,0 +1,139 @@
+{
+ "comment": "Minecraft 26.3: IronGolem.registerGoals (1 MeleeAttackGoal(1.0, true), 2 MoveTowardsTarget(0.9, 32), 4 village stroll 0.6, 7 LookAtPlayer(6), 8 RandomLookAround; targets 1 DefendVillage, 2 HurtByTarget, 3 monsters) - neutral to a player until hurt by one; doHurtTarget (attackAnimationTick 10, 7.5 + random(15) damage, +0.4 up), getCrackiness (75 / 50 / 25 %); measured (data/reference/minecraft/iron_golem.json): 2.67-2.75 b/s (= 2.204 x 0.25^2 b/t), 16.5 / 20 damage, 20-tick hits",
+ "mob": "iron_golem",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "WalkHurt": 3041,
+  "ChaseHurt": 3042,
+  "IdleCrack1": 3100,
+  "WalkCrack1": 3101,
+  "ChaseCrack1": 3102,
+  "AttackCrack1": 3103,
+  "AttackMovingCrack1": 3104,
+  "DeathCrack1": 3105,
+  "HurtCrack1": 3106,
+  "IdleHurtCrack1": 3107,
+  "WalkHurtCrack1": 3108,
+  "ChaseHurtCrack1": 3109,
+  "IdleCrack2": 3110,
+  "WalkCrack2": 3111,
+  "ChaseCrack2": 3112,
+  "AttackCrack2": 3113,
+  "AttackMovingCrack2": 3114,
+  "DeathCrack2": 3115,
+  "HurtCrack2": 3116,
+  "IdleHurtCrack2": 3117,
+  "WalkHurtCrack2": 3118,
+  "ChaseHurtCrack2": 3119,
+  "IdleCrack3": 3120,
+  "WalkCrack3": 3121,
+  "ChaseCrack3": 3122,
+  "AttackCrack3": 3123,
+  "AttackMovingCrack3": 3124,
+  "DeathCrack3": 3125,
+  "HurtCrack3": 3126,
+  "IdleHurtCrack3": 3127,
+  "WalkHurtCrack3": 3128,
+  "ChaseHurtCrack3": 3129
+ },
+ "speeds": {
+  "Walk": 0.992,
+  "Chase": 2.756,
+  "AttackMoving": 2.756,
+  "WalkHurt": 0.992,
+  "ChaseHurt": 2.756,
+  "WalkCrack1": 0.992,
+  "ChaseCrack1": 2.756,
+  "AttackMovingCrack1": 2.756,
+  "WalkHurtCrack1": 0.992,
+  "ChaseHurtCrack1": 2.756,
+  "WalkCrack2": 0.992,
+  "ChaseCrack2": 2.756,
+  "AttackMovingCrack2": 2.756,
+  "WalkHurtCrack2": 0.992,
+  "ChaseHurtCrack2": 2.756,
+  "WalkCrack3": 0.992,
+  "ChaseCrack3": 2.756,
+  "AttackMovingCrack3": 2.756,
+  "WalkHurtCrack3": 0.992,
+  "ChaseHurtCrack3": 2.756
+ },
+ "health": 100,
+ "width": 1.4,
+ "height": 2.7,
+ "eye_height": 2.295,
+ "follow_range": 16,
+ "movement_speed": 0.25,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 40,
+ "swing_ticks": 10,
+ "look_at_player_range": 6,
+ "stroll_interval": 120,
+ "turn_deg_s": 360,
+ "crack_below": [
+  0.75,
+  0.5,
+  0.25
+ ],
+ "attack_windup_ticks": 12,
+ "chr_hit_width": 0.8,
+ "sounds": {
+  "hurt": {
+   "event": "entity.iron_golem.hurt",
+   "files": [
+    "mob_irongolem_hit1.wav",
+    "mob_irongolem_hit2.wav",
+    "mob_irongolem_hit3.wav",
+    "mob_irongolem_hit4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.iron_golem.death",
+   "files": [
+    "mob_irongolem_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "attack": {
+   "event": "entity.iron_golem.attack",
+   "files": [
+    "mob_irongolem_throw.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "step": {
+   "event": "entity.iron_golem.step",
+   "files": [
+    "mob_irongolem_walk1.wav",
+    "mob_irongolem_walk2.wav",
+    "mob_irongolem_walk3.wav",
+    "mob_irongolem_walk4.wav"
+   ],
+   "volume": 0.15,
+   "pitch": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

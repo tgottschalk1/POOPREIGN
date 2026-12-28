@@ -1,0 +1,15 @@
+{
+  "comment": "Nightreign param rows for Taurus Demon (tools/convert/ds1_params_spec.py). Ids are unused in Nightreign 1.3.3 (checked). Donor rows (Troll) only supply Nightreign-specific fields; values that define Taurus come from DSR (NpcParam 225000, BehaviorParam 2225000xx, AtkParam_Npc 2250xx). hp / poise are placeholders (M5: not balanced): param hp is scaled by the game's own spEffects (Troll: 1901 -> 3003).",
+  "name": "Taurus Demon",
+  "npc_id": 22500000,
+  "think_id": 22500000,
+  "donor_think": 46000000,
+  "behavior_variation": 22500,
+  "atk_base": 2250000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 2000,
+  "poise": 120,
+  "damage_scale": 1.0
+}

@@ -1,0 +1,25 @@
+{
+  "comment": "Native template c4600 animation3000 judge101. Source c3320 TAE bullet events: 3000 (100) / 3001 (110) right hand dummy 11, 3006 (120) / 3007 (130) dummy 15. 3006/3007 release at Spine4 dummy 220 instead of fixed dummy 15 (3.3 m up); 3000/3001 keep the source fixed dummy 11 (the twisting spine pointed 220 away from the player). All four source release events carry Enable=0 (DS1 still fires them); force_enable sets it for NR. Source attachment type 0 -> 1 (released at the dummy).",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3000": [
+      100
+    ],
+    "3001": [
+      110
+    ],
+    "3006": [
+      120
+    ],
+    "3007": [
+      130
+    ]
+  },
+  "release_dummy": {
+    "120": 220,
+    "130": 220
+  },
+  "force_enable": true,
+  "attach_type": 1
+}

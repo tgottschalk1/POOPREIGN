@@ -1,0 +1,120 @@
+{
+  "id": "sekiro.shichimen_warrior",
+  "display_name": "Shichimen Warrior",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1080",
+    "npc_param": 61080000,
+    "think_param": 61080000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Shichimen Warrior",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c1080",
+    "npc_param": 10800000,
+    "think_param": 10800000,
+    "battle_goal": 108000,
+    "behavior_variation": 10800,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 1596,
+    "source_hp": 1596,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3000": [
+        500
+      ],
+      "3003": [
+        500
+      ],
+      "3004": [
+        500
+      ],
+      "3006": [
+        500
+      ],
+      "3007": [
+        500
+      ],
+      "3010": [
+        601,
+        602,
+        603,
+        604,
+        605
+      ],
+      "3013": [
+        601,
+        602,
+        603,
+        604,
+        605
+      ],
+      "3014": [
+        601,
+        602,
+        603,
+        604,
+        605
+      ],
+      "3016": [
+        601,
+        602,
+        603,
+        604,
+        605
+      ],
+      "3017": [
+        601,
+        602,
+        603,
+        604,
+        605
+      ],
+      "3020": [
+        520
+      ],
+      "3023": [
+        520
+      ],
+      "3024": [
+        520
+      ],
+      "3040": [
+        610,
+        620,
+        630,
+        631,
+        632,
+        700
+      ],
+      "3041": [
+        660
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/94 clips; AI from source goal 108000 (31 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    275,
+    340,
+    964
+  ]
+}

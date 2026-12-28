@@ -1,0 +1,10 @@
+{
+ "comment": "HELLDIVERS 2 effect texture ids (tools/hd2/hd2_fx.py); 5-digit, free block 56000..56999",
+ "next": 56004,
+ "ids": {
+  "hd2_glow": 56000,
+  "hd2_trail": 56001,
+  "hd2_fire": 56002,
+  "hd2_smoke": 56003
+ }
+}

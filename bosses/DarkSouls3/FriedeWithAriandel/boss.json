@@ -1,0 +1,137 @@
+{
+  "id": "ds3.friede_with_ariandel",
+  "display_name": "Sister Friede",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6316",
+    "npc_param": 66316010,
+    "think_param": 66316010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Sister Friede",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6020",
+    "npc_param": 602001,
+    "think_param": 602001,
+    "battle_goal": 602010,
+    "goal_name": "GOAL_BossDaughterHU_602010_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m45 placement 4500800 (NpcParam 602001 'Second/Final Stage', goal 602010 GOAL_BossDaughterHU) beside Ariandel. In DS3 her damage goes to Ariandel's bar; here she has her own HP."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 6864,
+    "source_hp": 1537,
+    "area_scaling": {
+      "id": 7150,
+      "hp": 4.466,
+      "atkPhys": 2.367,
+      "atkMag": 2.367,
+      "atkFire": 2.367,
+      "atkThun": 2.367,
+      "atkDark": 2.367
+    },
+    "statuses": {
+      "6020000": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020010": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020040": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020050": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020080": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020090": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020130": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020170": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020172": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020200": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020220": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020490": {
+        "ds3": 24001,
+        "native": 24001,
+        "freezeAttackPower": 20
+      },
+      "6020491": {
+        "ds3": 24001,
+        "native": 24001,
+        "freezeAttackPower": 20
+      },
+      "6020990": {
+        "ds3": 24004,
+        "native": 24004,
+        "freezeAttackPower": 50
+      }
+    },
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3021": [
+        210,
+        211
+      ],
+      "3032": [
+        133
+      ],
+      "3033": [
+        145
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 222 clips; AI from GOAL_BossDaughterHU_602010_Battle (19 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "support"
+}

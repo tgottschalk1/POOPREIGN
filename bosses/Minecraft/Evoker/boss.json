@@ -1,0 +1,38 @@
+{
+  "id": "minecraft.evoker",
+  "display_name": "Evoker",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8507",
+    "npc_param": 68507000,
+    "think_param": 68507000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Evoker",
+  "test_arena": {
+    "spawn_distance_m": 10.0
+  },
+  "source": {
+    "entity": "net.minecraft.world.entity.monster.illager.Evoker",
+    "layer": "minecraft:evoker#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 600,
+    "poise": 60,
+    "attacks": []
+  },
+  "notes": "Minecraft Evoker: the game's own model, texture and setupAnim clips (10), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

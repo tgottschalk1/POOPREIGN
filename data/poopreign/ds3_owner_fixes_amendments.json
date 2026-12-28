@@ -1,0 +1,36 @@
+{
+ "comment": "DS3 owner fixes 2026-12-13 (owner 2026-12-08 notes). New rows: picked up by every full build_sekiro_regulation.py run (data/poopreign/*_amendments.json).",
+ "rows": [
+  {
+   "param": "SpEffectVfxParam",
+   "id": 66316100,
+   "copy_from": 4570,
+   "name": "[DS3] Sister Friede camouflage (DS3 SpEffectVfx 60210)",
+   "set": {
+    "camouflageBeginDist": 5.5,
+    "camouflageEndDist": 4.0,
+    "useCamouflage": 1,
+    "effectInvisibleAtCamouflage": 1,
+    "isInvisibleWeapon": 1,
+    "isHideFootEffect_forCamouflage": 1,
+    "camouflageMinAlpha": 0,
+    "halfCamouflage": 0
+   }
+  },
+  {
+   "param": "SpEffectParam",
+   "id": 66316100,
+   "copy_from": 503040,
+   "name": "[DS3] Sister Friede invisibility (DS3 SpEffect 13210, 30 s)",
+   "set": {
+    "effectEndurance": 30.0,
+    "sightSearchEnemyRate": 1.0,
+    "spCategory": 0,
+    "categoryPriority": 0,
+    "stateInfo": 0,
+    "vfxId": 66316100,
+    "vfxId1": -1
+   }
+  }
+ ]
+}

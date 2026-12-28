@@ -1,0 +1,851 @@
+{
+  "schema": 1,
+  "status": "accepted_for_daytime_generation",
+  "source_workbook_sha256": "6a1df76e64aa04a155331fba344643bcc08ed18afe3baee41fa725b9b3e81b6e",
+  "groups": {
+    "poi_group.forest_guardians": {
+      "allowed_types": [
+        "Major ruins",
+        "Open field / roaming"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "idk why sif is mentioned that makes no sense",
+      "suggested_types": "Major ruins, Open field / roaming"
+    },
+    "poi_group.ashina_forces": {
+      "allowed_types": [
+        "Fort / small castle",
+        "Large encampment"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Fort / small castle, Large encampment"
+    },
+    "poi_group.corpulent_horrors": {
+      "allowed_types": [
+        "Village",
+        "Major ruins",
+        "Cathedral / great church"
+      ],
+      "raw_type_text": "suggested add cathedral",
+      "notes": "",
+      "suggested_types": "Village, Major ruins"
+    },
+    "poi_group.royal_court": {
+      "allowed_types": [
+        "Fort / small castle",
+        "Cathedral / great church"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Fort / small castle, Cathedral / great church"
+    },
+    "poi_group.crypt_spectres": {
+      "allowed_types": [
+        "Mausoleum",
+        "Major ruins"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Mausoleum, Major ruins"
+    },
+    "poi_group.deep_cult": {
+      "allowed_types": [
+        "Cathedral / great church",
+        "Major ruins"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Cathedral / great church, Major ruins"
+    },
+    "poi_group.minecraft.end": {
+      "allowed_types": [
+        "Major ruins",
+        "Sorcerer's rise"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Major ruins, Sorcerer's rise"
+    },
+    "poi_group.fallen_knights": {
+      "allowed_types": [
+        "Fort / small castle",
+        "Cathedral / great church"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Fort / small castle, Cathedral / great church"
+    },
+    "poi_group.fiery_demons": {
+      "allowed_types": [
+        "Major ruins",
+        "Fort / small castle"
+      ],
+      "raw_type_text": "",
+      "notes": "not sure what the hell this grouping is. Split it between the ror2 enemies and demon ruins enemies please. Make it so that the demon ruins enemies can either have demon firesage or the demon ruins encounter I made to be the boss. The ror2 group should have elder lemurian as the boss.",
+      "suggested_types": "Major ruins, Fort / small castle",
+      "placement_basis": "Original suggested ruins/fort sites retained as the default for the owner-requested DS1 split; raw blank type cell and exact note preserved."
+    },
+    "poi_group.frozen_court": {
+      "allowed_types": [
+        "Central castle"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Central castle"
+    },
+    "poi_group.valheim.plains": {
+      "allowed_types": [
+        "Large encampment",
+        "Village",
+        "Open field / roaming"
+      ],
+      "raw_type_text": " suggested add Open field / roaming",
+      "notes": "",
+      "suggested_types": "Large encampment, Village"
+    },
+    "poi_group.construct_ruins": {
+      "allowed_types": [
+        "Major ruins",
+        "Sorcerer's rise"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Major ruins, Sorcerer's rise"
+    },
+    "poi_group.hollow_settlement": {
+      "allowed_types": [
+        "Village",
+        "Small encampment",
+        "Cathedral / great church"
+      ],
+      "raw_type_text": "suggested add cathedral",
+      "notes": "",
+      "suggested_types": "Village, Small encampment"
+    },
+    "poi_group.minecraft.settlement": {
+      "allowed_types": [
+        "Village",
+        "Fort / small castle"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Village, Fort / small castle"
+    },
+    "poi_group.minecraft.overworld": {
+      "allowed_types": [
+        "Village",
+        "Major ruins",
+        "Open field / roaming"
+      ],
+      "raw_type_text": "suggested add Open field / roaming",
+      "notes": "",
+      "suggested_types": "Village, Major ruins"
+    },
+    "poi_group.petrichor_elders": {
+      "allowed_types": [
+        "Major ruins"
+      ],
+      "raw_type_text": "Major ruins",
+      "notes": "",
+      "suggested_types": "Open field / roaming, Major ruins"
+    },
+    "poi_group.petrichor_swarms": {
+      "allowed_types": [
+        "Open field / roaming",
+        "Large encampment"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Open field / roaming, Large encampment"
+    },
+    "poi_group.swamp_horde": {
+      "allowed_types": [
+        "Major ruins",
+        "Village",
+        "Cathedral / great church"
+      ],
+      "raw_type_text": "suggested add Cathedral / great church",
+      "notes": "",
+      "suggested_types": "Major ruins, Village"
+    },
+    "poi_group.twisted_woodland": {
+      "allowed_types": [
+        "Cathedral / great church",
+        "Major ruins",
+        "Village",
+        "Fort / small castle"
+      ],
+      "raw_type_text": "Cathedral / great church, Major Ruins, Village, fort/small castle",
+      "notes": "",
+      "suggested_types": "Open field / roaming, Village"
+    },
+    "poi_group.undead_garrison": {
+      "allowed_types": [
+        "Fort / small castle",
+        "Large encampment"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "",
+      "suggested_types": "Fort / small castle, Large encampment"
+    },
+    "castle.minecraft_mansion": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "not sure why pontiff is mentioned here. Also evokers need to be considered to be difficult enemies and therefore only replace the trolls/strong crucible night spots.",
+      "suggested_types": "Central castle"
+    },
+    "castle.ashina": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "idk why pontiff is mentioned.",
+      "suggested_types": "Central castle"
+    },
+    "castle.royal_court": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "instead of pontiff I think aldritch would work here",
+      "suggested_types": "Central castle"
+    },
+    "castle.frozen_court": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Central castle"
+    },
+    "castle.fallen_knights": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "I think that maybe use dragonslayer armour here.",
+      "suggested_types": "Central castle"
+    },
+    "poi_group.ror2_fire": {
+      "allowed_types": [
+        "Major ruins",
+        "Open field / roaming"
+      ],
+      "raw_type_text": "",
+      "notes": "not sure what the hell this grouping is. Split it between the ror2 enemies and demon ruins enemies please. Make it so that the demon ruins enemies can either have demon firesage or the demon ruins encounter I made to be the boss. The ror2 group should have elder lemurian as the boss.",
+      "suggested_types": "Major ruins, Fort / small castle",
+      "inherited_from": "poi_group.fiery_demons",
+      "placement_basis": "New RoR2 fire group default: ruins and roaming. Explicitly separated from DS1 Demon Ruins; available for further owner review."
+    },
+    "poi_group.darkroot_basin": {
+      "allowed_types": [
+        "Major ruins",
+        "Small encampment",
+        "Open field / roaming"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "2026-11-16 agent placement (owner-delegated); edit the workbook to change.",
+      "suggested_types": "Major ruins, Small encampment, Open field / roaming"
+    },
+    "poi_group.sens_fortress": {
+      "allowed_types": [
+        "Fort / small castle",
+        "Major ruins",
+        "Large encampment"
+      ],
+      "raw_type_text": "suggested",
+      "notes": "2026-11-16 agent placement (owner-delegated); edit the workbook to change.",
+      "suggested_types": "Fort / small castle, Major ruins, Large encampment"
+    }
+  },
+  "vanilla": {
+    "vanilla.poi.2010.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2030.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Fort / small castle"
+    },
+    "vanilla.poi.2040.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2060.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2080.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2090.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2100.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2110.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2120.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2130.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.2140.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Cathedral / great church"
+    },
+    "vanilla.poi.2150.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Mausoleum"
+    },
+    "vanilla.poi.3000.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Fort / small castle"
+    },
+    "vanilla.poi.3000.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Fort / small castle"
+    },
+    "vanilla.poi.3030.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Fort / small castle"
+    },
+    "vanilla.poi.3030.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Fort / small castle"
+    },
+    "vanilla.poi.3200.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3200.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3210.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3210.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3210.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3220.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3220.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Large encampment"
+    },
+    "vanilla.poi.3400.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3400.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3400.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3400.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3410.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3410.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3410.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3410.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3410.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3420.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3430.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Major ruins"
+    },
+    "vanilla.poi.3790.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Village"
+    },
+    "vanilla.poi.3800.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Cathedral / great church"
+    },
+    "vanilla.poi.3800.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Cathedral / great church"
+    },
+    "vanilla.poi.3810.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Cathedral / great church"
+    },
+    "vanilla.poi.3810.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Cathedral / great church"
+    },
+    "vanilla.poi.4000.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.5": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.6": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.7": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.8": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4000.9": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Sorcerer's rise"
+    },
+    "vanilla.poi.4090.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4090.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4090.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4090.5": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4090.7": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4090.8": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4100.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Flask church"
+    },
+    "vanilla.poi.4101.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Flask church"
+    },
+    "vanilla.poi.4101.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Flask church"
+    },
+    "vanilla.poi.4130.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Flask church"
+    },
+    "vanilla.poi.4300.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4300.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4301.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4301.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4302.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4340.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4340.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4341.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4341.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4350.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Small encampment"
+    },
+    "vanilla.poi.4401.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Shack"
+    },
+    "vanilla.poi.4500.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.poi.4501.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.poi.4650.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4650.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4650.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4650.5": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4660.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4660.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4660.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4660.5": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4660.6": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4670.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4670.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4670.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4670.3": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4670.4": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4680.0": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4680.1": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.poi.4680.2": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Existing native POI"
+    },
+    "vanilla.horde.4600_trolls_knights_and_soldiers": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4601_large_dogs_and_crows": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4602_ants": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4603_fingercreepers": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4604_dragons": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4605_guardian_golems": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.horde.4606_royal_riders": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Open field / roaming"
+    },
+    "vanilla.castle.4941": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Central castle"
+    },
+    "vanilla.castle.4942": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Central castle"
+    },
+    "vanilla.castle.4943": {
+      "allowed_types": null,
+      "raw_type_text": "",
+      "notes": "",
+      "suggested_types": "Central castle"
+    }
+  },
+  "night_choices_activated": false
+}

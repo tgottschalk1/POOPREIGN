@@ -1,0 +1,57 @@
+{
+  "id": "ror2.lemurian",
+  "display_name": "Lemurian",
+  "source_game": "Risk of Rain 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8200",
+    "npc_param": 68200000,
+    "think_param": 68200000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lemurian",
+  "test_arena": {
+    "spawn_distance_m": 5.2
+  },
+  "source": {
+    "body": "LemurianBody",
+    "master": "LemurianMaster",
+    "bundles": [
+      "lemurian"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "riposte",
+    "hp": 496,
+    "poise": 60,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "melee",
+        "damage": 58
+      },
+      {
+        "judge": 102,
+        "kind": "projectile",
+        "damage": 29,
+        "projectile": "Fireball",
+        "speed": 38.4,
+        "blast": null
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/75 clips; RoR2 BaseAI port over 6 skill drivers and 2 skills; RoR2 effects drawn by the Boss Lab; height 1.75 m. Gameplay testing by user pending.",
+  "intro": [
+    3008
+  ]
+}

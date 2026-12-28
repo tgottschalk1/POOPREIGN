@@ -1,0 +1,53 @@
+{
+  "id": "ds2.siralonne",
+  "display_name": "Sir Alonne",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6413",
+    "npc_param": 66413000,
+    "think_param": 66413000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Sir Alonne",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6800",
+    "enemy_param": 680000,
+    "behaviour": 680000,
+    "evidence": "m50_36_00_0 generator 68000000 -> EnemyParam 680000 (hp 10140), logic 680010/680000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "human",
+    "hp": 5497,
+    "source_hp": 10140,
+    "poise": 140,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65201010": [
+        25
+      ]
+    },
+    "limitations": [
+      "source effects: 6 of 6 DS2 effect(s) converted as DLsE billboards / lights (9 native effects)",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 12 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65161010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "65171010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "8 attack(s) are not in the source EzState table and were given weight 1: 90013, 90015, 90016, 90018, 90019, 90020, 90023, 90024",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002] (machine 2147483642 state 15): not read, the unconditional one is used",
+      "EzState: band 15.0-999.0 m: 5 roll range(s) repeat one above them in machine 2147483642 state 12 and never fire",
+      "EzState: action ids outside the motion-group (<30) and combo (50+) ranges are not mapped: see 'unmapped'"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 106 clips (clean-room NSA decoder); 17 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

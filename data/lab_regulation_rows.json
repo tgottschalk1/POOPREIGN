@@ -1,0 +1,1797 @@
+{
+  "comment": "Boss Lab warp effects, fixed native Hollow Knight damage contact hosts, source-driven terrain and immune native weapon receivers.",
+  "rows": [
+    {
+      "param": "SpEffectParam",
+      "id": 66990100,
+      "copy_from": 2,
+      "name": "Boss Lab: warp to the chapel area m13_00",
+      "set": {
+        "effectEndurance": 1.5,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990110,
+      "copy_from": 2,
+      "name": "Boss Lab: warp to the large open field m16_00",
+      "set": {
+        "effectEndurance": 1.5,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990120,
+      "copy_from": 2,
+      "name": "Boss Lab: warp to Heolstor's arena m18_00",
+      "set": {
+        "effectEndurance": 1.5,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990130,
+      "copy_from": 2,
+      "name": "Boss Lab: warp to Straghess's arena m16_10",
+      "set": {
+        "effectEndurance": 1.5,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990190,
+      "copy_from": 2,
+      "name": "Boss Lab: warp back to the Roundtable Hold",
+      "set": {
+        "effectEndurance": 1.5,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68437100,
+      "copy_from": 68421000,
+      "name": "Boss Lab: Hollow Knight contact host",
+      "set": {
+        "behaviorVariationId": 84371,
+        "hp": 999999,
+        "hitRadius": 0.001,
+        "hitHeight": 0.001,
+        "lockDist": 0,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300
+      }
+    },
+    {
+      "param": "AtkParam_Npc",
+      "id": 684371000,
+      "copy_from": 684210000,
+      "name": "Boss Lab: Hollow Knight native contact check",
+      "set": {
+        "atkPhys": 10,
+        "disableGuard": 0,
+        "isDisableParry": 0,
+        "isDisableNoDamage": 0
+      }
+    },
+    {
+      "param": "BehaviorParam",
+      "id": 284371000,
+      "copy_from": 284210000,
+      "name": "Boss Lab: Hollow Knight contact behavior",
+      "set": {
+        "variationId": 84371,
+        "behaviorJudgeId": 0,
+        "refType": 0,
+        "refId": 684371000
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990200,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990200",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990201,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990201",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990202,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990202",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990203,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990203",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990204,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990204",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990205,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990205",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990206,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990206",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990207,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990207",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990208,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990208",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990209,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990209",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990210,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990210",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990211,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990211",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990212,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990212",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990213,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990213",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990214,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990214",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990215,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990215",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990216,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990216",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990217,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990217",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990218,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990218",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990219,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990219",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990220,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990220",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990221,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990221",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990222,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990222",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990223,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990223",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990224,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990224",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990225,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990225",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990226,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990226",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990227,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990227",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990299,
+      "copy_from": 2,
+      "name": "Boss Lab: Hollow Knight terrain 66990299",
+      "set": {
+        "effectEndurance": -1.0,
+        "vfxId": -1
+      }
+    },
+    {
+      "param": "SpEffectParam",
+      "id": 66990300,
+      "copy_from": 2,
+      "name": "Hollow Knight proxy: status immunity",
+      "set": {
+        "effectEndurance": -1,
+        "vfxId": -1,
+        "disablePoison": 1,
+        "disableDisease": 1,
+        "disableBlood": 1,
+        "disableCurse": 1,
+        "disableFreeze": 1,
+        "disableSleep": 1,
+        "disableMadness": 1
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440000,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: absolute_radiance / Absolute Radiance",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440001,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: absolute_radiance / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440002,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: absolute_radiance / Dream Mage Lord Phase2",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440003,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: failed_champion / False Knight Dream",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440004,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: failed_champion / Head",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440005,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: failed_champion / Tinger",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440006,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: failed_champion / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440007,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: god_tamer / Lancer",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440008,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: god_tamer / Lobster",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440009,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: god_tamer / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440010,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: great_nailsage_sly / Sly Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440011,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: great_nailsage_sly / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440012,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zote Balloon (3)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440013,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zoteling (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440014,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zoteling (3)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440015,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Grey Prince",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440016,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zoteling (2)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440017,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zote Balloon (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440018,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zote Balloon",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440019,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zote Balloon (2)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440020,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Zoteling",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440021,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: grey_prince_zote / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440022,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: hornet_sentinel / Hornet Boss 2",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440023,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: hornet_sentinel / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440024,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: lost_kin / Lost Kin",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440025,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: lost_kin / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440026,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: lost_kin / Parasite Balloon Spawner",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440027,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: nightmare_king_grimm / Nightmare Grimm Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440028,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: nightmare_king_grimm / Real Bat",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440029,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: nightmare_king_grimm / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440030,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: paintmaster_sheo / Sheo Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440031,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: paintmaster_sheo / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440032,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: pure_vessel / HK Prime",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440033,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: pure_vessel / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440059,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_cogwork_dancers / Dancer B",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440060,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_cogwork_dancers / Dancer A",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440092,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_grand_mother_silk / Silk Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440061,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Coral Hunter",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440062,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter Fly",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440063,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter Fly Chief",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440064,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter Fly Chief (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440065,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Hunter Queen Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440066,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440067,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440068,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter Child",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440069,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_karmelita / Bone Hunter Child (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440070,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_last_judge / Last Judge",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440057,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_lost_lace / Lost Lace Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440073,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Roachfeeder Short",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440074,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Pinstress Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440075,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Vampire Gnat",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440076,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Slab Fly Large Cage",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440077,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Farmer Catcher (3)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440078,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Farmer Centipede (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440079,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Farmer Scissors",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440080,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Farmer Centipede Act 3",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440081,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Farmer Catcher (2)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440082,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (5)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440083,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (2)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440084,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440085,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (6)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440086,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (3)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440087,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_moorwing / Mitefly (7)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440088,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_savage_beastfly / Roachfeeder Short",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440089,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_savage_beastfly / Bone Spitter",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440090,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_savage_beastfly / Bone Spitter (1)",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440091,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_savage_beastfly / Bone Flyer Giant",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440056,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_seth / Seth",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440071,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_trobbio / Tormented Trobbio",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440072,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_trobbio / Trobbio",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440058,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: silksong_widow / Spinner Boss",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440034,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Mantis Lord",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440035,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Mantis Lord S2",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440036,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Mantis Lord S1",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440037,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Mantis Lord S3",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440038,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440039,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: sisters_of_battle / Mimic Spider",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440040,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: soul_tyrant / Dream Mage Lord Phase2",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440041,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: soul_tyrant / Dream Mage Lord",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440042,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: soul_tyrant / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440043,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 6",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440044,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 1",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440045,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 2",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440046,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 3",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440047,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 5",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440048,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Black Knight 4",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440049,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: watcher_knights / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440050,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: white_defender / White Defender",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440051,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: white_defender / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440052,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: winged_nosk / Hornet Nosk",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440053,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: winged_nosk / Hollow Shade",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440054,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: winged_nosk / Parasite Balloon Spawner",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    },
+    {
+      "param": "NpcParam",
+      "id": 68440055,
+      "copy_from": 68421500,
+      "name": "Hollow Knight hurtbox: winged_nosk / Mimic Spider",
+      "set": {
+        "hp": 1000000,
+        "hitRadius": 0.001,
+        "hitHeight": 0.002,
+        "chrHitRadius": 0,
+        "chrHitHeight": 0,
+        "spEffectID30": 66990300,
+        "chrHitGroupAndNavimesh": 0
+      }
+    }
+  ]
+}

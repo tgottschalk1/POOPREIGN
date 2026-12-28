@@ -1,0 +1,15 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Armored Tusk",
+  "npc_id": 95340000,
+  "think_id": 95340000,
+  "behavior_variation": 95340,
+  "atk_base": 9534000,
+  "hp": 256,
+  "poise": 0
+}

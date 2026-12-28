@@ -1,0 +1,5 @@
+<Project>
+  <PropertyGroup>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\..\..\extracted\ds1_owner_test_20261208\model_obj\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

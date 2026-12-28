@@ -1,0 +1,46 @@
+{
+  "id": "ds2.ogre_strong",
+  "display_name": "Ogre (Forest / Huntsman's Copse)",
+  "source_game": "Dark Souls II",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6416",
+    "npc_param": 66416010,
+    "think_param": 66416010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ogre (Forest / Huntsman's Copse)",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c3000",
+    "enemy_param": 300002,
+    "behaviour": 300000,
+    "evidence": "m10_15 / m10_32 generators -> EnemyParam 300002 (hp 2760); the owner's 'hippo ogre' is this same DS2 Ogre family (c3000 is DS2's only ogre model)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 662,
+    "source_hp": 2760,
+    "poise": 64,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": [
+      "critical receivers: the source character has no usable critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash: no converted clip, or a clip with no record in its own timeact), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: this character's clips and bullets name no DS2 effect",
+      "65131010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "65131011: DS2 grab (paired clip not converted): plays as a plain attack",
+      "EzState attack weights not read (no resolvable distance/roll table): every attack is equally likely"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 110 clips (clean-room NSA decoder); 11 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

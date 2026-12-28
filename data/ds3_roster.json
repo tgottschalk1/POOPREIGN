@@ -1,0 +1,2877 @@
+{
+ "comment": "DARK SOULS III import roster (tools/ds3, DS3_IMPORT_PROGRESS.md). One entry per destination model; variants share it. Every id comes from the owner's DS3 data: npc / think / goal from map placements (extracted/ds3/identify), clip roles from the character's own clips, phases from the source AI / TAE / events (evidence in each 'source' note). dst in c6300-c6399 only.",
+ "dst_block": [
+  6300,
+  6399
+ ],
+ "models": [
+  {
+   "key": "c5110",
+   "chr": "c5110",
+   "dst": "c6300",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.iudex_gundyr",
+     "folder": "IudexGundyr",
+     "name": "Iudex Gundyr",
+     "kind": "boss",
+     "npc": 511000,
+     "think": 511000,
+     "goal": 511000,
+     "group": 0,
+     "hp_range": [
+      0.55,
+      1.0
+     ],
+     "spawn_distance_m": 9,
+     "music": [
+      {
+       "sound": 400000000,
+       "map": "m40_00_00_00"
+      },
+      {
+       "sound": 400000001,
+       "map": "m40_00_00_00",
+       "below_hp": 0.55
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.55,
+       "goal": 511000,
+       "group": 1,
+       "effects": [
+        5404
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "Gunda_battle.lua Activate: HP <= 0.55, not think 511100, no SpEffect 5404 -> Act50 plays 1500 (TAE adds SpEffect 5404 at 0 s; 511000_battle.lua then runs GOAL_Gunda_511000_HU_Battle; DS3 HKS offsets the clips to group a001). Pus of Man transformation."
+      }
+     ],
+     "source": "m40_00_00_00 placement c5110_0000 (NpcParam 511000 'Corrupted Gundyr'); boss bar text 'Iudex Gundyr'; BGM regions 4004800 / 4004801",
+     "map": "m40_00_00_00"
+    },
+    {
+     "id": "ds3.champion_gundyr",
+     "folder": "ChampionGundyr",
+     "name": "Champion Gundyr",
+     "kind": "boss",
+     "npc": 511100,
+     "think": 511100,
+     "goal": 511000,
+     "group": 0,
+     "hp_range": [
+      0.65,
+      1.0
+     ],
+     "spawn_distance_m": 9,
+     "music": [
+      {
+       "sound": 400000002,
+       "map": "m40_00_00_00"
+      },
+      {
+       "sound": 400000003,
+       "map": "m40_00_00_00",
+       "below_hp": 0.5
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.65,
+       "goal": 511000,
+       "group": 0,
+       "effects": [
+        5020
+       ],
+       "transition": [
+        1600
+       ],
+       "source": "Gunda_battle.lua Activate: HP < 0.65 and think 511100 without SpEffect 5020 -> Act30 plays 1600 (TAE adds SpEffect 5020); the same goal then uses the 5020 branches (faster approach, kick / shoulder combos). Music: m40 event 14005841 sets flag 14005832 at HP <= 0.5 (BGM region 4004831)."
+      }
+     ],
+     "source": "m40_00_00_00 placement (Untended Graves; NpcParam 511100 'Champion Gundyr', area scaling SpEffect 7130 x3.416 HP)",
+     "map": "m40_00_00_00"
+    }
+   ],
+   "source_reflectance": true
+  },
+  {
+   "key": "c2240",
+   "chr": "c2240",
+   "dst": "c6301",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.vordt",
+     "folder": "Vordt",
+     "name": "Vordt of the Boreal Valley",
+     "kind": "boss",
+     "npc": 224000,
+     "think": 224000,
+     "goal": 224000,
+     "group": 0,
+     "map": "m30_00_00_00",
+     "hp_range": [
+      0.6,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "music": [
+      {
+       "sound": 300100003,
+       "map": "m30_00_00_00"
+      },
+      {
+       "sound": 300100004,
+       "map": "m30_00_00_00",
+       "below_hp": 0.6
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.6,
+       "goal": 224000,
+       "group": 0,
+       "effects": [
+        11923,
+        11921
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "224000_battle.lua (m30_00) Activate: HP <= 0.6 without SpEffect 11923 -> forced 1500 (TAE adds 11923 / 11921 at 1.9 s: enraged frost breath and charge branches). Music: m30 event 13005815 waits for the roar's TAE event 10 -> BGM region 3002806."
+      }
+     ],
+     "source": "m30_00_00_00 placement c2240_0000 entity 3000800 (NpcParam 224000), boss bar 902240; BGM regions 3002805 / 3002806 (common events 20001836 / 20005831); frost build-up: DS3 SpEffect 24008 (+90) = native 24008"
+    }
+   ]
+  },
+  {
+   "key": "c2090",
+   "chr": "c2090",
+   "dst": "c6302",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.oceiros",
+     "folder": "Oceiros",
+     "name": "Oceiros, the Consumed King",
+     "kind": "boss",
+     "npc": 209000,
+     "think": 209000,
+     "goal": 209000,
+     "group": 0,
+     "map": "m30_00_00_00",
+     "hp_range": [
+      0.7,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 300100005,
+       "map": "m30_00_00_00"
+      },
+      {
+       "sound": 300100006,
+       "map": "m30_00_00_00",
+       "below_hp": 0.7
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.7,
+       "goal": 209000,
+       "group": 1,
+       "effects": [
+        5404
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "DragonAngel_battle.lua: HP <= 0.7 forces Act10 = 1500 (TAE adds 5404) -> 209000 switch runs GOAL_DragonAngel_209000_HU_Battle (aggressive phase, group a001 clips where present)."
+      }
+     ],
+     "source": "m30_00_00_00 placement entity 3000830 (NpcParam 209000; the Consumed King's Garden is in High Wall's map), boss bar 902090; BGM regions 3002835 / 3002836 (common event 20001836); m30 event 13005835 waits for the roar's TAE event 10. (The m36_00 placement is a test map with no music bank.)"
+    }
+   ]
+  },
+  {
+   "key": "c3050",
+   "chr": "c3050",
+   "dst": "c6303",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.old_demon_king",
+     "folder": "OldDemonKing",
+     "name": "Old Demon King",
+     "kind": "boss",
+     "npc": 305000,
+     "think": 305000,
+     "goal": 305000,
+     "group": 0,
+     "map": "m38_00_00_00",
+     "hp_range": [
+      0.7,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 380000004,
+       "map": "m38_00_00_00"
+      },
+      {
+       "sound": 380000005,
+       "map": "m38_00_00_00",
+       "below_hp": 0.5
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.7,
+       "goal": 305000,
+       "group": 0,
+       "effects": [
+        5020,
+        10573,
+        10574,
+        10576
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "305000_battle.lua: HP <= 0.7 without 5020 forces Act12 = 1500 (TAE adds 5020 / 10573 / 10574 / 10576: fire-enhanced branches). Music: m38 event 13805841 at HP <= 0.5 -> region 3804832. Weakened state: event 13805843 forces 20002 at HP <= 0.15 when hit (not reproduced yet)."
+      }
+     ],
+     "source": "m38_00_00_00 placement entity 3800830 (NpcParam 305000), boss bar 903050; BGM regions 3804831 / 3804832"
+    }
+   ],
+   "resident_speffects": [
+    10507,
+    10508,
+    12250,
+    12252,
+    12254,
+    12611,
+    12618
+   ],
+   "resident_source": "m38 event 13805809 adds the flame body set (651645 @ 860, 651600 @ 800, 651640 @ 840-842) when the fight starts."
+  },
+  {
+   "key": "c3160",
+   "chr": "c3160",
+   "dst": "c6304",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.dragonslayer_armour",
+     "folder": "DragonslayerArmour",
+     "name": "Dragonslayer Armour",
+     "kind": "boss",
+     "npc": 316000,
+     "think": 316000,
+     "goal": 316000,
+     "group": 0,
+     "map": "m30_01_00_00",
+     "hp_range": [
+      0.7,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "music": [
+      {
+       "sound": 340000002,
+       "map": "m30_01_00_00"
+      },
+      {
+       "sound": 340000003,
+       "map": "m30_01_00_00",
+       "below_hp": 0.7
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.7,
+       "goal": 316000,
+       "group": 0,
+       "effects": [
+        11300,
+        5404
+       ],
+       "transition": [
+        20000
+       ],
+       "source": "m30_01 event 13015811: HP <= 0.7 after a player hit -> ForceAnimation 20000 (TAE adds 11300 / 5404) and enables the Pilgrim Butterflies 3010801 / 3010802 (environmental light projectiles; not imported yet). Music switches with the same flag (region 3012804)."
+      }
+     ],
+     "source": "m30_01_00_00 placement entity 3010800 (NpcParam 316000), boss bar 903160; BGM regions 3012803 / 3012804"
+    }
+   ]
+  },
+  {
+   "key": "c5150",
+   "chr": "c5150",
+   "dst": "c6305",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.aldrich",
+     "folder": "Aldrich",
+     "name": "Aldrich, Devourer of Gods",
+     "kind": "boss",
+     "npc": 515000,
+     "think": 515000,
+     "goal": 515000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.6,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 370000000,
+       "map": "m37_00_00_00"
+      },
+      {
+       "sound": 370000001,
+       "map": "m37_00_00_00",
+       "below_hp": 0.6
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.6,
+       "goal": 515000,
+       "group": 1,
+       "effects": [
+        10930,
+        10932,
+        10936,
+        5404
+       ],
+       "transition": [
+        3024
+       ],
+       "source": "515000_battle.lua: HP <= 0.6 forces Act14 = 3024 (TAE adds 10930 / 10932 / 10936 / 5404 at 2.33 s -> phase-2 branches, group a001 clips where present); its 'Send EZ State Request 20' is what m37 event 13705815 waits for to switch the music (region 3704802)."
+      }
+     ],
+     "source": "m37_00_00_00 placement c5150_0001 entity 3700800 (NpcParam 515000), boss bar 905150; BGM regions 3704801 / 3704802 (common event, flag 13705815)"
+    }
+   ]
+  },
+  {
+   "key": "c5260",
+   "chr": "c5260",
+   "dst": "c6306",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.yhorm",
+     "folder": "Yhorm",
+     "name": "Yhorm the Giant",
+     "kind": "boss",
+     "npc": 526000,
+     "think": 526000,
+     "goal": 526000,
+     "group": 0,
+     "map": "m39_00_00_00",
+     "hp_range": [
+      0.4,
+      1.0
+     ],
+     "spawn_distance_m": 14,
+     "music": [
+      {
+       "sound": 390000000,
+       "map": "m39_00_00_00"
+      },
+      {
+       "sound": 390000001,
+       "map": "m39_00_00_00",
+       "below_hp": 0.4
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.4,
+       "goal": 526000,
+       "group": 0,
+       "effects": [
+        5404,
+        11400,
+        11410,
+        5034
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "526000_battle.lua: HP <= 0.4 forces Act20 = 1500 (TAE adds 5404 / 11400 / 11410 / 5034); its EZ State Request 500 is m39 event 13905815's music switch (region 3904802)."
+      }
+     ],
+     "source": "m39_00_00_00 placement entity 3900800 (NpcParam 526000, base HP 10370 x2.683 area scaling: balanced in DS3 around the Storm Ruler, see hp_scale), boss bar 905260; hp_scale 0.5 = the importer's Storm Ruler substitute: DS3 balances his 27822 HP around the Storm Ruler (several times a normal weapon's damage), which Nightreign has no item for.",
+     "hp_scale": 0.5
+    }
+   ]
+  },
+  {
+   "key": "c5140",
+   "chr": "c5140",
+   "dst": "c6307",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.pontiff_sulyvahn",
+     "folder": "PontiffSulyvahn",
+     "name": "Pontiff Sulyvahn",
+     "kind": "boss",
+     "npc": 514000,
+     "think": 514000,
+     "goal": 514000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.6,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "music": [
+      {
+       "sound": 370000002,
+       "map": "m37_00_00_00"
+      },
+      {
+       "sound": 370000003,
+       "map": "m37_00_00_00",
+       "below_hp": 0.6
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.6,
+       "goal": 514000,
+       "group": 0,
+       "effects": [
+        5020,
+        10631,
+        10638
+       ],
+       "transition": [
+        1500
+       ],
+       "source": "514000_battle.lua: HP <= 0.6 forces Act25 = 1500 (TAE adds 5020 / 10631 / 10638: spectral clone phase); EZ State Request 500 -> m37 event 13705865 music (region 3704852). The clone (NpcParam 514010, entity 3700851, own goal 514010 'BlackOldKingPhantom') appears with the phase: phase summon. DS3 additionally syncs some clone attacks to Pontiff's (m37 event 13705700 AICommand 10-70); here the clone runs its own goal.",
+       "summons": [
+        {
+         "id": "ds3.pontiff_clone",
+         "count": 1
+        }
+       ]
+      }
+     ],
+     "source": "m37_00_00_00 placement entity 3700850 (NpcParam 514000), boss bar 905140; BGM regions 3704851 / 3704852",
+     "boss_overrides": {
+      "attack_leader": {
+       "id": "ds3.pontiff_clone",
+       "cues": [
+        {
+         "clip": 3000,
+         "at": 0.16666667,
+         "follow": 3000,
+         "source_effect": 10600,
+         "source_command": 10
+        },
+        {
+         "clip": 3001,
+         "at": 0.16666667,
+         "follow": 3001,
+         "source_effect": 10601,
+         "source_command": 20
+        },
+        {
+         "clip": 3002,
+         "at": 0.8333333,
+         "follow": 3002,
+         "source_effect": 10602,
+         "source_command": 30
+        },
+        {
+         "clip": 3003,
+         "at": 0.33333334,
+         "follow": 3003,
+         "source_effect": 10603,
+         "source_command": 40
+        },
+        {
+         "clip": 3004,
+         "at": 0.33333334,
+         "follow": 3004,
+         "source_effect": 10604,
+         "source_command": 50
+        },
+        {
+         "clip": 3005,
+         "at": 0.33333334,
+         "follow": 3005,
+         "source_effect": 10605,
+         "source_command": 60
+        },
+        {
+         "clip": 3007,
+         "at": 0.8333333,
+         "follow": 3007,
+         "source_effect": 10607,
+         "source_command": 80
+        },
+        {
+         "clip": 3008,
+         "at": 0.33333334,
+         "follow": 3008,
+         "source_effect": 10608,
+         "source_command": 90
+        },
+        {
+         "clip": 3009,
+         "at": 0.33333334,
+         "follow": 3009,
+         "source_effect": 10609,
+         "source_command": 100
+        },
+        {
+         "clip": 3010,
+         "at": 0.6666667,
+         "follow": 3010,
+         "source_effect": 10610,
+         "source_command": 110
+        },
+        {
+         "clip": 3011,
+         "at": 0.8333333,
+         "follow": 3011,
+         "source_effect": 10611,
+         "source_command": 120
+        },
+        {
+         "clip": 3012,
+         "at": 0.8333333,
+         "follow": 3012,
+         "source_effect": 10612,
+         "source_command": 130
+        },
+        {
+         "clip": 3013,
+         "at": 1,
+         "follow": 3013,
+         "source_effect": 10613,
+         "source_command": 140
+        },
+        {
+         "clip": 3016,
+         "at": 0.16666667,
+         "follow": 3013,
+         "source_effect": 10616,
+         "source_command": 170
+        },
+        {
+         "clip": 3017,
+         "at": 0.76666665,
+         "follow": 3017,
+         "source_effect": 10617,
+         "source_command": 180
+        },
+        {
+         "clip": 3018,
+         "at": 0.76666665,
+         "follow": 3018,
+         "source_effect": 10618,
+         "source_command": 190
+        },
+        {
+         "clip": 3019,
+         "at": 0.8333333,
+         "follow": 3019,
+         "source_effect": 10619,
+         "source_command": 200
+        },
+        {
+         "clip": 3020,
+         "at": 0.8333333,
+         "follow": 3020,
+         "source_effect": 10620,
+         "source_command": 210
+        },
+        {
+         "clip": 3021,
+         "at": 0.16666667,
+         "follow": 3021,
+         "source_effect": 10621,
+         "source_command": 220
+        },
+        {
+         "clip": 3022,
+         "at": 0.16666667,
+         "follow": 3022,
+         "source_effect": 10622,
+         "source_command": 230
+        },
+        {
+         "clip": 1003000,
+         "at": 0.16666667,
+         "follow": 3000,
+         "source_effect": 10600,
+         "source_command": 10
+        },
+        {
+         "clip": 1003001,
+         "at": 0.16666667,
+         "follow": 3001,
+         "source_effect": 10601,
+         "source_command": 20
+        },
+        {
+         "clip": 1003002,
+         "at": 0.8333333,
+         "follow": 3002,
+         "source_effect": 10602,
+         "source_command": 30
+        },
+        {
+         "clip": 1003003,
+         "at": 0.33333334,
+         "follow": 3003,
+         "source_effect": 10603,
+         "source_command": 40
+        },
+        {
+         "clip": 1003004,
+         "at": 0.33333334,
+         "follow": 3004,
+         "source_effect": 10604,
+         "source_command": 50
+        },
+        {
+         "clip": 1003005,
+         "at": 0.33333334,
+         "follow": 3005,
+         "source_effect": 10605,
+         "source_command": 60
+        },
+        {
+         "clip": 1003007,
+         "at": 0.8333333,
+         "follow": 3007,
+         "source_effect": 10607,
+         "source_command": 80
+        },
+        {
+         "clip": 1003008,
+         "at": 0.33333334,
+         "follow": 3008,
+         "source_effect": 10608,
+         "source_command": 90
+        },
+        {
+         "clip": 1003009,
+         "at": 0.33333334,
+         "follow": 3009,
+         "source_effect": 10609,
+         "source_command": 100
+        },
+        {
+         "clip": 1003010,
+         "at": 0.6666667,
+         "follow": 3010,
+         "source_effect": 10610,
+         "source_command": 110
+        },
+        {
+         "clip": 1003011,
+         "at": 0.8333333,
+         "follow": 3011,
+         "source_effect": 10611,
+         "source_command": 120
+        },
+        {
+         "clip": 1003012,
+         "at": 0.8333333,
+         "follow": 3012,
+         "source_effect": 10612,
+         "source_command": 130
+        },
+        {
+         "clip": 1003013,
+         "at": 1,
+         "follow": 3013,
+         "source_effect": 10613,
+         "source_command": 140
+        },
+        {
+         "clip": 1003016,
+         "at": 0.16666667,
+         "follow": 3013,
+         "source_effect": 10616,
+         "source_command": 170
+        },
+        {
+         "clip": 1003017,
+         "at": 0.76666665,
+         "follow": 3017,
+         "source_effect": 10617,
+         "source_command": 180
+        },
+        {
+         "clip": 1003018,
+         "at": 0.76666665,
+         "follow": 3018,
+         "source_effect": 10618,
+         "source_command": 190
+        },
+        {
+         "clip": 1003019,
+         "at": 0.8333333,
+         "follow": 3019,
+         "source_effect": 10619,
+         "source_command": 200
+        },
+        {
+         "clip": 1003020,
+         "at": 0.8333333,
+         "follow": 3020,
+         "source_effect": 10620,
+         "source_command": 210
+        },
+        {
+         "clip": 1003021,
+         "at": 0.16666667,
+         "follow": 3021,
+         "source_effect": 10621,
+         "source_command": 220
+        },
+        {
+         "clip": 1003022,
+         "at": 0.16666667,
+         "follow": 3022,
+         "source_effect": 10622,
+         "source_command": 230
+        },
+        {
+         "clip": 1003024,
+         "at": 1,
+         "follow": 3024,
+         "source_effect": 10624,
+         "source_command": 250
+        },
+        {
+         "clip": 1003025,
+         "at": 1,
+         "follow": 3025,
+         "source_effect": 10625,
+         "source_command": 260
+        }
+       ]
+      }
+     }
+    },
+    {
+     "id": "ds3.pontiff_clone",
+     "folder": "PontiffClone",
+     "name": "Pontiff's Phantom",
+     "kind": "miniboss",
+     "npc": 514010,
+     "think": 514010,
+     "goal": 514010,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m37_00_00_00 placement entity 3700851 (NpcParam 514010, 156 HP, think / goal 514010 GOAL_BlackOldKingPhantom_Battle); enabled by the phase-2 events. Mirror: m37 event 13705700 forwards each of Pontiff's attacks to the phantom as an AI command; here it replays his attack clips 0.6 s after him (mirror_leader). Corrected: source m37 event 13705700 directs Pontiff from the phantom (10600-10625 cues), rather than replaying Pontiff on the phantom. Original PhantomParam 33 restored."
+    }
+   ],
+   "resident_speffects": [
+    10640,
+    10641
+   ],
+   "resident_source": "m37 event 13705886 adds 10640 (651480 @ dmy 11, burning sword) and 10641 (651481 @ dmy 16) 3 s after the fight starts; TAE 302 in clip 1600 removes them.",
+   "attack_effects": {
+    "3023": [
+     {
+      "kind": "summon",
+      "id": "ds3.pontiff_clone",
+      "at": 0.16666667,
+      "count": 1,
+      "max": 1
+     }
+    ]
+   }
+  },
+  {
+   "key": "c6211",
+   "chr": "c6211",
+   "dst": "c6308",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.midir",
+     "folder": "Midir",
+     "name": "Darkeater Midir",
+     "kind": "boss",
+     "npc": 621100,
+     "think": 621100,
+     "goal": 621100,
+     "group": 0,
+     "map": "m51_00_00_00",
+     "hp_range": [
+      0.5,
+      1.0
+     ],
+     "spawn_distance_m": 16,
+     "music": [
+      {
+       "sound": 510000003,
+       "map": "m51_00_00_00"
+      },
+      {
+       "sound": 510000004,
+       "map": "m51_00_00_00",
+       "below_hp": 0.5
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.5,
+       "goal": 621100,
+       "group": 0,
+       "effects": [
+        16580,
+        16581,
+        16583
+       ],
+       "transition": [
+        3014
+       ],
+       "source": "621100_battle.lua Activate: HP <= 0.5 without 16581 -> 3014 (darkness roar; TAE adds 16580 / 16583 at once, 16581 at 5.3 s); m51 event 15105861 switches the music on 16581 (region 5104852). Head part 10 (1024 HP) stagger 20000 is event-driven (not reproduced yet)."
+      }
+     ],
+     "source": "m51_00_00_00 placement entity 5100850 (NpcParam 621100), boss bar 906210; BGM regions 5104851 / 5104852"
+    }
+   ]
+  },
+  {
+   "key": "c6201",
+   "chr": "c6201",
+   "dst": "c6309",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.slave_knight_gael",
+     "folder": "SlaveKnightGael",
+     "name": "Slave Knight Gael",
+     "kind": "boss",
+     "npc": 620100,
+     "think": 620100,
+     "goal": 620100,
+     "group": 0,
+     "map": "m51_01_00_00",
+     "hp_range": [
+      0.65,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "hp_from_npc": 620000,
+     "music": [
+      {
+       "sound": 510000005,
+       "map": "m51_01_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "successor": {
+       "id": "ds3.slave_knight_gael_phase2",
+       "delay_s": 0.0,
+       "skip_death": true,
+       "at_hp_ratio": 0.65,
+       "carry_hp": true,
+       "animation": 3037
+      }
+     },
+     "source": "m51_01 event: the cloaked Gael (NpcParam 620100, entity 5110801) refers its damage to the main pool 5110800 (NpcParam 620000); at main HP < 0.65 a cutscene replaces it with 5110800 entering with ForceAnimation 3037 (event 15115811). Phase 1 therefore uses the main pool's HP."
+    }
+   ]
+  },
+  {
+   "key": "c6200",
+   "chr": "c6200",
+   "dst": "c6310",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.slave_knight_gael_phase2",
+     "folder": "SlaveKnightGaelPhase2",
+     "name": "Slave Knight Gael",
+     "kind": "boss",
+     "npc": 620000,
+     "think": 620000,
+     "goal": 620000,
+     "group": 0,
+     "map": "m51_01_00_00",
+     "hp_range": [
+      0.4,
+      0.65
+     ],
+     "spawn_distance_m": 10,
+     "music": [
+      {
+       "sound": 510000006,
+       "map": "m51_01_00_00"
+      },
+      {
+       "sound": 510000007,
+       "map": "m51_01_00_00",
+       "below_hp": 0.4
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase"
+     },
+     "phases": [
+      {
+       "below_hp": 0.4,
+       "goal": 620000,
+       "group": 0,
+       "effects": [
+        16207
+       ],
+       "transition": [
+        3030
+       ],
+       "source": "620000_battle.lua: HP <= 0.4 forces Act14 = 3030 -> 3024 (3030 adds 16207 at 3.3 s: Dark Soul phase); m51_01 event 15115812 switches to region 5114803 on 16207."
+      }
+     ],
+     "source": "m51_01_00_00 placement entity 5110800 (NpcParam 620000 'Slave Knight Gael - Main'), boss bar 906200; BGM regions 5114801-5114803"
+    }
+   ]
+  },
+  {
+   "key": "c3040",
+   "chr": "c3040",
+   "dst": "c6311",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.abyss_watchers",
+     "folder": "AbyssWatchers",
+     "name": "Abyss Watchers",
+     "kind": "boss",
+     "npc": 304000,
+     "think": 304005,
+     "goal": 304020,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "music": [
+      {
+       "sound": 330000000,
+       "map": "m33_00_00_00"
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.8,
+       "goal": 304020,
+       "group": 0,
+       "effects": [],
+       "transition": [],
+       "summons": [
+        {
+         "id": "ds3.abyss_watcher_add",
+         "count": 1
+        }
+       ],
+       "source": "m33 event 13305811: the first add (entity 3300802, NpcParam 304001) rises (20001 / 20000) when the main watcher's HP <= 0.8 or after 20 s."
+      },
+      {
+       "below_hp": 0.6,
+       "goal": 304020,
+       "group": 0,
+       "effects": [],
+       "transition": [],
+       "summons": [
+        {
+         "id": "ds3.abyss_watcher_red_eye",
+         "count": 1
+        }
+       ],
+       "source": "m33 event: the red-eyed watcher (entity 3300803, NpcParam 304002, think 304000) rises at the main watcher's HP <= 0.6 (in DS3 it also attacks the other watchers; Nightreign's controller targets the player only)."
+      }
+     ],
+     "boss_overrides": {
+      "successor": {
+       "id": "ds3.abyss_watchers_phase2",
+       "delay_s": 3.0,
+       "skip_death": false,
+       "at_hp_ratio": 0.0,
+       "carry_hp": false,
+       "animation": 20
+      }
+     },
+     "source": "m33_00_00_00 placement c3040_0000 entity 3300801 (NpcParam 304000 'Abyss Watcher - Main', think 304005 -> goal 304020), boss bar 903040. Phase 2: m33 event 13305814 waits for SpEffect 12246 (the collapse clips 20002 / 20003 / 30000 / 30001), plays cutscene 33000000, sets AI think 304010, adds 12240 / 12241 / 5404 / 12245 (fire) and ForceAnimation 20 -> successor ds3.abyss_watchers_phase2."
+    },
+    {
+     "id": "ds3.abyss_watcher_add",
+     "folder": "AbyssWatcherAdd",
+     "name": "Abyss Watcher",
+     "kind": "miniboss",
+     "npc": 304001,
+     "think": 304000,
+     "goal": 304000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m33_00_00_00 placement c3040_0001 entity 3300802 (NpcParam 304001 'Abyss Watcher - Add', think 304000)."
+    },
+    {
+     "id": "ds3.abyss_watcher_red_eye",
+     "folder": "AbyssWatcherRedEye",
+     "name": "Abyss Watcher (red eye)",
+     "kind": "miniboss",
+     "npc": 304002,
+     "think": 304000,
+     "goal": 304000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m33_00_00_00 placement c3040_0002 entity 3300803 (NpcParam 304002 'Abyss Watcher - Red-eye - Add', think 304000); DS3 infighting not reproduced."
+    }
+   ]
+  },
+  {
+   "key": "c1320",
+   "chr": "c1320",
+   "dst": "c6312",
+   "size": "human",
+   "attack_effects": {
+    "3010": [
+     {
+      "kind": "teleport",
+      "at": 4.5,
+      "distance": 11,
+      "random": true
+     }
+    ],
+    "3011": [
+     {
+      "kind": "teleport",
+      "at": 4.5,
+      "distance": 11,
+      "random": true
+     }
+    ],
+    "3020": [
+     {
+      "kind": "teleport",
+      "at": 4.5,
+      "distance": 11,
+      "random": true
+     }
+    ],
+    "3012": [
+     {
+      "kind": "teleport",
+      "at": 4.5,
+      "distance": 11,
+      "random": true
+     },
+     {
+      "kind": "summon",
+      "id": "ds3.crystal_sage_clone",
+      "at": 4.6,
+      "count": 3
+     }
+    ]
+   },
+   "attack_followups": {
+    "3010": 20003,
+    "3011": 20003,
+    "3012": 20003,
+    "3020": 20003
+   },
+   "mechanics_source": "m33 events 13305863 (TAE event 10/20/30 in 3010/3011/3012: vanish, warp to a random region round the arena), 13305864/5 (reappear with 20001; after the split flag 13305851 the three clones 3300851-3 reappear too), 13305866 (a clone hit by any damage plays 3013 and vanishes). Teleport fade = TAE 193 opacity (2.67-4.67 s); 20003 fades back in.",
+   "variants": [
+    {
+     "id": "ds3.crystal_sage",
+     "folder": "CrystalSage",
+     "name": "Crystal Sage",
+     "kind": "boss",
+     "npc": 132000,
+     "think": 132000,
+     "goal": 132000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.6,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 330000002,
+       "map": "m33_00_00_00"
+      },
+      {
+       "sound": 330000003,
+       "map": "m33_00_00_00",
+       "below_hp": 0.6
+      }
+     ],
+     "phases": [
+      {
+       "below_hp": 0.6,
+       "goal": 132000,
+       "group": 1,
+       "effects": [
+        5020
+       ],
+       "transition": [
+        3011,
+        20003
+       ],
+       "summons": [
+        {
+         "id": "ds3.crystal_sage_clone",
+         "count": 3
+        }
+       ],
+       "source": "132000_battle.lua: HP <= 0.6 without 5020 forces Act24 = 3011 (TAE event 20 -> m33 event 13305861 sets the split flag 13305851; 3011 adds 5020); every later teleport (Act25 = 3012) brings the three clones back."
+      }
+     ],
+     "source": "m33_00_00_00 placement entity 3300850 (NpcParam 132000), boss bar 901320; BGM regions 3304851 / 3304852 (common event 20005831, heat-up flag 13305851)."
+    },
+    {
+     "id": "ds3.crystal_sage_clone",
+     "folder": "CrystalSageClone",
+     "name": "Crystal Sage (illusion)",
+     "kind": "miniboss",
+     "npc": 132010,
+     "think": 132010,
+     "goal": 132000,
+     "group": 1,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 5,
+     "effects": [
+      5020
+     ],
+     "hp_scale": 0.0035,
+     "loco": {
+      "death": 20002
+     },
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m33 placements 3300851-3300853 (NpcParam 132010, think 132010: the clone branch of 132000_battle.lua). Event 13305866: any damage makes a clone vanish (3013): hp_scale leaves a few HP so one hit kills it; death clip 20002 = the vanish fade."
+    }
+   ]
+  },
+  {
+   "key": "c5280",
+   "chr": "c5280",
+   "dst": "c6315",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.soul_of_cinder",
+     "folder": "SoulOfCinder",
+     "name": "Soul of Cinder",
+     "kind": "boss",
+     "npc": 528000,
+     "think": 528000,
+     "goal": 528000,
+     "group": 0,
+     "map": "m41_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "goal_name": "GOAL_LastBoss_LargeSword_Battle",
+     "music": [
+      {
+       "sound": 410000000,
+       "map": "m41_00_00_00"
+      }
+     ],
+     "styles": [
+      {
+       "clip": 20001,
+       "goal_name": "GOAL_LastBoss_PiercingSword_Battle",
+       "group": 1,
+       "effects": [
+        5404
+       ],
+       "source": "20001 adds 5404 -> switch goal 528000 runs PiercingSword (clips a001)"
+      },
+      {
+       "clip": 20002,
+       "goal_name": "GOAL_LastBoss_CurvedBlade_Battle",
+       "group": 2,
+       "effects": [
+        5405
+       ],
+       "source": "20002 adds 5405 -> CurvedBlade (a002)"
+      },
+      {
+       "clip": 20003,
+       "root": true,
+       "source": "20003 adds 5406, which the switch does not check -> LargeSword (a000, the root table)"
+      },
+      {
+       "clip": 20004,
+       "goal_name": "GOAL_LastBoss_Magician_Battle",
+       "group": 4,
+       "effects": [
+        5407
+       ],
+       "source": "20004 adds 5407 -> Magician (a004)"
+      }
+     ],
+     "boss_overrides": {
+      "successor": {
+       "id": "ds3.soul_of_cinder_phase2",
+       "delay_s": 0.3,
+       "skip_death": true,
+       "at_hp_ratio": 0.05,
+       "carry_hp": false,
+       "animation": 20005
+      }
+     },
+     "source": "m41_00_00_00 placement entity 4100800 (NpcParam 528000), switch goal 528000 (GOAL_LastBoss_Switch: 5408 Gwyn / 5407 Magician / 5405 CurvedBlade / 5404 PiercingSword / else LargeSword); style changes are acts of each style goal that play 20001-20004. Phase 2: m41 event 14105811 keeps him immortal; at HP <= 5 % it forces 20010 then 20005 (adds 5408) and sets 14105802 (BGM region 4104801)."
+    },
+    {
+     "id": "ds3.soul_of_cinder_phase2",
+     "folder": "SoulOfCinderPhase2",
+     "name": "Soul of Cinder",
+     "kind": "boss",
+     "npc": 528000,
+     "think": 528000,
+     "goal": 528000,
+     "group": 5,
+     "map": "m41_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "goal_name": "GOAL_LastBoss_Gwyn_Battle",
+     "effects": [
+      5408
+     ],
+     "music": [
+      {
+       "sound": 410000001,
+       "map": "m41_00_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase"
+     },
+     "source": "Same actor after 20005 (5408): GOAL_LastBoss_Gwyn_Battle on clip group a005 (Gwyn's moveset); BGM region 4104801 (heat-up). DS3 refills his HP for this phase."
+    }
+   ],
+   "emissive_gain": {
+    "c5280_BD_01_em": 0.25,
+    "c5280_BD_02_em": 0.2,
+    "c5280_HD_em": 0.3,
+    "c5280_AM_em": 0.4,
+    "c5280_LG_em": 0.4,
+    "c5280_BD_addclotharmor_em": 0.4
+   },
+   "emissive_note": "owner 2026-10-28: 'super bright shiny necklace'. DS3 drives the ember glow with material power params we do not reproduce; Nightreign's Glow[Int] shows the maps at full strength, so the body maps are scaled down (BD_02 peaks at 1.0 linear). Weapon / scabbard / flame cape keep theirs.",
+   "source_reflectance": true
+  },
+  {
+   "key": "c5250",
+   "chr": "c5250",
+   "dst": "c6313",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.lorian",
+     "folder": "Lorian",
+     "name": "Lorian, Elder Prince",
+     "kind": "boss",
+     "npc": 525000,
+     "think": 525000,
+     "goal": 525000,
+     "group": 0,
+     "map": "m34_01_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 340000004,
+       "map": "m34_01_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "successor": {
+       "id": "ds3.lorian_and_lothric",
+       "delay_s": 3.0,
+       "skip_death": false,
+       "at_hp_ratio": 0.0,
+       "carry_hp": false
+      }
+     },
+     "source": "m34_01_00_00 placement entity 3410832 (NpcParam 525000), boss bar 905250; m34_01 event 13415831: at HP < 1 % the cutscene 34010000 swaps him for entity 3410830 (NpcParam 525001) carrying Lothric 3410831."
+    },
+    {
+     "id": "ds3.lorian_and_lothric",
+     "folder": "LorianPhase2",
+     "name": "Lorian, Elder Prince",
+     "kind": "boss",
+     "npc": 525001,
+     "think": 525001,
+     "goal": 525000,
+     "group": 0,
+     "map": "m34_01_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 340000005,
+       "map": "m34_01_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase",
+      "companions": [
+       {
+        "id": "ds3.lothric",
+        "offset_m": [
+         3.0,
+         -2.0
+        ]
+       }
+      ],
+      "linked_companion": {
+       "id": "ds3.lothric",
+       "revive": {
+        "clip": 20000,
+        "partner_clip": 20000,
+        "below_hp": 0.01,
+        "heal_at_s": 7.83,
+        "heal": 0.62
+       },
+       "death": {
+        "clip": 20001,
+        "after_s": 7.5
+       }
+      }
+     },
+     "source": "m34_01 placement 3410830 (NpcParam / think 525001 'Heatup', goal 525000) with Lothric (3410831) on his back (event 13415841 moves Lothric to Lorian's dummy 50 while Lorian has 11601). Here Lothric is a separate companion: the ride attachment and the revive loop (event 13415843: Lorian at < 1 % HP is revived with 20000 while Lothric lives) are not reproduced."
+    }
+   ],
+   "attack_effects": {
+    "3002": [
+     {
+      "kind": "teleport",
+      "at": 1.2,
+      "options": [
+       {
+        "weight": 20,
+        "distance": 2.5,
+        "follow": [
+         3016
+        ]
+       },
+       {
+        "weight": 20,
+        "distance": 3.6,
+        "random": true,
+        "follow": [
+         3018,
+         3033
+        ]
+       },
+       {
+        "weight": 20,
+        "distance": 3.6,
+        "random": true,
+        "follow": [
+         3003,
+         3004
+        ]
+       },
+       {
+        "weight": 20,
+        "distance": 15,
+        "random": true,
+        "follow": [
+         3022
+        ]
+       },
+       {
+        "weight": 20,
+        "distance": 15,
+        "front": true,
+        "follow": [
+         3036
+        ]
+       }
+      ]
+     }
+    ],
+    "3015": [
+     {
+      "kind": "teleport",
+      "at": 0.75,
+      "options": [
+       {
+        "weight": 97,
+        "distance": 15,
+        "front": true,
+        "follow": [
+         3017
+        ]
+       },
+       {
+        "weight": 3,
+        "distance": 15,
+        "random": true,
+        "follow": [
+         3017
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "mechanics_source": "Lorian's warps (525000_battle: acts set number 4-8 then play 3002 / 3015 and run GOAL_DarknessBigBrother_WarpAttack1, whose table gives per number the reappearing attack, 8 direction weights and distances): 4 -> 3018/3033 at 3.6 m any side, 5 -> 3003/3004 at 3.6 m, 6 -> 3022 at 15 m (sides), 7 -> 3036 at 15 m (85 % in front), 8 (3015) -> 3017 at 15 m (97 % in front), default 3016. 3002 is invisible from 1.17 s, 3015 from 0.73 s (TAE 193). Here: one option per number, equal weights (the acts' own weights are merged into the 3002 band entries)."
+  },
+  {
+   "key": "c5251",
+   "chr": "c5251",
+   "dst": "c6314",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.lothric",
+     "folder": "Lothric",
+     "name": "Lothric, Younger Prince",
+     "kind": "miniboss",
+     "npc": 525100,
+     "think": 525100,
+     "goal": 525100,
+     "group": 0,
+     "map": "m34_01_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m34_01 placement 3410831 (NpcParam 525100, think / goal 525100 GOAL_DarknessSmallBrother), boss bar 905251 slot 1; spells and teleports from his own goal. He has no standalone idle / turn / death clips (always carried): reviewed loco = 2001 (still pose), death 1010000 (the only clip with jump table 12). His Activate sets every weight to 0 (map events request his spells while he rides Lorian): reviewed activate_weights = Act01 3000 / Act02 3001 spells 40 / 40, Act20 6 s wait 20.",
+     "loco": {
+      "idle": 2001,
+      "walk": 2001,
+      "run": 2001,
+      "death": 1010000,
+      "dead": 1010000,
+      "turn": {
+       "left90": 2001,
+       "right90": 2001,
+       "left180": 2001,
+       "right180": 2001
+      }
+     },
+     "activate_weights": {
+      "1": 40,
+      "2": 40,
+      "20": 20
+     }
+    }
+   ]
+  },
+  {
+   "key": "c6020",
+   "chr": "c6020",
+   "dst": "c6316",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.sister_friede",
+     "folder": "SisterFriede",
+     "name": "Sister Friede",
+     "kind": "boss",
+     "npc": 602000,
+     "think": 602000,
+     "goal": 602000,
+     "group": 0,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 450000001,
+       "map": "m45_00_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "successor": {
+       "id": "ds3.father_ariandel",
+       "delay_s": 4.0,
+       "skip_death": false,
+       "at_hp_ratio": 0.0,
+       "carry_hp": false
+      }
+     },
+     "source": "m45_00_00_00 placement entity 4500801 (NpcParam 602000 'First Stage'), boss bar 906020; invisibility = TAE 193 opacity. m45 event 14505811: when she dies, cutscene 45000010 -> Father Ariandel (4500802) + Friede (4500800, NpcParam 602001) whose damage is referred to Ariandel (ReferDamageToEntity)."
+    },
+    {
+     "id": "ds3.friede_with_ariandel",
+     "folder": "FriedeWithAriandel",
+     "name": "Sister Friede",
+     "kind": "miniboss",
+     "npc": 602001,
+     "think": 602001,
+     "goal": 602010,
+     "group": 0,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "boss_overrides": {
+      "encounter_role": "support"
+     },
+     "source": "m45 placement 4500800 (NpcParam 602001 'Second/Final Stage', goal 602010 GOAL_BossDaughterHU) beside Ariandel. In DS3 her damage goes to Ariandel's bar; here she has her own HP."
+    },
+    {
+     "id": "ds3.blackflame_friede",
+     "folder": "BlackflameFriede",
+     "name": "Blackflame Friede",
+     "kind": "boss",
+     "npc": 602001,
+     "think": 602001,
+     "goal": 602010,
+     "group": 0,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "effects": [
+      5404
+     ],
+     "music": [
+      {
+       "sound": 450000002,
+       "map": "m45_00_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase"
+     },
+     "source": "m45 events 14505812 / 14505813: when Ariandel's HP reaches 0, Friede (4500800) collapses (20003) and rises (20001 / 20002) as Blackflame Friede, boss bar 906022; goal 602010 with blackflame SpEffect 5404."
+    }
+   ]
+  },
+  {
+   "key": "c6010",
+   "chr": "c6010",
+   "dst": "c6317",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.father_ariandel",
+     "folder": "FatherAriandel",
+     "name": "Father Ariandel",
+     "kind": "boss",
+     "npc": 601001,
+     "think": 601000,
+     "goal": 601000,
+     "group": 1,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "music": [
+      {
+       "sound": 450000002,
+       "map": "m45_00_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase",
+      "companions": [
+       {
+        "id": "ds3.friede_with_ariandel",
+        "offset_m": [
+         3.0,
+         0.0
+        ]
+       }
+      ],
+      "successor": {
+       "id": "ds3.blackflame_friede",
+       "delay_s": 4.0,
+       "skip_death": false,
+       "at_hp_ratio": 0.0,
+       "carry_hp": false,
+       "animation": 20002
+      }
+     },
+     "source": "m45 placement 4500802 (NpcParam 601001 'Heat Up', think 601000 -> goal 601000 GOAL_BossFather), boss bar 906021; BGM region 4504802 (after the first stage)."
+    }
+   ]
+  },
+  {
+   "key": "c3110",
+   "chr": "c3110",
+   "dst": "c6318",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.deep_accursed",
+     "folder": "DeepAccursed",
+     "name": "Deep Accursed",
+     "kind": "miniboss",
+     "npc": 311000,
+     "think": 311000,
+     "goal": 311000,
+     "group": 0,
+     "map": "m36_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "source": "m36_00_00_00 placement(s) of NpcParam 311000 ('Deep Acursed'), think 311000 -> goal 311000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2250",
+   "chr": "c2250",
+   "dst": "c6319",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.sulyvahns_beast",
+     "folder": "SulyvahnsBeast",
+     "name": "Sulyvahn's Beast",
+     "kind": "miniboss",
+     "npc": 225000,
+     "think": 225000,
+     "goal": 225000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m37_00_00_00 placement(s) of NpcParam 225000 ('Sulyvahn's Beast - Pontiff's Right Eye'), think 225000 -> goal 225000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1310",
+   "chr": "c1310",
+   "dst": "c6320",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.boreal_outrider_knight",
+     "folder": "BorealOutriderKnight",
+     "name": "Boreal Outrider Knight",
+     "kind": "miniboss",
+     "npc": 131000,
+     "think": 131000,
+     "goal": 131000,
+     "group": 0,
+     "map": "m31_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "source": "m31_00_00_00 placement(s) of NpcParam 131000 ('Boreal Outrider Knight - Undead Settlement'), think 131000 -> goal 131000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2200",
+   "chr": "c2200",
+   "dst": "c6321",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.carthus_sand_worm",
+     "folder": "CarthusSandWorm",
+     "name": "Carthus Sand Worm",
+     "kind": "miniboss",
+     "npc": 220000,
+     "think": 220000,
+     "goal": 220000,
+     "group": 0,
+     "map": "m38_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 14,
+     "source": "m38_00_00_00 placement(s) of NpcParam 220000 ('Carthus Sandworm - Smoldering Lake'), think 220000 -> goal 220000 (extracted/ds3/identify/summary.txt). Stationary (it rises from the sand and never walks): no walk / turn clips exist, every movement role is the idle 20. Resident 5404 is the buried start state (Activate then only picks the emerge act 30): the fight is evaluated without it.",
+     "loco": {
+      "walk": 20,
+      "run": 20,
+      "back": 20,
+      "left": 20,
+      "right": 20,
+      "turn": {
+       "left90": 20,
+       "right90": 20,
+       "left180": 20,
+       "right180": 20
+      }
+     },
+     "exclude_effects": [
+      5404
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c1090",
+   "chr": "c1090",
+   "dst": "c6322",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.pus_of_man",
+     "folder": "PusOfMan",
+     "name": "Pus of Man",
+     "kind": "miniboss",
+     "npc": 109000,
+     "think": 109000,
+     "goal": 109000,
+     "group": 0,
+     "map": "m30_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m30_00_00_00 placement(s) of NpcParam 109000 ('Pus of Man - High Wall of Lothric'), think 109000 -> goal 109000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.pus_of_man_castle",
+     "folder": "PusOfManCastle",
+     "name": "Pus of Man (Lothric Castle)",
+     "kind": "miniboss",
+     "npc": 109110,
+     "think": 109010,
+     "goal": 109010,
+     "group": 0,
+     "map": "m30_01_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m30_01_00_00 placement(s) of NpcParam 109110 ('Pus of Man - Lothric Castle'), think 109010 -> goal 109010 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c3060",
+   "chr": "c3060",
+   "dst": "c6323",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.demon",
+     "folder": "Demon",
+     "name": "Demon",
+     "kind": "miniboss",
+     "npc": 306000,
+     "think": 306000,
+     "goal": 306000,
+     "group": 0,
+     "map": "m31_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m31_00_00_00 placement(s) of NpcParam 306000 ('Demon - Undead Settlement'), think 306000 -> goal 306000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c6260",
+   "chr": "c6260",
+   "dst": "c6324",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.ringed_knight_sword",
+     "folder": "RingedKnightSword",
+     "name": "Ringed Knight (straight sword and shield)",
+     "kind": "enemy",
+     "npc": 626000,
+     "think": 626000,
+     "goal": 626000,
+     "group": 0,
+     "map": "m51_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m51_00_00_00 placement(s) of NpcParam 626000 ('Ringed Knight - Straight Sword and Shield - Ringed City'), think 626000 -> goal 626000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.ringed_knight_spear",
+     "folder": "RingedKnightSpear",
+     "name": "Ringed Knight (spear and greatshield)",
+     "kind": "enemy",
+     "npc": 626010,
+     "think": 626010,
+     "goal": 626000,
+     "group": 0,
+     "map": "m51_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m51_00_00_00 placement(s) of NpcParam 626010 ('Ringed Knight - Spear and Greatshield - Ringed City'), think 626010 -> goal 626000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.ringed_knight_greatswords",
+     "folder": "RingedKnightGreatswords",
+     "name": "Ringed Knight (paired greatswords)",
+     "kind": "miniboss",
+     "npc": 626020,
+     "think": 626020,
+     "goal": 626000,
+     "group": 0,
+     "map": "m51_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "source": "m51_00_00_00 placement(s) of NpcParam 626020 ('Ringed Knight - Paired Greatswords - Ringed City'), think 626020 -> goal 626000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c6280",
+   "chr": "c6280",
+   "dst": "c6325",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.judicator",
+     "folder": "Judicator",
+     "name": "Judicator",
+     "kind": "miniboss",
+     "npc": 628000,
+     "think": 628000,
+     "goal": 628000,
+     "group": 0,
+     "map": "m51_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m51_00_00_00 placement(s) of NpcParam 628000 ('Judicator - Ringed City'), think 628000 -> goal 628000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c3100",
+   "chr": "c3100",
+   "dst": "c6326",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.crystal_lizard",
+     "folder": "CrystalLizard",
+     "name": "Ravenous Crystal Lizard",
+     "kind": "miniboss",
+     "npc": 310000,
+     "think": 310000,
+     "goal": 310000,
+     "group": 0,
+     "map": "m40_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "Owner correction 2026-10-28: the large crystal creature that rolls at the player. DS3 character alias c3100 = Ravenous Crystal Lizard; legacy registry id ds3.crystal_lizard retained."
+    }
+   ]
+  },
+  {
+   "key": "c3020",
+   "chr": "c3020",
+   "dst": "c6327",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.giant_slave",
+     "folder": "GiantSlave",
+     "name": "Giant Slave",
+     "kind": "miniboss",
+     "npc": 302000,
+     "think": 302000,
+     "goal": 302000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 12,
+     "source": "m37_00_00_00 placement(s) of NpcParam 302000 ('Giant Slave - Irithyll'), think 302000 -> goal 302000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c3021",
+   "chr": "c3021",
+   "dst": "c6328",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.massive_giant_slave",
+     "folder": "MassiveGiantSlave",
+     "name": "Massive Giant Slave",
+     "kind": "miniboss",
+     "npc": 302100,
+     "think": 302100,
+     "goal": 302100,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 14,
+     "source": "m35_00_00_00 placement(s) of NpcParam 302100 ('Massive Giant Slave - Cathedral of the Deep'), think 302100 -> goal 302100 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2180",
+   "chr": "c2180",
+   "dst": "c6329",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.man_grub",
+     "folder": "ManGrub",
+     "name": "Man-Grub",
+     "kind": "enemy",
+     "npc": 218000,
+     "think": 218000,
+     "goal": 218000,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 218000 ('Grub - Yellowfinger Heysel'), think 218000 -> goal 218000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.man_grub_caster",
+     "folder": "ManGrubCaster",
+     "name": "Man-Grub (sorcerer)",
+     "kind": "enemy",
+     "npc": 218010,
+     "think": 218010,
+     "goal": 218010,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 218010 ('Grub - Witch'), think 218010 -> goal 218010 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c6250",
+   "chr": "c6250",
+   "dst": "c6330",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.angel",
+     "folder": "Angel",
+     "name": "Angel",
+     "kind": "miniboss",
+     "npc": 625000,
+     "think": 625000,
+     "goal": 625000,
+     "group": 1,
+     "map": "m50_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m50_00_00_00 placement(s) of NpcParam 625000 ('Pilgrim Angel - Dreg Heap'), think 625000 -> goal 625000 (extracted/ds3/identify/summary.txt). Fights airborne on clip group a001 (idle 1000020, turns 1005000-1005003, flight loop 1002030; no ground walk exists); death 20001.",
+     "loco": {
+      "walk": 1002030,
+      "run": 1002030,
+      "death": 20001,
+      "dead": 20001
+     }
+    }
+   ],
+   "emissive_gain": {
+    "c6250_Wings_em": 0.2
+   }
+  },
+  {
+   "key": "c6240",
+   "chr": "c6240",
+   "dst": "c6331",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.angel_pilgrim",
+     "folder": "AngelPilgrim",
+     "name": "Pilgrim of the Angel",
+     "kind": "enemy",
+     "npc": 624000,
+     "think": 624000,
+     "goal": 624000,
+     "group": 0,
+     "map": "m50_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "boss_overrides": {
+      "companions": [
+       {
+        "id": "ds3.angel",
+        "offset_m": [
+         0.0,
+         6.0
+        ]
+       }
+      ]
+     },
+     "source": "m50_00 placement NpcParam 624000 ('Pilgrim Pulpa'): the angel's summoner (killing it ends the angel in DS3; here they are separate actors). The pilgrim has no walk / turn clips (it kneels and prays the angel down): every movement role is its idle 20.",
+     "loco": {
+      "walk": 20,
+      "run": 20,
+      "back": 20,
+      "left": 20,
+      "right": 20,
+      "turn": {
+       "left90": 20,
+       "right90": 20,
+       "left180": 20,
+       "right180": 20
+      }
+     }
+    }
+   ]
+  },
+  {
+   "key": "c1290",
+   "chr": "c1290",
+   "dst": "c6332",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.winged_knight_halberd",
+     "folder": "WingedKnightHalberd",
+     "name": "Winged Knight (halberd)",
+     "kind": "enemy",
+     "npc": 129000,
+     "think": 129000,
+     "goal": 129000,
+     "group": 0,
+     "map": "m30_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m30_00_00_00 placement(s) of NpcParam 129000 ('Winged Knight - Halberd - High Wall of Lothric'), think 129000 -> goal 129000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.winged_knight_twinaxes",
+     "folder": "WingedKnightTwinaxes",
+     "name": "Winged Knight (twinaxes)",
+     "kind": "enemy",
+     "npc": 129510,
+     "think": 129030,
+     "goal": 129030,
+     "group": 0,
+     "map": "m34_01_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m34_01_00_00 placement(s) of NpcParam 129510 ('Winged Knight - Twinaxes - Grand Archives'), think 129030 -> goal 129030 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2120",
+   "chr": "c2120",
+   "dst": "c6333",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.mimic",
+     "folder": "Mimic",
+     "name": "Mimic",
+     "kind": "enemy",
+     "npc": 212000,
+     "think": 212000,
+     "goal": 212000,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 212000 ('Mimic - High Wall of Lothric'), think 212000 -> goal 212000 (extracted/ds3/identify/summary.txt). Resident SpEffect 5405 is the closed-chest disguise (212000 Mimic.lua only waits while it is set); the fight state is evaluated without it.",
+     "exclude_effects": [
+      5405
+     ]
+    }
+   ]
+  },
+  {
+   "key": "c1200",
+   "chr": "c1200",
+   "dst": "c6334",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.hollow_slave_axe",
+     "folder": "HollowSlaveAxe",
+     "name": "Worker Hollow (axe)",
+     "kind": "enemy",
+     "npc": 120000,
+     "think": 120000,
+     "goal": 120000,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 120000 ('Hollow Slave - Axe - Cathedral of the Deep'), think 120000 -> goal 120000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.hollow_slave_pick",
+     "folder": "HollowSlavePick",
+     "name": "Worker Hollow (pick)",
+     "kind": "enemy",
+     "npc": 120010,
+     "think": 120010,
+     "goal": 120000,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 120010 ('Hollow Slave - Pick - Cathedral of the Deep'), think 120010 -> goal 120000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.hollow_slave_flamberge",
+     "folder": "HollowSlaveFlamberge",
+     "name": "Worker Hollow (flamberge)",
+     "kind": "enemy",
+     "npc": 120020,
+     "think": 120020,
+     "goal": 120001,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 120020 ('Hollow Slave - Flamberge - Cathedral of the Deep'), think 120020 -> goal 120001 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1230",
+   "chr": "c1230",
+   "dst": "c6335",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.cathedral_evangelist",
+     "folder": "CathedralEvangelist",
+     "name": "Cathedral Evangelist",
+     "kind": "enemy",
+     "npc": 123000,
+     "think": 123000,
+     "goal": 123099,
+     "group": 0,
+     "map": "m31_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m31_00_00_00 placement(s) of NpcParam 123000 ('Cathedral Evangelist - Tome - Undead Settlement'), think 123000 -> goal 123099 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2210",
+   "chr": "c2210",
+   "dst": "c6336",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.corvian",
+     "folder": "Corvian",
+     "name": "Corvian",
+     "kind": "enemy",
+     "npc": 221000,
+     "think": 221000,
+     "goal": 221000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 221000 ('Corvian - Dagger - Road of Sacrifices'), think 221000 -> goal 221000 (extracted/ds3/identify/summary.txt). Wings: 1600 is a one-way transformation (5405), modelled as a style switch to the winged table.",
+     "styles": [
+      {
+       "clip": 1600,
+       "goal_name": null,
+       "group": 2,
+       "effects": [
+        5405
+       ],
+       "source": "1600 adds 5405 (wings out); 221000's goal only transforms while 5405 is missing, its winged acts live in clip group a002"
+      }
+     ]
+    },
+    {
+     "id": "ds3.corvian_storyteller",
+     "folder": "CorvianStoryteller",
+     "name": "Corvian Storyteller",
+     "kind": "enemy",
+     "npc": 221020,
+     "think": 221020,
+     "goal": 221002,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 221020 ('Corvian - Storyteller Staff - Road of Sacrifices'), think 221020 -> goal 221002 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1360",
+   "chr": "c1360",
+   "dst": "c6337",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.lycanthrope",
+     "folder": "Lycanthrope",
+     "name": "Lycanthrope",
+     "kind": "enemy",
+     "npc": 136000,
+     "think": 136000,
+     "goal": 136000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 136000 ('Lycanthrope - Road of Sacrifices'), think 136000 -> goal 136000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1370",
+   "chr": "c1370",
+   "dst": "c6338",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.lycanthrope_hunter",
+     "folder": "LycanthropeHunter",
+     "name": "Lycanthrope Hunter",
+     "kind": "enemy",
+     "npc": 137000,
+     "think": 137000,
+     "goal": 137000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 137000 ('Lycanthrope Hunter - Road of Sacrifices'), think 137000 -> goal 137000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1190",
+   "chr": "c1190",
+   "dst": "c6339",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.cathedral_knight_mace",
+     "folder": "CathedralKnightMace",
+     "name": "Cathedral Knight (mace)",
+     "kind": "enemy",
+     "npc": 119000,
+     "think": 119000,
+     "goal": 119000,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 119000 ('Cathedral Knight - Mace - Cathedral of the Deep'), think 119000 -> goal 119000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.cathedral_knight_greatsword",
+     "folder": "CathedralKnightGreatsword",
+     "name": "Cathedral Knight (greatsword)",
+     "kind": "enemy",
+     "npc": 119010,
+     "think": 119010,
+     "goal": 119001,
+     "group": 0,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 119010 ('Cathedral Knight - Greatsword - Cathedral of the Deep'), think 119010 -> goal 119001 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.cathedral_knight_crossbow",
+     "folder": "CathedralKnightCrossbow",
+     "name": "Cathedral Knight (crossbow)",
+     "kind": "enemy",
+     "npc": 119020,
+     "think": 119021,
+     "goal": 119000,
+     "group": 2,
+     "map": "m35_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m35_00_00_00 placement(s) of NpcParam 119020 ('Cathedral Knight - Crossbow - Cathedral of the Deep'), think 119021 -> goal 119000 (extracted/ds3/identify/summary.txt). Crossbow: clip group a002 is the crossbow overlay (2003000 fires bolt 1190010 at 60 m/s in place of 3000; other clips fall back to a000).",
+     "group_locked": true
+    }
+   ]
+  },
+  {
+   "key": "c1210",
+   "chr": "c1210",
+   "dst": "c6340",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.ghru_spear",
+     "folder": "GhruSpear",
+     "name": "Ghru (spear)",
+     "kind": "enemy",
+     "npc": 121000,
+     "think": 121000,
+     "goal": 121000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 121000 ('Ghru - Spear - Farron Keep'), think 121000 -> goal 121000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.ghru_curved_sword",
+     "folder": "GhruCurvedSword",
+     "name": "Ghru (curved sword)",
+     "kind": "enemy",
+     "npc": 121010,
+     "think": 121010,
+     "goal": 121010,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 121010 ('Ghru - Curved Sword - Farron Keep'), think 121010 -> goal 121010 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.ghru_dagger_talisman",
+     "folder": "GhruDaggerTalisman",
+     "name": "Ghru (dagger and talisman)",
+     "kind": "enemy",
+     "npc": 121020,
+     "think": 121022,
+     "goal": 121020,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 121020 ('Ghru - Dagger and Talisman - Farron Keep'), think 121022 -> goal 121020 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.ghru_mad_horned",
+     "folder": "GhruMadHorned",
+     "name": "Mad Ghru (horned)",
+     "kind": "enemy",
+     "npc": 121030,
+     "think": 121030,
+     "goal": 121030,
+     "group": 3,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 121030 ('Ghru - Mad and Horned - Farron Keep'), think 121030 -> goal 121030 (extracted/ds3/identify/summary.txt).",
+     "group_locked": true
+    },
+    {
+     "id": "ds3.ghru_mad_bearded",
+     "folder": "GhruMadBearded",
+     "name": "Mad Ghru (bearded)",
+     "kind": "enemy",
+     "npc": 121040,
+     "think": 121040,
+     "goal": 121040,
+     "group": 4,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m33_00_00_00 placement(s) of NpcParam 121040 ('Ghru - Mad with Beard - Farron Keep'), think 121040 -> goal 121040 (extracted/ds3/identify/summary.txt).",
+     "group_locked": true
+    }
+   ]
+  },
+  {
+   "key": "c3120",
+   "chr": "c3120",
+   "dst": "c6341",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.elder_ghru",
+     "folder": "ElderGhru",
+     "name": "Elder Ghru",
+     "kind": "enemy",
+     "npc": 312000,
+     "think": 312000,
+     "goal": 312000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 8,
+     "source": "m33_00_00_00 placement(s) of NpcParam 312000 ('Elder Ghru - Farron Keep'), think 312000 -> goal 312000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c3170",
+   "chr": "c3170",
+   "dst": "c6342",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.darkwraith",
+     "folder": "Darkwraith",
+     "name": "Darkwraith",
+     "kind": "enemy",
+     "npc": 317000,
+     "think": 317000,
+     "goal": 317000,
+     "group": 0,
+     "map": "m30_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m30_00_00_00 placement(s) of NpcParam 317000 ('Darkwraith - Farron Keep'), think 317000 -> goal 317000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c1470",
+   "chr": "c1470",
+   "dst": "c6343",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.bonewheel_skeleton",
+     "folder": "BonewheelSkeleton",
+     "name": "Skeleton Wheel",
+     "kind": "enemy",
+     "npc": 147000,
+     "think": 147000,
+     "goal": 147000,
+     "group": 0,
+     "map": "m38_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m38_00_00_00 placement(s) of NpcParam 147000 ('Bonewheel Skeleton'), think 147000 -> goal 147000 (extracted/ds3/identify/summary.txt)."
+    }
+   ],
+   "attack_followups": {
+    "3001": 1006000,
+    "1006000": 1003000
+   },
+   "attack_followups_source": "147000_battle.lua: Act02 3001 starts the roll; Act03 GOAL_COMMON_ComboRepeat 6000 / Act04 ComboFinal 6000 -> 3000 while rolling (SpEffect 5404: the HKS plays clip group a001, 1006000 = 3.47 s of rolling hits, 1003000 = the stop). Owner 2026-12-08: should keep rolling, not stop right away."
+  },
+  {
+   "key": "c2030",
+   "chr": "c2030",
+   "dst": "c6344",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.pontiff_knight_sword",
+     "folder": "PontiffKnightSword",
+     "name": "Pontiff Knight (curved sword)",
+     "kind": "enemy",
+     "npc": 203001,
+     "think": 203000,
+     "goal": 203000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m37_00_00_00 placement(s) of NpcParam 203001 ('Pontiff Knight - Curved Sword'), think 203000 -> goal 203000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.pontiff_knight_scythe",
+     "folder": "PontiffKnightScythe",
+     "name": "Pontiff Knight (scythe)",
+     "kind": "enemy",
+     "npc": 203010,
+     "think": 203010,
+     "goal": 203010,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m37_00_00_00 placement(s) of NpcParam 203010 ('Pontiff Knight - Scythe'), think 203010 -> goal 203010 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c5240",
+   "chr": "c5240",
+   "dst": "c6345",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.fire_witch",
+     "folder": "FireWitch",
+     "name": "Fire Witch",
+     "kind": "enemy",
+     "npc": 524000,
+     "think": 524000,
+     "goal": 524000,
+     "group": 0,
+     "map": "m37_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m37_00_00_00 placement(s) of NpcParam 524000 ('Irithyll Fire Witch - Irithyll'), think 524000 -> goal 524000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2040",
+   "chr": "c2040",
+   "dst": "c6346",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.monstrosity_of_sin",
+     "folder": "MonstrosityOfSin",
+     "name": "Monstrosity of Sin",
+     "kind": "miniboss",
+     "npc": 204000,
+     "think": 204000,
+     "goal": 204000,
+     "group": 0,
+     "map": "m39_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "m39_00_00_00 placement(s) of NpcParam 204000 ('Monstrosity of Sin'), think 204000 -> goal 204000 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c2230",
+   "chr": "c2230",
+   "dst": "c6347",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.jailer_handmaid",
+     "folder": "JailerHandmaid",
+     "name": "Jailer Handmaid",
+     "kind": "enemy",
+     "npc": 223010,
+     "think": 223020,
+     "goal": 223020,
+     "group": 0,
+     "map": "m39_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m39_00_00_00 placement(s) of NpcParam 223010 ('Jailer Handmaid'), think 223020 -> goal 223020 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c6070",
+   "chr": "c6070",
+   "dst": "c6348",
+   "size": "human",
+   "variants": [
+    {
+     "id": "ds3.corvian_knight_rapier",
+     "folder": "CorvianKnightRapier",
+     "name": "Corvian Knight (rapier)",
+     "kind": "enemy",
+     "npc": 607000,
+     "think": 607002,
+     "goal": 607000,
+     "group": 0,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m45_00_00_00 placement(s) of NpcParam 607000 ('Corvian Knight - Rapier - Ariandel'), think 607002 -> goal 607000 (extracted/ds3/identify/summary.txt)."
+    },
+    {
+     "id": "ds3.corvian_knight_talons",
+     "folder": "CorvianKnightTalons",
+     "name": "Corvian Knight (talons)",
+     "kind": "enemy",
+     "npc": 607010,
+     "think": 607010,
+     "goal": 607010,
+     "group": 0,
+     "map": "m45_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 6,
+     "source": "m45_00_00_00 placement(s) of NpcParam 607010 ('Corvian Knight - Talons - Ariandel'), think 607010 -> goal 607010 (extracted/ds3/identify/summary.txt)."
+    }
+   ]
+  },
+  {
+   "key": "c3040_phase2",
+   "chr": "c3040",
+   "dst": "c6349",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.abyss_watchers_phase2",
+     "folder": "AbyssWatchersPhase2",
+     "name": "Abyss Watchers",
+     "kind": "boss",
+     "npc": 304000,
+     "think": 304010,
+     "goal": 304010,
+     "group": 1,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "effects": [
+      12240,
+      12241,
+      5404,
+      12245
+     ],
+     "spawn_distance_m": 10,
+     "variation_index": 1,
+     "music": [
+      {
+       "sound": 330000001,
+       "map": "m33_00_00_00"
+      }
+     ],
+     "boss_overrides": {
+      "encounter_role": "phase"
+     },
+     "source": "Same NpcParam 304000 after the cutscene: SetAIParamID 304010 (goal 304010) with the fire SpEffects 12240 / 12241 / 5404 / 12245; BGM region 3304802. Corrected 2026-10-28: group a001 contains fire hit judges 310+ and flame bullet releases 701+ (a000 has neither); separate phase model keeps its resident flames off the first-phase watchers.",
+     "attack_index": 3
+    }
+   ],
+   "resident_speffects": [
+    12241
+   ]
+  },
+  {
+   "key": "c5200",
+   "chr": "c5200",
+   "dst": "c6350",
+   "size": "large",
+   "variants": [
+    {
+     "id": "ds3.stray_demon",
+     "folder": "StrayDemon",
+     "name": "Stray Demon",
+     "kind": "miniboss",
+     "npc": 520000,
+     "think": 520000,
+     "goal": 520000,
+     "group": 0,
+     "map": "m33_00_00_00",
+     "hp_range": [
+      0.0,
+      1.0
+     ],
+     "spawn_distance_m": 10,
+     "source": "DS3 m33_00_00_00/c5200_0000 entity3300560; source NPC520000, think/goal520000, area effect7045. Source survey extracted/ds3/identify/encounter_additions.json; the think0 Heat Up dummy is excluded.",
+     "boss_overrides": {
+      "spawn_difficulty": {
+       "rating": 5.5,
+       "role": "boss",
+       "weight": 1,
+       "basis": "Primary local DS3 MSB placement m33_00_00_00 entity3300560 with NPC520000 and native area correction7045; optional middle-progression encounter. Score is a project placement estimate, not a universal player difficulty claim.",
+       "confidence": "source_area_context_estimate",
+       "sources": [
+        "extracted/ds3/identify/encounter_additions.json",
+        "extracted/ds3/m33_00_00_00.evs.py"
+       ],
+       "source_progression": "Farron Keep bridge optional miniboss"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

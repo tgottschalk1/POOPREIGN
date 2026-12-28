@@ -1,0 +1,227 @@
+{
+ "id": "mhw.barioth",
+ "display_name": "Barioth",
+ "source_game": "Monster Hunter: World",
+ "kind": "boss",
+ "origin": "import",
+ "status": "IMPLEMENTED_PENDING_USER_TEST",
+ "spawnable": true,
+ "spawn": {
+  "model": "c6719",
+  "npc_param": 66719000,
+  "think_param": 66719000,
+  "chara_init_param": -1
+ },
+ "health_bar_name": "Barioth",
+ "spawn_difficulty": {
+  "rating": 8.5,
+  "role": "boss",
+  "weight": 1,
+  "confidence": "estimated",
+  "source_progression": "MHW Iceborne Master Rank 3 star: Blizzard Blitz (Hoarfrost Reach)",
+  "basis": "Progression: first quest tier on the full MHW + Iceborne route (8.5). Combat pressure +0.0: early Master Rank flying wyvern; ice tusks and spins. Editorial estimate, not measured Nightreign difficulty.",
+  "progression_rating": 8.5,
+  "challenge_adjustment": 0.0,
+  "evidence_scope": "individual_or_encounter",
+  "research_date": "2026-11-05",
+  "source_urls": "https://mhw.poedb.tw/eng/monster/63/Barioth\nhttps://monsterhunterworld.wiki.fextralife.com/Barioth"
+ },
+ "test_arena": {
+  "spawn_distance_m": 15.0
+ },
+ "open_arena": true,
+ "source": {
+  "em": "em042",
+  "variant": "00"
+ },
+ "controller": {
+  "type": "import-table",
+  "config": "ai.json"
+ },
+ "pipeline": {
+  "tool": "tools/mhw/build_mhw_enemy.py",
+  "size": "large",
+  "physics": "fitted-capsules",
+  "critical": "none",
+  "hp": 37000,
+  "poise": 100,
+  "attacks": [
+   {
+    "judge": 101,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 102,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 103,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 104,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 105,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 106,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 107,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 108,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 109,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 110,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 111,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 112,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 113,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 114,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 115,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 116,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 117,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 118,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 119,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 120,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 121,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 122,
+    "kind": "projectile",
+    "damage": 101,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 123,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 124,
+    "kind": "melee",
+    "damage": 78
+   },
+   {
+    "judge": 125,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 126,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 127,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 128,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 129,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 130,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 131,
+    "kind": "melee",
+    "damage": 94
+   },
+   {
+    "judge": 132,
+    "kind": "projectile",
+    "damage": 101,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 133,
+    "kind": "projectile",
+    "damage": 101,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   }
+  ],
+  "version": 1
+ },
+ "notes": "MHW Barioth: original model, textures, motions and sounds (own readers), recorded action chains from the reference lab; MHW's own think tables drive it (think mode, docs/MHW_MONSTER_AI.md). Build config DRAFTED from the recording (tools/mhw/mhw_autocfg.py), not hand-tuned yet."
+}

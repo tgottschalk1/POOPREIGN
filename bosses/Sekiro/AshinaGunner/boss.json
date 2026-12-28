@@ -1,0 +1,51 @@
+{
+  "id": "sekiro.ashina_gunner",
+  "display_name": "Ashina Soldier (Gunner)",
+  "source_game": "Sekiro",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1010",
+    "npc_param": 61010010,
+    "think_param": 61010010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ashina Soldier (Gunner)",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c1010",
+    "npc_param": 10100300,
+    "think_param": 10100300,
+    "battle_goal": 101030,
+    "behavior_variation": 10103,
+    "anim_group": 300
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab (2026-12-14 sekiro2: Sekiro receiver 12000 vs donor 11435000 attacker clip glitched)",
+    "hp": 112,
+    "source_hp": 112,
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "300003000": [
+        100
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/349 clips; AI from source goal 101030 (7 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    273,
+    964
+  ]
+}

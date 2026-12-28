@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- RoR2 reference-lab preloader patcher (fail-closed save / achievement guard). Built by setup_reflab.py. -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <AssemblyName>RefLabGuard</AssemblyName>
+    <LangVersion>9.0</LangVersion>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BepInExCore)\BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExCore)\Mono.Cecil.dll" Private="false" />
+  </ItemGroup>
+</Project>

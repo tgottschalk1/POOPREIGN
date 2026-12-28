@@ -1,0 +1,137 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Spawn",
+   "duration": 11.0,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3001,
+   "name": "Minecraft Rise",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Hover",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft Fly",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3004,
+   "name": "Minecraft HoverLow",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3005,
+   "name": "Minecraft FlyLow",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3008,
+   "name": "Minecraft Descend",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3009,
+   "name": "Minecraft DeathLow",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3010,
+   "name": "Minecraft Explode0",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3011,
+   "name": "Minecraft Explode1",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3012,
+   "name": "Minecraft Explode2",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3013,
+   "name": "Minecraft Explode3",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3014,
+   "name": "Minecraft Explode4",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3040,
+   "name": "Minecraft HoverHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3041,
+   "name": "Minecraft FlyHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3042,
+   "name": "Minecraft HoverLowHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3043,
+   "name": "Minecraft FlyLowHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20022
+  }
+ ]
+}

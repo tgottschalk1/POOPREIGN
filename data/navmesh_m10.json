@@ -1,0 +1,10 @@
+{
+ "comment": "map -> Sparring Grounds warp frame translation (tools/minecraft/mc_navmesh.py --fit)",
+ "offset": [
+  1.932,
+  0.249,
+  -62.411
+ ],
+ "fitted_on": 641,
+ "on_mesh": 450
+}

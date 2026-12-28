@@ -1,0 +1,46 @@
+{
+  "id": "ds2.ogre",
+  "display_name": "Ogre",
+  "source_game": "Dark Souls II",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6416",
+    "npc_param": 66416000,
+    "think_param": 66416000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ogre",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3000",
+    "enemy_param": 300000,
+    "behaviour": 300000,
+    "evidence": "m10_02_00_0 generator 30000000 -> EnemyParam 300000 (hp 1300), logic 300030/300000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 335,
+    "source_hp": 1300,
+    "poise": 64,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": [
+      "critical receivers: the source character has no usable critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash: no converted clip, or a clip with no record in its own timeact), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: this character's clips and bullets name no DS2 effect",
+      "65131010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "65131011: DS2 grab (paired clip not converted): plays as a plain attack",
+      "EzState attack weights not read (no resolvable distance/roll table): every attack is equally likely"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 110 clips (clean-room NSA decoder); 11 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

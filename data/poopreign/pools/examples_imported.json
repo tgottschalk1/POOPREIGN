@@ -1,0 +1,29 @@
+{
+  "comment": "EXAMPLES of imported (DLL-spawned) content - all disabled. Copy an entry, set \"enabled\": true and a real rating. A registry entry spawns Boss Lab registry ids (bosses/*/boss.json) at the attach point it is placed on.",
+  "entries": [
+    {
+      "id": "example.field.troll_pair", "name": "Two Valheim Trolls", "source": "Valheim", "enabled": false,
+      "pools": ["field_boss"], "difficulty": 6, "weight": 100, "locations": ["field_boss"], "size": "large",
+      "spawn": {"type": "registry", "actors": [{"id": "valheim.troll", "count": 1, "offset": [-4, 0]}, {"id": "valheim.troll_log", "count": 1, "offset": [4, 0]}]}
+    },
+    {
+      "id": "example.night1.greydwarf_waves", "name": "Greydwarf ambush, then the Elder", "source": "Valheim", "enabled": false,
+      "pools": ["night1"], "difficulty": 5, "weight": 100, "locations": ["night_boss"], "size": "huge",
+      "spawn": {"type": "registry", "stages": [
+        {"actors": [{"id": "valheim.greydwarf", "count": 4}, {"id": "valheim.greydwarf_shaman", "count": 1}], "trigger": "start"},
+        {"actors": [{"id": "valheim.elder", "count": 1}], "trigger": "previous_cleared", "delay_s": 3}
+      ]}
+    },
+    {
+      "id": "example.roaming.draugr_patrol", "name": "Draugr patrol", "source": "Valheim", "enabled": false,
+      "pools": ["roaming", "poi"], "difficulty": 4, "weight": 100, "min_loop": 2, "locations": ["major_base", "minor_base", "open_field"],
+      "spawn": {"type": "registry", "actors": [{"id": "valheim.draugr", "count": 2}, {"id": "valheim.draugr_archer", "count": 1}]}
+    },
+    {
+      "id": "example.field.moder", "name": "Moder", "source": "Valheim", "enabled": false,
+      "pools": ["field_boss"], "difficulty": 9, "weight": 60, "min_loop": 3, "locations": ["field_boss"], "size": "huge",
+      "flags": ["flying", "needs_open_space"], "elite_capable": false,
+      "spawn": {"type": "registry", "actors": [{"id": "valheim.moder", "count": 1}]}
+    }
+  ]
+}

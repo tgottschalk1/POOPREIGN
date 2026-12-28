@@ -1,0 +1,284 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 GolemArmature|RunLeftRM",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 GolemArmature|RunForwardRM",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 GolemArmature|RunRightRM",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 GolemArmature|RunBackwardRM",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 GolemArmature|Hurt1",
+   "duration": 1.7,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 GolemArmature|Death",
+   "duration": 1.6333333333333333,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 GolemArmature|Spawn",
+   "duration": 2.7333333333333334,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 GolemArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 GolemArmature|Smack",
+   "duration": 2.1,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 GolemArmature|RunToIdleLeft",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 GolemArmature|RunToIdleRight",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 GolemArmature|AirLoopDown",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 GolemArmature|AirLoopUp",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 GolemArmature|Jump",
+   "duration": 0.5666666666666667,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 GolemArmature|lookHorizontal",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 GolemArmature|lookVertical",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 GolemArmature|Flinch2",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 GolemArmature|Flinch1",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 GolemArmature|Idle, Additive",
+   "duration": 2.6666666666666665,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 GolemArmature|Hurt1",
+   "duration": 1.7,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser + idle",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser + run",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser + run_back",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser + run_left",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser + run_right",
+   "duration": 0.7333333333333333,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 GolemArmature|Flinch2 + idle",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 GolemArmature|Flinch1 + idle",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 Idle hold (ChargeLaser)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser (x2.73 FireLaser)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3031,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3032,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser over run",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3033,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser over run back",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3034,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser over run left",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3035,
+   "name": "Risk of Rain 2 GolemArmature|FireLaser over run right",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3036,
+   "name": "Risk of Rain 2 GolemArmature|RunBackwardRM (back x1.0, root motion 2.40 m/s)",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3037,
+   "name": "Risk of Rain 2 GolemArmature|RunForwardRM (forward x1.0, root motion 2.40 m/s)",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3038,
+   "name": "Risk of Rain 2 GolemArmature|RunLeftRM (left x1.0, root motion 2.40 m/s)",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20019
+  },
+  {
+   "id": 3039,
+   "name": "Risk of Rain 2 GolemArmature|RunRightRM (right x1.0, root motion 2.40 m/s)",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20020
+  }
+ ]
+}

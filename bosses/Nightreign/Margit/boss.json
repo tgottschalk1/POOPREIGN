@@ -1,0 +1,51 @@
+{
+  "id": "encounter.margit",
+  "display_name": "Margit, the Fell Omen",
+  "source_game": "Elden Ring / Nightreign",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "native_ai": true,
+  "native_assets": false,
+  "authored_only": true,
+  "equivalent_to": "nr.c2130",
+  "health_bar_name": "Margit, the Fell Omen",
+  "spawn": {
+    "model": "c8740",
+    "npc_param": 1121300014,
+    "think_param": 1121300000,
+    "chara_init_param": -1
+  },
+  "source_events": [
+    {
+      "event": 10002860,
+      "steps": [
+        {
+          "animation": 20000
+        }
+      ]
+    }
+  ],
+  "source_actor": {
+    "entity_id": 10000850,
+    "model": "c2130",
+    "npc_param": 21300014,
+    "think_param": 21300000
+  },
+  "notes": "Original Margit goal213000 relocated to private goal600061, with source NPC21300014 costume/HP/start effects and existing original ER c8740 model/TAE/attack assets. Intro20000 from event10002860. Existing shelved Morgott and other imported AI files are unchanged. No source progression/music/cutscene flags are written; owner combat test pending.",
+  "spawn_difficulty": {
+    "rating": 4,
+    "role": "boss",
+    "weight": 1,
+    "basis": "Primary ER Stormveil Margit actor10000850, NPC21300014 and think21300000; original battle213000 and after-attack213001 restored under private goals600061/610061 on existing original ER c8740 assets. Project source-progression estimate.",
+    "confidence": "source_progression_estimate",
+    "sources": [
+      "extracted/eldenring/map_index/m10_00_00_00.msb.dcx.json",
+      "extracted/eldenring/source/encounters/morgott/events/m10_00_00_00.numeric.txt",
+      "extracted/nightreign/installed_params/NpcThinkParam.json",
+      "extracted/eldenring/source/files/script/213000_battle.luabnd.dcx"
+    ],
+    "source_progression": "Stormveil entrance, early-game required legacy-dungeon boss"
+  }
+}

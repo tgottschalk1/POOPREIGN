@@ -1,0 +1,3 @@
+# Boss Lab me3 configuration (passed with --config-file style options by tools/launch_bosslab.bat).
+crash_reporting = false
+profile_dir = 'C:\GameMashups\NightreignBossMashup\profiles'

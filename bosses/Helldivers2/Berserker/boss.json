@@ -1,0 +1,62 @@
+{
+  "id": "hd2.berserker",
+  "display_name": "Berserker",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6802",
+    "npc_param": 66802000,
+    "think_param": 66802000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Berserker",
+  "test_arena": {
+    "spawn_distance_m": 20.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/cha_berserker/cha_berserker",
+    "entity": "content/fac_cyborgs/cha_berserker/cha_berserker",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 3000,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 350
+      },
+      {
+        "judge": 11,
+        "kind": "melee",
+        "damage": 350
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 4.5,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton melee heavy: from Challenging (3) up",
+    "basis": "750 HP, relentless charge with twin chainsaws, armoured torso; dangerous up close. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Berserker"
+    ],
+    "research_date": "2026-11-07"
+  },
+  "notes": "HELLDIVERS 2 Berserker: the game's own model, baked LUT material and clips (20); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

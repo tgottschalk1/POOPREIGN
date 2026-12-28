@@ -1,0 +1,1232 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 13,
+    "base_acceleration": 45,
+    "moving_fraction": 0.461,
+    "speed_median": 7.978,
+    "speed_p90": 12.992,
+    "speed_max": 13.014,
+    "speed_mean_moving": 7.762,
+    "locomotion_speed_mean": null,
+    "locomotion_seconds": 0.0,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 149.082,
+    "turn_rate_max_deg_s": 177.867,
+    "model_vs_body_horizontal_max": 0.306,
+    "model_above_foot_median": 0.222,
+    "lockon_vs_body_horizontal_median": 1.28,
+    "locomotion_clips": [
+     "LemurianBruiserArmature|Idle, Single",
+     "LemurianBruiserArmature|aimYaw",
+     "LemurianBruiserArmature|Idle, Additive Lopo",
+     "LemurianBruiserArmature|FireMegaFireball, Additive",
+     "LemurianBruiserArmature|ChargeMegaFireball, Additive",
+     "LemurianBruiserArmature|RunForward"
+    ],
+    "walkSpeed_param_median": 13.0,
+    "base_layer_speed_median": 0.78,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 21.99,
+    "capsule": {
+     "capsuleRadius": 2.8,
+     "capsuleHeight": 9.37,
+     "capsuleCenter": [
+      0,
+      0.18,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.575,
+    "distance_min": 0.01,
+    "height_above_target_median": 3.761
+   },
+   "ai_timeline": [
+    {
+     "t": 0.87,
+     "driver": "RunAndShoot",
+     "dist": 20.33
+    },
+    {
+     "t": 2.89,
+     "driver": "ChaseTarget",
+     "dist": 19.07
+    },
+    {
+     "t": 3.47,
+     "driver": "Flamebreath",
+     "dist": 11.78
+    },
+    {
+     "t": 3.66,
+     "driver": "ChaseTarget",
+     "dist": 9.97
+    },
+    {
+     "t": 5.95,
+     "driver": "RunAndShoot",
+     "dist": 9.48
+    },
+    {
+     "t": 7.97,
+     "driver": "Flamebreath",
+     "dist": 5.43
+    },
+    {
+     "t": 8.17,
+     "driver": "ChaseTarget",
+     "dist": 5.27
+    },
+    {
+     "t": 10.32,
+     "driver": "RunAndShoot",
+     "dist": 4.92
+    },
+    {
+     "t": 12.34,
+     "driver": "Flamebreath",
+     "dist": 5.32
+    },
+    {
+     "t": 12.54,
+     "driver": "ChaseTarget",
+     "dist": 5.14
+    },
+    {
+     "t": 14.86,
+     "driver": "RunAndShoot",
+     "dist": 5.0
+    },
+    {
+     "t": 16.87,
+     "driver": "Flamebreath",
+     "dist": 4.7
+    },
+    {
+     "t": 17.07,
+     "driver": "ChaseTarget",
+     "dist": 4.72
+    },
+    {
+     "t": 19.14,
+     "driver": "RunAndShoot",
+     "dist": 4.72
+    },
+    {
+     "t": 21.15,
+     "driver": "Flamebreath",
+     "dist": 5.35
+    },
+    {
+     "t": 21.34,
+     "driver": "ChaseTarget",
+     "dist": 5.39
+    }
+   ],
+   "damage_events_to_player": 57
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 13,
+    "base_acceleration": 45,
+    "moving_fraction": 0.464,
+    "speed_median": 11.299,
+    "speed_p90": 13.0,
+    "speed_max": 13.015,
+    "speed_mean_moving": 9.385,
+    "locomotion_speed_mean": null,
+    "locomotion_seconds": 0.13,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 127.883,
+    "turn_rate_max_deg_s": 185.72,
+    "model_vs_body_horizontal_max": 0.319,
+    "model_above_foot_median": 0.222,
+    "lockon_vs_body_horizontal_median": 1.381,
+    "locomotion_clips": [
+     "LemurianBruiserArmature|Idle, Single",
+     "LemurianBruiserArmature|aimYaw",
+     "LemurianBruiserArmature|Idle, Additive Lopo",
+     "LemurianBruiserArmature|FireMegaFireball, Additive",
+     "LemurianBruiserArmature|RunLeft",
+     "LemurianBruiserArmature|ChargeMegaFireball, Additive"
+    ],
+    "walkSpeed_param_median": 13.0,
+    "base_layer_speed_median": 0.78,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "LemurianBruiserArmature|Idle, Single"
+    ],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 2.8,
+     "capsuleHeight": 9.37,
+     "capsuleCenter": [
+      0,
+      0.18,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 11.95,
+    "distance_min": 0.913,
+    "height_above_target_median": 3.625
+   },
+   "ai_timeline": [
+    {
+     "t": 0.62,
+     "driver": "RunAndShoot",
+     "dist": 20.33
+    },
+    {
+     "t": 2.63,
+     "driver": "ChaseTarget",
+     "dist": 25.62
+    },
+    {
+     "t": 3.2,
+     "driver": "Flamebreath",
+     "dist": 5.23
+    },
+    {
+     "t": 3.4,
+     "driver": "ChaseTarget",
+     "dist": 5.27
+    },
+    {
+     "t": 5.95,
+     "driver": "RunAndShoot",
+     "dist": 15.46
+    },
+    {
+     "t": 7.96,
+     "driver": "Flamebreath",
+     "dist": 10.72
+    },
+    {
+     "t": 8.16,
+     "driver": "ChaseTarget",
+     "dist": 9.87
+    },
+    {
+     "t": 10.25,
+     "driver": "RunAndShoot",
+     "dist": 13.8
+    },
+    {
+     "t": 12.26,
+     "driver": "Flamebreath",
+     "dist": 5.39
+    },
+    {
+     "t": 12.44,
+     "driver": "ChaseTarget",
+     "dist": 5.38
+    },
+    {
+     "t": 14.71,
+     "driver": "RunAndShoot",
+     "dist": 15.7
+    },
+    {
+     "t": 16.73,
+     "driver": "Flamebreath",
+     "dist": 9.56
+    },
+    {
+     "t": 16.91,
+     "driver": "ChaseTarget",
+     "dist": 9.16
+    }
+   ],
+   "damage_events_to_player": 15
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 13,
+    "base_acceleration": 45,
+    "moving_fraction": 0.508,
+    "speed_median": 10.878,
+    "speed_p90": 13.002,
+    "speed_max": 13.016,
+    "speed_mean_moving": 9.63,
+    "locomotion_speed_mean": 6.011,
+    "locomotion_seconds": 0.7,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 126.327,
+    "turn_rate_max_deg_s": 176.677,
+    "model_vs_body_horizontal_max": 0.322,
+    "model_above_foot_median": 0.222,
+    "lockon_vs_body_horizontal_median": 1.211,
+    "locomotion_clips": [
+     "LemurianBruiserArmature|Idle, Single",
+     "LemurianBruiserArmature|aimYaw",
+     "LemurianBruiserArmature|Idle, Additive Lopo",
+     "LemurianBruiserArmature|FireMegaFireball, Additive",
+     "LemurianBruiserArmature|ChargeMegaFireball, Additive",
+     "LemurianBruiserArmature|RunForward"
+    ],
+    "walkSpeed_param_median": 13.0,
+    "base_layer_speed_median": 0.78,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "LemurianBruiserArmature|Idle, Single"
+    ],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 2.8,
+     "capsuleHeight": 9.37,
+     "capsuleCenter": [
+      0,
+      0.18,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 6.624,
+    "distance_min": 2.176,
+    "height_above_target_median": 3.388
+   },
+   "ai_timeline": [
+    {
+     "t": 0.87,
+     "driver": "RunAndShoot",
+     "dist": 20.33
+    },
+    {
+     "t": 2.88,
+     "driver": "ChaseTarget",
+     "dist": 23.28
+    },
+    {
+     "t": 4.05,
+     "driver": "Flamebreath",
+     "dist": 16.52
+    },
+    {
+     "t": 4.25,
+     "driver": "ChaseTarget",
+     "dist": 13.62
+    },
+    {
+     "t": 6.0,
+     "driver": "RunAndShoot",
+     "dist": 12.74
+    },
+    {
+     "t": 8.02,
+     "driver": "ChaseTarget",
+     "dist": 11.66
+    },
+    {
+     "t": 9.57,
+     "driver": "Flamebreath",
+     "dist": 22.6
+    },
+    {
+     "t": 9.94,
+     "driver": "ChaseTarget",
+     "dist": 7.16
+    },
+    {
+     "t": 11.46,
+     "driver": "RunAndShoot",
+     "dist": 4.7
+    },
+    {
+     "t": 13.47,
+     "driver": "ChaseTarget",
+     "dist": 18.81
+    },
+    {
+     "t": 13.83,
+     "driver": "Flamebreath",
+     "dist": 12.73
+    },
+    {
+     "t": 14.01,
+     "driver": "ChaseTarget",
+     "dist": 9.64
+    },
+    {
+     "t": 16.51,
+     "driver": "RunAndShoot",
+     "dist": 7.41
+    }
+   ],
+   "damage_events_to_player": 14
+  }
+ },
+ "body": "LemurianBruiserBody",
+ "master": "LemurianBruiserMaster",
+ "ai_drivers": [
+  {
+   "name": "Flamebreath",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 15,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "RunAndShoot",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 50,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "StopAndShoot",
+   "skillSlot": "Primary",
+   "minDistance": 50,
+   "maxDistance": 80,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChaseTarget",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "",
+   "state": "EntityStates.LemurianBruiserMonster.ChargeMegaFireball",
+   "machine": "Weapon",
+   "recharge": 4,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "",
+   "state": "EntityStates.LemurianBruiserMonster.Flamebreath",
+   "machine": "Body",
+   "recharge": 1,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 120,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlLemurianBruiser"
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/tail1/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.0021,
+    -13.0898,
+    -6.1947
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.52,
+   "h": 4.51,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/tail1/tail2/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.439,
+    -14.4395,
+    -6.9046
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.32,
+   "h": 3.83,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/tail1/tail2/tail3/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.2397,
+    -15.952,
+    -7.2336
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 0.66,
+   "h": 3.83,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/tail1/tail2/tail3/tail4/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.0142,
+    -17.1752,
+    -7.2204
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 0.54,
+   "h": 3.83,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/tail1/tail2/tail3/tail4/tail5/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -10.8977,
+    -18.0245,
+    -6.8295
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 0.68,
+   "h": 3.83,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/thigh.l/calf.l/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -12.1235,
+    -17.1985,
+    -5.9663
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 0.89,
+   "h": 7.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/thigh.l/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.0084,
+    -14.4054,
+    -5.1361
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.7,
+   "h": 7.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/thigh.r/calf.r/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -11.2763,
+    -17.2107,
+    -7.1307
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 0.89,
+   "h": 7.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/hip/thigh.r/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -10.0523,
+    -14.4257,
+    -6.6924
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.7,
+   "h": 7.91,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -10.3014,
+    -12.1676,
+    -5.759
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.93,
+   "h": 7.18,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -12.1428,
+    -13.6151,
+    -4.0077
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.14,
+   "h": 6.14,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -10.7928,
+    -10.9969,
+    -4.4528
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.32,
+   "h": 6.79,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -9.6941,
+    -13.7127,
+    -8.7059
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.14,
+   "h": 6.14,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -9.2371,
+    -11.2526,
+    -6.8287
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.32,
+   "h": 6.79,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/neck.1/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -9.0677,
+    -9.615,
+    -5.0686
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.09,
+   "h": 3.15,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/neck.1/neck.2/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -9.5396,
+    -9.2505,
+    -5.3317
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.09,
+   "h": 3.15,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/neck.1/neck.2/neck.3/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -8.8942,
+    -8.9551,
+    -4.9703
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.09,
+   "h": 3.15,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/neck.1/neck.2/neck.3/head/HURTBOX, Lemmy Bruiser",
+   "bullseye": false,
+   "local": [
+    -7.6984,
+    -7.506,
+    -4.2986
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 1.65,
+   "h": 5.09,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HURTBOX, Lemmy Bruiser",
+   "path": "LemurianBruiserArmature/ROOT/base/stomach/chest/HURTBOX, Lemmy Bruiser",
+   "bullseye": true,
+   "local": [
+    -9.5026,
+    -9.9176,
+    -5.3121
+   ],
+   "scale": [
+    0.5,
+    0.5,
+    0.5
+   ],
+   "shape": "capsule",
+   "r": 2.43,
+   "h": 8.62,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "HURTBOX, Lemmy Bruiser",
+ "states": {
+  "Weapon/ChargeMegaFireball": {
+   "state": "EntityStates.LemurianBruiserMonster.ChargeMegaFireball",
+   "count": 5,
+   "duration_median": 1.016,
+   "events": {
+    "sound:Play_lemurianBruiser_m1_charge": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:Gesture, Additive,ChargeMegaFireball,ChargeMegaFireball.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:ChargeMegaFireball_000": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "sound:Play_beetle_queen_step": {
+     "t_median": 0.733,
+     "per_run": 1.0
+    },
+    "anim:2,-113533200,-491120900": {
+     "t_median": 1.016,
+     "per_run": 1.0
+    },
+    "fx:MissileExplosionVFX": {
+     "t_median": 1.016,
+     "per_run": 1.0
+    },
+    "projectile:LemurianBigFireball": {
+     "t_median": 1.016,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurianBruiser_m2_end": {
+     "t_median": 0.0,
+     "per_run": 0.8
+    },
+    "anim:Gesture, Override,BufferEmpty,0.1": {
+     "t_median": 0.0,
+     "per_run": 0.8
+    }
+   },
+   "facing_error_entry_median_deg": 37.55,
+   "facing_error_during_p90_deg": 147.433,
+   "aim_error_during_median_deg": 6.329,
+   "fields": {
+    "duration": 1,
+    "chargeInstance": "ChargeMegaFireball_000",
+    "_emh_chargeInstance": "ChargeMegaFireball_000",
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 13
+   },
+   "displacement_median": 6.155,
+   "displacement_dir_vs_facing_median_deg": -19.601,
+   "turn_during_median_deg": 7.49,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.1,
+      "LemurianBruiserArmature|ChargeMegaFireball, Additive"
+     ]
+    ]
+   },
+   "first_hit": 1.017
+  },
+  "Weapon/FireMegaFireball": {
+   "state": "EntityStates.LemurianBruiserMonster.FireMegaFireball",
+   "count": 4,
+   "duration_median": 2.016,
+   "events": {
+    "anim:2,-113533200,-491120900": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:MissileExplosionVFX": {
+     "t_median": 0.133,
+     "per_run": 5.0
+    },
+    "projectile:LemurianBigFireball": {
+     "t_median": 0.133,
+     "per_run": 5.0
+    },
+    "sound:Play_beetle_queen_step": {
+     "t_median": 0.816,
+     "per_run": 1.75
+    },
+    "blast:r6": {
+     "t_median": 0.374,
+     "per_run": 5.0
+    },
+    "damage_to_player": {
+     "t_median": 0.458,
+     "per_run": 6.5
+    },
+    "anim:3,-1032134000,-1859355000": {
+     "t_median": 0.808,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurianBruiser_m2_shoot": {
+     "t_median": 1.091,
+     "per_run": 1.0
+    },
+    "anim:3,-870307000,-1945559000": {
+     "t_median": 1.091,
+     "per_run": 1.0
+    },
+    "attach:FlamebreathEffect_000": {
+     "t_median": 0.916,
+     "per_run": 1.5
+    },
+    "bullet:None": {
+     "t_median": 1.567,
+     "per_run": 7.25
+    },
+    "sound:Play_lemurianBruiser_idle_VO": {
+     "t_median": 0.683,
+     "per_run": 0.5
+    }
+   },
+   "facing_error_entry_median_deg": 107.101,
+   "facing_error_during_p90_deg": 161.254,
+   "aim_error_during_median_deg": 8.46,
+   "fields": {
+    "duration": 2,
+    "fireDuration": 0.35,
+    "projectilesFired": 0,
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 13
+   },
+   "displacement_median": 5.979,
+   "displacement_dir_vs_facing_median_deg": 69.951,
+   "turn_during_median_deg": 74.956,
+   "bullets": {
+    "per_run": 7.25,
+    "t_median": 1.567,
+    "count": 1,
+    "min_spread": 0,
+    "max_spread": 3,
+    "radius": 3,
+    "max_distance": 20,
+    "tracer": null
+   },
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.0
+  },
+  "Body/Flamebreath": {
+   "state": "EntityStates.LemurianBruiserMonster.Flamebreath",
+   "count": 4,
+   "duration_median": 2.616,
+   "events": {
+    "anim:3,-1032134000,-1859355000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "damage_to_player": {
+     "t_median": 1.483,
+     "per_run": 7.75
+    },
+    "blast:r6": {
+     "t_median": 0.042,
+     "per_run": 0.5
+    },
+    "sound:Play_beetle_queen_step": {
+     "t_median": 1.156,
+     "per_run": 2.0
+    },
+    "sound:Play_lemurianBruiser_m2_shoot": {
+     "t_median": 0.283,
+     "per_run": 1.0
+    },
+    "anim:3,-870307000,-1945559000": {
+     "t_median": 0.283,
+     "per_run": 1.0
+    },
+    "attach:FlamebreathEffect_000": {
+     "t_median": 0.3,
+     "per_run": 1.5
+    },
+    "bullet:None": {
+     "t_median": 0.958,
+     "per_run": 10.0
+    },
+    "sound:Play_lemurianBruiser_idle_VO": {
+     "t_median": 1.533,
+     "per_run": 0.5
+    },
+    "anim:Gesture, Override,ExitFlamebreath,ExitFlamebreath.playbackRate": {
+     "t_median": 1.6,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurianBruiser_m2_end": {
+     "t_median": 2.616,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Override,BufferEmpty,0.1": {
+     "t_median": 2.616,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurianBruiser_m1_charge": {
+     "t_median": 2.616,
+     "per_run": 2.0
+    },
+    "anim:Gesture, Additive,ChargeMegaFireball,ChargeMegaFireball.playbackRate": {
+     "t_median": 2.616,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 127.435,
+   "facing_error_during_p90_deg": 142.881,
+   "aim_error_during_median_deg": 5.532,
+   "fields": {
+    "tickDamageCoefficient": 0.4808,
+    "flamethrowerStopwatch": 0,
+    "stopwatch": 0,
+    "entryDuration": 0.3,
+    "exitDuration": 1,
+    "flamethrowerDuration": 1.3,
+    "childLocator": "mdlLemurianBruiser",
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 13
+   },
+   "displacement_median": 1.697,
+   "displacement_dir_vs_facing_median_deg": 8.901,
+   "turn_during_median_deg": 166.014,
+   "bullets": {
+    "per_run": 10.0,
+    "t_median": 0.958,
+    "count": 1,
+    "min_spread": 0,
+    "max_spread": 3,
+    "radius": 3,
+    "max_distance": 20,
+    "tracer": null
+   },
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Override",
+    "clips": [
+     [
+      0.017,
+      "LemurianBruiserArmature|PrepFlamebreath, Override"
+     ],
+     [
+      0.3,
+      "LemurianBruiserArmature|Flamebreath, Override"
+     ],
+     [
+      1.711,
+      "LemurianBruiserArmature|ExitFlamebreath, Override"
+     ]
+    ]
+   },
+   "first_hit": 0.017
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "LemurianBigFireball": {
+   "count": 20,
+   "speed_median": 44.378,
+   "lifetime_median": 0.438,
+   "ghost": "MegaFireballGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "TeamFilter",
+    "ProjectileImpactExplosion",
+    "AkGameObj"
+   ]
+  }
+ },
+ "effects": {
+  "MissileExplosionVFX": 65
+ },
+ "attached_effects": {
+  "ChargeMegaFireball_000": 5,
+  "FlamebreathEffect_000": 6,
+  "ChargeMegaFireball_001": 5,
+  "FlamebreathEffect_001": 6,
+  "ChargeMegaFireball_002": 5,
+  "FlamebreathEffect_002": 6
+ }
+}

@@ -1,0 +1,47 @@
+{
+  "id": "er.radagon.elden_beast",
+  "display_name": "Elden Beast",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c2200",
+  "health_bar_name": "Elden Beast",
+  "spawn": {
+    "model": "c8760",
+    "npc_param": 1122000078,
+    "think_param": 1122000000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.radagon",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 19000800,
+    "model": "c2200",
+    "npc_param": 22000078,
+    "think_param": 22000000
+  },
+  "native_ai": true,
+  "open_arena": true,
+  "source_events": [
+    {
+      "event": 19002812,
+      "steps": [
+        {
+          "animation": 20000
+        }
+      ]
+    }
+  ]
+}

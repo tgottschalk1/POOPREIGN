@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "owner_revision": "2026-11-09 seven leader decisions; Void Incursion removed",
+  "removed_groups": {
+    "poi_group.ror2.void": {
+      "enemy_ids": [
+        "ror2.voidjailer"
+      ],
+      "reason": "Owner: just get rid of this one. Remove the daytime theme; retain source actors and other authored encounters."
+    }
+  },
+  "groups": {
+    "poi_group.deep_cult": {
+      "id": "poi_leader.deep_giant",
+      "name": "Massive Giant Slave",
+      "game": "Dark Souls III",
+      "remove_guard_ids": [
+        "ds3.massive_giant_slave"
+      ],
+      "actors": [
+        {
+          "id": "ds3.massive_giant_slave",
+          "count": 1
+        }
+      ],
+      "owner_notes": "take massive giant slave out of the enmies list and make it the boss"
+    },
+    "poi_group.minecraft.end": {
+      "id": "poi_leader.enderman_elites",
+      "name": "Enderman Elites",
+      "game": "Minecraft",
+      "actors": [
+        {
+          "id": "minecraft.enderman",
+          "count": 3,
+          "hp_multiplier": 1.5
+        }
+      ],
+      "owner_notes": "make a few of the endermen have a bit more health and be the boss kind of like how some of the vanilla ones are",
+      "count_confirmation": "Owner confirmed 3 tougher Endermen at 1.5x normal HP."
+    },
+    "poi_group.frozen_court": {
+      "id": "poi_leader.pontiff_castle",
+      "name": "Pontiff Sulyvahn (castle only)",
+      "game": "Dark Souls III",
+      "actors": [
+        {
+          "id": "ds3.pontiff_sulyvahn",
+          "count": 1
+        }
+      ],
+      "scope": "castle_only",
+      "owner_notes": "its gotta be pontiff sullyvan (although i feel this works mainy as a castle boss not really a poi)",
+      "scope_confirmation": "Owner chose Castle-only. Frozen Court remains an approved castle guard theme; no ordinary Frozen Court POI. Pontiff joins independent castle elite leaders without changing his night design.",
+      "castle_theme": "castle.frozen_court"
+    },
+    "poi_group.valheim.plains": {
+      "id": "poi_leader.fuling_party",
+      "name": "Silly Goblin Time (50 Fulings)",
+      "game": "Valheim",
+      "source_authored": "custom.nightlord.silly_goblin_time",
+      "actors": [
+        {
+          "id": "valheim.fuling",
+          "count": 50
+        }
+      ],
+      "owner_notes": "silly goblin party needs to be the boss (as in the big group of goblins)",
+      "notes": "Use the existing 50-Fuling POI recipe and exact formation. The separate 500-Fuling Nightlord design stays unchanged; this leader is no longer an unrelated global rare POI vote."
+    },
+    "poi_group.minecraft.settlement": {
+      "id": "poi_leader.evoker_ravager",
+      "name": "Evoker and Ravager",
+      "game": "Minecraft",
+      "remove_guard_ids": [
+        "minecraft.evoker",
+        "minecraft.ravager",
+        "minecraft.iron_golem"
+      ],
+      "actors": [
+        {
+          "id": "minecraft.evoker",
+          "count": 1
+        },
+        {
+          "id": "minecraft.ravager",
+          "count": 1
+        }
+      ],
+      "owner_notes": "take evoker and ravager out the pool and the boss should be one of each (also take out iron golems that only works as the castle location)",
+      "notes": "Ordinary settlement guards are Pillagers and Vindicators. Evoker retains its own Vex summons. The separately approved castle guard roster is unchanged."
+    },
+    "poi_group.minecraft.overworld": {
+      "id": "poi_leader.iron_golem_trio",
+      "name": "Iron Golem Trio",
+      "game": "Minecraft",
+      "actors": [
+        {
+          "id": "minecraft.iron_golem",
+          "count": 3
+        }
+      ],
+      "owner_notes": "the boss should just be a few iron golems",
+      "count_confirmation": "Owner confirmed 3 Iron Golems."
+    },
+    "poi_group.petrichor_swarms": {
+      "id": "poi_leader.beetle_queen",
+      "name": "Beetle Queen",
+      "game": "Risk of Rain 2",
+      "actors": [
+        {
+          "id": "ror2.beetlequeen",
+          "count": 1
+        }
+      ],
+      "owner_notes": "definitely beetle queen",
+      "notes": "Add a theme-specific POI version while preserving the reviewed field-boss assignment and existing source summons."
+    },
+    "poi_group.fiery_demons": {
+      "id": "poi_leader.demon_ruins",
+      "name": "Demon Ruins (50 Taurus Demons)",
+      "game": "Dark Souls 1",
+      "source_authored": "custom.nightlord.demon_ruins",
+      "actors": [
+        {
+          "id": "ds1.taurus_demon",
+          "count": 50
+        }
+      ],
+      "owner_notes": "Demon Ruins guards may have Demon Firesage or the existing Demon Ruins encounter as boss. Exact 50-Taurus source recipe retained."
+    },
+    "poi_group.ror2_fire": {
+      "id": "poi_leader.elder_lemurian",
+      "name": "Elder Lemurian",
+      "game": "Risk of Rain 2",
+      "remove_guard_ids": [
+        "ror2.lemurianbruiser"
+      ],
+      "actors": [
+        {
+          "id": "ror2.lemurianbruiser",
+          "count": 1
+        }
+      ],
+      "owner_notes": "Split the RoR2 fire enemies from Demon Ruins and use Elder Lemurian as their boss."
+    }
+  },
+  "unassigned_review_bosses": {},
+  "castle_leaders": {
+    "castle.royal_court": {
+      "id": "castle_leader.aldrich",
+      "name": "Aldrich, Devourer of Gods",
+      "game": "Dark Souls III",
+      "actors": [
+        {
+          "id": "ds3.aldrich",
+          "count": 1
+        }
+      ],
+      "scope": "castle_only",
+      "castle_theme": "castle.royal_court",
+      "owner_notes": "instead of pontiff I think aldritch would work here"
+    },
+    "castle.fallen_knights": {
+      "id": "castle_leader.dragonslayer_armour",
+      "name": "Dragonslayer Armour",
+      "game": "Dark Souls III",
+      "actors": [
+        {
+          "id": "ds3.dragonslayer_armour",
+          "count": 1
+        }
+      ],
+      "scope": "castle_only",
+      "castle_theme": "castle.fallen_knights",
+      "owner_notes": "I think that maybe use dragonslayer armour here."
+    }
+  }
+}

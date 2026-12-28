@@ -1,0 +1,17 @@
+{
+  "comment": "Native template c4600 animation3000 judge101 (body dummy, zero offset). Dark orb emitter 3012 (24 homing orbs), dark bead 3013 (two volleys from dummies50-58), dark ring 3014. Orbs/beads use native Darkness incantation visuals, ring uses Gravity Stone blast; emitters invisible.",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3012": [
+      500
+    ],
+    "3013": [
+      510,
+      511
+    ],
+    "3014": [
+      520
+    ]
+  }
+}

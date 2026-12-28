@@ -1,0 +1,41 @@
+{
+  "states": [
+    {
+      "animation": 1500,
+      "native_animation": 8500,
+      "time_scale": 0.3333333333333333,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2510,
+      "native_animation": 11010,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2511,
+      "native_animation": 11011,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2250,
+      "native_animation": 11012,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    }
+  ],
+  "evidence": "Native c4350 stagger effects30/40/41/52 and receiver45 plus native state flags, including throw-death transition69. Time scale matches graph playback speed for physical native parry duration; no donor-specific audio/VFX or source SpEffect IDs transplanted. Gameplay pending."
+}

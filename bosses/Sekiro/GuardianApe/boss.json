@@ -1,0 +1,72 @@
+{
+  "id": "sekiro.guardian_ape",
+  "display_name": "Guardian Ape",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c5100",
+    "npc_param": 65100000,
+    "think_param": 65100000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Guardian Ape",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c5100",
+    "npc_param": 51000000,
+    "think_param": 51000000,
+    "battle_goal": 510000,
+    "behavior_variation": 51000,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "large",
+    "physics": "source",
+    "critical": "stance-break only (native throwType 24/25 in SpEffect36 window)",
+    "hp": 5280,
+    "source_hp": 3520,
+    "poise": 600,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3008": [
+        480
+      ],
+      "3014": [
+        290
+      ],
+      "3015": [
+        310
+      ],
+      "3016": [
+        480
+      ],
+      "3027": [
+        480
+      ],
+      "3028": [
+        330
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/154 clips; AI from source goal 510000 (29 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    963,
+    964
+  ],
+  "successor": {
+    "id": "sekiro.guardian_ape_headless",
+    "delay_s": 0.0
+  }
+}

@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py",
+ "origin": "Valheim",
+ "runner": "native",
+ "key": "mc_vh_mistwalker",
+ "weapon": {
+  "id": 92940000,
+  "icon": 29204,
+  "trigger": 66990794,
+  "award_event": 9990794,
+  "leaf": 460000243,
+  "model": 9193,
+  "name": "Mistwalker",
+  "caption": "A pale sword that glimmers like fog at dawn. Its cuts build up frostbite.\nThe third cut is the hardest. The strong attack is a lunging thrust.\nSkill: Impaling Thrust. Put your whole body behind one piercing stab.",
+  "tier": 3
+ }
+}

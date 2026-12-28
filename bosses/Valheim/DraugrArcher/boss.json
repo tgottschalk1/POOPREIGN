@@ -1,0 +1,37 @@
+{
+  "id": "valheim.draugr_archer",
+  "display_name": "Draugr Archer",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8609",
+    "npc_param": 68609000,
+    "think_param": 68609000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Draugr Archer",
+  "test_arena": {
+    "spawn_distance_m": 14.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Draugr/Draugr_Ranged.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 350,
+    "poise": 999,
+    "attacks": []
+  },
+  "notes": "Valheim Draugr Archer: the game's own model, textures and clips (16, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

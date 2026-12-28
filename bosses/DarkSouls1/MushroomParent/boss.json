@@ -1,0 +1,53 @@
+{
+  "id": "ds1.mushroom_parent",
+  "display_name": "Mushroom Parent",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9532",
+    "npc_param": 95320000,
+    "think_param": 95320000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Mushroom Parent",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c2270",
+    "npc_param": 227000,
+    "think_param": 227000,
+    "battle_goal": 227000,
+    "behavior_variation": 22700
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9532-20261116-111140-429798",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Mushroom Parent: original model/rig/clips and FMOD cues with the staged source attack table (see ai.json comment / fidelity.json for the missing mechanics). Built 2026-11-16, not yet tested in game.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawn_difficulty": {
+    "rating": 5.0,
+    "role": "enemy",
+    "weight": 1,
+    "source_progression": "Darkroot Garden / Basin; heavy-hitting mushroom",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source (MushroomParent). Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "enemy",
+  "origin": "import",
+  "open_arena": false
+}

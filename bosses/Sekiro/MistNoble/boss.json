@@ -1,0 +1,72 @@
+{
+  "id": "sekiro.mist_noble",
+  "display_name": "Mist Noble",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1300",
+    "npc_param": 61300000,
+    "think_param": 61300000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Mist Noble",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c1300",
+    "npc_param": 13001000,
+    "think_param": 13000001,
+    "battle_goal": 130000,
+    "behavior_variation": 13000,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 397,
+    "source_hp": 397,
+    "poise": 120,
+    "skipped_judges": [
+      {
+        "judge": 102,
+        "reason": "source Bullet 13000102 absent in source params"
+      }
+    ],
+    "projectile_events": {
+      "3000": [
+        200
+      ],
+      "3001": [
+        200
+      ],
+      "3003": [
+        102
+      ],
+      "3005": [
+        980
+      ],
+      "3006": [
+        981
+      ],
+      "3007": [
+        120
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/124 clips; AI from source goal 130000 (7 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    340,
+    951,
+    964
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "source_map": "m14_01_00_00",
+  "entity": 6004,
+  "source_model": "c0000",
+  "npc": 6004,
+  "chara_init": 6004,
+  "think": 6000,
+  "battle_script": "006000_battle.lua",
+  "battle_name": "Knight_of_Sun6000Battle",
+  "equipment": {
+    "right_hand": { "param": 206015, "base_param": 206000, "asset": "parts/WP_A_0231.partsbnd.dcx", "name": "Sunlight Straight Sword", "upgrade": 15, "motion_category": 23 },
+    "right_hand_secondary": { "param": 1365000, "asset": "parts/WP_A_0907.partsbnd.dcx", "name": "Sunlight Talisman", "motion_category": 41 },
+    "left_hand": { "param": 1472015, "base_param": 1472000, "asset": "parts/WP_A_1511.partsbnd.dcx", "name": "Sunlight Shield", "upgrade": 15, "motion_category": 48 },
+    "head": { "param": 190000, "asset": "parts/HD_A_9130.partsbnd.dcx", "name": "Sunlight Maggot" },
+    "body": { "param": 161010, "base_param": 161000, "asset": "parts/BD_M_9280.partsbnd.dcx", "upgrade": 10 },
+    "arms": { "param": 162010, "base_param": 162000, "asset": "parts/AM_M_9280.partsbnd.dcx", "upgrade": 10 },
+    "legs": { "param": 163010, "base_param": 163000, "asset": "parts/LG_M_9280.partsbnd.dcx", "upgrade": 10 },
+    "ring": 139
+  },
+  "miracles": [
+    { "source_magic": 15500, "name": "Lightning Spear [NPC]", "ref_id": 9000, "ref_type": 19 },
+    { "source_magic": 15010, "name": "Great Heal [NPC]", "ref_id": 1420, "ref_type": 3 }
+  ],
+  "source_attack_ranges_m": {
+    "normal_right": [0, 2],
+    "guard_normal_right": [0, 1.5],
+    "heavy_right": [0, 2.9],
+    "two_hand_light": [0, 2.1],
+    "two_hand_heavy": [0, 2.1],
+    "kick": [0, 1.1],
+    "miracle": [5, 10],
+    "backstep_attack": [0, 2.8],
+    "rolling_attack": [4, 5]
+  },
+  "appearance_note": "Source hostile Demon Ruins row6004 wears the Sunlight Maggot; row6003 provides the familiar iron-helm appearance if the owner later chooses that cosmetic variant. Do not silently label row6003 the source hostile loadout.",
+  "runtime_status": "NOT_IMPLEMENTED",
+  "evidence": "Read source map character6004, CharaInitParam6004, NpcParam6004, AI6000, original parts paths, equipment motion groups, Magic15500/15010 and battle bytecode; extracts remain in extracted/ds1_expansion/source."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "ds1.sentinel",
+  "display_name": "Sentinel",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2870",
+    "npc_param": 28700000,
+    "think_param": 28700000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Sentinel",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2870",
+    "npc_param": 287010,
+    "think_param": 287010,
+    "battle_goal": 287001,
+    "behavior_variation": 28701,
+    "variant": "lower Sentinel NPC287010, think287010, battle287001; Royal variant not imported"
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "PARTIAL lower Sentinel: fresh staged build passed; original NPC287010, distinct think287010/battle287001 and four70% paired attacks reviewed. Royal variant not processed. Runtime appearance/damage/death pending; short3009 spacing and compound movement/interrupts/native reactions/audio/VFX incomplete.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawnable": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ds1.capra_demon",
+  "display_name": "Capra Demon",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2240",
+    "npc_param": 22400000,
+    "think_param": 22400000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Capra Demon",
+  "test_arena": {
+    "spawn_distance_m": 16.0
+  },
+  "source": {
+    "chr": "c2240",
+    "npc_param": 224000,
+    "think_param": 224000,
+    "battle_goal": 224000,
+    "behavior_variation": 22400
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "Importing from original DSR source; source-driven combat configuration. Runtime validation pending.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json"
+  },
+  "spawnable": true
+}

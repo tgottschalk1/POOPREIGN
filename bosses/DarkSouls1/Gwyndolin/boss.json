@@ -1,0 +1,55 @@
+{
+  "id": "ds1.gwyndolin",
+  "display_name": "Dark Sun Gwyndolin",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9528",
+    "npc_param": 95280000,
+    "think_param": 95280000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Dark Sun Gwyndolin",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5320",
+    "npc_param": 532000,
+    "think_param": 532000,
+    "battle_goal": 532000,
+    "behavior_variation": 53200
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9528-20261116-110341-854803",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Dark Sun Gwyndolin: original model/rig/clips and FMOD cues, source battle532000 selection (Darkmoon arrows 3000/3001, homing soul masses 3003, moonlight bolt 3006, close 3004/3002) with source projectile physics/damage and native glintstone visuals. The corridor teleports and pillar arena are not implemented; original FXR1 visuals missing.",
+  "import": {
+    "lossless_skin_indices": true,
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 6.0,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Anor Londo, Darkmoon Tomb; optional covenant boss",
+    "basis": "Primary DSR map m15_01_00_00 and source NPC532000 in extracted/ds1_expansion/source/c5320. Project estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": false
+}

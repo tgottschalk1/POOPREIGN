@@ -1,0 +1,54 @@
+{
+  "id": "ds3.lycanthrope",
+  "display_name": "Lycanthrope",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6337",
+    "npc_param": 66337000,
+    "think_param": 66337000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lycanthrope",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1360",
+    "npc_param": 136000,
+    "think_param": 136000,
+    "battle_goal": 136000,
+    "goal_name": "GOAL_CrucifyTheDead_136000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m33_00_00_00 placement(s) of NpcParam 136000 ('Lycanthrope - Road of Sacrifices'), think 136000 -> goal 136000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 817,
+    "source_hp": 527,
+    "area_scaling": {
+      "id": 7030,
+      "hp": 1.55,
+      "atkPhys": 1.345,
+      "atkMag": 1.345,
+      "atkFire": 1.345,
+      "atkThun": 1.345,
+      "atkDark": 1.345
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 99 clips; AI from GOAL_CrucifyTheDead_136000_Battle (13 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

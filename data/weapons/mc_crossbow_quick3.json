@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_crossbow_quick3",
+ "weapon": {
+  "id": 92850000,
+  "model": 9182,
+  "icon": 29195,
+  "trigger": 66990785,
+  "award_event": 9990785,
+  "leaf": 460000234,
+  "name": "Crossbow (Quick Charge III, Piercing IV)",
+  "caption": "A crossbow from another world that stays loaded until you shoot.\nIt loads much faster, and its bolts fly on through the enemies they hit.",
+  "tier": 3,
+  "reload_speed": 2.5
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py; id = EquipParamWeapon, EquipParamCustomWeapon and ItemLotParam_map; leaf = ItemTableParam",
+ "weapons": [
+  {
+   "key": "mc_vh_stagbreaker",
+   "name": "Stagbreaker",
+   "rarity": 0,
+   "model": 9191,
+   "id": 92900000,
+   "icon": 29200,
+   "trigger": 66990790,
+   "award_event": 9990790,
+   "leaf": 460000239
+  },
+  {
+   "key": "mc_vh_atgeir_blackmetal",
+   "name": "Black Metal Atgeir",
+   "rarity": 1,
+   "model": 9194,
+   "id": 92910000,
+   "icon": 29201,
+   "trigger": 66990791,
+   "award_event": 9990791,
+   "leaf": 460000240
+  },
+  {
+   "key": "mc_vh_frostner",
+   "name": "Frostner",
+   "rarity": 2,
+   "model": 9192,
+   "id": 92920000,
+   "icon": 29202,
+   "trigger": 66990792,
+   "award_event": 9990792,
+   "leaf": 460000241
+  },
+  {
+   "key": "mc_vh_draugr_fang",
+   "name": "Draugr Fang",
+   "rarity": 2,
+   "model": 9195,
+   "id": 92930000,
+   "icon": 29203,
+   "trigger": 66990793,
+   "award_event": 9990793,
+   "leaf": 460000242
+  },
+  {
+   "key": "mc_vh_mistwalker",
+   "name": "Mistwalker",
+   "rarity": 3,
+   "model": 9193,
+   "id": 92940000,
+   "icon": 29204,
+   "trigger": 66990794,
+   "award_event": 9990794,
+   "leaf": 460000243
+  }
+ ]
+}

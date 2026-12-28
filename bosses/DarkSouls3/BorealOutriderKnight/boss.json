@@ -1,0 +1,125 @@
+{
+  "id": "ds3.boreal_outrider_knight",
+  "display_name": "Boreal Outrider Knight",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6320",
+    "npc_param": 66320000,
+    "think_param": 66320000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Boreal Outrider Knight",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c1310",
+    "npc_param": 131000,
+    "think_param": 131000,
+    "battle_goal": 131000,
+    "goal_name": "GOAL_DarkKnightBeast_131000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m31_00_00_00 placement(s) of NpcParam 131000 ('Boreal Outrider Knight - Undead Settlement'), think 131000 -> goal 131000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 655,
+    "source_hp": 517,
+    "area_scaling": {
+      "id": 7020,
+      "hp": 1.266,
+      "atkPhys": 1.257,
+      "atkMag": 1.257,
+      "atkFire": 1.257,
+      "atkThun": 1.257,
+      "atkDark": 1.257
+    },
+    "statuses": {
+      "1310100": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310101": {
+        "ds3": 24010,
+        "native": 24010,
+        "freezeAttackPower": 110
+      },
+      "1310110": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310111": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310120": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310130": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310140": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310150": {
+        "ds3": 24006,
+        "native": 24006,
+        "freezeAttackPower": 70
+      },
+      "1310160": {
+        "ds3": 24010,
+        "native": 24010,
+        "freezeAttackPower": 110
+      },
+      "1310170": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "1310180": {
+        "ds3": 24010,
+        "native": 24010,
+        "freezeAttackPower": 110
+      },
+      "1310190": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "1310200": {
+        "ds3": 24005,
+        "native": 24005,
+        "freezeAttackPower": 60
+      }
+    },
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3010": [
+        180,
+        182
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 55 clips; AI from GOAL_DarkKnightBeast_131000_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

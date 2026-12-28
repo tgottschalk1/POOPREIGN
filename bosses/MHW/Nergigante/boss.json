@@ -1,0 +1,294 @@
+{
+ "id": "mhw.nergigante",
+ "display_name": "Nergigante",
+ "source_game": "Monster Hunter: World",
+ "kind": "boss",
+ "origin": "import",
+ "status": "IMPLEMENTED_PENDING_USER_TEST",
+ "spawnable": true,
+ "spawn": {
+  "model": "c6707",
+  "npc_param": 66707000,
+  "think_param": 66707000,
+  "chara_init_param": -1
+ },
+ "health_bar_name": "Nergigante",
+ "spawn_difficulty": {
+  "rating": 7.5,
+  "role": "boss",
+  "weight": 1,
+  "confidence": "estimated",
+  "source_progression": "MHW High Rank 8 star: The Eater of Elders (Ancient Forest)",
+  "basis": "Progression: first quest tier on the full MHW + Iceborne route (7.0). Combat pressure +0.5: very aggressive elder; spike dive bomb, little downtime. Editorial estimate, not measured Nightreign difficulty.",
+  "progression_rating": 7.0,
+  "challenge_adjustment": 0.5,
+  "evidence_scope": "individual_or_encounter",
+  "research_date": "2026-11-05",
+  "source_urls": "https://mhw.poedb.tw/eng/monster/25/Nergigante\nhttps://monsterhunterworld.wiki.fextralife.com/Nergigante"
+ },
+ "test_arena": {
+  "spawn_distance_m": 15.0
+ },
+ "open_arena": true,
+ "source": {
+  "em": "em103",
+  "variant": "00"
+ },
+ "controller": {
+  "type": "import-table",
+  "config": "ai.json"
+ },
+ "pipeline": {
+  "tool": "tools/mhw/build_mhw_enemy.py",
+  "size": "large",
+  "physics": "fitted-capsules",
+  "critical": "none",
+  "hp": 35000,
+  "poise": 100,
+  "attacks": [
+   {
+    "judge": 101,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 102,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 103,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 104,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 105,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 106,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 107,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 108,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 109,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 110,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 111,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 112,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 113,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 114,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 115,
+    "kind": "melee",
+    "damage": 79
+   },
+   {
+    "judge": 116,
+    "kind": "melee",
+    "damage": 79
+   },
+   {
+    "judge": 117,
+    "kind": "melee",
+    "damage": 79
+   },
+   {
+    "judge": 118,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 119,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 120,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 121,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 122,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 123,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 124,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 125,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 126,
+    "kind": "melee",
+    "damage": 58
+   },
+   {
+    "judge": 127,
+    "kind": "melee",
+    "damage": 58
+   },
+   {
+    "judge": 128,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 129,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 130,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 131,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 132,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 133,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 134,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 135,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 136,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 137,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 138,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 139,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 140,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 141,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 142,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 143,
+    "kind": "projectile",
+    "damage": 94,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 144,
+    "kind": "projectile",
+    "damage": 94,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 145,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 146,
+    "kind": "melee",
+    "damage": 72
+   },
+   {
+    "judge": 147,
+    "kind": "melee",
+    "damage": 72
+   }
+  ],
+  "version": 1
+ },
+ "notes": "MHW Nergigante: original model, textures, motions and sounds (own readers), recorded action chains from the reference lab; MHW's own think tables drive it (think mode, docs/MHW_MONSTER_AI.md). Build config DRAFTED from the recording (tools/mhw/mhw_autocfg.py), not hand-tuned yet."
+}

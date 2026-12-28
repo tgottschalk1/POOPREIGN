@@ -1,0 +1,87 @@
+{
+  "id": "ds3.cathedral_evangelist",
+  "display_name": "Cathedral Evangelist",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6335",
+    "npc_param": 66335000,
+    "think_param": 66335000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Cathedral Evangelist",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1230",
+    "npc_param": 123000,
+    "think_param": 123000,
+    "battle_goal": 123099,
+    "goal_name": "GOAL_Valignano_123099_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m31_00_00_00 placement(s) of NpcParam 123000 ('Cathedral Evangelist - Tome - Undead Settlement'), think 123000 -> goal 123099 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 657,
+    "source_hp": 519,
+    "area_scaling": {
+      "id": 7020,
+      "hp": 1.266,
+      "atkPhys": 1.257,
+      "atkMag": 1.257,
+      "atkFire": 1.257,
+      "atkThun": 1.257,
+      "atkDark": 1.257
+    },
+    "statuses": {
+      "1230010": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1230020": {
+        "ds3": 22008,
+        "native": 22008,
+        "bloodAttackPower": 90
+      },
+      "1230030": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1230040": {
+        "ds3": 22008,
+        "native": 22008,
+        "bloodAttackPower": 90
+      },
+      "1230060": {
+        "ds3": 22008,
+        "native": 22008,
+        "bloodAttackPower": 90
+      }
+    },
+    "poise": 62,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3010": [
+        740
+      ],
+      "3013": [
+        750
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 90 clips; AI from GOAL_Valignano_123099_Battle (9 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

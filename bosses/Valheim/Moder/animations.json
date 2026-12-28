@@ -1,0 +1,172 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Hover",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3001,
+   "name": "Valheim FlyForward",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Glide",
+   "duration": 3.533333333333333,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Bite",
+   "duration": 1.6,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3004,
+   "name": "Valheim WalkForward",
+   "duration": 1.6333333333333333,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Idle",
+   "duration": 2.5,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3006,
+   "name": "Valheim turnleft",
+   "duration": 1.9333333333333333,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3007,
+   "name": "Valheim turnright",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3008,
+   "name": "Valheim TakeOff",
+   "duration": 1.6333333333333333,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3009,
+   "name": "Valheim ClawAttackLeft",
+   "duration": 2.9,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3010,
+   "name": "Valheim ClawAttackRight",
+   "duration": 2.966666666666667,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3011,
+   "name": "Valheim Taunt",
+   "duration": 4.6,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3012,
+   "name": "Valheim AirAttack2",
+   "duration": 3.3333333333333335,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Landing",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Breath",
+   "duration": 2.8333333333333335,
+   "loop": true,
+   "request": 20021
+  },
+  {
+   "id": 3015,
+   "name": "Valheim Loco Walk",
+   "duration": 1.4333333333333333,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3016,
+   "name": "Valheim Loco Run",
+   "duration": 0.7666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3017,
+   "name": "Valheim Fly Idle",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20022
+  },
+  {
+   "id": 3018,
+   "name": "Valheim Fly Walk",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20023
+  },
+  {
+   "id": 3019,
+   "name": "Valheim Fly Run",
+   "duration": 3.533333333333333,
+   "loop": true,
+   "request": 20024
+  },
+  {
+   "id": 3020,
+   "name": "Valheim Fly TakeOff",
+   "duration": 1.6333333333333333,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3021,
+   "name": "Valheim Fly Land",
+   "duration": 2.1,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3022,
+   "name": "Valheim Fly AirAttack2",
+   "duration": 3.3333333333333335,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3023,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

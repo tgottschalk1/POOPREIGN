@@ -1,0 +1,1214 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 17,
+    "base_acceleration": 60,
+    "moving_fraction": 0.272,
+    "speed_median": 12.067,
+    "speed_p90": 16.991,
+    "speed_max": 17.011,
+    "speed_mean_moving": 10.853,
+    "locomotion_speed_mean": 12.945,
+    "locomotion_seconds": 3.97,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 70.364,
+    "turn_rate_max_deg_s": 102.21,
+    "model_vs_body_horizontal_max": 0.283,
+    "model_above_foot_median": 0.0,
+    "lockon_vs_body_horizontal_median": 1.792,
+    "locomotion_clips": [
+     "BeetleGuardArmature|AimPitch",
+     "BeetleGuardArmature|AimYaw",
+     "BeetleGuardArmature|IdleAdditive",
+     "BeetleGuardArmature|IdleSingle",
+     "BeetleGuardArmature|RunForward",
+     "BeetleGuardArmature|GroundSmash"
+    ],
+    "walkSpeed_param_median": 17.0,
+    "base_layer_speed_median": 1.031,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BeetleGuardArmature|Spawn"
+    ],
+    "recorded_seconds": 21.99,
+    "capsule": {
+     "capsuleRadius": 1.5,
+     "capsuleHeight": 5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 8.624,
+    "distance_min": 2.443,
+    "height_above_target_median": 1.548
+   },
+   "ai_timeline": [
+    {
+     "t": 0.53,
+     "driver": "ChaseOffNodegraph",
+     "dist": 20.02
+    },
+    {
+     "t": 2.42,
+     "driver": "Slam",
+     "dist": 6.87
+    },
+    {
+     "t": 2.6,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 4.06
+    },
+    {
+     "t": 5.67,
+     "driver": "Slam",
+     "dist": 5.27
+    },
+    {
+     "t": 5.85,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 7.0
+    },
+    {
+     "t": 8.88,
+     "driver": "Slam",
+     "dist": 8.62
+    },
+    {
+     "t": 9.08,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 9.87
+    },
+    {
+     "t": 9.27,
+     "driver": "ChaseOffNodegraph",
+     "dist": 10.59
+    },
+    {
+     "t": 11.98,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 8.98
+    },
+    {
+     "t": 12.18,
+     "driver": "Slam",
+     "dist": 6.12
+    },
+    {
+     "t": 12.38,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 4.95
+    },
+    {
+     "t": 15.46,
+     "driver": "Slam",
+     "dist": 6.71
+    },
+    {
+     "t": 15.66,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 8.36
+    },
+    {
+     "t": 18.59,
+     "driver": "Slam",
+     "dist": 9.33
+    },
+    {
+     "t": 18.79,
+     "driver": "ChaseOffNodegraph",
+     "dist": 10.37
+    },
+    {
+     "t": 21.73,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 9.67
+    },
+    {
+     "t": 21.91,
+     "driver": "Slam",
+     "dist": 6.98
+    }
+   ],
+   "damage_events_to_player": 4
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 17,
+    "base_acceleration": 60,
+    "moving_fraction": 0.278,
+    "speed_median": 12.944,
+    "speed_p90": 16.997,
+    "speed_max": 17.011,
+    "speed_mean_moving": 11.37,
+    "locomotion_speed_mean": 12.761,
+    "locomotion_seconds": 3.72,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 64.668,
+    "turn_rate_max_deg_s": 159.062,
+    "model_vs_body_horizontal_max": 0.284,
+    "model_above_foot_median": 0.0,
+    "lockon_vs_body_horizontal_median": 0.624,
+    "locomotion_clips": [
+     "BeetleGuardArmature|AimPitch",
+     "BeetleGuardArmature|AimYaw",
+     "BeetleGuardArmature|IdleAdditive",
+     "BeetleGuardArmature|RunForward",
+     "BeetleGuardArmature|IdleSingle",
+     "BeetleGuardArmature|RunRightForward"
+    ],
+    "walkSpeed_param_median": 17.0,
+    "base_layer_speed_median": 1.7,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BeetleGuardArmature|Spawn"
+    ],
+    "recorded_seconds": 18.0,
+    "capsule": {
+     "capsuleRadius": 1.5,
+     "capsuleHeight": 5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 15.675,
+    "distance_min": 1.951,
+    "height_above_target_median": -0.012
+   },
+   "ai_timeline": [
+    {
+     "t": 0.6,
+     "driver": "ChaseOffNodegraph",
+     "dist": 20.07
+    },
+    {
+     "t": 2.28,
+     "driver": "Slam",
+     "dist": 9.18
+    },
+    {
+     "t": 2.48,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 6.16
+    },
+    {
+     "t": 3.07,
+     "driver": "ChaseOffNodegraph",
+     "dist": 29.22
+    },
+    {
+     "t": 3.26,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 14.98
+    },
+    {
+     "t": 3.82,
+     "driver": "ChaseOffNodegraph",
+     "dist": 6.38
+    },
+    {
+     "t": 4.21,
+     "driver": "FireSunder",
+     "dist": 19.27
+    },
+    {
+     "t": 7.72,
+     "driver": "Chase",
+     "dist": 19.72
+    },
+    {
+     "t": 9.06,
+     "driver": "ChaseOffNodegraph",
+     "dist": 24.43
+    },
+    {
+     "t": 11.01,
+     "driver": "Slam",
+     "dist": 4.06
+    },
+    {
+     "t": 11.21,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.51
+    },
+    {
+     "t": 11.39,
+     "driver": "ChaseOffNodegraph",
+     "dist": 21.03
+    },
+    {
+     "t": 12.39,
+     "driver": "Chase",
+     "dist": 23.29
+    },
+    {
+     "t": 12.97,
+     "driver": "ChaseOffNodegraph",
+     "dist": 28.09
+    },
+    {
+     "t": 14.36,
+     "driver": "Slam",
+     "dist": 15.29
+    },
+    {
+     "t": 14.54,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 5.28
+    },
+    {
+     "t": 14.92,
+     "driver": "ChaseOffNodegraph",
+     "dist": 9.16
+    },
+    {
+     "t": 15.88,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 12.45
+    },
+    {
+     "t": 16.46,
+     "driver": "ChaseOffNodegraph",
+     "dist": 10.32
+    },
+    {
+     "t": 16.65,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 11.4
+    },
+    {
+     "t": 17.03,
+     "driver": "ChaseOffNodegraph",
+     "dist": 9.99
+    },
+    {
+     "t": 17.4,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 9.57
+    },
+    {
+     "t": 17.58,
+     "driver": "Slam",
+     "dist": 5.03
+    },
+    {
+     "t": 17.78,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.52
+    }
+   ],
+   "damage_events_to_player": 1
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 17,
+    "base_acceleration": 60,
+    "moving_fraction": 0.327,
+    "speed_median": 15.055,
+    "speed_p90": 17.001,
+    "speed_max": 17.011,
+    "speed_mean_moving": 12.246,
+    "locomotion_speed_mean": 14.141,
+    "locomotion_seconds": 4.3,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 109.054,
+    "turn_rate_max_deg_s": 164.8,
+    "model_vs_body_horizontal_max": 0.284,
+    "model_above_foot_median": 0.0,
+    "lockon_vs_body_horizontal_median": 0.748,
+    "locomotion_clips": [
+     "BeetleGuardArmature|AimPitch",
+     "BeetleGuardArmature|AimYaw",
+     "BeetleGuardArmature|IdleAdditive",
+     "BeetleGuardArmature|RunForward",
+     "BeetleGuardArmature|IdleSingle",
+     "BeetleGuardArmature|RunBackwards"
+    ],
+    "walkSpeed_param_median": 17.0,
+    "base_layer_speed_median": 1.7,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BeetleGuardArmature|Spawn"
+    ],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 1.5,
+     "capsuleHeight": 5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 5.784,
+    "distance_min": 1.729,
+    "height_above_target_median": 1.514
+   },
+   "ai_timeline": [
+    {
+     "t": 0.58,
+     "driver": "ChaseOffNodegraph",
+     "dist": 20.07
+    },
+    {
+     "t": 2.3,
+     "driver": "Slam",
+     "dist": 8.97
+    },
+    {
+     "t": 2.48,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 6.3
+    },
+    {
+     "t": 3.82,
+     "driver": "ChaseOffNodegraph",
+     "dist": 10.16
+    },
+    {
+     "t": 6.13,
+     "driver": "Slam",
+     "dist": 8.57
+    },
+    {
+     "t": 6.32,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 6.72
+    },
+    {
+     "t": 8.8,
+     "driver": "ChaseOffNodegraph",
+     "dist": 10.47
+    },
+    {
+     "t": 9.4,
+     "driver": "Slam",
+     "dist": 9.53
+    },
+    {
+     "t": 9.58,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 7.41
+    },
+    {
+     "t": 12.49,
+     "driver": "ChaseOffNodegraph",
+     "dist": 11.34
+    },
+    {
+     "t": 13.25,
+     "driver": "Slam",
+     "dist": 6.66
+    },
+    {
+     "t": 13.44,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 3.23
+    },
+    {
+     "t": 15.34,
+     "driver": "ChaseOffNodegraph",
+     "dist": 11.06
+    },
+    {
+     "t": 16.67,
+     "driver": "Slam",
+     "dist": 7.86
+    },
+    {
+     "t": 17.07,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.61
+    }
+   ],
+   "damage_events_to_player": 2
+  }
+ },
+ "body": "BeetleGuardBody",
+ "master": "BeetleGuardMaster",
+ "ai_drivers": [
+  {
+   "name": "Slam",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 10,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ReturnToOwnerLeash",
+   "skillSlot": "None",
+   "minDistance": 100,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentLeader",
+   "moveTargetType": "CurrentLeader",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 3,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "StrafeBecausePrimaryIsntReady",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": 10,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChaseOffNodegraph",
+   "skillSlot": "None",
+   "minDistance": 10,
+   "maxDistance": 25,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "FireSunder",
+   "skillSlot": "Secondary",
+   "minDistance": 10,
+   "maxDistance": 40,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 3.5,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Chase",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "MoveDirection",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ReturnToLeaderDefault",
+   "skillSlot": "None",
+   "minDistance": 15,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentLeader",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "WaitNearLeaderDefault",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "Stop",
+   "aimType": "AtCurrentLeader",
+   "moveTargetType": "CurrentLeader",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.2,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "GroundSlam",
+   "state": "EntityStates.BeetleGuardMonster.GroundSlam",
+   "machine": "Body",
+   "recharge": 3,
+   "maxStock": 1
+  },
+  {
+   "slot": "Utility",
+   "skill": "DefenseUp",
+   "state": "EntityStates.BeetleGuardMonster.DefenseUp",
+   "machine": "Body",
+   "recharge": 30,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Sunder",
+   "state": "EntityStates.BeetleGuardMonster.FireSunder",
+   "machine": "Body",
+   "recharge": 8,
+   "maxStock": 2
+  }
+ ],
+ "direction": {
+  "turnSpeed": 110,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlBeetleGuard"
+ },
+ "hit_boxes": [
+  {
+   "group": "GroundSlam",
+   "boxes": [
+    {
+     "name": "Hitbox",
+     "path": "SlamZone/HitboxGroup/Hitbox",
+     "local": [
+      0.0001,
+      -1.621,
+      -4.5876
+     ],
+     "scale": [
+      9.2238,
+      2.7769,
+      9.2238
+     ]
+    },
+    {
+     "name": "Hitbox",
+     "path": "SlamZone/HitboxGroup/Hitbox",
+     "local": [
+      0.0001,
+      -1.621,
+      -4.5876
+     ],
+     "scale": [
+      9.2238,
+      2.7769,
+      9.2238
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/head/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0543,
+    -4.495,
+    0.3744
+   ],
+   "scale": [
+    0.5554,
+    0.1728,
+    0.8688
+   ],
+   "shape": "box",
+   "size": [
+    2.39,
+    1.2,
+    1.23
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/head/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0324,
+    -4.1883,
+    0.3617
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.24,
+    0.35,
+    2.4
+   ],
+   "c": [
+    0,
+    -0.25,
+    1.35
+   ]
+  },
+  {
+   "name": "Hurtbox (Eye)",
+   "path": "BeetleGuardArmature/ROOT/base/chest/head/Hurtbox (Eye)",
+   "bullseye": false,
+   "local": [
+    -0.0485,
+    -4.3213,
+    0.503
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0.42,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (Head)",
+   "path": "BeetleGuardArmature/ROOT/base/chest/head/Hurtbox (Head)",
+   "bullseye": false,
+   "local": [
+    -0.072,
+    -4.4996,
+    0.733
+   ],
+   "scale": [
+    0.9921,
+    0.5478,
+    1.3363
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/upper_arm.l/lower_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    1.581,
+    -4.5214,
+    1.632
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.51,
+    9.13,
+    1.49
+   ],
+   "c": [
+    0.15,
+    0.67,
+    -0.06
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/upper_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.8599,
+    -4.2093,
+    2.1715
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.21,
+    4,
+    1.12
+   ],
+   "c": [
+    0.1,
+    1.75,
+    -0.05
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/upper_arm.r/lower_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -1.6722,
+    -4.918,
+    1.5314
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.51,
+    9.13,
+    1.49
+   ],
+   "c": [
+    0.15,
+    0.67,
+    -0.06
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/upper_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.9136,
+    -4.2565,
+    2.2134
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.21,
+    4,
+    1.12
+   ],
+   "c": [
+    0.1,
+    1.75,
+    -0.05
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/chest/Hurtbox",
+   "bullseye": true,
+   "local": [
+    -0.03,
+    -4.3089,
+    1.9752
+   ],
+   "scale": [
+    0.9577,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    2.22,
+    3.14,
+    3.97
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/hip/thigh.l/calf.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    1.3323,
+    -5.3543,
+    1.3521
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    3.02,
+    1
+   ],
+   "c": [
+    0,
+    0.55,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/hip/thigh.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.8524,
+    -5.1039,
+    2.3465
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.06,
+    2.47,
+    1
+   ],
+   "c": [
+    0.12,
+    0.09,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/hip/thigh.r/calf.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -1.3326,
+    -5.3041,
+    1.4189
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    3.38,
+    1
+   ],
+   "c": [
+    0,
+    0.55,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/hip/thigh.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.8152,
+    -5.0976,
+    2.3877
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    1.06,
+    2.47,
+    1
+   ],
+   "c": [
+    0.12,
+    0.09,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BeetleGuardArmature/ROOT/base/hip/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0059,
+    -5.2902,
+    2.8494
+   ],
+   "scale": [
+    0.5554,
+    0.5554,
+    0.5554
+   ],
+   "shape": "box",
+   "size": [
+    2.34,
+    3.03,
+    2.35
+   ],
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox",
+ "states": {
+  "Body/GroundSlam": {
+   "state": "EntityStates.BeetleGuardMonster.GroundSlam",
+   "count": 6,
+   "duration_median": 2.717,
+   "events": {
+    "sound:Play_beetle_guard_attack1": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Body,GroundSlam,GroundSlam.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:BeetleSlamCharge_000": {
+     "t_median": 0.017,
+     "per_run": 0.17
+    },
+    "attach:BeetleSlamCharge_001": {
+     "t_median": 0.017,
+     "per_run": 0.17
+    },
+    "damage_to_player": {
+     "t_median": 1.283,
+     "per_run": 0.67
+    },
+    "overlap_hit:GroundSlam": {
+     "t_median": 1.283,
+     "per_run": 0.67
+    },
+    "fx:BeetleGuardGroundSlam": {
+     "t_median": 1.3,
+     "per_run": 1.0
+    },
+    "sound:Play_beetle_guard_idle_VO": {
+     "t_median": 1.883,
+     "per_run": 0.67
+    },
+    "overlap_active:GroundSlam": {
+     "first": 1.283,
+     "last": 1.284,
+     "per_run": 0.33
+    }
+   },
+   "facing_error_entry_median_deg": 80.608,
+   "facing_error_during_p90_deg": 81.623,
+   "aim_error_during_median_deg": 0.001,
+   "fields": {
+    "modelAnimator": "mdlBeetleGuard",
+    "modelTransform": "mdlBeetleGuard",
+    "duration": 2.7,
+    "leftHandChargeEffect": "BeetleSlamCharge_000",
+    "rightHandChargeEffect": "BeetleSlamCharge_001",
+    "modelChildLocator": "mdlBeetleGuard",
+    "_emh_leftHandChargeEffect": "BeetleSlamCharge_000",
+    "_emh_rightHandChargeEffect": "BeetleSlamCharge_001",
+    "groundSlamIndicatorInstance": "GroundSlamIndicator",
+    "attackSpeedStat": 1,
+    "damageStat": 12,
+    "critStat": 0,
+    "moveSpeedStat": 17
+   },
+   "displacement_median": 2.421,
+   "displacement_dir_vs_facing_median_deg": -31.515,
+   "turn_during_median_deg": 83.431,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "BeetleGuardArmature|RunForward"
+     ],
+     [
+      0.217,
+      "BeetleGuardArmature|GroundSmash"
+     ]
+    ]
+   },
+   "first_hit": 1.283
+  },
+  "Body/FireSunder": {
+   "state": "EntityStates.BeetleGuardMonster.FireSunder",
+   "count": 2,
+   "duration_median": 2.067,
+   "events": {
+    "sound:Play_beetle_guard_attack2_initial": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Body,FireSunder,FireSunder.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "projectile:Sunder": {
+     "t_median": 0.867,
+     "per_run": 1.0
+    },
+    "overlap_active:": {
+     "first": 0.0,
+     "last": 2.067,
+     "per_run": 80.5
+    },
+    "damage_to_player": {
+     "t_median": 1.367,
+     "per_run": 0.5
+    },
+    "overlap_hit:": {
+     "t_median": 1.367,
+     "per_run": 0.5
+    },
+    "sound:Play_beetle_guard_idle_VO": {
+     "t_median": 1.733,
+     "per_run": 0.5
+    }
+   },
+   "facing_error_entry_median_deg": 171.114,
+   "facing_error_during_p90_deg": 176.876,
+   "aim_error_during_median_deg": 9.58,
+   "fields": {
+    "modelAnimator": "mdlBeetleGuard",
+    "modelTransform": "mdlBeetleGuard",
+    "duration": 2.05,
+    "rightHandChargeEffect": "BeetleSlamCharge_003",
+    "modelChildLocator": "mdlBeetleGuard",
+    "handRTransform": "hand.r",
+    "_emh_rightHandChargeEffect": "BeetleSlamCharge_003",
+    "attackSpeedStat": 1,
+    "damageStat": 12,
+    "critStat": 0,
+    "moveSpeedStat": 17
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 85.024,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.017,
+      "BeetleGuardArmature|IdleSingle"
+     ],
+     [
+      0.2,
+      "BeetleGuardArmature|FireSunder"
+     ]
+    ]
+   },
+   "first_hit": 0.867
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "Sunder": {
+   "count": 2,
+   "speed_median": 40.057,
+   "lifetime_median": 1.5,
+   "ghost": "SunderGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileDamage",
+    "TeamFilter",
+    "ProjectileCharacterController",
+    "HitBoxGroup",
+    "ProjectileOverlapAttack",
+    "InterpolatedTransformUpdater",
+    "InterpolatedTransform"
+   ]
+  }
+ },
+ "effects": {
+  "BeetleGuardGroundSlam": 16,
+  "BeetleGuardStep": 11,
+  "BeetleGuardSunderPop": 8
+ },
+ "attached_effects": {
+  "BeetleSlamCharge_000": 1,
+  "BeetleSlamCharge_001": 1,
+  "BeetleSlamCharge_002": 1,
+  "BeetleSlamCharge_003": 1,
+  "BeetleSlamCharge_004": 1,
+  "BeetleSlamCharge_005": 1
+ }
+}

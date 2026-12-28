@@ -1,0 +1,945 @@
+{
+ "mob": "iron_golem",
+ "entity": "iron_golem",
+ "source": "McRefLab (Minecraft 26.3 dedicated server, superflat, Normal)",
+ "scenarios": {
+  "angry": {
+   "ticks": 300,
+   "travel_bps_median": 2.671,
+   "travel_bps_max": 2.754,
+   "first_target_tick": 0,
+   "hits": [
+    {
+     "t": 85,
+     "damage": 16.5,
+     "distance": 1.057,
+     "knockback": [
+      0.1954,
+      0.4,
+      -0.4106
+     ]
+    },
+    {
+     "t": 105,
+     "damage": 20.0,
+     "distance": 1.596,
+     "knockback": [
+      0.5407,
+      0.8,
+      -0.6604
+     ]
+    }
+   ],
+   "hit_interval_ticks": 20,
+   "swing_ticks": 8,
+   "goal_timeline": [
+    {
+     "t": 0,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 1,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 2,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 3,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 4,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 5,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 6,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 7,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 8,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 9,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 10,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 11,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 12,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 13,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 14,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 15,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 16,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 17,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 18,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 19,
+     "state": [
+      [
+       "MoveTowardsTargetGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 20,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 21,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 22,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 23,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 24,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 25,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 26,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 27,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 28,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 29,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 30,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 31,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 32,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 33,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 34,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 35,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 36,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 37,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 38,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 39,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    }
+   ]
+  },
+  "angrykite": {
+   "ticks": 240,
+   "travel_bps_median": 2.53,
+   "travel_bps_max": 2.738,
+   "first_target_tick": 0,
+   "hits": [],
+   "swing_ticks": null,
+   "goal_timeline": [
+    {
+     "t": 0,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 1,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 2,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 3,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 4,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 5,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 6,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 7,
+     "state": [
+      [],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 8,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 9,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 10,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 11,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 12,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 13,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 14,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 15,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 16,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 17,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 18,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 19,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 20,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 21,
+     "state": [
+      [
+       "RandomLookAroundGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 22,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 23,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 24,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 25,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 26,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 27,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 28,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 29,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 30,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 31,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 32,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 33,
+     "state": [
+      [
+       "MeleeAttackGoal"
+      ],
+      [
+       "NearestAttackableTargetGoal"
+      ]
+     ],
+     "aggressive": true
+    },
+    {
+     "t": 34,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 35,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 36,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 37,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 38,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    },
+    {
+     "t": 39,
+     "state": [
+      [],
+      []
+     ],
+     "aggressive": false
+    }
+   ]
+  }
+ }
+}

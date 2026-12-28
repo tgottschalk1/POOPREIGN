@@ -1,0 +1,39 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Attack",
+   "duration": 0.8333333333333334,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Idle",
+   "duration": 0.9666666666666667,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Loco Walk",
+   "duration": 0.9666666666666667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Loco Run",
+   "duration": 0.9666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

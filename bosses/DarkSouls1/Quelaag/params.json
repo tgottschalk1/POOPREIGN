@@ -1,0 +1,108 @@
+{
+  "comment": "Source base HP/poise (NPC528000). Projectiles: source physics/damage on the 10301000 emitter with resident native effects - Magma Shot 524502 spits/globs (lava spits aimed, yaw-only homing keeps the gravity arc), Eruption lava pool 450012 (52803), Dragonfire spray 530405 (3006), Roiling Magma eruption 529106 (3010 blast 4-10 m), Flame Sling 524002 (3011 homing flames).",
+  "name": "Quelaag",
+  "npc_id": 95250000,
+  "think_id": 95250000,
+  "donor_think": 46000000,
+  "behavior_variation": 95250,
+  "atk_base": 9525000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1744,
+  "poise": 0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "52800": {
+      "id": 95250000,
+      "donor_bullet": 10301000,
+      "attack_id": 95250000,
+      "donor_attack": 4600350,
+      "aim": true,
+      "lob": true,
+      "sfx_bullet": 524502,
+      "sfx_hit": -1
+    },
+    "52801": {
+      "id": 95250100,
+      "donor_bullet": 10301000,
+      "attack_id": 95250100,
+      "donor_attack": 4600350,
+      "aim": true,
+      "lob": true,
+      "sfx_bullet": 524502,
+      "sfx_hit": -1
+    },
+    "52802": {
+      "id": 95250200,
+      "donor_bullet": 10301000,
+      "attack_id": 95250200,
+      "donor_attack": 4600350,
+      "aim": true,
+      "lob": true,
+      "sfx_bullet": 524502,
+      "sfx_hit": -1
+    },
+    "52803": {
+      "id": 95250300,
+      "donor_bullet": 10301000,
+      "attack_id": 95250300,
+      "donor_attack": 4600350,
+      "sfx_bullet": 450012,
+      "sfx_hit": -1
+    },
+    "52804": {
+      "id": 95250400,
+      "donor_bullet": 10301000,
+      "attack_id": 95250400,
+      "donor_attack": 4600350,
+      "sfx_bullet": 530405,
+      "sfx_hit": -1
+    },
+    "52805": {
+      "id": 95250500,
+      "donor_bullet": 10301000,
+      "attack_id": 95250500,
+      "donor_attack": 4600350
+    },
+    "52806": {
+      "id": 95250600,
+      "donor_bullet": 10301000,
+      "attack_id": 95250600,
+      "donor_attack": 4600350,
+      "sfx_bullet": 529106,
+      "sfx_hit": -1
+    },
+    "52807": {
+      "id": 95250700,
+      "donor_bullet": 10301000,
+      "attack_id": 95250700,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524002,
+      "sfx_hit": -1
+    },
+    "52808": {
+      "id": 95250800,
+      "donor_bullet": 10301000,
+      "attack_id": 95250800,
+      "donor_attack": 4600350,
+      "sfx_bullet": 524502,
+      "sfx_hit": -1
+    },
+    "52809": {
+      "id": 95250900,
+      "donor_bullet": 10301000,
+      "attack_id": 95250900,
+      "donor_attack": 4600350,
+      "sfx_bullet": 524502,
+      "sfx_hit": -1
+    },
+    "52810": {
+      "id": 95251000,
+      "donor_bullet": 10301000,
+      "attack_id": 95251000,
+      "donor_attack": 4600350
+    }
+  }
+}

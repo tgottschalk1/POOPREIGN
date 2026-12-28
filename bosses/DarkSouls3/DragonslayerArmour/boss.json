@@ -1,0 +1,54 @@
+{
+  "id": "ds3.dragonslayer_armour",
+  "display_name": "Dragonslayer Armour",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6304",
+    "npc_param": 66304000,
+    "think_param": 66304000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Dragonslayer Armour",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3160",
+    "npc_param": 316000,
+    "think_param": 316000,
+    "battle_goal": 316000,
+    "goal_name": "GOAL_DragonGuardianKnight_316000",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_01_00_00 placement entity 3010800 (NpcParam 316000), boss bar 903160; BGM regions 3012803 / 3012804"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 4582,
+    "source_hp": 1244,
+    "area_scaling": {
+      "id": 7093,
+      "hp": 3.683,
+      "atkPhys": 2.261,
+      "atkMag": 2.261,
+      "atkFire": 2.261,
+      "atkThun": 2.261,
+      "atkDark": 2.261
+    },
+    "statuses": {},
+    "poise": 450,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 101 clips; AI from GOAL_DragonGuardianKnight_316000 (13 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

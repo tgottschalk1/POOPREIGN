@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py",
+ "origin": "Valheim",
+ "runner": "native",
+ "key": "mc_vh_frostner",
+ "weapon": {
+  "id": 92920000,
+  "icon": 29202,
+  "trigger": 66990792,
+  "award_event": 9990792,
+  "leaf": 460000241,
+  "model": 9192,
+  "name": "Frostner",
+  "caption": "A silver hammer that is always cold to the touch. Its blows build up frostbite\nand carry holy damage. Third blow and strong attack throw enemies back.\nSkill: Hoarfrost Stomp. Stamp a trail of ice across the ground.",
+  "tier": 2
+ }
+}

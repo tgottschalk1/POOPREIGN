@@ -1,0 +1,277 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "HELLDIVERS 2 Idle",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "HELLDIVERS 2 CombatIdle",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3002,
+   "name": "HELLDIVERS 2 Aim",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3003,
+   "name": "HELLDIVERS 2 Walk",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3004,
+   "name": "HELLDIVERS 2 WalkF",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3005,
+   "name": "HELLDIVERS 2 WalkB",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3006,
+   "name": "HELLDIVERS 2 WalkL",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3007,
+   "name": "HELLDIVERS 2 WalkR",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3008,
+   "name": "HELLDIVERS 2 Run",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3012,
+   "name": "HELLDIVERS 2 Melee",
+   "duration": 1.0833,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3013,
+   "name": "HELLDIVERS 2 Melee2",
+   "duration": 1.0833,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3018,
+   "name": "HELLDIVERS 2 Stunned",
+   "duration": 0.6667,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3019,
+   "name": "HELLDIVERS 2 Death",
+   "duration": 3.1833,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3102,
+   "name": "HELLDIVERS 2 FireAim",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3104,
+   "name": "HELLDIVERS 2 FireWalkF",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3105,
+   "name": "HELLDIVERS 2 FireWalkB",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20019
+  },
+  {
+   "id": 3106,
+   "name": "HELLDIVERS 2 FireWalkL",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20020
+  },
+  {
+   "id": 3107,
+   "name": "HELLDIVERS 2 FireWalkR",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20021
+  },
+  {
+   "id": 3220,
+   "name": "HELLDIVERS 2 FireRockets",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3302,
+   "name": "HELLDIVERS 2 FireAimBand0",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20023
+  },
+  {
+   "id": 3304,
+   "name": "HELLDIVERS 2 FireWalkFBand0",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20024
+  },
+  {
+   "id": 3305,
+   "name": "HELLDIVERS 2 FireWalkBBand0",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20025
+  },
+  {
+   "id": 3306,
+   "name": "HELLDIVERS 2 FireWalkLBand0",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20026
+  },
+  {
+   "id": 3307,
+   "name": "HELLDIVERS 2 FireWalkRBand0",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20027
+  },
+  {
+   "id": 3402,
+   "name": "HELLDIVERS 2 FireAimBand1",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20028
+  },
+  {
+   "id": 3404,
+   "name": "HELLDIVERS 2 FireWalkFBand1",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20029
+  },
+  {
+   "id": 3405,
+   "name": "HELLDIVERS 2 FireWalkBBand1",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20030
+  },
+  {
+   "id": 3406,
+   "name": "HELLDIVERS 2 FireWalkLBand1",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20031
+  },
+  {
+   "id": 3407,
+   "name": "HELLDIVERS 2 FireWalkRBand1",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20032
+  },
+  {
+   "id": 3502,
+   "name": "HELLDIVERS 2 FireAimBand2",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20033
+  },
+  {
+   "id": 3504,
+   "name": "HELLDIVERS 2 FireWalkFBand2",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20034
+  },
+  {
+   "id": 3505,
+   "name": "HELLDIVERS 2 FireWalkBBand2",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20035
+  },
+  {
+   "id": 3506,
+   "name": "HELLDIVERS 2 FireWalkLBand2",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20036
+  },
+  {
+   "id": 3507,
+   "name": "HELLDIVERS 2 FireWalkRBand2",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20037
+  },
+  {
+   "id": 3602,
+   "name": "HELLDIVERS 2 FireAimBand3",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20038
+  },
+  {
+   "id": 3604,
+   "name": "HELLDIVERS 2 FireWalkFBand3",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20039
+  },
+  {
+   "id": 3605,
+   "name": "HELLDIVERS 2 FireWalkBBand3",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20040
+  },
+  {
+   "id": 3606,
+   "name": "HELLDIVERS 2 FireWalkLBand3",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20041
+  },
+  {
+   "id": 3607,
+   "name": "HELLDIVERS 2 FireWalkRBand3",
+   "duration": 0.9833,
+   "loop": true,
+   "request": 20042
+  }
+ ]
+}

@@ -1,0 +1,604 @@
+{
+  "comment": "Final authorized Sekiro roster (Chained Ogre is built by its own reviewed scripts). Variant identities come from the installed Sekiro maps (NrTool sekiro-msb-enemies) and battle goal names in the original AI scripts: Taro 118020 'Genan_Kane' = bell, 118000 'Genan' = mallet; soldier 101000 'Ochimusha_katate' = one-handed sword, 101030 'Ochimusha_hinawaju' = matchlock gunner (anim group 300, bullets at muzzle dummy 30); Owl 50601010 is the Hirata Estate (father) placement; Giraffe is the Sunken Valley c1040 (Sen'un is Senpou Temple); Headless Ape 51000100 + Brown Ape 51000010 share the Guardian Ape model. size human = parry + backstab; large = no backstab, critical only in the native stance-break state.",
+  "models": {
+    "c1010": {
+      "dst": "c1010",
+      "size": "human",
+      "backstab": false,
+      "variants": [
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "folder": "AshinaSwordSoldier",
+          "name": "Ashina Soldier (Sword)",
+          "kind": "enemy",
+          "npc": 10100000,
+          "think": 10100000,
+          "goal": 101000,
+          "group": 0,
+          "spawn_distance_m": 5
+        },
+        {
+          "id": "sekiro.ashina_gunner",
+          "folder": "AshinaGunner",
+          "name": "Ashina Soldier (Gunner)",
+          "kind": "enemy",
+          "npc": 10100300,
+          "think": 10100300,
+          "goal": 101030,
+          "group": 300,
+          "spawn_distance_m": 10
+        }
+      ]
+    },
+    "c1180": {
+      "dst": "c1180",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.taro_hammer",
+          "folder": "TaroTroopHammer",
+          "name": "Taro Troop (Mallet)",
+          "kind": "enemy",
+          "npc": 11800000,
+          "think": 11800000,
+          "goal": 118000,
+          "group": 0,
+          "spawn_distance_m": 5,
+          "hp_scale": 0.4,
+          "comment": "Source NpcParam HP (1913/2077) exceeds Sekiro's own minibosses before area scaling; scaled to a standard-enemy budget."
+        }
+      ]
+    },
+    "c1360": {
+      "dst": "c1360",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.senpou_rat",
+          "folder": "SenpouRatAssassin",
+          "name": "Senpou Temple Rat (Assassin)",
+          "kind": "enemy",
+          "npc": 13600000,
+          "think": 13600000,
+          "goal": 136000,
+          "group": 0,
+          "spawn_distance_m": 5
+        }
+      ],
+      "backstab": false
+    },
+    "c1300": {
+      "dst": "c1300",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.mist_noble",
+          "folder": "MistNoble",
+          "name": "Mist Noble",
+          "kind": "miniboss",
+          "npc": 13001000,
+          "think": 13000001,
+          "goal": 130000,
+          "group": 0,
+          "spawn_distance_m": 4,
+          "hit_effects": [
+            {
+              "id": 6013000,
+              "name": "Sekiro enfeebled (Mist Noble)",
+              "copy_from": 2,
+              "set": {
+                "effectEndurance": 6.0,
+                "motionInterval": 0.2,
+                "changeStaminaPoint": 25,
+                "staminaRecoverChangeSpeed": -100,
+                "physicsAttackPowerRate": 0.6,
+                "magicAttackPowerRate": 0.6,
+                "fireAttackPowerRate": 0.6,
+                "thunderAttackPowerRate": 0.6
+              }
+            }
+          ],
+          "comment": "Enfeeble: Sekiro's mist debuff (SpEffect 9600 state 116) recreated as a 6 s stamina drain/no-recovery and 40% weaker attacks on hit. A crutch-walk player animation has no verified native equivalent."
+        }
+      ]
+    },
+    "c1040": {
+      "dst": "c1040",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.long_arm_centipede_giraffe",
+          "folder": "LongArmCentipedeGiraffe",
+          "name": "Long-arm Centipede Giraffe",
+          "kind": "miniboss",
+          "npc": 10401000,
+          "think": 10400000,
+          "goal": 104000,
+          "group": 0,
+          "spawn_distance_m": 6
+        }
+      ]
+    },
+    "c1080": {
+      "dst": "c1080",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.shichimen_warrior",
+          "folder": "ShichimenWarrior",
+          "name": "Shichimen Warrior",
+          "kind": "miniboss",
+          "npc": 10800000,
+          "think": 10800000,
+          "goal": 108000,
+          "group": 0,
+          "spawn_distance_m": 10
+        }
+      ]
+    },
+    "c1370": {
+      "dst": "c1370",
+      "size": "large",
+      "variants": [
+        {
+          "id": "sekiro.blazing_bull",
+          "folder": "BlazingBull",
+          "name": "Blazing Bull",
+          "kind": "miniboss",
+          "npc": 13700000,
+          "think": 13700000,
+          "goal": 137000,
+          "group": 0,
+          "spawn_distance_m": 14
+        }
+      ]
+    },
+    "c7100": {
+      "dst": "c7190",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.genichiro",
+          "folder": "GenichiroAshina",
+          "name": "Genichiro Ashina",
+          "kind": "boss",
+          "npc": 71000000,
+          "think": 71000000,
+          "goal": 710000,
+          "group": 0,
+          "spawn_distance_m": 8,
+          "variation": 87190,
+          "successor": {
+            "id": "sekiro.way_of_tomoe",
+            "delay_s": 0.0,
+            "skip_death": true
+          }
+        }
+      ]
+    },
+    "c5000": {
+      "dst": "c5000",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.corrupted_monk",
+          "folder": "CorruptedMonk",
+          "name": "Corrupted Monk",
+          "kind": "boss",
+          "npc": 50000000,
+          "think": 50000000,
+          "goal": 500000,
+          "group": 0,
+          "spawn_distance_m": 8,
+          "comment": "Phase 2 is a successor actor (c5001) with the group-100 moveset.",
+          "successor": {
+            "id": "sekiro.corrupted_monk_phase2",
+            "delay_s": 0.0,
+            "skip_death": true
+          }
+        }
+      ]
+    },
+    "c5060": {
+      "dst": "c5060",
+      "size": "human",
+      "textures": [
+        "c5069",
+        "c5061"
+      ],
+      "variants": [
+        {
+          "id": "sekiro.owl_father",
+          "folder": "OwlFather",
+          "name": "Owl (Father)",
+          "kind": "boss",
+          "npc": 50601010,
+          "think": 50600000,
+          "goal": 506000,
+          "group": 0,
+          "spawn_distance_m": 8,
+          "loco": {
+            "death": 13700,
+            "dead": 10001
+          }
+        }
+      ]
+    },
+    "c5400": {
+      "dst": "c5400",
+      "size": "human",
+      "textures": [
+        "c5409",
+        "c5408"
+      ],
+      "variants": [
+        {
+          "id": "sekiro.isshin_sword_saint",
+          "folder": "IsshinSwordSaint",
+          "name": "Isshin, the Sword Saint",
+          "kind": "boss",
+          "npc": 54000000,
+          "think": 54000000,
+          "goal": 540000,
+          "group": 0,
+          "spawn_distance_m": 8,
+          "successor": {
+            "id": "sekiro.isshin_phase2",
+            "delay_s": 0.0,
+            "skip_death": true
+          }
+        }
+      ]
+    },
+    "c5080": {
+      "dst": "c5089",
+      "size": "large",
+      "variants": [
+        {
+          "id": "sekiro.gyoubu",
+          "folder": "GyoubuOniwa",
+          "name": "Gyoubu Masataka Oniwa",
+          "kind": "boss",
+          "npc": 50800000,
+          "think": 50800000,
+          "goal": 508000,
+          "group": 0,
+          "spawn_distance_m": 14,
+          "variation": 85080,
+          "loco": {
+            "death": 12090,
+            "dead": 10001,
+            "run": 3035
+          },
+          "mounted": {
+            "pass_chance": 60,
+            "pass_time": 2.2
+          }
+        }
+      ],
+      "bone_budget": 255,
+      "textures": [
+        "c5080",
+        "c5089"
+      ]
+    },
+    "c5100": {
+      "dst": "c5100",
+      "size": "large",
+      "variants": [
+        {
+          "id": "sekiro.guardian_ape",
+          "folder": "GuardianApe",
+          "name": "Guardian Ape",
+          "kind": "boss",
+          "npc": 51000000,
+          "think": 51000000,
+          "goal": 510000,
+          "group": 0,
+          "spawn_distance_m": 14,
+          "loco": {
+            "death": 13700
+          },
+          "successor": {
+            "id": "sekiro.guardian_ape_headless",
+            "delay_s": 0.0
+          },
+          "comment": "Death = original 13700 (head cut off, collapse, headless revival with neck sword); the headless phase actor (c5101) takes over where it stands."
+        },
+        {
+          "id": "sekiro.headless_ape",
+          "folder": "HeadlessApeDuo",
+          "name": "Headless Ape Duo",
+          "kind": "boss",
+          "npc": 51000100,
+          "think": 51000100,
+          "goal": 510010,
+          "group": 100,
+          "spawn_distance_m": 14,
+          "loco": {
+            "death": 100012900,
+            "dead": 100010001
+          },
+          "companions": [
+            {
+              "id": "sekiro.brown_ape",
+              "offset_m": [
+                6.0,
+                2.0
+              ]
+            }
+          ],
+          "comment": "Headless sword/held-head moveset is group a100."
+        },
+        {
+          "id": "sekiro.brown_ape",
+          "folder": "BrownApe",
+          "name": "Headless Ape Duo: Brown Ape",
+          "kind": "boss",
+          "npc": 51000010,
+          "think": 51000011,
+          "goal": 510001,
+          "group": 0,
+          "spawn_distance_m": 14,
+          "companion_only": true,
+          "loco": {
+            "death": 12001,
+            "dead": 12001
+          }
+        }
+      ]
+    },
+    "c7020": {
+      "dst": "c7020",
+      "size": "large",
+      "variants": [
+        {
+          "id": "sekiro.demon_of_hatred",
+          "folder": "DemonOfHatred",
+          "name": "Demon of Hatred",
+          "kind": "boss",
+          "npc": 70200000,
+          "think": 70200000,
+          "goal": 702000,
+          "group": 0,
+          "spawn_distance_m": 16,
+          "loco": {
+            "death": 13700,
+            "dead": 10001
+          },
+          "phases": [
+            {
+              "below_hp": 0.66,
+              "goal": 702000,
+              "group": 0,
+              "transition": [
+                21001
+              ],
+              "boost": {
+                "element": "fire",
+                "factor": 2
+              },
+              "loco": {
+                "death": 13700,
+                "dead": 10001
+              }
+            },
+            {
+              "below_hp": 0.33,
+              "goal": 702000,
+              "group": 0,
+              "transition": [
+                20001
+              ],
+              "boost": {
+                "element": "fire",
+                "factor": 6
+              },
+              "loco": {
+                "death": 13700,
+                "dead": 10001
+              }
+            }
+          ],
+          "boost": {
+            "element": "fire",
+            "factor": 0
+          },
+          "comment": "Phase 1 without fire moves; phase 2 (66%) fire moves join with roar 21001; phase 3 (33%) fire-heavy with 20001."
+        }
+      ]
+    },
+    "c5100h": {
+      "source": "c5100",
+      "dst": "c5101",
+      "size": "large",
+      "variants": [
+        {
+          "id": "sekiro.guardian_ape_headless",
+          "folder": "GuardianApeHeadless",
+          "name": "Guardian Ape (Headless)",
+          "kind": "boss",
+          "npc": 51000000,
+          "think": 51000000,
+          "goal": 510010,
+          "group": 100,
+          "spawn_distance_m": 14,
+          "loco": {
+            "death": 100012900,
+            "dead": 100010001
+          },
+          "spawnable": false,
+          "mask_npc": 51000100
+        }
+      ]
+    },
+    "c7110": {
+      "dst": "c7110",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.way_of_tomoe",
+          "folder": "GenichiroWayOfTomoe",
+          "name": "Genichiro, Way of Tomoe",
+          "kind": "boss",
+          "npc": 71101000,
+          "think": 71100000,
+          "goal": 711000,
+          "group": 0,
+          "spawn_distance_m": 8,
+          "loco": {
+            "death": 13700,
+            "dead": 10001
+          },
+          "intro": [
+            20200
+          ],
+          "spawnable": false
+        }
+      ]
+    },
+    "c5400b": {
+      "source": "c5400",
+      "dst": "c5401",
+      "size": "human",
+      "textures": [
+        "c5409",
+        "c5408"
+      ],
+      "variants": [
+        {
+          "id": "sekiro.isshin_phase2",
+          "folder": "IsshinSwordSaintPhase2",
+          "name": "Isshin, the Sword Saint (Spear)",
+          "kind": "boss",
+          "npc": 54000000,
+          "think": 54000100,
+          "goal": 540010,
+          "group": 100,
+          "spawn_distance_m": 8,
+          "intro": [
+            20000
+          ],
+          "loco": {
+            "death": 100012110,
+            "dead": 100010001
+          },
+          "successor": {
+            "id": "sekiro.isshin_phase3",
+            "delay_s": 0.0,
+            "skip_death": true
+          },
+          "spawnable": false
+        }
+      ]
+    },
+    "c5400c": {
+      "source": "c5400",
+      "dst": "c5402",
+      "size": "human",
+      "textures": [
+        "c5409",
+        "c5408"
+      ],
+      "variants": [
+        {
+          "id": "sekiro.isshin_phase3",
+          "folder": "IsshinSwordSaintPhase3",
+          "name": "Isshin, the Sword Saint (Lightning)",
+          "kind": "boss",
+          "npc": 54000000,
+          "think": 54000100,
+          "goal": 540010,
+          "group": 100,
+          "spawn_distance_m": 8,
+          "intro": [
+            100020200
+          ],
+          "boost": {
+            "element": "thunder",
+            "factor": 5
+          },
+          "loco": {
+            "death": 100012900,
+            "dead": 100010001
+          },
+          "spawnable": false
+        }
+      ]
+    },
+    "c5000b": {
+      "source": "c5000",
+      "dst": "c5001",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.corrupted_monk_phase2",
+          "folder": "CorruptedMonkPhase2",
+          "name": "Corrupted Monk (Second Life)",
+          "kind": "boss",
+          "npc": 50000000,
+          "think": 50000000,
+          "goal": 500000,
+          "group": 100,
+          "spawn_distance_m": 8,
+          "intro": [
+            20015
+          ],
+          "loco": {
+            "death": 100012000,
+            "dead": 10001
+          },
+          "spawnable": false,
+          "companions": [
+            {
+              "id": "sekiro.corrupted_monk_clone",
+              "offset_m": [3.0, 3.0],
+              "join_after_s": 2.0
+            }
+          ]
+        },
+        {
+          "id": "sekiro.corrupted_monk_clone",
+          "folder": "CorruptedMonkClone",
+          "name": "Corrupted Monk (Shadow)",
+          "kind": "miniboss",
+          "npc": 50000000,
+          "think": 50000000,
+          "goal": 500000,
+          "group": 100,
+          "spawn_distance_m": 8,
+          "loco": {
+            "death": 100012000,
+            "dead": 10001
+          },
+          "spawnable": false,
+          "boss_overrides": {
+            "encounter_role": "support",
+            "mirror_leader": {"delay_s": 0.8},
+            "invulnerable": true
+          }
+        }
+      ]
+    },
+    "c1180b": {
+      "source": "c1180",
+      "dst": "c1189",
+      "size": "human",
+      "variants": [
+        {
+          "id": "sekiro.taro_bell",
+          "folder": "TaroTroopBell",
+          "name": "Taro Troop (Bell)",
+          "kind": "enemy",
+          "npc": 11801100,
+          "think": 11800200,
+          "goal": 118020,
+          "group": 200,
+          "spawn_distance_m": 5,
+          "hp_scale": 0.4,
+          "comment": "Own model (c1189) so every graph role and locomotion clip comes from the bell group 200; group-0 clips leave the bell rope at its reference pose."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "comment": "Native template c4600 animation3000 judge101. Source c5390 magic events (Enable 0, attachment 0 in DS1): nova 3008 (180, dummy 30), orbs 3009 (190, dummies 43/94), tracking orb 3010 (200, dummy 26).",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "force_enable": true,
+  "attach_type": 1,
+  "animations": {
+    "3008": [
+      180
+    ],
+    "3009": [
+      190
+    ],
+    "3010": [
+      200
+    ]
+  }
+}

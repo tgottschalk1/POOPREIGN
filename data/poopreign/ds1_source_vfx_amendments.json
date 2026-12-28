@@ -1,0 +1,91 @@
+{
+ "comment": "Original DARK SOULS bullet / hit effects (FXR1 -> native, tools/ds1/install_source_vfx.py) on the DS1 imports' projectile rows; replaces the reviewed native stand-in visuals (owner 2026-12-08: 'taken directly from ds1').",
+ "rows": [
+  {
+   "param": "Bullet",
+   "id": 92231100,
+   "amend_existing": true,
+   "boss": "ds1.demon_firesage",
+   "name": "[DS1] ds1.demon_firesage bullet 22311: DSR effects 12230 / -1",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 852231011
+   }
+  },
+  {
+   "param": "Bullet",
+   "id": 92231300,
+   "amend_existing": true,
+   "boss": "ds1.demon_firesage",
+   "name": "[DS1] ds1.demon_firesage bullet 22313: DSR effects 12231 / -1",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 852231012
+   }
+  },
+  {
+   "param": "Bullet",
+   "id": 99450100,
+   "amend_existing": true,
+   "boss": "ds1.manus",
+   "name": "[DS1] ds1.manus bullet 45009: DSR effects 14502 / 14503",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 859450012,
+    "sfxId_Hit": 859450013,
+    "sfxId_Flick": 859450013
+   }
+  },
+  {
+   "param": "Bullet",
+   "id": 99450200,
+   "amend_existing": true,
+   "boss": "ds1.manus",
+   "name": "[DS1] ds1.manus bullet 45010: DSR effects 14506 / 14507",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 859450014,
+    "sfxId_Hit": 859450015,
+    "sfxId_Flick": 859450015
+   }
+  },
+  {
+   "param": "Bullet",
+   "id": 99450300,
+   "amend_existing": true,
+   "boss": "ds1.manus",
+   "name": "[DS1] ds1.manus bullet 45011: DSR effects 14506 / 14507",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 859450014,
+    "sfxId_Hit": 859450015,
+    "sfxId_Flick": 859450015
+   }
+  },
+  {
+   "param": "Bullet",
+   "id": 99450500,
+   "amend_existing": true,
+   "boss": "ds1.manus",
+   "name": "[DS1] ds1.manus bullet 45021: DSR effects 14510 / 14511",
+   "set": {
+    "bulletSfxDeleteType_byHit": 1,
+    "bulletSfxDeleteType_byLifeDead": 1,
+    "bulletSfxDeleteType_byForceErase": 1,
+    "sfxId_Bullet": 859450016,
+    "sfxId_Hit": 859450017,
+    "sfxId_Flick": 859450017
+   }
+  }
+ ]
+}

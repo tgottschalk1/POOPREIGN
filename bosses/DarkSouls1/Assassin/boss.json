@@ -1,0 +1,43 @@
+{
+  "id": "ds1.undead_assassin",
+  "display_name": "Undead Assassin",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2520",
+    "npc_param": 25200000,
+    "think_param": 25200000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Undead Assassin",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2520",
+    "npc_param": 252000,
+    "think_param": 252000,
+    "battle_goal": 252000,
+    "behavior_variation": 25200
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "Runtime textured hood/dagger/shield; outgoing77-118 during isolated grounded combat, incoming104/77, natural181->0 sword kill (noF6), death2200->2250 and reset verified. Action10003 independently plays3003 and returns idle without3004 in controlled09:14:09 test; reviewed normal config restored. Native reaction absent active; paused hit not secured. Later arena fall/unload is separate from swordkill evidence. logs/assassin_runtime.log and assassin_combat.json preserved. Reviewed normal melee subset battle252000: source distance8/5/3/0; Act02 queuedbranches30%3001/10%3004/40%3001+3002/20%3001+single3003. Independent action10003 plays single3003 for commonAct03 and queuedfinal; action3003 is sourceAct09 paired3003->3004. Root spacing preserves initiating action odds; source HumanCommon spacing60%none10%compoundback+side20%back10%backstep approximates compound withback. Act01 3005->701 at80%; remaining20% ordinary spacing omitted. Remaining commonAct08 parry, healing3200 timer/HP, native guarded approaches/backstab/ladder/interrupts/audio/VFX. No full source AI certification. Native critical gameplay: parry/riposte and backstab verified with paired receiver, damage, and natural recovery/death. Detailed alignment and other weapon families remain pending. Knife throw3006 restored with original release timing, source flight/damage and native Nightreign visuals. Focused normal-range gameplay19:32:58.857 and19:33:02.241 verified two87-damage projectile hits at roughly7.5m; source5-15m attack limits preserved. Temporary knife-only selection removed and normal source weights restored. Shared per-attack aim gate5deg prevents firing before facing settles. Full character polish remains incomplete.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

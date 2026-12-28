@@ -1,0 +1,58 @@
+{
+  "id": "ds3.man_grub_caster",
+  "display_name": "Man-Grub (sorcerer)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6329",
+    "npc_param": 66329010,
+    "think_param": 66329010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Man-Grub (sorcerer)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2180",
+    "npc_param": 218010,
+    "think_param": 218010,
+    "battle_goal": 218010,
+    "goal_name": "GOAL_MaggotMan_Magic_218010_Battle",
+    "anim_group": 2,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 218010 ('Grub - Witch'), think 218010 -> goal 218010 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 491,
+    "source_hp": 307,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "2003000": [
+        110
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 106 clips; AI from GOAL_MaggotMan_Magic_218010_Battle (1 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ds3.pus_of_man_castle",
+  "display_name": "Pus of Man (Lothric Castle)",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6322",
+    "npc_param": 66322010,
+    "think_param": 66322010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pus of Man (Lothric Castle)",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c1090",
+    "npc_param": 109110,
+    "think_param": 109010,
+    "battle_goal": 109010,
+    "goal_name": "GOAL_MoujaSoldier_Gunda_109010_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m30_01_00_00 placement(s) of NpcParam 109110 ('Pus of Man - Lothric Castle'), think 109010 -> goal 109010 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 2375,
+    "source_hp": 526,
+    "area_scaling": {
+      "id": 7140,
+      "hp": 4.516,
+      "atkPhys": 2.282,
+      "atkMag": 2.282,
+      "atkFire": 2.282,
+      "atkThun": 2.282,
+      "atkDark": 2.282
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 46 clips; AI from GOAL_MoujaSoldier_Gunda_109010_Battle (5 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending. Source 109110 is the legless wyvern-foot parasite (mask23 only); resident SpEffect5404 selects group1."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "valheim.tentaroot",
+  "encounter_role": "summon",
+  "display_name": "Root",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8617",
+    "npc_param": 68617000,
+    "think_param": 68617000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "",
+  "test_arena": {
+    "spawn_distance_m": 6.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Greydwarf_king/TentaRoot.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 90,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 385
+      }
+    ]
+  },
+  "notes": "Valheim Root: the game's own model, textures and clips (6, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

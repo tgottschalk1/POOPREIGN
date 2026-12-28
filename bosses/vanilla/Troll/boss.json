@@ -1,0 +1,12 @@
+{
+  // Vanilla Nightreign enemy used to prove the Boss Lab before any import (Milestone 2).
+  // IDs: Smithbox NR aliases / NpcParam row names (docs/DISCOVERIES.md).
+  "id": "vanilla.troll",
+  "display_name": "Troll",
+  "source_game": "ELDEN RING NIGHTREIGN (vanilla)",
+  "status": "playable",
+  "spawn": { "model": "c4600", "npc_param": 46000000, "think_param": 46000000, "chara_init_param": -1 },
+  "health_bar_name": "Troll",
+  "test_arena": { "spawn_distance_m": 14.0 },
+  "notes": "Big melee brute - the closest vanilla stand-in for Taurus Demon."
+}

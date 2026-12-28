@@ -1,0 +1,47 @@
+{
+  "id": "er.morgott",
+  "display_name": "Morgott, the Omen King",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "existing",
+  "status": "PARTIAL",
+  "spawnable": true,
+  "source_chr": "c2130",
+  "health_bar_name": "Morgott, the Omen King",
+  "spawn": {
+    "model": "c2130",
+    "npc_param": 21300510,
+    "think_param": 21300500,
+    "chara_init_param": -1
+  },
+  "notes": "Owner 2026-12-13: spawns Nightreign's own night-boss Morgott (native model c2130, NpcParam 21300510, think 21300500, native AI/TAE/sounds); the ER import (c8740) is retired for this entry. Original ER Morgott music still plays through the Boss Lab music binding.",
+  "limitations": [
+    "Native Nightreign actor: native model, AI and sounds; native HP (central scaling does not amend native rows).",
+    "The installed expedition package still holds the earlier spawn-test placement of the ER import until the next package roll."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.morgott",
+  "encounter_role": "combat",
+  "native_ai": true,
+  "native_assets": true,
+  "native_actor": {
+    "model": "c2130",
+    "npc_param": 21300510,
+    "think_param": 21300500,
+    "evidence": "Nightreign night-boss Morgott: m48_40_00_00 MSB part c2130_9000 (NpcParamId 21300510, NpcThinkParamId 21300500); data/poopreign/npc_roles.json night_boss 21300510"
+  },
+  "replaced_import": {
+    "model": "c8740",
+    "npc_param": 1121300534,
+    "think_param": 1121300500,
+    "source_actor": {
+      "entity_id": 11000800,
+      "model": "c2130",
+      "npc_param": 21300534,
+      "think_param": 21300500
+    },
+    "why": "Owner 2026-12-13: 'this really should just be the version thats in nightreign currently'. The ER import files stay installed (Margit encounter.margit shares c8740) but this entry now spawns Nightreign's own Morgott; origin 'existing' keeps central HP scaling off the native row."
+  }
+}

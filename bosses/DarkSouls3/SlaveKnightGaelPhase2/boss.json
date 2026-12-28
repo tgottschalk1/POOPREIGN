@@ -1,0 +1,78 @@
+{
+  "id": "ds3.slave_knight_gael_phase2",
+  "display_name": "Slave Knight Gael",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6310",
+    "npc_param": 66310000,
+    "think_param": 66310000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Slave Knight Gael",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6200",
+    "npc_param": 620000,
+    "think_param": 620000,
+    "battle_goal": 620000,
+    "goal_name": "GOAL_YUPA620000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m51_01_00_00 placement entity 5110800 (NpcParam 620000 'Slave Knight Gael - Main'), boss bar 906200; BGM regions 5114801-5114803"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 15038,
+    "source_hp": 2776,
+    "area_scaling": {
+      "id": 7170,
+      "hp": 5.417,
+      "atkPhys": 2.544,
+      "atkMag": 2.544,
+      "atkFire": 2.544,
+      "atkThun": 2.544,
+      "atkDark": 2.544
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3020": [
+        700
+      ],
+      "3021": [
+        710
+      ],
+      "3022": [
+        710
+      ],
+      "3026": [
+        710
+      ],
+      "3028": [
+        730
+      ],
+      "3029": [
+        721,
+        722
+      ],
+      "3030": [
+        900
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 114 clips; AI from GOAL_YUPA620000_Battle (16 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "phase"
+}

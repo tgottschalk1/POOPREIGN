@@ -1,0 +1,1361 @@
+{
+ "comment": "MHW Hammer in Nightreign (docs/MHW_WEAPONS.md), compiled by tools/weapons/mhw_weapon_moveset.py from MHW's wp04_action.fsm + reference-lab exploration + motion timelines. Runner: DLL GraphTick.",
+ "runner": "graph",
+ "wp": 4,
+ "anim_base": 740000,
+ "bank_offset": {
+  "wp04": 1000
+ },
+ "motions": {
+  "idle_drawn": {
+   "bank": "wp04",
+   "motion": 1,
+   "frames": 241,
+   "loop": true
+  },
+  "draw": {
+   "bank": "wp04",
+   "motion": 2,
+   "frames": 81
+  },
+  "sheathe": {
+   "bank": "wp04",
+   "motion": 3,
+   "frames": 81
+  },
+  "walk_drawn": {
+   "bank": "wp04",
+   "motion": 4,
+   "frames": 49,
+   "loop": true
+  },
+  "dodge": {
+   "bank": "wp04",
+   "motion": 11,
+   "frames": 75,
+   "loop": false
+  },
+  "m102": {
+   "bank": "wp04",
+   "motion": 102,
+   "frames": 175,
+   "groups": [
+    [
+     19
+    ]
+   ]
+  },
+  "m112": {
+   "bank": "wp04",
+   "motion": 112,
+   "frames": 61,
+   "groups": [
+    [
+     20
+    ]
+   ]
+  },
+  "m103_f74": {
+   "bank": "wp04",
+   "motion": 103,
+   "frames": 101,
+   "from": 74,
+   "id": 742001
+  },
+  "m113": {
+   "bank": "wp04",
+   "motion": 113,
+   "frames": 157,
+   "groups": [
+    [
+     22
+    ]
+   ]
+  },
+  "m144": {
+   "bank": "wp04",
+   "motion": 144,
+   "frames": 55
+  },
+  "m133": {
+   "bank": "wp04",
+   "motion": 133,
+   "frames": 201,
+   "loop": true
+  },
+  "m105": {
+   "bank": "wp04",
+   "motion": 105,
+   "frames": 105,
+   "groups": [
+    [
+     23
+    ]
+   ]
+  },
+  "m141": {
+   "bank": "wp04",
+   "motion": 141,
+   "frames": 33
+  },
+  "m101_f14": {
+   "bank": "wp04",
+   "motion": 101,
+   "frames": 83,
+   "from": 14,
+   "id": 742002,
+   "groups": [
+    [
+     21
+    ]
+   ]
+  },
+  "m110": {
+   "bank": "wp04",
+   "motion": 110,
+   "frames": 39
+  },
+  "m109": {
+   "bank": "wp04",
+   "motion": 109,
+   "frames": 19
+  },
+  "m103": {
+   "bank": "wp04",
+   "motion": 103,
+   "frames": 175,
+   "groups": [
+    [
+     20
+    ]
+   ]
+  },
+  "m140": {
+   "bank": "wp04",
+   "motion": 140,
+   "frames": 57
+  },
+  "m191": {
+   "bank": "wp04",
+   "motion": 191,
+   "frames": 227,
+   "groups": [
+    [
+     63
+    ]
+   ]
+  },
+  "m193": {
+   "bank": "wp04",
+   "motion": 193,
+   "frames": 166,
+   "groups": [
+    [
+     67
+    ]
+   ]
+  },
+  "m198": {
+   "bank": "wp04",
+   "motion": 198,
+   "frames": 204,
+   "groups": [
+    [
+     66
+    ]
+   ]
+  },
+  "m200": {
+   "bank": "wp04",
+   "motion": 200,
+   "frames": 204,
+   "groups": [
+    [
+     65
+    ]
+   ]
+  },
+  "m202": {
+   "bank": "wp04",
+   "motion": 202,
+   "frames": 340,
+   "groups": [
+    [
+     63
+    ],
+    [
+     63
+    ],
+    [
+     62
+    ]
+   ]
+  },
+  "m132": {
+   "bank": "wp04",
+   "motion": 132,
+   "frames": 37
+  },
+  "m134": {
+   "bank": "wp04",
+   "motion": 134,
+   "frames": 93,
+   "groups": [
+    [
+     24
+    ]
+   ]
+  },
+  "m182": {
+   "bank": "wp04",
+   "motion": 182,
+   "frames": 183,
+   "free_s": 1.9,
+   "groups": [
+    [
+     59
+    ]
+   ]
+  },
+  "m143": {
+   "bank": "wp04",
+   "motion": 143,
+   "frames": 37
+  },
+  "m101": {
+   "bank": "wp04",
+   "motion": 101,
+   "frames": 97,
+   "groups": [
+    [
+     21
+    ]
+   ]
+  },
+  "m135": {
+   "bank": "wp04",
+   "motion": 135,
+   "frames": 133,
+   "free_s": 1.233,
+   "groups": [
+    [
+     25
+    ]
+   ]
+  },
+  "m186": {
+   "bank": "wp04",
+   "motion": 186,
+   "frames": 333,
+   "free_s": 3.667,
+   "groups": [
+    [
+     61
+    ],
+    [
+     61
+    ],
+    [
+     60
+    ]
+   ]
+  },
+  "m106": {
+   "bank": "wp04",
+   "motion": 106,
+   "frames": 277,
+   "free_s": 2.75,
+   "groups": [
+    [
+     33
+    ],
+    [
+     26
+    ]
+   ]
+  },
+  "m162": {
+   "bank": "wp04",
+   "motion": 162,
+   "frames": 56
+  },
+  "m163": {
+   "bank": "wp04",
+   "motion": 163,
+   "frames": 53,
+   "free_s": 0.383
+  }
+ },
+ "attacks": {
+  "m102": [
+   [
+    52.0,
+    59.0
+   ]
+  ],
+  "m112": [
+   [
+    49.0,
+    56.0
+   ]
+  ],
+  "m113": [
+   [
+    32.0,
+    47.0
+   ]
+  ],
+  "m105": [
+   [
+    21.0,
+    30.0
+   ]
+  ],
+  "m101_f14": [
+   [
+    8.0,
+    16.0
+   ]
+  ],
+  "m103": [
+   [
+    52.0,
+    59.0
+   ]
+  ],
+  "m191": [
+   [
+    70.0,
+    73.0
+   ]
+  ],
+  "m193": [
+   [
+    28.0,
+    33.0
+   ]
+  ],
+  "m198": [
+   [
+    32.0,
+    36.0
+   ]
+  ],
+  "m200": [
+   [
+    33.0,
+    36.0
+   ]
+  ],
+  "m202": [
+   [
+    40.0,
+    47.0
+   ],
+   [
+    65.0,
+    70.0
+   ],
+   [
+    103.0,
+    108.0
+   ]
+  ],
+  "m134": [
+   [
+    17.0,
+    25.0
+   ]
+  ],
+  "m182": [
+   [
+    19.0,
+    38.0
+   ]
+  ],
+  "m101": [
+   [
+    22.0,
+    30.0
+   ]
+  ],
+  "m135": [
+   [
+    16.0,
+    30.0
+   ]
+  ],
+  "m186": [
+   [
+    33.0,
+    45.0
+   ],
+   [
+    64.0,
+    74.0
+   ],
+   [
+    95.0,
+    101.0
+   ]
+  ],
+  "m106": [
+   [
+    20.0,
+    30.0
+   ],
+   [
+    72.0,
+    85.0
+   ]
+  ]
+ },
+ "graph": {
+  "start": "n0",
+  "nodes": {
+   "n0": {
+    "role": "idle_drawn",
+    "name": "待機２",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.1,
+      "to": "n1",
+      "lab": true
+     },
+     {
+      "in": "B",
+      "at": 0.1,
+      "to": "n52",
+      "lab": true
+     },
+     {
+      "in": "Y@S",
+      "at": 0.05,
+      "to": "n2",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.016,
+      "to": "n29",
+      "lab": true
+     }
+    ]
+   },
+   "n1": {
+    "role": "m102",
+    "name": "縦振り",
+    "mhw": "nHmAction::Wp04::cVSwing1",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 1.017,
+      "to": "n19",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.516,
+      "to": "n43",
+      "lab": true
+     },
+     {
+      "in": "RT",
+      "at": 1.516,
+      "to": "n43",
+      "lab": true
+     }
+    ],
+    "action": 73,
+    "auto": "n0",
+    "attack": true
+   },
+   "n19": {
+    "role": "m112",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n6_f74",
+    "attack": true
+   },
+   "n6_f74": {
+    "role": "m103_f74",
+    "name": "縦振り連打",
+    "mhw": "nHmAction::Wp04::cVSwing2",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.305,
+      "to": "n7",
+      "lab": true
+     },
+     {
+      "in": "RT",
+      "at": 0.37,
+      "to": "n20",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.37,
+      "to": "n20",
+      "lab": true
+     }
+    ],
+    "action": 75,
+    "auto": "n0"
+   },
+   "n7": {
+    "role": "m113",
+    "name": "アッパー",
+    "mhw": "nHmAction::Wp04::cUpper",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 1.0,
+      "to": "n45",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.0,
+      "to": "n45",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.0,
+      "to": "n52",
+      "estimated": true
+     }
+    ],
+    "action": 87,
+    "auto": "n0",
+    "attack": true
+   },
+   "n45": {
+    "role": "m144",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n4": {
+    "role": "m133",
+    "name": "溜め(待機)",
+    "mhw": "nHmAction::Wp04::cCIdle",
+    "edges": [
+     {
+      "in": "RT^",
+      "at": 0.05,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "溜め攻撃",
+       "溜めLV1"
+      ]
+     },
+     {
+      "in": "RT^",
+      "at": 0.05,
+      "to": "n66",
+      "estimated": true,
+      "flags": [
+       "バフ中",
+       "溜めLV2",
+       "溜め攻撃"
+      ]
+     },
+     {
+      "in": "RT^",
+      "at": 0.05,
+      "to": "n10",
+      "estimated": true,
+      "flags": [
+       "溜め攻撃",
+       "溜めLV2"
+      ]
+     },
+     {
+      "in": "RT^",
+      "at": 0.05,
+      "to": "n67",
+      "estimated": true,
+      "flags": [
+       "バフ中",
+       "溜めLV3",
+       "R押してない",
+       "スタミナ切れ"
+      ]
+     },
+     {
+      "in": "RT^",
+      "at": 0.05,
+      "to": "n11",
+      "estimated": true,
+      "flags": [
+       "溜め攻撃",
+       "溜めLV3"
+      ]
+     },
+     {
+      "in": "RT+B",
+      "at": 0.05,
+      "to": "n41",
+      "estimated": true
+     }
+    ],
+    "action": 88,
+    "auto": "n0"
+   },
+   "n9": {
+    "role": "m105",
+    "name": "溜め攻撃I",
+    "mhw": "nHmAction::Wp04::cCAttack1",
+    "edges": [
+     {
+      "in": "B",
+      "at": 0.71,
+      "to": "n38",
+      "lab": true
+     },
+     {
+      "in": "RT",
+      "at": 1.341,
+      "to": "n44",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.341,
+      "to": "n44",
+      "lab": true
+     },
+     {
+      "in": "Y",
+      "at": 0.709,
+      "to": "n13",
+      "lab": true
+     }
+    ],
+    "action": 92,
+    "auto": "n0",
+    "attack": true
+   },
+   "n38": {
+    "role": "m141",
+    "name": "s0003",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2_f14"
+   },
+   "n2_f14": {
+    "role": "m101_f14",
+    "name": "横振り",
+    "mhw": "nHmAction::Wp04::cSSwing",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 0.704,
+      "to": "n32",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.704,
+      "to": "n32",
+      "lab": true
+     },
+     {
+      "in": "Y",
+      "at": 0.483,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.601,
+      "to": "n52",
+      "lab": true
+     }
+    ],
+    "action": 76,
+    "auto": "n0",
+    "attack": true
+   },
+   "n32": {
+    "role": "m110",
+    "name": "s0001",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n21": {
+    "role": "m109",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n6"
+   },
+   "n6": {
+    "role": "m103",
+    "name": "縦振り連打",
+    "mhw": "nHmAction::Wp04::cVSwing2",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.305,
+      "to": "n7",
+      "lab": true
+     },
+     {
+      "in": "RT",
+      "at": 0.37,
+      "to": "n20",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.37,
+      "to": "n20",
+      "lab": true
+     }
+    ],
+    "action": 75,
+    "auto": "n0",
+    "attack": true
+   },
+   "n20": {
+    "role": "m140",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n52": {
+    "role": "m191",
+    "name": "跳ね縦振り",
+    "mhw": "nHmAction::Wp04::cBounceStart",
+    "edges": [
+     {
+      "in": "B",
+      "at": 1.433,
+      "to": "n53",
+      "estimated": true,
+      "flags": [
+       "攻撃ヒット（フレンドヒット含む）",
+       "フェイズ1",
+       "エネステ無視ヒットではない"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.433,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.433,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.433,
+      "to": "n21",
+      "estimated": true
+     }
+    ],
+    "action": 77,
+    "auto": "n0",
+    "attack": true
+   },
+   "n53": {
+    "role": "m193",
+    "name": "跳ね攻撃２",
+    "mhw": "nHmAction::Wp04::cBounceAtk1",
+    "edges": [
+     {
+      "in": "B",
+      "at": 0.767,
+      "to": "n54",
+      "estimated": true,
+      "flags": [
+       "攻撃ヒット（フレンドヒット含む）",
+       "エネステ無視ヒットではない"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.767,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.767,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.767,
+      "to": "n43",
+      "estimated": true
+     }
+    ],
+    "action": 78,
+    "auto": "n0",
+    "attack": true
+   },
+   "n54": {
+    "role": "m198",
+    "name": "跳ね攻撃３",
+    "mhw": "nHmAction::Wp04::cBounceAtk2",
+    "edges": [
+     {
+      "in": "B",
+      "at": 0.817,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "攻撃ヒット（フレンドヒット含む）",
+       "エネステ無視ヒットではない"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.817,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.817,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.817,
+      "to": "n43",
+      "estimated": true
+     }
+    ],
+    "action": 79,
+    "auto": "n0",
+    "attack": true
+   },
+   "n61": {
+    "role": "m200",
+    "name": "跳ね攻撃４",
+    "mhw": "nHmAction::Wp04::cBounceAtk3",
+    "edges": [
+     {
+      "in": "B",
+      "at": 0.817,
+      "to": "n55",
+      "estimated": true,
+      "flags": [
+       "攻撃ヒット（フレンドヒット含む）",
+       "エネステ無視ヒットではない"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.817,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.817,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.817,
+      "to": "n43",
+      "estimated": true
+     }
+    ],
+    "action": 80,
+    "auto": "n0",
+    "attack": true
+   },
+   "n55": {
+    "role": "m202",
+    "name": "跳ねフィニッシュ",
+    "mhw": "nHmAction::Wp04::cBounceFinish",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 2.017,
+      "to": "n43",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 2.017,
+      "to": "n43",
+      "estimated": true
+     }
+    ],
+    "action": 81,
+    "auto": "n0",
+    "attack": true
+   },
+   "n43": {
+    "role": "m140",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n44": {
+    "role": "m132",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n13": {
+    "role": "m134",
+    "name": "溜め攻撃I追加",
+    "mhw": "nHmAction::Wp04::cCAttack1Add",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.74,
+      "to": "n1",
+      "lab": true
+     },
+     {
+      "in": "B",
+      "at": 0.871,
+      "to": "n52",
+      "lab": true
+     },
+     {
+      "in": "RT",
+      "at": 1.222,
+      "to": "n44",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.222,
+      "to": "n44",
+      "lab": true
+     }
+    ],
+    "action": 96,
+    "auto": "n0",
+    "attack": true
+   },
+   "n66": {
+    "role": "m182",
+    "name": "溜めIIバフ",
+    "mhw": "nHmAction::Wp04::cCAttack2Buff",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 0.85,
+      "to": "n44",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.85,
+      "to": "n44",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.85,
+      "to": "n36",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.85,
+      "to": "n52",
+      "estimated": true
+     }
+    ],
+    "action": 130,
+    "auto": "n0",
+    "attack": true
+   },
+   "n36": {
+    "role": "m143",
+    "name": "s0004",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2"
+   },
+   "n2": {
+    "role": "m101",
+    "name": "横振り",
+    "mhw": "nHmAction::Wp04::cSSwing",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 0.704,
+      "to": "n32",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.704,
+      "to": "n32",
+      "lab": true
+     },
+     {
+      "in": "Y",
+      "at": 0.717,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.601,
+      "to": "n52",
+      "lab": true
+     }
+    ],
+    "action": 76,
+    "auto": "n0",
+    "attack": true
+   },
+   "n10": {
+    "role": "m135",
+    "name": "溜め攻撃II",
+    "mhw": "nHmAction::Wp04::cCAttack2",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.717,
+      "to": "n36",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.801,
+      "to": "n43",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 0.801,
+      "to": "n43",
+      "lab": true
+     },
+     {
+      "in": "B",
+      "at": 0.933,
+      "to": "n52",
+      "lab": true
+     }
+    ],
+    "action": 93,
+    "auto": "n0",
+    "attack": true
+   },
+   "n67": {
+    "role": "m186",
+    "name": "溜め攻撃IIISP",
+    "mhw": "nHmAction::Wp04::cFesta7",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 1.9,
+      "to": "n20",
+      "estimated": true
+     },
+     {
+      "in": "RT~",
+      "at": 1.9,
+      "to": "n20",
+      "estimated": true
+     }
+    ],
+    "action": 131,
+    "auto": "n0",
+    "attack": true
+   },
+   "n11": {
+    "role": "m106",
+    "name": "溜め攻撃III",
+    "mhw": "nHmAction::Wp04::cCAttack3",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 2.055,
+      "to": "n20",
+      "lab": true
+     },
+     {
+      "in": "RT~",
+      "at": 2.055,
+      "to": "n20",
+      "lab": true
+     }
+    ],
+    "action": 94,
+    "auto": "n0",
+    "attack": true
+   },
+   "n41": {
+    "role": "m162",
+    "name": "バフ",
+    "mhw": "nHmAction::Wp04::cBuff",
+    "edges": [],
+    "action": 126,
+    "auto": "n41_second"
+   },
+   "n41_second": {
+    "role": "m163",
+    "name": "バフ",
+    "mhw": "nHmAction::Wp04::cBuff",
+    "edges": [],
+    "action": 126,
+    "auto": "n4"
+   },
+   "n29": {
+    "role": "m132",
+    "name": "溜め(開始)/特殊抜刀",
+    "mhw": "nHmAction::Wp04::cSpOn",
+    "edges": [
+     {
+      "in": "RT^",
+      "at": 0.37,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "溜め攻撃",
+       "溜めLV1"
+      ]
+     },
+     {
+      "in": "RT+B",
+      "at": 0.37,
+      "to": "n41",
+      "estimated": true
+     }
+    ],
+    "action": 11,
+    "auto": "n4"
+   }
+  }
+ },
+ "blend_s": {
+  "comment": "Owner 2026-11-29: 'it needs to feel more fluid like MHW'. Every MHW clip starts with a TAE Blend event (type 16, as every native attack has: 0-0.2 s) so a new action blends out of the previous pose instead of cutting; MHW interpolates its motions the same way. Seconds by role class (weapon_mhw.blend_of).",
+  "default": 0.15,
+  "loop": 0.25,
+  "release": 0.08,
+  "dodge": 0.1,
+  "draw": 0.2,
+  "donor_anim": 29020
+ },
+ "hold_pad_s": {
+  "comment": "none yet"
+ },
+ "hide_windows": {
+  "comment": "Owner rule 2026-11-28: the sword is never shown on the player's back. [start, end] fractions of a clip during which the right-hand weapon is hidden (TAE 710 'Hide Equipped Weapon' right hand, copied from NR a00 anim 50000): MHW's draw (wp00 2) while the hand reaches for the hilt (it grabs ~0.3 in, hand-vs-chest track of the source motion). Sheathed motions are not used in MHW mode. Flask (owner 2026-11-29): MHW's sheathe (wp00 3) before drinking hides the sword from half-way (it reaches the back), so it is never shown on the back.",
+  "draw": [
+   0,
+   0.3
+  ],
+  "sheathe": [
+   0.5,
+   1.0
+  ]
+ },
+ "native_inputs": {
+  "comment": "Nightreign inputs the MHW Event states still accept: weapon switching (owner: switching away makes the sword vanish and the next weapon's equip animation play). TAE jump tables 87 'Common Key Input' + 32 'Generic Anim Cancel' (87 alone did not let the switch through) (copied from NR a00 anim 60492, its 6th type-0 event) over the whole clip; MHW actions keep their own inputs (DLL).",
+  "roles": [
+   "idle_drawn",
+   "walk_drawn"
+  ],
+  "donor_anim": 60492,
+  "donor_nth": 5,
+  "jump_tables": [
+   87,
+   32
+  ]
+ },
+ "switch_away": {
+  "comment": "Owner: switching weapons away makes the sword vanish (no animation) and the next weapon's own equip animation play. The game cannot switch from inside an Event state (hks ExecWeaponChange runs in native idle), so the DLL catches Shift + wheel up, writes the active right slot (the model swaps at once) and plays the next weapon's equip clip: Nightreign's own WeaponChangeEnd clips a000_0290xx (by carry position; the native selector needs script variables, so each clip gets its own Event state + TAE copy of the native entry). Carry position by ELDEN RING weapon class (id / 1e6; imported weapons use their source id).",
+  "anims": {
+   "back": [
+    700920,
+    29020
+   ],
+   "waist": [
+    700921,
+    29021
+   ],
+   "shoulder": [
+    700922,
+    29022
+   ],
+   "spear": [
+    700923,
+    29023
+   ]
+  },
+  "carry": {
+   "waist": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    13,
+    20,
+    21,
+    22,
+    24,
+    30,
+    31,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "back": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    23,
+    32,
+    40,
+    41,
+    42,
+    66,
+    67,
+    68,
+    69
+   ],
+   "spear": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "shoulder": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "default": "waist"
+ },
+ "weapon": {
+  "id": 92040000,
+  "name": "Iron Hammer I",
+  "class": "Hammer",
+  "model": 9104,
+  "template": 12000000,
+  "caption": "A hammer from MONSTER HUNTER: WORLD (Iron Hammer I, attack 416).\nPlays with MHW's own moveset, motion values and controls.",
+  "icon": {
+   "id": 29104,
+   "source": "ui/common/tex/cmn_item00_ID.tex",
+   "cell": [
+    15,
+    6
+   ],
+   "cell_size": 64,
+   "fill": 0.9,
+   "tint": [
+    255,
+    255,
+    255
+   ]
+  },
+  "absorp": {
+   "id": 9104,
+   "copy_from": "template"
+  },
+  "variation": 9204,
+  "atk_base": 9204000,
+  "donor_behavior": 100300000,
+  "donor_atk": 300000,
+  "hit_radius": 0.55,
+  "native_correction": 10,
+  "trigger": 66990584,
+  "award_event": 9990584,
+  "motion_values": {
+   "m102": [
+    37.0
+   ],
+   "m112": [
+    23.0
+   ],
+   "m113": [
+    86.0
+   ],
+   "m105": [
+    18.0
+   ],
+   "m101_f14": [
+    15.0
+   ],
+   "m103": [
+    23.0
+   ],
+   "m191": [
+    28.0
+   ],
+   "m193": [
+    32.0
+   ],
+   "m198": [
+    45.0
+   ],
+   "m200": [
+    65.0
+   ],
+   "m202": [
+    28.0,
+    28.0,
+    100.0
+   ],
+   "m134": [
+    25.0
+   ],
+   "m182": [
+    45.0
+   ],
+   "m101": [
+    15.0
+   ],
+   "m135": [
+    38.0
+   ],
+   "m186": [
+    15.0,
+    15.0,
+    85.0
+   ],
+   "m106": [
+    15.0,
+    76.0
+   ]
+  }
+ }
+}

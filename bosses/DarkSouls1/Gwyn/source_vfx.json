@@ -1,0 +1,21 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). Replaces the native stand-ins (Gladius blade 412000, fire 4500): DSR persistent sword flame 15371 (dummy 11) + 15373 (dummy 6), attack flames 15375 via the source TAE.",
+  "resident": [
+    {
+      "fx": 15371,
+      "dummy": 11
+    },
+    {
+      "fx": 15373,
+      "dummy": 6
+    }
+  ],
+  "strip": [
+    412000,
+    4500
+  ],
+  "strip_types": [
+    96,
+    118
+  ]
+}

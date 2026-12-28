@@ -1,0 +1,24 @@
+{
+  "effect_id": 412000,
+  "dummy_source": 0,
+  "base_dummy": 10,
+  "tip_dummy": 11,
+  "slot": 0,
+  "exclude_animations": [
+    2200,
+    2202,
+    2203,
+    2204,
+    2205,
+    2207,
+    2209,
+    2250,
+    2252,
+    2253,
+    2255,
+    2257,
+    2259,
+    2511
+  ],
+  "evidence": "Native Gladius c7500 TAE118 uses412000, Body blade base11/tip12 slot0; exact FXR and resource list exist in native common effects. Adapt source Gwyn blade dummies10/11, native slot0. Previous303001 weapon-enchant/slot83 injection produced no visible flame. Experimental attachment, appearance and lifecycle runtime pending."
+}

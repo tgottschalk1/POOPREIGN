@@ -1,0 +1,63 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Undead Soldier",
+  "npc_id": 25500000,
+  "think_id": 25500000,
+  "donor_think": 46000000,
+  "behavior_variation": 25500,
+  "atk_base": 2550000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 300,
+  "poise": 10,
+  "damage_scale": 1.0,
+  "critical": {
+    "mode": "both",
+    "enabled": true,
+    "parry_judges": [
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      300,
+      310,
+      320,
+      330,
+      340,
+      350
+    ],
+    "receiver_rows": [
+      {
+        "kind": "backstab",
+        "id": 11255000,
+        "copy_from": 11435000,
+        "set": {
+          "DefChrId": 2550,
+          "Dist": 1.5,
+          "defAnimId": 11000,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      },
+      {
+        "kind": "riposte",
+        "id": 13255000,
+        "copy_from": 13435000,
+        "set": {
+          "DefChrId": 2550,
+          "Dist": 1.5,
+          "defAnimId": 11010,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      }
+    ],
+    "comment": "EXPERIMENTAL: reviewed source sword/humanoid physical judges; native paired damage/alignment, actual gameplay pending."
+  }
+}

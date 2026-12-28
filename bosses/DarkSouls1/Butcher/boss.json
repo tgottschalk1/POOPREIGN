@@ -1,0 +1,42 @@
+{
+  "id": "ds1.butcher",
+  "display_name": "Butcher",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2660",
+    "npc_param": 26600000,
+    "think_param": 26600000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Butcher",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2660",
+    "npc_param": 266000,
+    "think_param": 266000,
+    "battle_goal": 266000,
+    "behavior_variation": 26600
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Build c2660-20261005-092633-561466 finished before curated scope switch; preserved existing package, runtime pending; no further out-of-list import work. Reviewed butcher battle266000 normal frontal bands8/4/0;3000 source10%single20%3001,50%3001+3004,20%3001+3006; singles3007/3003/3005 and rangedapproach3002. Source HumanCommon70%none5%compoundback+side5%back5%wait15%step:25%movement, approximatecompoundwithback normalized40%leave60%step; sourcewait/sidecompound pending. Guarding/native damage/parry/projectile interrupts/audio/VFX incomplete. NPC266001 additional variant pending. Native critical gameplay: parry/riposte and backstab verified with paired receiver, damage, and natural recovery/death. Detailed alignment and other weapon families remain pending.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json"
+  },
+  "spawnable": true
+}

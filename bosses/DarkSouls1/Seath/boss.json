@@ -1,0 +1,54 @@
+{
+  "id": "ds1.seath",
+  "display_name": "Seath the Scaleless",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9529",
+    "npc_param": 95290000,
+    "think_param": 95290000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Seath the Scaleless",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5290",
+    "npc_param": 529000,
+    "think_param": 529000,
+    "battle_goal": 529000,
+    "behavior_variation": 52900
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9529-20261116-110626-991109",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Seath the Scaleless: original model/rig/clips and FMOD cues, crystal breaths 3000-3002 leaving crystal clusters, crystal nova 3005, tail / leg / body melee, source physics/damage with native crystal visuals. Curse build-up (5295) dropped; the Primordial Crystal invincibility phase, tail cut and original FXR1 visuals are not implemented.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 7.5,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Crystal Cave; Lord Soul boss after the Duke's Archives",
+    "basis": "Primary DSR map m17_00_00_00 and source NPC529000 in extracted/ds1_expansion/source/c5290. Project estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true
+}

@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "owner_revision": "2026-11-08 thematic consolidation",
+  "encounter_only": {
+    "ds2.lookingglassphantomugs": {
+      "parent": "ds2.lookingglassknight",
+      "reason": "Owner 2026-11-09: only Looking Glass Knight's shield summons; never ordinary enemies or pre-boss approach actors."
+    },
+    "ds2.lookingglassphantomhalberd": {
+      "parent": "ds2.lookingglassknight",
+      "reason": "Owner 2026-11-09: only Looking Glass Knight's shield summons; never ordinary enemies or pre-boss approach actors."
+    }
+  },
+  "not_ordinary_enemies": {
+    "er.rykard.serpent": "God-Devouring Serpent is a field boss; use the already selected field recipe rather than another enemy entry.",
+    "encounter.god_devouring_serpent": "Selected field-boss serpent version.",
+    "encounter.margit": "Margit is the existing vanilla Night 1 fight; the imported copy is not an ordinary enemy or another lottery vote.",
+    "er.putrescent_knight": "Owner explicitly selected Field boss.",
+    "er.gaius": "Owner explicitly selected Field boss."
+  },
+  "pre_night_reserves": {
+    "sekiro.long_arm_centipede_giraffe": {
+      "reason": "Retire the one-creature Gun Fort POI; keep Long-arm Centipede as a specialist pre-night enemy.",
+      "wave_themes": "Sekiro / temple / martial pre-night waves"
+    },
+    "ds3.crystal_lizard": {
+      "reason": "Retire the duplicate one-creature Cemetery/Untended POIs; the two Gundyrs now share the fallen-knight pool.",
+      "wave_themes": "Ancient creature / crystal / dragon pre-night waves"
+    },
+    "ds3.angel_pilgrim": {
+      "reason": "Retire the isolated Dreg Heap camp; reserve the paired Pilgrim and Angel source contract for suitable arena approaches.",
+      "wave_themes": "Open-air late-night waves; stationary Pilgrim with its registered Angel companion"
+    },
+    "ror2.voidjailer": {
+      "reason": "Owner 2026-11-30: void jailer will just show up for preboss before voidling.",
+      "wave_themes": "Voidling pre-boss approach only",
+      "encounter_id": "curated.night2.voidling",
+      "owner_approved": true
+    }
+  },
+  "one_type_poi_exceptions": {
+    "poi_group.minecraft.end": "Endermen have a distinctive coherent encounter identity; retain this one-type camp.",
+    "poi_group.ror2.void": "Void Jailers define a distinctive void-incursion encounter; retain this one-type camp."
+  },
+  "runtime_enabled": false
+}

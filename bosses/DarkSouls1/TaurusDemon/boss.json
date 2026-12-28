@@ -1,0 +1,48 @@
+{
+  "id": "ds1.taurus_demon",
+  "display_name": "Taurus Demon",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2250",
+    "npc_param": 22500000,
+    "think_param": 22500000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Taurus Demon",
+  "test_arena": {
+    "spawn_distance_m": 16.0
+  },
+  "source": {
+    "chr": "c2250",
+    "npc_param": 225000,
+    "think_param": 225000,
+    "battle_goal": 225000,
+    "logic": 10000,
+    "behavior_variation": 22500,
+    "max_hp": 1215
+  },
+  "pipeline": {
+    "model": "done (M3)",
+    "textures": "done (M3, specular not mapped)",
+    "skeleton": "done (M3)",
+    "animations": "done (M4, 53/53 lossless)",
+    "tae": "M5 attack events converted; sound/VFX pending",
+    "behavior_graph": "done (M4: shared NR enemy graph re-pointed, graph_map.json)",
+    "ragdoll_hurtboxes": "M5 converted; runtime validation pending",
+    "params": "M5 dedicated rows generated and verified",
+    "ai": "M5 DLL Taurus table controller; native think row 22500000"
+  },
+  "notes": "Own DS1 animations, hitboxes, ragdoll and dedicated combat params. DLL table controller replaces native combat goals. Runtime encounter validation pending. F9 resumes combat after animation testing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json"
+  }
+}

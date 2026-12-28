@@ -1,0 +1,27 @@
+{
+  "id": "sekiro.chained_ogre",
+  "display_name": "Chained Ogre",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c5020",
+    "npc_param": 50200000,
+    "think_param": 50200000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Chained Ogre",
+  "test_arena": {
+    "spawn_distance_m": 6.0
+  },
+  "source": {
+    "chr": "c5020"
+  },
+  "notes": "Original model/textures/skeleton/cloth/physics, 157 clips, all 15 released melee attacks with source hitboxes, both original paired grabs (lethal and nonlethal), original posture reactions, natural death/respawn, original audio (FMOD renders) and 12 original VFX. Criticals: no ordinary backstab (giant); native stance-break criticals (Troll throwType 24/25) only inside the posture-break window of original clip 100008300. Gameplay testing by user pending.",
+  "controller": {
+    "type": "import-table",
+    "config": "ai_grab_test.json"
+  }
+}

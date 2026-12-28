@@ -1,0 +1,9 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). DSR body effect 13469 (animation 0, type 100).",
+  "resident": [
+    {
+      "fx": 13469,
+      "dummy": 7
+    }
+  ]
+}

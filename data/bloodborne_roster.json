@@ -1,0 +1,60 @@
+{
+  "comment": "Bloodborne import roster (tools/bloodborne, BLOODBORNE_IMPORT_PROGRESS.md). Source character ids are Smithbox BB aliases (tools/smithbox/Assets/Aliases/BB/Characters.json) and stay 'alias' until bb_identify.py confirms them against the owner's own dump (NpcParam + map placements). Destination models use the reserved block c6200-c6299 (free in Nightreign, the catalog, every roster and mod/chr; validate_roster.py re-checks). 'verify' lists are acceptance checks from public game knowledge: every number (speed, timing, damage, phase threshold) must come from the source files, never from this list.",
+  "dst_block": [6200, 6299],
+  "source_title_ids": ["CUSA03173"],
+  "source_title_note": "CUSA03173 (Game of the Year edition, includes The Old Hunters) at version 01.09 is what the community PC runtimes (bbport / Supermedo bloodborne_pc) require. Other regional dumps are accepted with a warning; DLC bosses need the Old Hunters data.",
+  "required_version": "01.09",
+  "models": [
+    {
+      "key": "cleric_beast", "id": "bloodborne.cleric_beast", "name": "Cleric Beast", "priority": 1, "kind": "boss", "size": "large",
+      "source": {"chr": "c5000", "evidence": "alias"}, "dst": "c6200",
+      "verify": ["arm and head part damage (NpcParam partsDamageRate*, weak part) stagger the beast", "leaps, grabs and roar", "staggered state opens a visceral (critical) window", "boss bar, music, death"]
+    },
+    {
+      "key": "father_gascoigne", "id": "bloodborne.father_gascoigne", "name": "Father Gascoigne", "priority": 2, "kind": "boss", "size": "human",
+      "source": {"chr": "c2710", "variants": ["c2711", "c2712"], "evidence": "alias"}, "dst": "c6201",
+      "phases": [{"key": "beast", "chr": "c2720", "dst": "c6202", "evidence": "alias", "trigger": "source AI / EMEVD (to be read)"}],
+      "verify": ["axe one-handed / two-handed transform (weapon style change)", "blunderbuss gunshots", "beast transformation into the c2720 model", "music box interrupt is an item interaction (no Nightreign equivalent, documented)", "boss bar persists across the transformation"]
+    },
+    {
+      "key": "blood_starved_beast", "id": "bloodborne.blood_starved_beast", "name": "Blood-starved Beast", "priority": 3, "kind": "boss", "size": "large",
+      "source": {"chr": "c2090", "evidence": "alias"}, "dst": "c6203",
+      "verify": ["fast lunges and combos from root motion", "slow poison build-up on hits (AtkParam -> SpEffect)", "poisoned body state after the source HP threshold", "staggers from part damage"]
+    },
+    {
+      "key": "vicar_amelia", "id": "bloodborne.vicar_amelia", "name": "Vicar Amelia", "priority": 4, "kind": "boss", "size": "large",
+      "source": {"chr": "c5020", "evidence": "alias"}, "dst": "c6204",
+      "verify": ["prayer heal (self HP recovery from the source SpEffect, interruptible as in the source)", "faster aggression at low HP", "arm / head part damage"]
+    },
+    {
+      "key": "darkbeast_paarl", "id": "bloodborne.darkbeast_paarl", "name": "Darkbeast Paarl", "priority": 5, "kind": "boss", "size": "large",
+      "source": {"chr": "c5080", "evidence": "alias"}, "dst": "c6205",
+      "verify": ["lightning body charge and discharge attacks (bullets / SpEffects)", "charged state turns off after part damage", "unusual quadruped skeleton imports with all bones"]
+    },
+    {
+      "key": "martyr_logarius", "id": "bloodborne.martyr_logarius", "name": "Martyr Logarius", "priority": 6, "kind": "boss", "size": "human",
+      "source": {"chr": "c2320", "variants": ["c2321"], "evidence": "alias (Smithbox spells 'Matyr')"}, "dst": "c6206",
+      "verify": ["homing skull projectiles", "Logarius' wheel / sword attacks", "phase change at the source HP threshold (sword form c2321 or state change, to be read)"]
+    },
+    {
+      "key": "gehrman", "id": "bloodborne.gehrman", "name": "Gehrman, the First Hunter", "priority": 7, "kind": "boss", "size": "human",
+      "source": {"chr": "c8050", "evidence": "alias"}, "dst": "c6207",
+      "verify": ["burial blade scythe / sword forms", "blunderbuss", "quickstep dodges", "phase changes at source thresholds (arcane attacks)", "grab"]
+    },
+    {
+      "key": "ludwig", "id": "bloodborne.ludwig", "name": "Ludwig, the Accursed / Holy Blade", "priority": 8, "kind": "boss", "size": "large", "dlc": true,
+      "source": {"chr": "c4510", "evidence": "alias"}, "dst": "c6208",
+      "verify": ["phase 1 beast attacks", "phase 2 Moonlight Greatsword with arcane wave projectiles", "phase hand-off keeps one boss bar", "c4511 / c4515 'Ludwig's Head' models are not used by this fight unless the source AI references them"]
+    },
+    {
+      "key": "lady_maria", "id": "bloodborne.lady_maria", "name": "Lady Maria of the Astral Clocktower", "priority": 9, "kind": "boss", "size": "human", "dlc": true,
+      "source": {"chr": "c4520", "evidence": "alias"}, "dst": "c6209",
+      "verify": ["Rakuyo dual-blade combos and quickstep", "blood phase (self-damage, blood effects)", "fire phase (fire attacks and lingering fire)", "phase thresholds from the source AI"]
+    },
+    {
+      "key": "orphan_of_kos", "id": "bloodborne.orphan_of_kos", "name": "Orphan of Kos", "priority": 10, "kind": "boss", "size": "human", "dlc": true,
+      "source": {"chr": "c4560", "candidates": ["c4550", "c4540", "c4541", "c4542"], "evidence": "alias, boss model unconfirmed"}, "dst": "c6210",
+      "verify": ["placenta weapon combos and jumps", "lightning phase with wings", "very high aggression and short recoveries as in the source"]
+    }
+  ]
+}

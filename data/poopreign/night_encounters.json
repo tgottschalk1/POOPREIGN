@@ -1,0 +1,3160 @@
+{
+  "schema": 1,
+  "status": "designed_not_installed",
+  "runtime_enabled": false,
+  "health_caps": {
+    "night1": 10000,
+    "night2": 18000
+  },
+  "selected_boss_count": 58,
+  "encounters": [
+    {
+      "id": "curated.night1.boreal_outriders",
+      "name": "Boreal Outriders",
+      "night": 1,
+      "review_ids": [
+        "ds3.vordt",
+        "review.native.33055adbace0cb18"
+      ],
+      "bosses": [
+        "Vordt of the Boreal Valley",
+        "Dancer of the Boreal Valley"
+      ],
+      "difficulty": 8.37,
+      "neutral_source_fight_hp": 9523,
+      "planned_neutral_fight_hp": 9523,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.hollow_slave_axe",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.pontiff_knight_sword",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.vordt",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "native.encounter.5e6b644087cd",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Vordt has very little health; pair him with native Dancer instead of inflating his solo health."
+    },
+    {
+      "id": "curated.night1.corrupted_monk",
+      "name": "Corrupted Monk",
+      "night": 1,
+      "review_ids": [
+        "sekiro.corrupted_monk"
+      ],
+      "bosses": [
+        "Corrupted Monk"
+      ],
+      "difficulty": 7.47,
+      "neutral_source_fight_hp": 7778,
+      "planned_neutral_fight_hp": 7778,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "sekiro.senpou_rat",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "sekiro.ashina_sword_soldier",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "sekiro.corrupted_monk",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night1.depths_of_izalith",
+      "name": "Depths of Izalith",
+      "night": 1,
+      "review_ids": [
+        "review.native.bcb453b4d676b4fc",
+        "review.native.7ff0376bf0dcc61a"
+      ],
+      "bosses": [
+        "Gaping Dragon",
+        "Centipede Demon"
+      ],
+      "difficulty": 7.86,
+      "neutral_source_fight_hp": 9498,
+      "planned_neutral_fight_hp": 9498,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.undead_assassin",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds1.armored_hollow",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "native.encounter.ef4182045a2d",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "native.encounter.8fbe1f3bf37e",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two lower-rated native DS1 monsters; slow body pressure and a mobile melee threat."
+    },
+    {
+      "id": "curated.night1.ender_dragon",
+      "name": "Ender Dragon",
+      "night": 1,
+      "review_ids": [
+        "minecraft.ender_dragon"
+      ],
+      "bosses": [
+        "Ender Dragon"
+      ],
+      "difficulty": 7.01,
+      "neutral_source_fight_hp": 5184,
+      "planned_neutral_fight_hp": 5184,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "minecraft.enderman",
+              "count": 3,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "minecraft.ender_dragon",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night1.headless_ape_duo",
+      "name": "Headless Ape Duo",
+      "night": 1,
+      "review_ids": [
+        "sekiro.headless_ape"
+      ],
+      "bosses": [
+        "Headless Ape Duo"
+      ],
+      "difficulty": 5.05,
+      "neutral_source_fight_hp": 2024,
+      "planned_neutral_fight_hp": 2024,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "sekiro.ashina_sword_soldier",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "sekiro.senpou_rat",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "sekiro.headless_ape",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Existing companion contract already supplies the requested duo/trio; do not add another primary boss."
+    },
+    {
+      "id": "curated.night1.irithyll_s_rulers",
+      "name": "Irithyll's Rulers",
+      "night": 1,
+      "review_ids": [
+        "ds3.aldrich",
+        "ds3.pontiff_sulyvahn"
+      ],
+      "bosses": [
+        "Aldrich, Devourer of Gods",
+        "Pontiff Sulyvahn"
+      ],
+      "difficulty": 8.06,
+      "neutral_source_fight_hp": 8352,
+      "planned_neutral_fight_hp": 8352,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.pontiff_knight_sword",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds3.pontiff_knight_scythe",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.aldrich",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds3.pontiff_sulyvahn",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two lower-rated DS3 bosses: melee pressure plus ranged area denial. Preserve Pontiff's own phantom rules."
+    },
+    {
+      "id": "curated.night1.looking_glass_knight",
+      "name": "Looking Glass Knight",
+      "night": 1,
+      "review_ids": [
+        "ds2.lookingglassknight"
+      ],
+      "bosses": [
+        "Looking Glass Knight"
+      ],
+      "difficulty": 4.77,
+      "neutral_source_fight_hp": 1717,
+      "planned_neutral_fight_hp": 1717,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.undead_soldier",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds2.charredloyceknight",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds2.lookingglassknight",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Keep the existing shield-ritual phantom summons. This is already a boss-and-adds encounter, so no extra primary boss is added."
+    },
+    {
+      "id": "curated.night1.margit_the_fell_omen_vanilla_nightreign",
+      "name": "Margit, the Fell Omen (vanilla Nightreign)",
+      "night": 1,
+      "review_ids": [
+        "review.native.7842aabfdb635448"
+      ],
+      "bosses": [
+        "Margit, the Fell Omen (vanilla Nightreign)"
+      ],
+      "difficulty": 5.9,
+      "neutral_source_fight_hp": 4099,
+      "planned_neutral_fight_hp": 4099,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": null,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": true,
+      "health_bar": {
+        "mode": "preserve_native"
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": []
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "native.encounter.5ab75ed06e85",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Retain the existing vanilla Night fight identity, approach, health, HUD and scripting. This row records that encounter; do not create another imported copy or lottery vote."
+    },
+    {
+      "id": "curated.night1.moder",
+      "name": "Moder",
+      "night": 1,
+      "review_ids": [
+        "valheim.moder"
+      ],
+      "bosses": [
+        "Moder"
+      ],
+      "difficulty": 6.61,
+      "neutral_source_fight_hp": 5184,
+      "planned_neutral_fight_hp": 5184,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.crystal_golem",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "valheim.greydwarf_shaman",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "valheim.moder",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night1.moonlight_and_lightning",
+      "name": "Moonlight and Lightning",
+      "night": 1,
+      "review_ids": [
+        "er.rennala",
+        "sekiro.genichiro"
+      ],
+      "bosses": [
+        "Rennala, Queen of the Full Moon (combat phase)",
+        "Genichiro Ashina"
+      ],
+      "difficulty": 8.01,
+      "neutral_source_fight_hp": 11291,
+      "planned_neutral_fight_hp": 10000,
+      "encounter_hp_multiplier": 0.885655,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c3702.enemy",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "sekiro.ashina_sword_soldier",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.rennala",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "sekiro.genichiro",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two lower-rated Night 1 picks; caster plus swordsman. Intentional crossover with fixed, source-separated approach groups. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night1.nergigante",
+      "name": "Nergigante",
+      "night": 1,
+      "review_ids": [
+        "mhw.nergigante"
+      ],
+      "bosses": [
+        "Nergigante"
+      ],
+      "difficulty": 6.02,
+      "neutral_source_fight_hp": 3464,
+      "planned_neutral_fight_hp": 3464,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4070.enemy",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c4200.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "mhw.nergigante",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content."
+    },
+    {
+      "id": "curated.night1.ornstein_and_smough",
+      "name": "Ornstein and Smough",
+      "night": 1,
+      "review_ids": [
+        "ds1.ornstein",
+        "ds1.smough"
+      ],
+      "bosses": [
+        "Ornstein",
+        "Smough"
+      ],
+      "difficulty": 7.56,
+      "neutral_source_fight_hp": 7333,
+      "planned_neutral_fight_hp": 7333,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.balder_knight_sword",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds1.armored_hollow",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.ornstein",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.smough",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [
+        "Ornstein/Smough survivor power-up and shared source encounter are incomplete",
+        "ds1.ornstein: PARTIAL",
+        "ds1.smough: PARTIAL"
+      ],
+      "ready_for_compilation": false,
+      "runtime_enabled": false,
+      "notes": "Owner's requested Night 1 duo, not two separate encounters. Survivor power-up still needs its complete adapter."
+    },
+    {
+      "id": "curated.night1.parish_and_abyss",
+      "name": "Parish and Abyss",
+      "night": 1,
+      "review_ids": [
+        "ds1.bell_gargoyles",
+        "review.native.fa8ddb21bb5a9f81"
+      ],
+      "bosses": [
+        "Bell Gargoyles",
+        "Knight Artorias"
+      ],
+      "difficulty": 8.06,
+      "neutral_source_fight_hp": 10779,
+      "planned_neutral_fight_hp": 10000,
+      "encounter_hp_multiplier": 0.92777,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.armored_hollow",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds1.balder_knight_sword",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.bell_gargoyles",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "native.encounter.f71ccc1185a5",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [
+        "ds1.bell_gargoyles: PARTIAL"
+      ],
+      "ready_for_compilation": false,
+      "runtime_enabled": false,
+      "notes": "Light gargoyle encounter with the native Artorias; retain the requested native version. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night1.rathalos",
+      "name": "Rathalos",
+      "night": 1,
+      "review_ids": [
+        "mhw.rathalos"
+      ],
+      "bosses": [
+        "Rathalos"
+      ],
+      "difficulty": 5.61,
+      "neutral_source_fight_hp": 3673,
+      "planned_neutral_fight_hp": 3673,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4070.enemy",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "native.c4200.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "mhw.rathalos",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content."
+    },
+    {
+      "id": "curated.night1.rellana_twin_moon_knight",
+      "name": "Rellana, Twin Moon Knight",
+      "night": 1,
+      "review_ids": [
+        "er.rellana"
+      ],
+      "bosses": [
+        "Rellana, Twin Moon Knight"
+      ],
+      "difficulty": 6.69,
+      "neutral_source_fight_hp": 4839,
+      "planned_neutral_fight_hp": 4839,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4311.enemy",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "native.c3703.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.rellana",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night1.ruin_sentinel_yahim",
+      "name": "Ruin Sentinel (Yahim)",
+      "night": 1,
+      "review_ids": [
+        "ds2.ruinsentinels"
+      ],
+      "bosses": [
+        "Ruin Sentinel (Yahim)"
+      ],
+      "difficulty": 7.26,
+      "neutral_source_fight_hp": 10211,
+      "planned_neutral_fight_hp": 10000,
+      "encounter_hp_multiplier": 0.979298,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.undead_soldier",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds2.charredloyceknight",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds2.ruinsentinels",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Existing companion contract already supplies the requested duo/trio; do not add another primary boss. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night1.sanctuary_guardians",
+      "name": "Sanctuary Guardians",
+      "night": 1,
+      "review_ids": [
+        "ds1.sanctuary_guardian",
+        "ds1.sanctuary_guardian"
+      ],
+      "bosses": [
+        "Sanctuary Guardian",
+        "Sanctuary Guardian"
+      ],
+      "difficulty": 6.49,
+      "neutral_source_fight_hp": 4330,
+      "planned_neutral_fight_hp": 4330,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.mushroom_child",
+              "count": 3,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.sanctuary_guardian",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.sanctuary_guardian",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Owner's suggestion: the Sanctuary Guardian with a copy of itself. Two chimera bodies, lightning and poison breath from two angles."
+    },
+    {
+      "id": "curated.night1.smelter_demon",
+      "name": "Smelter Demon",
+      "night": 1,
+      "review_ids": [
+        "review.native.95d3dfe325a9510c"
+      ],
+      "bosses": [
+        "Smelter Demon"
+      ],
+      "difficulty": 6.82,
+      "neutral_source_fight_hp": 6828,
+      "planned_neutral_fight_hp": 6828,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds2.charredloyceknight",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "native.encounter.4385150484ed",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night1.vaal_hazak",
+      "name": "Vaal Hazak",
+      "night": 1,
+      "review_ids": [
+        "mhw.vaal_hazak"
+      ],
+      "bosses": [
+        "Vaal Hazak"
+      ],
+      "difficulty": 5.47,
+      "neutral_source_fight_hp": 2613,
+      "planned_neutral_fight_hp": 2613,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "valheim.skeleton",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "valheim.blob",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "mhw.vaal_hazak",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content."
+    },
+    {
+      "id": "curated.night1.witch_and_dragon",
+      "name": "Witch and Dragon",
+      "night": 1,
+      "review_ids": [
+        "ds1.quelaag",
+        "ds1.kalameet"
+      ],
+      "bosses": [
+        "Chaos Witch Quelaag",
+        "Black Dragon Kalameet"
+      ],
+      "difficulty": 7.76,
+      "neutral_source_fight_hp": 5918,
+      "planned_neutral_fight_hp": 5918,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 10000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.mushroom_parent",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds1.mushroom_child",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.quelaag",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.kalameet",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two fire breathers too light to carry a night alone (Quelaag 2,214 HP, Kalameet 3,704 HP): lava spit / spray from the witch, breath and fire lines from the dragon."
+    },
+    {
+      "id": "curated.night2.archives_of_anor_londo",
+      "name": "Archives of Anor Londo",
+      "night": 2,
+      "review_ids": [
+        "ds1.seath",
+        "ds1.gwyndolin"
+      ],
+      "bosses": [
+        "Seath the Scaleless",
+        "Dark Sun Gwyndolin"
+      ],
+      "difficulty": 7.58,
+      "neutral_source_fight_hp": 6669,
+      "planned_neutral_fight_hp": 6669,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.serpentsoldier",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds1.serpentmage",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.seath",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.gwyndolin",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Seath's crystal body pressure with Gwyndolin's ranged moonlight magic; both served Gwyn and are too light to carry a Night 2 alone."
+    },
+    {
+      "id": "curated.night2.bayle_the_dread",
+      "name": "Bayle the Dread",
+      "night": 2,
+      "review_ids": [
+        "er.bayle"
+      ],
+      "bosses": [
+        "Bayle the Dread"
+      ],
+      "difficulty": 8.93,
+      "neutral_source_fight_hp": 12018,
+      "planned_neutral_fight_hp": 12018,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c3970.enemy",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "native.c4200.enemy",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.bayle",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.beast_clergyman",
+      "name": "Beast Clergyman",
+      "night": 2,
+      "review_ids": [
+        "er.maliketh"
+      ],
+      "bosses": [
+        "Beast Clergyman"
+      ],
+      "difficulty": 7.87,
+      "neutral_source_fight_hp": 7776,
+      "planned_neutral_fight_hp": 7776,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c3970.enemy",
+              "count": 3,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.maliketh",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.darkeater_midir",
+      "name": "Darkeater Midir",
+      "night": 2,
+      "review_ids": [
+        "ds3.midir"
+      ],
+      "bosses": [
+        "Darkeater Midir"
+      ],
+      "difficulty": 8.83,
+      "neutral_source_fight_hp": 12008,
+      "planned_neutral_fight_hp": 12008,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.ringed_knight_sword",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds3.ringed_knight_spear",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds3.hollow_slave_axe",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.midir",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.demon_prince_demon_in_pain_demon_from_below",
+      "name": "Demon Prince/Demon in Pain/Demon from Below",
+      "night": 2,
+      "review_ids": [
+        "review.native.3d2ddec9516edf3a"
+      ],
+      "bosses": [
+        "Demon Prince/Demon in Pain/Demon from Below"
+      ],
+      "difficulty": 5.18,
+      "neutral_source_fight_hp": 2808,
+      "planned_neutral_fight_hp": 2808,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.ghru_spear",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.ghru_curved_sword",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds3.ghru_mad_horned",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "native.encounter.046064d0bfb9",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [
+        "Complete Demon Prince phase/encounter contract remains unverified; do not substitute just the first demons"
+      ],
+      "ready_for_compilation": false,
+      "runtime_enabled": false,
+      "notes": "Plan the complete source fight as a solo encounter once its source/phase hold is cleared; incomplete body HP is not its final rating."
+    },
+    {
+      "id": "curated.night2.dragonlord_placidusax",
+      "name": "Dragonlord Placidusax",
+      "night": 2,
+      "review_ids": [
+        "er.placidusax"
+      ],
+      "bosses": [
+        "Dragonlord Placidusax"
+      ],
+      "difficulty": 8.43,
+      "neutral_source_fight_hp": 12008,
+      "planned_neutral_fight_hp": 12008,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c3000.enemy",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "native.c3010.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.placidusax",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.fatalis",
+      "name": "Fatalis",
+      "night": 2,
+      "review_ids": [
+        "mhw.fatalis"
+      ],
+      "bosses": [
+        "Fatalis"
+      ],
+      "difficulty": 9.67,
+      "neutral_source_fight_hp": 17218,
+      "planned_neutral_fight_hp": 17218,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.armored_hollow",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "ds1.balder_knight_sword",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "mhw.fatalis",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content."
+    },
+    {
+      "id": "curated.night2.fathers_and_watchers",
+      "name": "Fathers and Watchers",
+      "night": 2,
+      "review_ids": [
+        "ds3.abyss_watchers",
+        "sekiro.owl_father"
+      ],
+      "bosses": [
+        "Abyss Watchers",
+        "Owl (Father)"
+      ],
+      "difficulty": 9.81,
+      "neutral_source_fight_hp": 15553,
+      "planned_neutral_fight_hp": 15553,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.ghru_spear",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "sekiro.ashina_sword_soldier",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.abyss_watchers",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "sekiro.owl_father",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two lighter Night 2 fights, retaining Watchers' full fire phase and Owl's own mechanics. No extra HP inflation."
+    },
+    {
+      "id": "curated.night2.godfrey_first_elden_lord",
+      "name": "Godfrey, First Elden Lord",
+      "night": 2,
+      "review_ids": [
+        "er.godfrey"
+      ],
+      "bosses": [
+        "Godfrey, First Elden Lord"
+      ],
+      "difficulty": 6.63,
+      "neutral_source_fight_hp": 4685,
+      "planned_neutral_fight_hp": 4685,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4313.enemy",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c4353.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.godfrey",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.granny",
+      "name": "Granny",
+      "night": 2,
+      "review_ids": [
+        "granny.granny"
+      ],
+      "bosses": [
+        "Granny"
+      ],
+      "difficulty": 9.26,
+      "neutral_source_fight_hp": 46134,
+      "planned_neutral_fight_hp": 18000,
+      "encounter_hp_multiplier": 0.390165,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.hollow_slave_axe",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "ds1.undead_assassin",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "granny.granny",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night2.isshin_the_sword_saint",
+      "name": "Isshin, the Sword Saint",
+      "night": 2,
+      "review_ids": [
+        "sekiro.isshin_sword_saint"
+      ],
+      "bosses": [
+        "Isshin, the Sword Saint"
+      ],
+      "difficulty": 9.67,
+      "neutral_source_fight_hp": 17217,
+      "planned_neutral_fight_hp": 17217,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "sekiro.ashina_sword_soldier",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "sekiro.ashina_gunner",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "sekiro.senpou_rat",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "sekiro.isshin_sword_saint",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.king_of_the_storm_nameless_king",
+      "name": "King of the Storm (Nameless King)",
+      "night": 2,
+      "review_ids": [
+        "review.native.633f3e125d35fea2"
+      ],
+      "bosses": [
+        "King of the Storm (Nameless King)"
+      ],
+      "difficulty": 7.72,
+      "neutral_source_fight_hp": 6990,
+      "planned_neutral_fight_hp": 6990,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4200.enemy",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.ringed_knight_sword",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "native.encounter.d397aee809d8",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [
+        "Native Nameless King complete phase hand-off requires verification"
+      ],
+      "ready_for_compilation": false,
+      "runtime_enabled": false,
+      "notes": "Plan the complete source fight as a solo encounter once its source/phase hold is cleared; incomplete body HP is not its final rating."
+    },
+    {
+      "id": "curated.night2.lorian_elder_prince",
+      "name": "Lorian, Elder Prince",
+      "night": 2,
+      "review_ids": [
+        "ds3.lorian"
+      ],
+      "bosses": [
+        "Lorian, Elder Prince"
+      ],
+      "difficulty": 7.45,
+      "neutral_source_fight_hp": 7302,
+      "planned_neutral_fight_hp": 7302,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.hollow_slave_axe",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.winged_knight_halberd",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.lorian",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.malenia_blade_of_miquella",
+      "name": "Malenia, Blade of Miquella",
+      "night": 2,
+      "review_ids": [
+        "er.malenia"
+      ],
+      "bosses": [
+        "Malenia, Blade of Miquella"
+      ],
+      "difficulty": 8.07,
+      "neutral_source_fight_hp": 7778,
+      "planned_neutral_fight_hp": 7778,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "valheim.draugr",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "native.c4315.enemy",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.malenia",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.messmer_the_impaler",
+      "name": "Messmer the Impaler",
+      "night": 2,
+      "review_ids": [
+        "er.messmer"
+      ],
+      "bosses": [
+        "Messmer the Impaler"
+      ],
+      "difficulty": 6.93,
+      "neutral_source_fight_hp": 4683,
+      "planned_neutral_fight_hp": 4683,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4311.enemy",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c3900.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.messmer",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.midra_lord_of_frenzied_flame",
+      "name": "Midra, Lord of Frenzied Flame",
+      "night": 2,
+      "review_ids": [
+        "er.midra"
+      ],
+      "bosses": [
+        "Midra, Lord of Frenzied Flame"
+      ],
+      "difficulty": 7.57,
+      "neutral_source_fight_hp": 7763,
+      "planned_neutral_fight_hp": 7763,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.hollow_slave_pick",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c3900.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.midra",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.mithrix_king_of_nothing",
+      "name": "Mithrix, King of Nothing",
+      "night": 2,
+      "review_ids": [
+        "ror2.brother"
+      ],
+      "bosses": [
+        "Mithrix, King of Nothing"
+      ],
+      "difficulty": 8.07,
+      "neutral_source_fight_hp": 7778,
+      "planned_neutral_fight_hp": 7778,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ror2.golem",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ror2.beetle",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ror2.brother",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.promised_consort_radahn",
+      "name": "Promised Consort Radahn",
+      "night": 2,
+      "review_ids": [
+        "er.consort_radahn"
+      ],
+      "bosses": [
+        "Promised Consort Radahn"
+      ],
+      "difficulty": 8.07,
+      "neutral_source_fight_hp": 7780,
+      "planned_neutral_fight_hp": 7780,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4314.enemy",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c4354.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.consort_radahn",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.radagon_of_the_golden_order",
+      "name": "Radagon of the Golden Order",
+      "night": 2,
+      "review_ids": [
+        "er.radagon"
+      ],
+      "bosses": [
+        "Radagon of the Golden Order"
+      ],
+      "difficulty": 9.11,
+      "neutral_source_fight_hp": 15180,
+      "planned_neutral_fight_hp": 15180,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "native.c4313.enemy",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "native.c4353.enemy",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "er.radagon",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.sir_alonne",
+      "name": "Sir Alonne",
+      "night": 2,
+      "review_ids": [
+        "ds2.siralonne"
+      ],
+      "bosses": [
+        "Sir Alonne"
+      ],
+      "difficulty": 5.07,
+      "neutral_source_fight_hp": 1587,
+      "planned_neutral_fight_hp": 1587,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds2.charredloyceknight",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds1.balder_knight_sword",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds2.siralonne",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.sister_friede",
+      "name": "Sister Friede",
+      "night": 2,
+      "review_ids": [
+        "ds3.sister_friede"
+      ],
+      "bosses": [
+        "Sister Friede"
+      ],
+      "difficulty": 9.71,
+      "neutral_source_fight_hp": 22055,
+      "planned_neutral_fight_hp": 18000,
+      "encounter_hp_multiplier": 0.816156,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.corvian",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.corvian_storyteller",
+              "count": 1,
+              "required": true
+            },
+            {
+              "id": "ds3.corvian_knight_rapier",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.sister_friede",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night2.slave_knight_gael",
+      "name": "Slave Knight Gael",
+      "night": 2,
+      "review_ids": [
+        "ds3.slave_knight_gael"
+      ],
+      "bosses": [
+        "Slave Knight Gael"
+      ],
+      "difficulty": 9.57,
+      "neutral_source_fight_hp": 17218,
+      "planned_neutral_fight_hp": 17218,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds3.corvian",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.corvian_knight_talons",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.slave_knight_gael",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.soul_of_cinder",
+      "name": "Soul of Cinder",
+      "night": 2,
+      "review_ids": [
+        "ds3.soul_of_cinder"
+      ],
+      "bosses": [
+        "Soul of Cinder"
+      ],
+      "difficulty": 9.01,
+      "neutral_source_fight_hp": 15179,
+      "planned_neutral_fight_hp": 15179,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.armored_hollow",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.ringed_knight_sword",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds3.soul_of_cinder",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.the_four_kings",
+      "name": "The Four Kings",
+      "night": 2,
+      "review_ids": [
+        "ds1.four_kings",
+        "ds1.four_kings"
+      ],
+      "bosses": [
+        "The Four Kings",
+        "The Four Kings"
+      ],
+      "difficulty": 9.11,
+      "neutral_source_fight_hp": 13813,
+      "planned_neutral_fight_hp": 13813,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.humanityphantom",
+              "count": 3,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.four_kings",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.four_kings",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Two Kings at once as the stand-in for the source's stacking Kings (a new King every 40 s with a shared pool is not implemented)."
+    },
+    {
+      "id": "curated.night2.the_last_flame_and_the_abyss",
+      "name": "The Last Flame and the Abyss",
+      "night": 2,
+      "review_ids": [
+        "ds1.gwyn",
+        "ds1.manus"
+      ],
+      "bosses": [
+        "Gwyn",
+        "Manus"
+      ],
+      "difficulty": 9.96,
+      "neutral_source_fight_hp": 18851,
+      "planned_neutral_fight_hp": 18000,
+      "encounter_hp_multiplier": 0.954865,
+      "hp_cap": 18000,
+      "primary_boss_count": 2,
+      "simultaneous": true,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.armored_hollow",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ds3.darkwraith",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ds1.gwyn",
+              "count": 1,
+              "required": true,
+              "offset": [
+                -6,
+                0
+              ]
+            },
+            {
+              "id": "ds1.manus",
+              "count": 1,
+              "required": true,
+              "offset": [
+                6,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [
+        "ds1.gwyn: PARTIAL",
+        "ds1.manus: PARTIAL"
+      ],
+      "ready_for_compilation": false,
+      "runtime_enabled": false,
+      "notes": "Owner's latest easy-Gwyn example: a simultaneous Gwyn/Manus duo in Night 2. Manus moves from its earlier Night 1 note for this pairing. HP cap applies only to this night encounter, across all phases/companions; field and POI variants keep separate tuning. Attack receives no extra night-encounter buff."
+    },
+    {
+      "id": "curated.night2.voidling",
+      "name": "Voidling",
+      "night": 2,
+      "review_ids": [
+        "ror2.voidraidcrab"
+      ],
+      "bosses": [
+        "Voidling"
+      ],
+      "difficulty": 9.67,
+      "neutral_source_fight_hp": 17218,
+      "planned_neutral_fight_hp": 17218,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ror2.voidjailer",
+              "count": 2,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "ror2.voidraidcrab",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers.",
+      "owner_approach_decision": "Accept proposal",
+      "owner_approach_notes": "Owner 2026-11-30: void jailer will just show up for preboss before voidling."
+    },
+    {
+      "id": "curated.night2.wither",
+      "name": "Wither",
+      "night": 2,
+      "review_ids": [
+        "minecraft.wither"
+      ],
+      "bosses": [
+        "Wither"
+      ],
+      "difficulty": 6.24,
+      "neutral_source_fight_hp": 3514,
+      "planned_neutral_fight_hp": 3514,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "minecraft.skeleton",
+              "count": 3,
+              "required": true
+            },
+            {
+              "id": "minecraft.zombie",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "minecraft.wither",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers."
+    },
+    {
+      "id": "curated.night2.xeno_jiiva",
+      "name": "Xeno'jiiva",
+      "night": 2,
+      "review_ids": [
+        "mhw.xeno_jiiva"
+      ],
+      "bosses": [
+        "Xeno'jiiva"
+      ],
+      "difficulty": 8.43,
+      "neutral_source_fight_hp": 12008,
+      "planned_neutral_fight_hp": 12008,
+      "encounter_hp_multiplier": 1.0,
+      "hp_cap": 18000,
+      "primary_boss_count": 1,
+      "simultaneous": false,
+      "preserve_existing_vanilla_fight": false,
+      "health_bar": {
+        "mode": "shared_per_round",
+        "show_future": false,
+        "suppress_individual": true
+      },
+      "stages": [
+        {
+          "phase": "approach",
+          "trigger": "start",
+          "actors": [
+            {
+              "id": "ds1.crystal_golem",
+              "count": 2,
+              "required": true
+            },
+            {
+              "id": "ror2.greaterwisp",
+              "count": 1,
+              "required": true
+            }
+          ]
+        },
+        {
+          "phase": "boss",
+          "trigger": "previous_cleared",
+          "actors": [
+            {
+              "id": "mhw.xeno_jiiva",
+              "count": 1,
+              "required": true,
+              "offset": [
+                0,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      "preserve_source_successors_and_companions": true,
+      "encounter_attack_multiplier": 1.0,
+      "blockers": [],
+      "ready_for_compilation": true,
+      "runtime_enabled": false,
+      "notes": "Complete solo fight: adequate health/mechanics for this tier; preserve its own phases and helpers. Source game has no suitable ordinary imported wave actors: the listed native wildlife/horror approach is an explicit crossover, not invented MHW/Granny content."
+    }
+  ]
+}

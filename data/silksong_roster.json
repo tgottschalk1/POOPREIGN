@@ -1,0 +1,332 @@
+{
+  "source_game": "Hollow Knight: Silksong",
+  "method": "Original source scenes, PlayMaker FSMs, tk2d presentation, source damage and native 2D arena bridge",
+  "gameplay_testing": "owner",
+  "bosses": [
+    {
+      "key": "grand_mother_silk",
+      "name": "Grand Mother Silk",
+      "scene": "cradle_03",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          42.15,
+          133.4
+        ],
+        "player_data": {},
+        "bosses": [
+          "Silk Boss"
+        ],
+        "actors": [],
+        "start_events": [
+          {
+            "object": "Challenge Region",
+            "fsm": "Challenge",
+            "event": "INTERACT",
+            "after": 1.5
+          }
+        ],
+        "complete_state": {
+          "object": "Silk Boss",
+          "fsm": "Phase Control",
+          "state": "Disappear"
+        },
+        "scaling": {
+          "reference": "c7540",
+          "profile": "dreglord",
+          "phases": 3,
+          "source_hp": 1224
+        },
+        "notes": "First challenge in Cradle_03: the Lab sends INTERACT to the Challenge Region (as Hornet's challenge prompt) once the hero stands in it; Intro Sequence plays the cocoon beat/burst (Mecanim clip event FireEvent at 7.93 s), then Silk Boss rises, roars and the fight starts. Six HP pools (Phase Control: 100/192/240/110/242/340 = 1224) with the stagger and background-break sequence before P4. Completion: Phase Control reaches Disappear after Death Hit; the source's Bind/Needolin ending choice needs Hornet inputs and is not played."
+      }
+    },
+    {
+      "key": "last_judge",
+      "name": "Last Judge",
+      "scene": "coral_judge_arena",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          45.0,
+          24.4
+        ],
+        "player_data": {
+          "encounteredLastJudge": true
+        },
+        "bosses": [
+          "Last Judge"
+        ],
+        "actors": [],
+        "scaling": {
+          "reference": "c3910",
+          "profile": "smelter",
+          "phases": 3,
+          "source_hp": 720
+        },
+        "notes": "Refight path (encounteredLastJudge): Boss Scene sends REFIGHT once the hero is in Refight Range (Silksong CheckAlertRangeByName). Floor y=23 between x=32..62.",
+        "frame": [
+          52.03,
+          35.54
+        ]
+      }
+    },
+    {
+      "key": "seth",
+      "name": "Seth",
+      "scene": "shellwood_22",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          104.0,
+          6.2
+        ],
+        "player_data": {
+          "encounteredSeth": true
+        },
+        "actors": [
+          "seth"
+        ],
+        "notes": "Refight path (encounteredSeth): Set Refight moves Battle Range to local x=4; entering it wakes Seth. Arena: Flower Gate vine wall (x=72.24) to the corridor terrain wall (x=158.98); Seth ranges x=74..139 in simulated fights, so the native camera follows horizontally.",
+        "frame": [
+          115.61,
+          86.74
+        ],
+        "bosses": [
+          "Seth"
+        ],
+        "scaling": {
+          "reference": "c7720",
+          "profile": "smelter",
+          "phases": 3,
+          "source_hp": 1185
+        }
+      }
+    },
+    {
+      "key": "trobbio",
+      "name": "Trobbio",
+      "scene": "library_13",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          74.0,
+          14.4
+        ],
+        "player_data": {
+          "encounteredTrobbio": true
+        },
+        "bosses": [
+          "Trobbio"
+        ],
+        "actors": [
+          "trobbio"
+        ],
+        "frame": [
+          74.0,
+          29.9
+        ],
+        "complete_state": {
+          "object": "Trobbio",
+          "fsm": "Control",
+          "state": "Faked Death"
+        },
+        "scaling": {
+          "reference": "c7540",
+          "profile": "libra",
+          "phases": 2,
+          "source_hp": 700
+        },
+        "notes": "Refight path (encounteredTrobbio): Quick Entrance once the hero enters Start Range (x=62..86.6). A TestGameObjectActivator picks the normal Trobbio scene over Tormented Trobbio. His defeat is a staged collapse (HP stays near 0, never isDead), so completion uses Control reaching Faked Death. Arena between the battle gates (x=59..89)."
+      }
+    },
+    {
+      "key": "moorwing",
+      "name": "Moorwing",
+      "scene": "greymoor_05",
+      "additive_scenes": [
+        "greymoor_05_boss"
+      ],
+      "fight": {
+        "hero": [
+          50.0,
+          5.4
+        ],
+        "player_data": {
+          "encounteredVampireGnatBoss": true,
+          "VampireGnatBossInAltLoc": true
+        },
+        "bosses": [
+          "Vampire Gnat"
+        ],
+        "actors": [],
+        "frame": [
+          48.0,
+          32.02
+        ],
+        "scaling": {
+          "reference": "c7720",
+          "profile": "artorias",
+          "phases": 2,
+          "source_hp": 600
+        },
+        "notes": "Refight path: VampireGnatBossInAltLoc makes Greymoor_05 Scene Control take its Boss branch (loads Greymoor_05_boss, switches the farmer enemies off); encounteredVampireGnatBoss skips the roost intro. Fight Start Range (x=39..62.5) sends BATTLE START. Arena floor x=32..64 at y=4.01. Completion: Vampire Gnat isDead (scene then runs Clear Out Scene)."
+      }
+    },
+    {
+      "key": "widow",
+      "name": "Widow",
+      "scene": "belltown_shrine",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          50.0,
+          8.45
+        ],
+        "player_data": {
+          "encounteredSpinner": true
+        },
+        "bosses": [
+          "Spinner Boss"
+        ],
+        "actors": [],
+        "scaling": {
+          "reference": "c7720",
+          "profile": "artorias",
+          "phases": 2,
+          "source_hp": 360
+        },
+        "notes": "Refight path (encounteredSpinner): the Boss Scene starts the battle once the hero stands below y=9.8. A TestGameObjectActivator selects the Normal World variant (blackThreadWorld false). The Bind finisher (ListenForCast) cannot be performed natively; the fight completes when SetIsDead fires at the death stagger."
+      }
+    },
+    {
+      "key": "savage_beastfly",
+      "name": "Savage Beastfly",
+      "scene": "bone_east_08",
+      "additive_scenes": [
+        "bone_east_08_boss_beastfly"
+      ],
+      "fight": {
+        "hero": [
+          80.8,
+          6.9
+        ],
+        "player_data": {
+          "defeatedSongGolem": true,
+          "encounteredSongGolem": true
+        },
+        "bosses": [
+          "Bone Flyer Giant"
+        ],
+        "actors": [],
+        "frame": [
+          80.75,
+          23.14
+        ],
+        "scaling": {
+          "reference": "c7720",
+          "profile": "smelter",
+          "phases": 3,
+          "source_hp": 650
+        },
+        "notes": "Rematch in the Song Golem lava arena (Bone_East_08 + Bone_East_08_boss_beastfly, loaded during its hunt quest after the Golem is beaten: defeatedSongGolem). Beastfly States (TestGameObjectActivator) keeps the Active boss; it bursts from the lava and fights over six breakable Song Golem floor plates (x=69.2..92.3, top y=5.5). Phases at 80%/45% HP, stun after 10 stun-damage. Its 'FSM' death control only allows death inside x=70.6..91.05 (special death outside), so a further hit finishes it. Completion: Bone Flyer Giant isDead."
+      }
+    },
+    {
+      "key": "cogwork_dancers",
+      "name": "Cogwork Dancers",
+      "scene": "cog_dancers",
+      "additive_scenes": [
+        "cog_dancers_boss"
+      ],
+      "fight": {
+        "hero": [
+          40.0,
+          4.4
+        ],
+        "player_data": {},
+        "bosses": [
+          "Dancer A",
+          "Dancer B"
+        ],
+        "actors": [
+          "dancer control"
+        ],
+        "complete_state": {
+          "object": "Dancer Control",
+          "fsm": "Control",
+          "state": "End"
+        },
+        "scaling": {
+          "reference": "c7620",
+          "profile": "balancers",
+          "phases": 1,
+          "source_hp": 810,
+          "notes": "Duo; Dancer Control sets both to Phase 1-4 HP 190/220/220/180."
+        },
+        "notes": "Dancer Control wakes on entering Start Range (x=36.9..42.9). Battle gates at x=27 and 53. HP is parked at 99999 for the finale, so completion uses Dancer Control/Control reaching End."
+      }
+    },
+    {
+      "key": "karmelita",
+      "name": "Carmelita",
+      "scene": "memory_ant_queen",
+      "additive_scenes": [],
+      "owner_name": "Karmelita",
+      "fight": {
+        "hero": [
+          147.0,
+          19.0
+        ],
+        "player_data": {},
+        "bosses": [
+          "Hunter Queen Boss"
+        ],
+        "actors": [],
+        "start_events": [
+          {
+            "object": "Challenge Region",
+            "fsm": "Challenge",
+            "event": "INTERACT",
+            "after": 1.5
+          }
+        ],
+        "notes": "Karmelita dances in the background until Hornet accepts the challenge at the Challenge Region (an interaction the native player cannot perform); the runtime sends INTERACT 1.5 s after arrival. Four add waves (Bone Hunters, flyers, Fly Chiefs) run through the ported BattleScene first; Karmelita drops in on BATTLE END.",
+        "scaling": {
+          "reference": "c7720",
+          "profile": "smelter",
+          "phases": 3,
+          "source_hp": 1500
+        }
+      }
+    },
+    {
+      "key": "lost_lace",
+      "name": "Lost Lace",
+      "scene": "abyss_cocoon",
+      "additive_scenes": [],
+      "fight": {
+        "hero": [
+          28.0,
+          6.5
+        ],
+        "player_data": {
+          "EncounteredLostLace": true
+        },
+        "bosses": [
+          "Lost Lace Boss"
+        ],
+        "actors": [
+          "boss control"
+        ],
+        "notes": "Refight path (EncounteredLostLace): Intro Control waits for the entry gate; entering from the Lab is treated as starting in the scene, so Lace re-emerges after 1 s. Teleports target the hero within x=6..51 (Arena L/R 0..57).",
+        "scaling": {
+          "reference": "c7720",
+          "profile": "dreglord",
+          "phases": 3,
+          "source_hp": 1800,
+          "notes": "Final boss: duelist with tendril/abyss phases; Dreglord fight budget like Absolute Radiance."
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "valheim.deathsquito",
+  "display_name": "Deathsquito",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8610",
+    "npc_param": 68610000,
+    "think_param": 68610000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Deathsquito",
+  "test_arena": {
+    "spawn_distance_m": 10.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Deathsquito/Deathsquito.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 25,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 405
+      }
+    ]
+  },
+  "notes": "Valheim Deathsquito: the game's own model, textures and clips (5, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

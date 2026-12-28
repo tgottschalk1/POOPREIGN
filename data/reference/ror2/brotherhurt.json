@@ -1,0 +1,1098 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 4,
+    "base_acceleration": 45,
+    "moving_fraction": 0.117,
+    "speed_median": 3.988,
+    "speed_p90": 4.0,
+    "speed_max": 4.027,
+    "speed_mean_moving": 3.844,
+    "locomotion_speed_mean": 3.882,
+    "locomotion_seconds": 4.3,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 1.286,
+    "turn_rate_max_deg_s": 393.314,
+    "model_vs_body_horizontal_max": 0.096,
+    "model_above_foot_median": -0.095,
+    "lockon_vs_body_horizontal_median": 2.181,
+    "locomotion_clips": [
+     "BrotherArmature|Hurt, WalkForward",
+     "BrotherArmature|aimPitch",
+     "BrotherArmature|aimYaw",
+     "BrotherArmature|Hurt, Idle Loop",
+     "BrotherArmature|Hurt, FireLunarShardForward",
+     "BrotherArmature|Hurt, FireLunarShardLeft"
+    ],
+    "walkSpeed_param_median": 4.0,
+    "base_layer_speed_median": 0.48,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BrotherArmature|Hurt, WalkForward"
+    ],
+    "recorded_seconds": 48.15,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 9.13,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.421,
+    "distance_min": 2.421,
+    "height_above_target_median": 3.636
+   },
+   "ai_timeline": [
+    {
+     "t": 0.47,
+     "driver": "Shoot",
+     "dist": 20.34
+    },
+    {
+     "t": 13.54,
+     "driver": "Walk",
+     "dist": 18.57
+    },
+    {
+     "t": 18.02,
+     "driver": "Shoot",
+     "dist": 4.37
+    },
+    {
+     "t": 19.76,
+     "driver": "Walk",
+     "dist": 4.37
+    },
+    {
+     "t": 24.31,
+     "driver": "Shoot",
+     "dist": 4.37
+    },
+    {
+     "t": 26.02,
+     "driver": "Walk",
+     "dist": 4.37
+    },
+    {
+     "t": 30.45,
+     "driver": "Shoot",
+     "dist": 4.37
+    },
+    {
+     "t": 32.0,
+     "driver": "Walk",
+     "dist": 4.37
+    },
+    {
+     "t": 36.52,
+     "driver": "Shoot",
+     "dist": 4.37
+    },
+    {
+     "t": 38.22,
+     "driver": "Walk",
+     "dist": 4.37
+    },
+    {
+     "t": 42.66,
+     "driver": "Shoot",
+     "dist": 4.37
+    },
+    {
+     "t": 44.19,
+     "driver": "Walk",
+     "dist": 4.37
+    }
+   ],
+   "damage_events_to_player": 12
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 4,
+    "base_acceleration": 45,
+    "moving_fraction": 0.698,
+    "speed_median": 3.985,
+    "speed_p90": 4.0,
+    "speed_max": 4.023,
+    "speed_mean_moving": 3.882,
+    "locomotion_speed_mean": 3.875,
+    "locomotion_seconds": 21.04,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 174.051,
+    "turn_rate_max_deg_s": 401.656,
+    "model_vs_body_horizontal_max": 0.099,
+    "model_above_foot_median": -0.095,
+    "lockon_vs_body_horizontal_median": 2.141,
+    "locomotion_clips": [
+     "BrotherArmature|Hurt, WalkForward",
+     "BrotherArmature|aimPitch",
+     "BrotherArmature|aimYaw",
+     "BrotherArmature|Hurt, Idle Loop",
+     "BrotherArmature|Hurt, FireLunarShardLeft",
+     "BrotherArmature|Hurt, FireLunarShardForward"
+    ],
+    "walkSpeed_param_median": 4.0,
+    "base_layer_speed_median": 0.48,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BrotherArmature|Hurt, WalkForward"
+    ],
+    "recorded_seconds": 40.13,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 9.13,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 12.649,
+    "distance_min": 2.392,
+    "height_above_target_median": 3.482
+   },
+   "ai_timeline": [
+    {
+     "t": 0.52,
+     "driver": "Shoot",
+     "dist": 20.33
+    },
+    {
+     "t": 13.65,
+     "driver": "Walk",
+     "dist": 14.72
+    },
+    {
+     "t": 18.06,
+     "driver": "Shoot",
+     "dist": 5.12
+    },
+    {
+     "t": 19.77,
+     "driver": "Walk",
+     "dist": 11.11
+    },
+    {
+     "t": 24.36,
+     "driver": "Shoot",
+     "dist": 17.67
+    },
+    {
+     "t": 26.12,
+     "driver": "Walk",
+     "dist": 14.41
+    },
+    {
+     "t": 30.57,
+     "driver": "Shoot",
+     "dist": 5.15
+    },
+    {
+     "t": 32.33,
+     "driver": "Walk",
+     "dist": 10.48
+    },
+    {
+     "t": 36.81,
+     "driver": "Shoot",
+     "dist": 13.55
+    },
+    {
+     "t": 38.35,
+     "driver": "Walk",
+     "dist": 13.8
+    }
+   ],
+   "damage_events_to_player": 19
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 4,
+    "base_acceleration": 45,
+    "moving_fraction": 0.691,
+    "speed_median": 3.984,
+    "speed_p90": 4.0,
+    "speed_max": 4.023,
+    "speed_mean_moving": 3.705,
+    "locomotion_speed_mean": 3.753,
+    "locomotion_seconds": 20.93,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 194.026,
+    "turn_rate_max_deg_s": 417.288,
+    "model_vs_body_horizontal_max": 0.11,
+    "model_above_foot_median": -0.095,
+    "lockon_vs_body_horizontal_median": 2.138,
+    "locomotion_clips": [
+     "BrotherArmature|Hurt, WalkForward",
+     "BrotherArmature|aimPitch",
+     "BrotherArmature|aimYaw",
+     "BrotherArmature|Hurt, Idle Loop",
+     "BrotherArmature|Hurt, FireLunarShardForward",
+     "BrotherArmature|Hurt, FireLunarShardRight"
+    ],
+    "walkSpeed_param_median": 4.0,
+    "base_layer_speed_median": 0.48,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "BrotherArmature|Hurt, WalkForward"
+    ],
+    "recorded_seconds": 40.13,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 9.13,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 9.66,
+    "distance_min": 0.25,
+    "height_above_target_median": 3.502
+   },
+   "ai_timeline": [
+    {
+     "t": 0.5,
+     "driver": "Shoot",
+     "dist": 20.33
+    },
+    {
+     "t": 13.55,
+     "driver": "Walk",
+     "dist": 23.88
+    },
+    {
+     "t": 18.19,
+     "driver": "Shoot",
+     "dist": 4.31
+    },
+    {
+     "t": 19.93,
+     "driver": "Walk",
+     "dist": 5.17
+    },
+    {
+     "t": 24.48,
+     "driver": "Shoot",
+     "dist": 8.87
+    },
+    {
+     "t": 26.22,
+     "driver": "Walk",
+     "dist": 71.97
+    },
+    {
+     "t": 30.86,
+     "driver": "Shoot",
+     "dist": 13.09
+    },
+    {
+     "t": 32.59,
+     "driver": "Walk",
+     "dist": 4.58
+    },
+    {
+     "t": 37.04,
+     "driver": "Shoot",
+     "dist": 4.48
+    },
+    {
+     "t": 38.6,
+     "driver": "Walk",
+     "dist": 14.31
+    }
+   ],
+   "damage_events_to_player": 9
+  }
+ },
+ "body": "BrotherHurtBody",
+ "master": "BrotherHurtMaster",
+ "ai_drivers": [
+  {
+   "name": "SlamGround",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 180,
+   "movementType": "Stop",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Shoot",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Walk",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 360,
+  "fullVision": true,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "SprintShootShards",
+   "state": "EntityStates.BrotherMonster.Weapon.FireLunarShardsHurt",
+   "machine": "Weapon",
+   "recharge": 6,
+   "maxStock": 12
+  },
+  {
+   "slot": "Secondary",
+   "skill": "",
+   "state": "EntityStates.BrotherMonster.FistSlam",
+   "machine": "Body",
+   "recharge": 8,
+   "maxStock": 1
+  },
+  {
+   "slot": "Utility",
+   "skill": "",
+   "state": "EntityStates.BrotherMonster.SlideIntroState",
+   "machine": "Body",
+   "recharge": 3,
+   "maxStock": 2
+  },
+  {
+   "slot": "Special",
+   "skill": "SkyLeap",
+   "state": "EntityStates.BrotherMonster.EnterSkyLeap",
+   "machine": "Body",
+   "recharge": 30,
+   "maxStock": 5
+  }
+ ],
+ "direction": {
+  "turnSpeed": 270,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlBrother"
+ },
+ "hit_boxes": [
+  {
+   "group": "Weapon",
+   "boxes": [
+    {
+     "name": "Hitbox, Weapon",
+     "path": "BrotherArmature/ROOT/2HWeaponBase/2HWeaponBendy.1/2HWeaponBendy.2/2HWeaponBendy.3/2HWeaponBendy.4/2HWeaponBendy.5/2HWeaponBendy.6/2HWeaponBendy.7/Hitbox, Weapon",
+     "local": [
+      -4.3841,
+      3.9746,
+      7.2594
+     ],
+     "scale": [
+      6.7222,
+      10.1409,
+      4.2765
+     ]
+    }
+   ]
+  },
+  {
+   "group": "WeaponBig",
+   "boxes": [
+    {
+     "name": "Hitbox, WeaponBig",
+     "path": "Hitbox, WeaponBig",
+     "local": [
+      3.6657,
+      4.528,
+      2.0582
+     ],
+     "scale": [
+      4.9981,
+      17.7076,
+      12.2917
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox, Calf",
+   "path": "BrotherArmature/ROOT/base/pelvis/thigh.l/calf.l/Hurtbox, Calf",
+   "bullseye": false,
+   "local": [
+    1.2435,
+    -2.4445,
+    1.6202
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.1,
+   "h": 0.78,
+   "dir": 1,
+   "c": [
+    0,
+    0.22,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Thigh",
+   "path": "BrotherArmature/ROOT/base/pelvis/thigh.l/Hurtbox, Thigh",
+   "bullseye": false,
+   "local": [
+    -0.1317,
+    -1.2216,
+    0.8647
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.13,
+   "h": 0.65,
+   "dir": 1,
+   "c": [
+    0,
+    0.19,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Calf",
+   "path": "BrotherArmature/ROOT/base/pelvis/thigh.r/calf.r/Hurtbox, Calf",
+   "bullseye": false,
+   "local": [
+    -0.5411,
+    -2.931,
+    -1.2361
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.1,
+   "h": 0.78,
+   "dir": 1,
+   "c": [
+    0,
+    0.22,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Thigh",
+   "path": "BrotherArmature/ROOT/base/pelvis/thigh.r/Hurtbox, Thigh",
+   "bullseye": false,
+   "local": [
+    -0.297,
+    -1.2065,
+    -0.2749
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.13,
+   "h": 0.65,
+   "dir": 1,
+   "c": [
+    0,
+    0.19,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BrotherArmature/ROOT/base/pelvis/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0922,
+    -0.9259,
+    0.2778
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.15,
+   "h": 0.47,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Hand",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/hand.l/Hurtbox, Hand",
+   "bullseye": false,
+   "local": [
+    1.255,
+    -1.7751,
+    0.9952
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.26,
+   "dir": 1,
+   "c": [
+    0,
+    0.09,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Lower Arm",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/Hurtbox, Lower Arm",
+   "bullseye": false,
+   "local": [
+    0.5367,
+    -0.5231,
+    0.7576
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Upper Arm",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/Hurtbox, Upper Arm",
+   "bullseye": false,
+   "local": [
+    1.1517,
+    0.9046,
+    0.9354
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Hand",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/hand.r/Hurtbox, Hand",
+   "bullseye": false,
+   "local": [
+    0.242,
+    -1.5024,
+    -1.3225
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.26,
+   "dir": 1,
+   "c": [
+    0,
+    0.09,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Lower Arm",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/Hurtbox, Lower Arm",
+   "bullseye": false,
+   "local": [
+    -0.2552,
+    -0.1308,
+    -1.4286
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Upper Arm",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/Hurtbox, Upper Arm",
+   "bullseye": false,
+   "local": [
+    0.1553,
+    1.2275,
+    -0.7691
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.08,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox, Head",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/neck/head/Hurtbox, Head",
+   "bullseye": true,
+   "local": [
+    1.7113,
+    1.6298,
+    -0.4234
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.11,
+   "h": 0.69,
+   "dir": 0,
+   "c": [
+    0,
+    0.09,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BrotherArmature/ROOT/base/stomach/chest/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.608,
+    0.9038,
+    0.0738
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.21,
+   "h": 0.68,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "BrotherArmature/ROOT/base/stomach/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0756,
+    -0.0223,
+    0.3097
+   ],
+   "scale": [
+    4,
+    4,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.15,
+   "h": 0.47,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox, Head",
+ "states": {
+  "Body/SpellChannelState": {
+   "state": "EntityStates.BrotherMonster.SpellChannelState",
+   "count": 1,
+   "duration_median": 1.02,
+   "events": {
+    "fx:ItemStealEndMuzzleflash": {
+     "t_median": 0.51,
+     "per_run": 2.0
+    },
+    "anim:Body,887586000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_moonBrother_phase4_itemSuck_start": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:SpellChannel": {
+     "t_median": 0.016,
+     "per_run": 2.0
+    },
+    "attach:FX": {
+     "t_median": 0.016,
+     "per_run": 2.0
+    },
+    "attach:Item Colored": {
+     "t_median": 0.016,
+     "per_run": 6.0
+    },
+    "attach:Vaccuum Particles": {
+     "t_median": 0.016,
+     "per_run": 10.0
+    },
+    "attach:CoreParticles": {
+     "t_median": 0.016,
+     "per_run": 12.0
+    },
+    "sound:Play_moonBrother_idle_VO": {
+     "t_median": 0.133,
+     "per_run": 1.0
+    },
+    "sound:Play_moonBrother_phase4_itemSuck_end": {
+     "t_median": 1.02,
+     "per_run": 1.0
+    },
+    "anim:0,1945605000,-175772900": {
+     "t_median": 1.02,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 0.002,
+   "facing_error_during_p90_deg": 0.002,
+   "aim_error_during_median_deg": 0.778,
+   "fields": {
+    "channelEffectInstance": "ItemStealChargeFX(Clone)",
+    "spellChannelChildTransform": "SpellChannel",
+    "itemStealController": "ItemStealController(Clone)",
+    "hammerRendererObject": "BrotherHammerConcrete",
+    "attackSpeedStat": 1,
+    "damageStat": 3,
+    "critStat": 0,
+    "moveSpeedStat": 4
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 0.0,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "BrotherArmature|SpellChannelEnter"
+     ],
+     [
+      0.016,
+      "BrotherArmature|Spell, ChannelLoop"
+     ]
+    ]
+   },
+   "first_hit": null
+  },
+  "Body/SpellChannelExitState": {
+   "state": "EntityStates.BrotherMonster.SpellChannelExitState",
+   "count": 1,
+   "duration_median": 5.016,
+   "events": {
+    "sound:Play_moonBrother_phase4_itemSuck_end": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:0,1945605000,-175772900": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:ItemStealEndMuzzleflash": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:SpellChannel": {
+     "t_median": 0.016,
+     "per_run": 1.0
+    },
+    "attach:FX": {
+     "t_median": 0.016,
+     "per_run": 1.0
+    },
+    "attach:Item Colored": {
+     "t_median": 0.016,
+     "per_run": 3.0
+    },
+    "attach:Vaccuum Particles": {
+     "t_median": 0.016,
+     "per_run": 4.0
+    },
+    "attach:CoreParticles": {
+     "t_median": 0.016,
+     "per_run": 6.0
+    },
+    "attach:BrotherSwing1, Kickup_000": {
+     "t_median": 0.133,
+     "per_run": 5.0
+    },
+    "attach:BrotherSwing1, Kickup_001": {
+     "t_median": 0.133,
+     "per_run": 5.0
+    },
+    "sound:Play_moonBrother_phase4_step": {
+     "t_median": 0.351,
+     "per_run": 3.0
+    },
+    "sound:Play_moonBrother_idle_VO": {
+     "t_median": 2.826,
+     "per_run": 1.0
+    },
+    "projectile:LunarShardProjectile": {
+     "t_median": 5.016,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,1997477000": {
+     "t_median": 5.016,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Override,1997477000": {
+     "t_median": 5.016,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashLunarShard": {
+     "t_median": 5.016,
+     "per_run": 1.0
+    },
+    "sound:Play_moonBrother_m1_laser_shoot": {
+     "t_median": 5.016,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 0.002,
+   "facing_error_during_p90_deg": 0.002,
+   "aim_error_during_median_deg": 0.778,
+   "fields": {
+    "itemStealController": "ItemStealController(Clone)",
+    "hammerRendererObject": "BrotherHammerConcrete",
+    "attackSpeedStat": 1,
+    "damageStat": 3,
+    "critStat": 0,
+    "moveSpeedStat": 4
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 0.785,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 5.016
+  },
+  "Weapon/FireLunarShardsHurt": {
+   "state": "EntityStates.BrotherMonster.Weapon.FireLunarShardsHurt",
+   "count": 72,
+   "duration_median": 0.117,
+   "events": {
+    "projectile:LunarShardProjectile": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,1997477000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Override,1997477000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashLunarShard": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_moonBrother_m1_laser_shoot": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:MuzzleLeft": {
+     "t_median": 0.017,
+     "per_run": 0.03
+    },
+    "attach:MuzzleflashLunarShard_000": {
+     "t_median": 0.017,
+     "per_run": 0.04
+    },
+    "blast:r2": {
+     "t_median": 0.034,
+     "per_run": 1.0
+    },
+    "attach:MuzzleflashLunarShard_001": {
+     "t_median": 0.017,
+     "per_run": 0.04
+    },
+    "sound:Play_moonBrother_phase4_step": {
+     "t_median": 0.075,
+     "per_run": 0.11
+    },
+    "damage_to_player": {
+     "t_median": 0.034,
+     "per_run": 0.17
+    }
+   },
+   "facing_error_entry_median_deg": 0.008,
+   "facing_error_during_p90_deg": 17.617,
+   "aim_error_during_median_deg": 6.021,
+   "fields": {
+    "damageCoefficient": 0.05,
+    "maxSpread": 0.5,
+    "spreadYawScale": 1,
+    "spreadPitchScale": 1,
+    "duration": 0.11,
+    "attackSpeedStat": 1,
+    "damageStat": 3,
+    "critStat": 0,
+    "moveSpeedStat": 4
+   },
+   "displacement_median": 0.0,
+   "displacement_dir_vs_facing_median_deg": -5.574,
+   "turn_during_median_deg": 0.012,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.0
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "LunarShardProjectile": {
+   "count": 60,
+   "speed_median": 115.37,
+   "lifetime_median": 0.084,
+   "ghost": "LunarShardGhost",
+   "components": [
+    "NetworkIdentity",
+    "TeamFilter",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileTargetComponent",
+    "ProjectileSteerTowardTarget",
+    "ProjectileDirectionalTargetFinder",
+    "ProjectileImpactExplosion",
+    "ProjectileSimple",
+    "ProjectileDamage"
+   ]
+  }
+ },
+ "effects": {
+  "ItemStealEndMuzzleflash": 6,
+  "MuzzleflashLunarShard": 192
+ },
+ "attached_effects": {
+  "SpellChannel": 9,
+  "FX": 9,
+  "Item Colored": 27,
+  "Vaccuum Particles": 42,
+  "CoreParticles": 54,
+  "BrotherSwing1, Kickup_000": 10,
+  "BrotherSwing1, Kickup_001": 10,
+  "MuzzleLeft": 6,
+  "MuzzleflashLunarShard_000": 3,
+  "MuzzleflashLunarShard_001": 3,
+  "MuzzleflashLunarShard_002": 3,
+  "MuzzleflashLunarShard_003": 3,
+  "BrotherSwing1, Kickup_002": 5,
+  "BrotherSwing1, Kickup_003": 5,
+  "MuzzleflashLunarShard_004": 3,
+  "MuzzleflashLunarShard_005": 3
+ }
+}

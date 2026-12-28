@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Valheim reference lab plugin (BepInEx 5, Unity 6 Mono). References resolve from the lab copy (setup_vhlab.py). -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>VhRefLab</AssemblyName>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>CS0436;CS1701;CS1702</NoWarn>
+    <ValheimManaged Condition="'$(VALHEIM_MANAGED)' != ''">$(VALHEIM_MANAGED)\</ValheimManaged>
+    <ValheimManaged Condition="'$(VALHEIM_MANAGED)' == ''">C:\GameMashups\ValheimRefLab\game\valheim_Data\Managed\</ValheimManaged>
+    <BepInExCore Condition="'$(BEPINEX_CORE)' != ''">$(BEPINEX_CORE)\</BepInExCore>
+    <BepInExCore Condition="'$(BEPINEX_CORE)' == ''">C:\GameMashups\ValheimRefLab\game\BepInEx\core\</BepInExCore>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BepInExCore)BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExCore)0Harmony.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.AssetBundleModule.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.JSONSerializeModule.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(ValheimManaged)assembly_valheim.dll" Private="false" />
+  </ItemGroup>
+</Project>

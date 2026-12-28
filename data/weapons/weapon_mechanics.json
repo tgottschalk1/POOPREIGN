@@ -1,0 +1,102 @@
+{
+ "comment": "State the MHW weapons carry between moves (runner: src/lab/mhw_weapon.cpp Mech*). Values marked 'param' are MHW's own wpNN_param (tools/mhw/reflab/dump_params.py), 'lab' were measured with hmem.py on 2026-12-22, 'estimate' still needs a measurement.",
+ "mhw_ls": {
+  "kind": "spirit",
+  "source": {
+   "cost": "param + lab",
+   "aura_mult": "param",
+   "aura_s": "param",
+   "aura_grace_s": "lab",
+   "gain": "lab: 85, 79, 80; estimate: gain_default",
+   "drain_step": "param",
+   "drain_every_s": "lab, about 4 s after the last move",
+   "roundslash": "lab: a hit empties the gauge and raises the aura",
+   "foresight": "estimate: takes the whole gauge, a hit opens the free Roundslash"
+  },
+  "cost": {
+   "11": 0.15,
+   "67": 0.15,
+   "68": 0.2,
+   "69": 0.25
+  },
+  "gain": {
+   "85": 0.195,
+   "79": 0.06,
+   "80": 0.06
+  },
+  "gain_default": 0.1,
+  "no_gain": [
+   11,
+   67,
+   68,
+   69,
+   70,
+   71,
+   72,
+   86,
+   87
+  ],
+  "drain_step": 0.05,
+  "drain_every_s": 4.0,
+  "aura_mult": [
+   1.0,
+   1.05,
+   1.1,
+   1.2
+  ],
+  "aura_s": [
+   0,
+   195,
+   135,
+   60
+  ],
+  "aura_grace_s": 10,
+  "raise": 69,
+  "foresight": 86
+ },
+ "mhw_hammer": {
+  "kind": "charge",
+  "source": {
+   "charge_actions": "lab: 11 start (0.6 s), 88 hold",
+   "level_s": "lab, from the start of the hold clip 133: II between 0.90 and 1.07 s, III between 1.80 and 1.90 s",
+   "power_mult": "param 1.07 (unverified field)"
+  },
+  "charge_actions": [
+   11,
+   88
+  ],
+  "level_s": [
+   0,
+   0.97,
+   1.87
+  ],
+  "power_charge": 126,
+  "power_mult": 1.07,
+  "clock_role": "m133"
+ },
+ "guard": {
+  "comment": "Shield up on Sword and Shield, Lance, Gunlance, Charge Blade. Estimates: the cut (90 %) and no stagger; MHW's guard levels, stamina cost and knockback are not modelled.",
+  "effect": 66990700
+ },
+ "mhw_db": {
+  "kind": "demon",
+  "source": {
+   "enter/leave": "lab: 11 (0.9 s), 98 (0.53 s)",
+   "archdemon_actions": "FSM",
+   "rates": "estimate: stamina, gauge gain, drain and cost"
+  },
+  "enter": 11,
+  "leave": [
+   98,
+   99
+  ],
+  "archdemon_actions": [
+   90,
+   94
+  ],
+  "stamina_per_s": 0.04,
+  "gauge_per_hit": 0.05,
+  "gauge_drain_per_s": 0.01,
+  "gauge_per_archdemon_move": 0.1
+ }
+}

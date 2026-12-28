@@ -1,0 +1,192 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign. Projectiles: source physics/damage on the 10301000 emitter with resident effects - Poisonous Mist 440661 breath (source poison 5521 dropped), Lightning Spear 525502/525503 bolts (aimed; source homing kept), Ancient Dragonbolt burst 300173 for the 18-way radial ground shockwave chain 34716-34720.",
+  "name": "Sanctuary Guardian",
+  "npc_id": 95260000,
+  "think_id": 95260000,
+  "donor_think": 46000000,
+  "behavior_variation": 95260,
+  "atk_base": 9526000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1024,
+  "poise": 90,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "34710": {
+      "id": 95260000,
+      "donor_bullet": 10301000,
+      "attack_id": 95260000,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 440661,
+      "sfx_hit": -1
+    },
+    "34711": {
+      "id": 95260100,
+      "donor_bullet": 10301000,
+      "attack_id": 95260100,
+      "donor_attack": 4600350
+    },
+    "34712": {
+      "id": 95260200,
+      "donor_bullet": 10301000,
+      "attack_id": 95260200,
+      "donor_attack": 4600350
+    },
+    "34713": {
+      "id": 95260300,
+      "donor_bullet": 10301000,
+      "attack_id": 95260300,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34714": {
+      "id": 95260400,
+      "donor_bullet": 10301000,
+      "attack_id": 95260400,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34715": {
+      "id": 95260500,
+      "donor_bullet": 10301000,
+      "attack_id": 95260500,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34716": {
+      "id": 95260600,
+      "donor_bullet": 10301000,
+      "attack_id": 95260600,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 300173
+    },
+    "34717": {
+      "id": 95260700,
+      "donor_bullet": 10301000,
+      "attack_id": 95260700,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 300173
+    },
+    "34718": {
+      "id": 95260800,
+      "donor_bullet": 10301000,
+      "attack_id": 95260800,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 300173
+    },
+    "34719": {
+      "id": 95260900,
+      "donor_bullet": 10301000,
+      "attack_id": 95260900,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 300173
+    },
+    "34720": {
+      "id": 95261000,
+      "donor_bullet": 10301000,
+      "attack_id": 95261000,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 300173
+    },
+    "34721": {
+      "id": 95261100,
+      "donor_bullet": 10301000,
+      "attack_id": 95261100,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34722": {
+      "id": 95261200,
+      "donor_bullet": 10301000,
+      "attack_id": 95261200,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34723": {
+      "id": 95261300,
+      "donor_bullet": 10301000,
+      "attack_id": 95261300,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34724": {
+      "id": 95261400,
+      "donor_bullet": 10301000,
+      "attack_id": 95261400,
+      "donor_attack": 4600350
+    },
+    "34725": {
+      "id": 95261500,
+      "donor_bullet": 10301000,
+      "attack_id": 95261500,
+      "donor_attack": 4600350
+    },
+    "34726": {
+      "id": 95261600,
+      "donor_bullet": 10301000,
+      "attack_id": 95261600,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34727": {
+      "id": 95261700,
+      "donor_bullet": 10301000,
+      "attack_id": 95261700,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34728": {
+      "id": 95261800,
+      "donor_bullet": 10301000,
+      "attack_id": 95261800,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    },
+    "34729": {
+      "id": 95261900,
+      "donor_bullet": 10301000,
+      "attack_id": 95261900,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 525502,
+      "sfx_hit": 525503,
+      "homing": 360
+    }
+  }
+}

@@ -1,0 +1,1814 @@
+{
+ "comment": "MHW Great Sword in Nightreign (docs/MHW_GREATSWORD.md). motions: role -> [bank, motion]; bank 'wp00' = hm/wp/wp00 w00_00 (MHW's loaded bank 12), 'co00_00' = hm/common (bank 0). Sources: reference-lab recordings 2026-11-28 (extracted/mhw/hunter/lab_gs_session.jsonl: input -> MHW action class -> motion), wp00.col collision names on each motion's timeline (extracted/mhw/hunter/wp00_attacks.txt), loop flags / poses (sheets). 'guess' = not lab-confirmed yet.",
+ "anim_base": 700000,
+ "bank_offset": {
+  "wp00": 1000,
+  "co00_00": 0
+ },
+ "motions": {
+  "idle_drawn": {
+   "bank": "wp00",
+   "motion": 1,
+   "frames": 203
+  },
+  "walk_start": {
+   "bank": "wp00",
+   "motion": 14,
+   "frames": 26
+  },
+  "walk_drawn": {
+   "bank": "wp00",
+   "motion": 4,
+   "frames": 69
+  },
+  "walk_end": {
+   "bank": "wp00",
+   "motion": 15,
+   "frames": 47
+  },
+  "turn_left_90": {
+   "bank": "wp00",
+   "motion": 16,
+   "frames": 39
+  },
+  "turn_right_90": {
+   "bank": "wp00",
+   "motion": 18,
+   "frames": 39
+  },
+  "turn_left_180": {
+   "bank": "wp00",
+   "motion": 17,
+   "frames": 43
+  },
+  "turn_right_180": {
+   "bank": "wp00",
+   "motion": 19,
+   "frames": 43
+  },
+  "draw": {
+   "bank": "wp00",
+   "motion": 2,
+   "frames": 45
+  },
+  "sheathe": {
+   "bank": "wp00",
+   "motion": 3,
+   "frames": 74
+  },
+  "dodge": {
+   "bank": "wp00",
+   "motion": 11,
+   "frames": 94
+  },
+  "guard_start": {
+   "bank": "wp00",
+   "motion": 5,
+   "frames": 23
+  },
+  "guard": {
+   "bank": "wp00",
+   "motion": 6,
+   "loop": true,
+   "frames": 151
+  },
+  "guard_end": {
+   "bank": "wp00",
+   "motion": 7,
+   "frames": 33
+  },
+  "kick": {
+   "bank": "wp00",
+   "motion": 111,
+   "frames": 81
+  },
+  "link_kick_tackle": {
+   "bank": "wp00",
+   "motion": 149,
+   "frames": 19
+  },
+  "idle_to_charge": {
+   "bank": "wp00",
+   "motion": 124,
+   "frames": 47,
+   "free_s": 0.583
+  },
+  "charge_entry": {
+   "bank": "wp00",
+   "motion": 125,
+   "frames": 22
+  },
+  "charge": {
+   "bank": "wp00",
+   "motion": 144,
+   "frames": 53
+  },
+  "overcharge": {
+   "bank": "wp00",
+   "motion": 280,
+   "frames": 61
+  },
+  "vslash_tap": {
+   "bank": "wp00",
+   "motion": 128,
+   "from": 11,
+   "id": 702001,
+   "frames": 154,
+   "free_s": 1.783
+  },
+  "vslash_lv0": {
+   "bank": "wp00",
+   "motion": 128,
+   "frames": 165,
+   "free_s": 1.967
+  },
+  "vslash_lv1": {
+   "bank": "wp00",
+   "motion": 152,
+   "frames": 165,
+   "free_s": 1.967
+  },
+  "vslash_lv2": {
+   "bank": "wp00",
+   "motion": 153,
+   "frames": 165,
+   "free_s": 1.967
+  },
+  "vslash_lv3": {
+   "bank": "wp00",
+   "motion": 154,
+   "frames": 165,
+   "free_s": 1.967
+  },
+  "side_blow": {
+   "bank": "wp00",
+   "motion": 132,
+   "frames": 123,
+   "free_s": 1.517
+  },
+  "side_blow_from_jw": {
+   "bank": "wp00",
+   "motion": 132,
+   "from": 34,
+   "id": 702002,
+   "frames": 89,
+   "free_s": 0.95
+  },
+  "link_side_charge": {
+   "bank": "wp00",
+   "motion": 101,
+   "frames": 56
+  },
+  "link_vs_wide": {
+   "bank": "wp00",
+   "motion": 117,
+   "frames": 33
+  },
+  "link_vs_rising": {
+   "bank": "wp00",
+   "motion": 116,
+   "frames": 53
+  },
+  "link_vs_strong": {
+   "bank": "wp00",
+   "motion": 250,
+   "frames": 61
+  },
+  "link_wide_charge": {
+   "bank": "wp00",
+   "motion": 118,
+   "frames": 23
+  },
+  "link_wide_rising": {
+   "bank": "wp00",
+   "motion": 119,
+   "frames": 31
+  },
+  "link_rising_charge": {
+   "bank": "wp00",
+   "motion": 120,
+   "frames": 43
+  },
+  "link_rising_wide": {
+   "bank": "wp00",
+   "motion": 121,
+   "frames": 35
+  },
+  "wide_slash": {
+   "bank": "wp00",
+   "motion": 106,
+   "frames": 193,
+   "free_s": 1.733
+  },
+  "wide_from_vs": {
+   "bank": "wp00",
+   "motion": 106,
+   "from": 26,
+   "id": 702003,
+   "frames": 167,
+   "free_s": 1.3
+  },
+  "wide_from_rising": {
+   "bank": "wp00",
+   "motion": 106,
+   "from": 44,
+   "id": 702004,
+   "frames": 149,
+   "free_s": 1.0
+  },
+  "rising_slash": {
+   "bank": "wp00",
+   "motion": 107,
+   "frames": 297,
+   "free_s": 3.4
+  },
+  "rising_from_vs": {
+   "bank": "wp00",
+   "motion": 107,
+   "from": 64,
+   "id": 702005,
+   "frames": 233,
+   "free_s": 2.333
+  },
+  "tackle": {
+   "bank": "wp00",
+   "motion": 147,
+   "frames": 157,
+   "free_s": 1.5
+  },
+  "tackle_from_wide": {
+   "bank": "wp00",
+   "motion": 147,
+   "from": 5,
+   "id": 702006,
+   "frames": 152,
+   "free_s": 1.417
+  },
+  "tackle_from_roll": {
+   "bank": "wp00",
+   "motion": 147,
+   "from": 10,
+   "id": 702007,
+   "frames": 147,
+   "free_s": 1.333
+  },
+  "tackle_from_kick": {
+   "bank": "wp00",
+   "motion": 147,
+   "from": 16,
+   "id": 702008,
+   "frames": 141,
+   "free_s": 1.233
+  },
+  "jumping_wide": {
+   "bank": "wp00",
+   "motion": 148,
+   "frames": 211,
+   "free_s": 2.667
+  },
+  "link_jw_side": {
+   "bank": "wp00",
+   "motion": 110,
+   "frames": 23
+  },
+  "link_strong_charge": {
+   "bank": "wp00",
+   "motion": 251,
+   "frames": 55
+  },
+  "strong_charge": {
+   "bank": "wp00",
+   "motion": 145,
+   "frames": 53
+  },
+  "strong_overcharge": {
+   "bank": "wp00",
+   "motion": 283,
+   "frames": 61
+  },
+  "strong_vslash_lv1": {
+   "bank": "wp00",
+   "motion": 155,
+   "frames": 191,
+   "free_s": 2.217
+  },
+  "strong_vslash_lv2": {
+   "bank": "wp00",
+   "motion": 156,
+   "frames": 191,
+   "free_s": 2.217
+  },
+  "strong_vslash_lv3": {
+   "bank": "wp00",
+   "motion": 157,
+   "frames": 191,
+   "free_s": 2.217
+  },
+  "side_blow2": {
+   "bank": "wp00",
+   "motion": 269,
+   "frames": 123,
+   "free_s": 1.517
+  },
+  "link_side2_charge": {
+   "bank": "wp00",
+   "motion": 254,
+   "frames": 66
+  },
+  "strong_wide_lv1": {
+   "bank": "wp00",
+   "motion": 158,
+   "frames": 225
+  },
+  "strong_wide_lv2": {
+   "bank": "wp00",
+   "motion": 159,
+   "frames": 225
+  },
+  "strong_wide_lv3": {
+   "bank": "wp00",
+   "motion": 160,
+   "frames": 225
+  },
+  "link_strongwide_charge": {
+   "bank": "wp00",
+   "motion": 241,
+   "frames": 112
+  },
+  "link_strongwide_wide2": {
+   "bank": "wp00",
+   "motion": 142,
+   "frames": 43
+  },
+  "wide2": {
+   "bank": "wp00",
+   "motion": 270,
+   "frames": 193,
+   "free_s": 1.733
+  },
+  "wide2_from_sw": {
+   "bank": "wp00",
+   "motion": 270,
+   "from": 30,
+   "id": 702009,
+   "frames": 163,
+   "free_s": 1.233
+  },
+  "wide2_from_rising2": {
+   "bank": "wp00",
+   "motion": 270,
+   "from": 44,
+   "id": 702010,
+   "frames": 149,
+   "free_s": 1.0
+  },
+  "link_wide2_charge": {
+   "bank": "wp00",
+   "motion": 253,
+   "frames": 61
+  },
+  "rising2": {
+   "bank": "wp00",
+   "motion": 271,
+   "frames": 297,
+   "free_s": 3.4
+  },
+  "rising2_from_vs": {
+   "bank": "wp00",
+   "motion": 271,
+   "from": 64,
+   "id": 702011,
+   "frames": 233,
+   "free_s": 2.333
+  },
+  "link_rising2_charge": {
+   "bank": "wp00",
+   "motion": 252,
+   "frames": 90
+  },
+  "link_vs_tcs": {
+   "bank": "wp00",
+   "motion": 260,
+   "frames": 118
+  },
+  "link_tcs_charge": {
+   "bank": "wp00",
+   "motion": 261,
+   "frames": 62
+  },
+  "tcs_charge": {
+   "bank": "wp00",
+   "motion": 245,
+   "frames": 114
+  },
+  "tcs_overcharge": {
+   "bank": "wp00",
+   "motion": 286,
+   "frames": 61
+  },
+  "tcs_lv1": {
+   "bank": "wp00",
+   "motion": 146,
+   "frames": 366,
+   "free_s": 1.883
+  },
+  "tcs_lv2": {
+   "bank": "wp00",
+   "motion": 189,
+   "frames": 366,
+   "free_s": 1.883
+  },
+  "tcs_lv3": {
+   "bank": "wp00",
+   "motion": 190,
+   "frames": 366,
+   "free_s": 1.883
+  }
+ },
+ "attacks": {
+  "comment": "hit windows in MHW frames (60 fps) from the clip start, from each motion's own timeline (type 0x38FF82EA)",
+  "kick": [
+   [
+    12,
+    19
+   ]
+  ],
+  "vslash_tap": [
+   [
+    25.0,
+    35.0
+   ]
+  ],
+  "vslash_lv0": [
+   [
+    36.0,
+    46.0
+   ]
+  ],
+  "vslash_lv1": [
+   [
+    36.0,
+    46.0
+   ]
+  ],
+  "vslash_lv2": [
+   [
+    36.0,
+    46.0
+   ]
+  ],
+  "vslash_lv3": [
+   [
+    36.0,
+    46.0
+   ]
+  ],
+  "side_blow": [
+   [
+    36.0,
+    43.0
+   ]
+  ],
+  "side_blow_from_jw": [
+   [
+    2.0,
+    9.0
+   ]
+  ],
+  "wide_slash": [
+   [
+    52.0,
+    66.0
+   ]
+  ],
+  "wide_from_vs": [
+   [
+    26.0,
+    40.0
+   ]
+  ],
+  "wide_from_rising": [
+   [
+    8.0,
+    22.0
+   ]
+  ],
+  "rising_slash": [
+   [
+    80.0,
+    108.0
+   ]
+  ],
+  "rising_from_vs": [
+   [
+    16.0,
+    44.0
+   ]
+  ],
+  "tackle": [
+   [
+    18,
+    30
+   ]
+  ],
+  "tackle_from_wide": [
+   [
+    13,
+    25
+   ]
+  ],
+  "tackle_from_roll": [
+   [
+    8,
+    20
+   ]
+  ],
+  "tackle_from_kick": [
+   [
+    2,
+    14
+   ]
+  ],
+  "jumping_wide": [
+   [
+    47.0,
+    65.0
+   ]
+  ],
+  "strong_vslash_lv1": [
+   [
+    46.0,
+    55.0
+   ]
+  ],
+  "strong_vslash_lv2": [
+   [
+    46.0,
+    55.0
+   ]
+  ],
+  "strong_vslash_lv3": [
+   [
+    46.0,
+    55.0
+   ]
+  ],
+  "side_blow2": [
+   [
+    36.0,
+    43.0
+   ]
+  ],
+  "strong_wide_lv1": [
+   [
+    51.0,
+    72.0
+   ]
+  ],
+  "strong_wide_lv2": [
+   [
+    51.0,
+    72.0
+   ]
+  ],
+  "strong_wide_lv3": [
+   [
+    51.0,
+    72.0
+   ]
+  ],
+  "wide2": [
+   [
+    52.0,
+    66.0
+   ]
+  ],
+  "wide2_from_sw": [
+   [
+    22.0,
+    36.0
+   ]
+  ],
+  "wide2_from_rising2": [
+   [
+    8.0,
+    22.0
+   ]
+  ],
+  "rising2": [
+   [
+    80.0,
+    108.0
+   ]
+  ],
+  "rising2_from_vs": [
+   [
+    16.0,
+    44.0
+   ]
+  ],
+  "tcs_lv1": [
+   [
+    37,
+    43
+   ],
+   [
+    101,
+    113
+   ]
+  ],
+  "tcs_lv2": [
+   [
+    37,
+    43
+   ],
+   [
+    101,
+    113
+   ]
+  ],
+  "tcs_lv3": [
+   [
+    37,
+    43
+   ],
+   [
+    101,
+    113
+   ]
+  ]
+ },
+ "controls_mhw_pc_default": {
+  "comment": "MHW PC defaults (launch layout, matches the lab): LMB = Triangle, RMB = Circle, LMB+RMB = Triangle+Circle, Ctrl = special action (guard / tackle), Shift = sheathe (drawn) / sprint (sheathed), Space = evade (drawn) / crouch-slide (sheathed), WASD move.",
+  "attack1": "LMB",
+  "attack2": "RMB",
+  "special": "Ctrl",
+  "sheathe": "Shift",
+  "sprint": "Shift",
+  "evade": "Space"
+ },
+ "weapon": {
+  "comment": "Nightreign weapon row for the MHW Great Sword (tools/weapons/weapon_mhw.py params). Model wp_a_9100 = MHW bs_two001 (tools/weapons/mhw_weapon_model.py). Damage: MHW's own (DLL DamageTick: true raw x motion value x sharpness x hitzone x data/mhw_hp_scale.json factor, tools/weapons/mhw_weapon_stats.py); AtkParam_Pc cloned from NR greatsword R1 (300000) with a token atkPhysCorrection (native_correction) so the native hit still reacts; hit capsule radius from MHW's own collision (55 cm). Trigger / award event at the top of the Boss Lab range (66990599 / 9990599): the ELDEN RING imports use 66990500 + list index.",
+  "id": 91020000,
+  "name": "Buster Sword I",
+  "caption": "A massive iron great sword from MONSTER HUNTER: WORLD.\nPlays exactly as in MHW: charge the overhead slash, chain into the Strong Charged Slash and the True Charged Slash, tackle through hits.",
+  "model": 9100,
+  "template": 3990000,
+  "icon": {
+   "id": 29100,
+   "source": "ui/common/tex/cmn_item00_ID.tex",
+   "cell": [
+    15,
+    1
+   ],
+   "cell_size": 64,
+   "fill": 0.9,
+   "tint": [
+    255,
+    255,
+    255
+   ],
+   "comment": "MHW's own Great Sword class icon (row 15 col 1 of the item icon atlas), rarity 1 = white. Icon id 29100 is unused by Nightreign (its menu icons end at 21886)."
+  },
+  "absorp": {
+   "id": 9100,
+   "copy_from": 25,
+   "comment": "WepAbsorpPosParam: the template's greatsword row 25 without hang (sheathed) dummy polys - owner rule, never on the back"
+  },
+  "variation": 9102,
+  "atk_base": 9102000,
+  "donor_behavior": 100300000,
+  "donor_atk": 300000,
+  "hit_radius": 0.55,
+  "trigger": 66990599,
+  "award_event": 9990599,
+  "motion_values": {
+   "kick": 2,
+   "vslash_tap": 48.0,
+   "vslash_lv0": 48.0,
+   "vslash_lv1": 48.0,
+   "vslash_lv2": 77.0,
+   "vslash_lv3": 110.0,
+   "side_blow": 16.0,
+   "side_blow_from_jw": 16.0,
+   "wide_slash": 26.0,
+   "wide_from_vs": 26.0,
+   "wide_from_rising": 26.0,
+   "rising_slash": 38.0,
+   "rising_from_vs": 38.0,
+   "tackle": 18,
+   "tackle_from_wide": 18,
+   "tackle_from_roll": 18,
+   "tackle_from_kick": 18,
+   "jumping_wide": 75.0,
+   "strong_vslash_lv1": 82.0,
+   "strong_vslash_lv2": 111.0,
+   "strong_vslash_lv3": 131.0,
+   "side_blow2": 18,
+   "strong_wide_lv1": 59.0,
+   "strong_wide_lv2": 66.0,
+   "strong_wide_lv3": 78.0,
+   "wide2": 26,
+   "wide2_from_sw": 26,
+   "wide2_from_rising2": 26,
+   "rising2": 18,
+   "rising2_from_vs": 18,
+   "tcs_lv1": [
+    15.0,
+    120.0
+   ],
+   "tcs_lv2": [
+    20.0,
+    175.0
+   ],
+   "tcs_lv3": [
+    22.0,
+    211.0
+   ]
+  },
+  "model_source": {
+   "stem": "wp/two/bs_two001/mod/bs_two001",
+   "args": "--grip 0 --scale 1.14 --flip none --capsule 194",
+   "comment": "MHW Great Sword models live in wp/two (MHW table l_sword.wp_dat); wp/swo is the Long Sword. bs_two001 = Buster Sword I. Since 2026-11-29 (owner: handle not grasped, blade not touching the ground) the model keeps MHW's own origin (grip 0: MHW hangs it there on the hunter's weapon bone) and the retarget drives c0000's R_Weapon from that bone (tools/mhw/mhw_hunter.py weapon_world + arm IK); scale 1.14 = the c0000 / hunter body ratio; capsule 194 = MHW's tip (model z max). Superseded: grip -30 / capsule 230 hand-placed against c0000's static R_Weapon."
+  },
+  "native_correction": 10,
+  "class": "Great Sword"
+ },
+ "blend_s": {
+  "comment": "Owner 2026-11-29: 'it needs to feel more fluid like MHW'. Every MHW clip starts with a TAE Blend event (type 16, as every native attack has: 0-0.2 s) so a new action blends out of the previous pose instead of cutting; MHW interpolates its motions the same way. Seconds by role class (weapon_mhw.blend_of).",
+  "default": 0.15,
+  "loop": 0.25,
+  "release": 0.08,
+  "dodge": 0.1,
+  "draw": 0.2,
+  "donor_anim": 29020
+ },
+ "hold_pad_s": {
+  "comment": "MHW holds the last frame of these one-shot motions while the button stays down (charge 125: the lab saw cCharge stay on motion 125 for the whole hold). Nightreign ends an Event state when its clip ends, so the clip is padded with its last pose to this length (s); the DLL releases before it (overcharge 2.4 s). Superseded 2026-11-29: MHW's charge holds are their own looping motions (animation tree 0x1000+: 144 / 145 / 245), no padding."
+ },
+ "draw_attack_s": {
+  "comment": "unused since the owner's drawn-only rule (equipping plays the draw, then the hunter stays drawn)",
+  "charge_from_draw": 0.18
+ },
+ "hide_windows": {
+  "comment": "Owner rule 2026-11-28: the sword is never shown on the player's back. [start, end] fractions of a clip during which the right-hand weapon is hidden (TAE 710 'Hide Equipped Weapon' right hand, copied from NR a00 anim 50000): MHW's draw (wp00 2) while the hand reaches for the hilt (it grabs ~0.3 in, hand-vs-chest track of the source motion). Sheathed motions are not used in MHW mode. Flask (owner 2026-11-29): MHW's sheathe (wp00 3) before drinking hides the sword from half-way (it reaches the back), so it is never shown on the back.",
+  "draw": [
+   0,
+   0.3
+  ],
+  "sheathe": [
+   0.5,
+   1.0
+  ]
+ },
+ "native_inputs": {
+  "comment": "Nightreign inputs the MHW Event states still accept: weapon switching (owner: switching away makes the sword vanish and the next weapon's equip animation play). TAE jump tables 87 'Common Key Input' + 32 'Generic Anim Cancel' (87 alone did not let the switch through) (copied from NR a00 anim 60492, its 6th type-0 event) over the whole clip; MHW actions keep their own inputs (DLL).",
+  "roles": [
+   "idle_drawn",
+   "walk_drawn"
+  ],
+  "donor_anim": 60492,
+  "donor_nth": 5,
+  "jump_tables": [
+   87,
+   32
+  ]
+ },
+ "switch_away": {
+  "comment": "Owner: switching weapons away makes the sword vanish (no animation) and the next weapon's own equip animation play. The game cannot switch from inside an Event state (hks ExecWeaponChange runs in native idle), so the DLL catches Shift + wheel up, writes the active right slot (the model swaps at once) and plays the next weapon's equip clip: Nightreign's own WeaponChangeEnd clips a000_0290xx (by carry position; the native selector needs script variables, so each clip gets its own Event state + TAE copy of the native entry). Carry position by ELDEN RING weapon class (id / 1e6; imported weapons use their source id).",
+  "anims": {
+   "back": [
+    700920,
+    29020
+   ],
+   "waist": [
+    700921,
+    29021
+   ],
+   "shoulder": [
+    700922,
+    29022
+   ],
+   "spear": [
+    700923,
+    29023
+   ]
+  },
+  "carry": {
+   "waist": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    13,
+    20,
+    21,
+    22,
+    24,
+    30,
+    31,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "back": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    23,
+    32,
+    40,
+    41,
+    42,
+    66,
+    67,
+    68,
+    69
+   ],
+   "spear": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "shoulder": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "default": "waist"
+ },
+ "moves": {
+  "comment": "MONSTER HUNTER: WORLD Great Sword moveset, 1:1 (owner 2026-11-29: \"I need it to be 1 to 1 with mhw\").",
+  "graph": {
+   "vslash_lv0": {
+    "role": "vslash_lv0",
+    "guide": "vslash",
+    "edges": {
+     "Y": {
+      "at": 0.934,
+      "to": "side_blow"
+     },
+     "B": {
+      "at": 0.833,
+      "to": "link_vs_wide"
+     },
+     "YB": {
+      "at": 0.9,
+      "to": "link_vs_rising"
+     },
+     "A": {
+      "at": 0.917,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 0.934,
+      "to": "link_vs_strong"
+     }
+    }
+   },
+   "vslash_lv1": {
+    "role": "vslash_lv1",
+    "guide": "vslash",
+    "edges": {
+     "Y": {
+      "at": 0.934,
+      "to": "side_blow"
+     },
+     "B": {
+      "at": 0.833,
+      "to": "link_vs_wide"
+     },
+     "YB": {
+      "at": 0.9,
+      "to": "link_vs_rising"
+     },
+     "A": {
+      "at": 0.917,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 0.934,
+      "to": "link_vs_strong"
+     }
+    }
+   },
+   "vslash_lv2": {
+    "role": "vslash_lv2",
+    "guide": "vslash",
+    "edges": {
+     "Y": {
+      "at": 0.934,
+      "to": "side_blow"
+     },
+     "B": {
+      "at": 0.833,
+      "to": "link_vs_wide"
+     },
+     "YB": {
+      "at": 0.9,
+      "to": "link_vs_rising"
+     },
+     "A": {
+      "at": 0.917,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 0.934,
+      "to": "link_vs_strong"
+     }
+    }
+   },
+   "vslash_lv3": {
+    "role": "vslash_lv3",
+    "guide": "vslash",
+    "edges": {
+     "Y": {
+      "at": 0.934,
+      "to": "side_blow"
+     },
+     "B": {
+      "at": 0.833,
+      "to": "link_vs_wide"
+     },
+     "YB": {
+      "at": 0.9,
+      "to": "link_vs_rising"
+     },
+     "A": {
+      "at": 0.917,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 0.934,
+      "to": "link_vs_strong"
+     }
+    }
+   },
+   "vslash_tap": {
+    "role": "vslash_tap",
+    "guide": "vslash",
+    "edges": {
+     "Y": {
+      "at": 0.633,
+      "to": "side_blow"
+     },
+     "B": {
+      "at": 0.633,
+      "to": "link_vs_wide"
+     },
+     "YB": {
+      "at": 0.633,
+      "to": "link_vs_rising"
+     },
+     "A": {
+      "at": 0.633,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 0.633,
+      "to": "link_vs_strong"
+     }
+    }
+   },
+   "side_blow": {
+    "role": "side_blow",
+    "guide": "side_blow",
+    "edges": {
+     "Y": {
+      "at": 1.0,
+      "to": "link_side_charge"
+     },
+     "B": {
+      "at": 1.0,
+      "to": "wide_slash"
+     },
+     "YB": {
+      "at": 0.95,
+      "to": "rising_slash"
+     },
+     "A": {
+      "at": 1.0,
+      "to": "dodge"
+     }
+    }
+   },
+   "side_blow_from_jw": {
+    "role": "side_blow_from_jw",
+    "guide": "side_blow",
+    "edges": {
+     "Y": {
+      "at": 0.433,
+      "to": "link_side_charge"
+     },
+     "B": {
+      "at": 0.433,
+      "to": "wide_slash"
+     },
+     "YB": {
+      "at": 0.383,
+      "to": "rising_slash"
+     },
+     "A": {
+      "at": 0.433,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide_slash": {
+    "role": "wide_slash",
+    "guide": "wide_slash",
+    "edges": {
+     "Y": {
+      "at": 1.318,
+      "to": "link_wide_charge"
+     },
+     "B": {
+      "at": 1.517,
+      "to": "tackle_from_wide"
+     },
+     "YB": {
+      "at": 1.318,
+      "to": "link_wide_rising"
+     },
+     "A": {
+      "at": 1.318,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide_from_vs": {
+    "role": "wide_from_vs",
+    "guide": "wide_slash",
+    "edges": {
+     "Y": {
+      "at": 0.885,
+      "to": "link_wide_charge"
+     },
+     "B": {
+      "at": 1.084,
+      "to": "tackle_from_wide"
+     },
+     "YB": {
+      "at": 0.885,
+      "to": "link_wide_rising"
+     },
+     "A": {
+      "at": 0.885,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide_from_rising": {
+    "role": "wide_from_rising",
+    "guide": "wide_slash",
+    "edges": {
+     "Y": {
+      "at": 0.585,
+      "to": "link_wide_charge"
+     },
+     "B": {
+      "at": 0.784,
+      "to": "tackle_from_wide"
+     },
+     "YB": {
+      "at": 0.585,
+      "to": "link_wide_rising"
+     },
+     "A": {
+      "at": 0.585,
+      "to": "dodge"
+     }
+    }
+   },
+   "rising_slash": {
+    "role": "rising_slash",
+    "guide": "rising_slash",
+    "edges": {
+     "Y": {
+      "at": 2.034,
+      "to": "link_rising_charge"
+     },
+     "B": {
+      "at": 2.034,
+      "to": "link_rising_wide"
+     },
+     "A": {
+      "at": 2.0,
+      "to": "dodge"
+     }
+    }
+   },
+   "rising_from_vs": {
+    "role": "rising_from_vs",
+    "guide": "rising_slash",
+    "edges": {
+     "Y": {
+      "at": 0.967,
+      "to": "link_rising_charge"
+     },
+     "B": {
+      "at": 0.967,
+      "to": "link_rising_wide"
+     },
+     "A": {
+      "at": 0.933,
+      "to": "dodge"
+     }
+    }
+   },
+   "tackle": {
+    "role": "tackle",
+    "guide": "tackle",
+    "edges": {
+     "Y": {
+      "at": 0.717,
+      "to": "link_strong_charge"
+     },
+     "B": {
+      "at": 0.684,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.717,
+      "to": "dodge"
+     }
+    }
+   },
+   "tackle_from_wide": {
+    "role": "tackle_from_wide",
+    "guide": "tackle",
+    "edges": {
+     "Y": {
+      "at": 0.634,
+      "to": "link_strong_charge"
+     },
+     "B": {
+      "at": 0.601,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.634,
+      "to": "dodge"
+     }
+    }
+   },
+   "tackle_from_roll": {
+    "role": "tackle_from_roll",
+    "guide": "tackle",
+    "edges": {
+     "Y": {
+      "at": 0.55,
+      "to": "link_strong_charge"
+     },
+     "B": {
+      "at": 0.517,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.55,
+      "to": "dodge"
+     }
+    }
+   },
+   "tackle_from_kick": {
+    "role": "tackle_from_kick",
+    "guide": "tackle",
+    "edges": {
+     "Y": {
+      "at": 0.45,
+      "to": "link_strong_charge"
+     },
+     "B": {
+      "at": 0.417,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.45,
+      "to": "dodge"
+     }
+    }
+   },
+   "jumping_wide": {
+    "role": "jumping_wide",
+    "guide": "jumping_wide",
+    "edges": {
+     "Y": {
+      "at": 2.184,
+      "to": "link_jw_side"
+     },
+     "A": {
+      "at": 2.184,
+      "to": "dodge"
+     }
+    }
+   },
+   "strong_vslash_lv1": {
+    "role": "strong_vslash_lv1",
+    "guide": "strong_vslash",
+    "edges": {
+     "Y": {
+      "at": 1.133,
+      "to": "side_blow2"
+     },
+     "B": {
+      "at": 1.084,
+      "to": "strong_wide"
+     },
+     "YB": {
+      "at": 1.1,
+      "to": "link_vs_rising2"
+     },
+     "A": {
+      "at": 1.1,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 1.133,
+      "to": "link_vs_tcs"
+     }
+    }
+   },
+   "strong_vslash_lv2": {
+    "role": "strong_vslash_lv2",
+    "guide": "strong_vslash",
+    "edges": {
+     "Y": {
+      "at": 1.133,
+      "to": "side_blow2"
+     },
+     "B": {
+      "at": 1.084,
+      "to": "strong_wide"
+     },
+     "YB": {
+      "at": 1.1,
+      "to": "link_vs_rising2"
+     },
+     "A": {
+      "at": 1.1,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 1.133,
+      "to": "link_vs_tcs"
+     }
+    }
+   },
+   "strong_vslash_lv3": {
+    "role": "strong_vslash_lv3",
+    "guide": "strong_vslash",
+    "edges": {
+     "Y": {
+      "at": 1.133,
+      "to": "side_blow2"
+     },
+     "B": {
+      "at": 1.084,
+      "to": "strong_wide"
+     },
+     "YB": {
+      "at": 1.1,
+      "to": "link_vs_rising2"
+     },
+     "A": {
+      "at": 1.1,
+      "to": "dodge"
+     },
+     "YS": {
+      "at": 1.133,
+      "to": "link_vs_tcs"
+     }
+    }
+   },
+   "side_blow2": {
+    "role": "side_blow2",
+    "guide": "side_blow2",
+    "edges": {
+     "Y": {
+      "at": 0.95,
+      "to": "link_side2_charge"
+     },
+     "B": {
+      "at": 0.95,
+      "to": "wide2"
+     },
+     "YB": {
+      "at": 0.95,
+      "to": "rising2"
+     },
+     "A": {
+      "at": 0.95,
+      "to": "dodge"
+     }
+    }
+   },
+   "strong_wide_lv1": {
+    "role": "strong_wide_lv1",
+    "guide": "strong_wide",
+    "edges": {
+     "Y": {
+      "at": 1.85,
+      "to": "link_strongwide_charge"
+     },
+     "B": {
+      "at": 2.517,
+      "to": "link_strongwide_wide2"
+     },
+     "A": {
+      "at": 1.85,
+      "to": "dodge"
+     }
+    }
+   },
+   "strong_wide_lv2": {
+    "role": "strong_wide_lv2",
+    "guide": "strong_wide",
+    "edges": {
+     "Y": {
+      "at": 1.85,
+      "to": "link_strongwide_charge"
+     },
+     "B": {
+      "at": 2.517,
+      "to": "link_strongwide_wide2"
+     },
+     "A": {
+      "at": 1.85,
+      "to": "dodge"
+     }
+    }
+   },
+   "strong_wide_lv3": {
+    "role": "strong_wide_lv3",
+    "guide": "strong_wide",
+    "edges": {
+     "Y": {
+      "at": 1.85,
+      "to": "link_strongwide_charge"
+     },
+     "B": {
+      "at": 2.517,
+      "to": "link_strongwide_wide2"
+     },
+     "A": {
+      "at": 1.85,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide2": {
+    "role": "wide2",
+    "guide": "wide_slash2",
+    "edges": {
+     "Y": {
+      "at": 1.318,
+      "to": "link_wide2_charge"
+     },
+     "B": {
+      "at": 1.517,
+      "to": "tackle2_from_wide"
+     },
+     "YB": {
+      "at": 1.318,
+      "to": "link_wide2_rising"
+     },
+     "A": {
+      "at": 1.318,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide2_from_sw": {
+    "role": "wide2_from_sw",
+    "guide": "wide_slash2",
+    "edges": {
+     "Y": {
+      "at": 0.818,
+      "to": "link_wide2_charge"
+     },
+     "B": {
+      "at": 1.017,
+      "to": "tackle2_from_wide"
+     },
+     "YB": {
+      "at": 0.818,
+      "to": "link_wide2_rising"
+     },
+     "A": {
+      "at": 0.818,
+      "to": "dodge"
+     }
+    }
+   },
+   "wide2_from_rising2": {
+    "role": "wide2_from_rising2",
+    "guide": "wide_slash2",
+    "edges": {
+     "Y": {
+      "at": 0.585,
+      "to": "link_wide2_charge"
+     },
+     "B": {
+      "at": 0.784,
+      "to": "tackle2_from_wide"
+     },
+     "YB": {
+      "at": 0.585,
+      "to": "link_wide2_rising"
+     },
+     "A": {
+      "at": 0.585,
+      "to": "dodge"
+     }
+    }
+   },
+   "rising2": {
+    "role": "rising2",
+    "guide": "rising_slash2",
+    "edges": {
+     "Y": {
+      "at": 2.034,
+      "to": "link_rising2_charge"
+     },
+     "B": {
+      "at": 2.034,
+      "to": "link_rising2_wide"
+     },
+     "A": {
+      "at": 2.0,
+      "to": "dodge"
+     }
+    }
+   },
+   "rising2_from_vs": {
+    "role": "rising2_from_vs",
+    "guide": "rising_slash2",
+    "edges": {
+     "Y": {
+      "at": 0.967,
+      "to": "link_rising2_charge"
+     },
+     "B": {
+      "at": 0.967,
+      "to": "link_rising2_wide"
+     },
+     "A": {
+      "at": 0.933,
+      "to": "dodge"
+     }
+    }
+   },
+   "tcs_lv1": {
+    "role": "tcs_lv1",
+    "guide": "tcs",
+    "edges": {
+     "A": {
+      "at": 1.4,
+      "to": "dodge"
+     }
+    }
+   },
+   "tcs_lv2": {
+    "role": "tcs_lv2",
+    "guide": "tcs",
+    "edges": {
+     "A": {
+      "at": 1.4,
+      "to": "dodge"
+     }
+    }
+   },
+   "tcs_lv3": {
+    "role": "tcs_lv3",
+    "guide": "tcs",
+    "edges": {
+     "A": {
+      "at": 1.4,
+      "to": "dodge"
+     }
+    }
+   },
+   "kick": {
+    "role": "kick",
+    "guide": null,
+    "edges": {
+     "Y": {
+      "at": 0.467,
+      "to": "link_kick_tackle"
+     }
+    }
+   },
+   "link_side_charge": {
+    "role": "link_side_charge",
+    "next": "charge:0",
+    "guide": null,
+    "edges": {}
+   },
+   "link_vs_wide": {
+    "role": "link_vs_wide",
+    "next": "wide_from_vs",
+    "guide": null,
+    "edges": {}
+   },
+   "link_vs_rising": {
+    "role": "link_vs_rising",
+    "next": "rising_from_vs",
+    "guide": null,
+    "edges": {}
+   },
+   "link_vs_strong": {
+    "role": "link_vs_strong",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_wide_charge": {
+    "role": "link_wide_charge",
+    "next": "charge:0",
+    "guide": null,
+    "edges": {}
+   },
+   "link_wide_rising": {
+    "role": "link_wide_rising",
+    "next": "rising_slash",
+    "guide": null,
+    "edges": {}
+   },
+   "link_rising_charge": {
+    "role": "link_rising_charge",
+    "next": "charge:0",
+    "guide": null,
+    "edges": {}
+   },
+   "link_rising_wide": {
+    "role": "link_rising_wide",
+    "next": "wide_from_rising",
+    "guide": null,
+    "edges": {}
+   },
+   "link_jw_side": {
+    "role": "link_jw_side",
+    "next": "side_blow_from_jw",
+    "guide": null,
+    "edges": {}
+   },
+   "link_strong_charge": {
+    "role": "link_strong_charge",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_side2_charge": {
+    "role": "link_side2_charge",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_strongwide_charge": {
+    "role": "link_strongwide_charge",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_strongwide_wide2": {
+    "role": "link_strongwide_wide2",
+    "next": "wide2_from_sw",
+    "guide": null,
+    "edges": {}
+   },
+   "link_wide2_charge": {
+    "role": "link_wide2_charge",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_rising2_charge": {
+    "role": "link_rising2_charge",
+    "next": "charge:1",
+    "guide": null,
+    "edges": {}
+   },
+   "link_vs_tcs": {
+    "role": "link_vs_tcs",
+    "next": "charge:2",
+    "guide": null,
+    "edges": {}
+   },
+   "link_tcs_charge": {
+    "role": "link_tcs_charge",
+    "next": "charge:2",
+    "guide": null,
+    "edges": {}
+   },
+   "link_kick_tackle": {
+    "role": "link_kick_tackle",
+    "next": "tackle_from_kick",
+    "guide": null,
+    "edges": {}
+   },
+   "charge_entry": {
+    "role": "charge_entry",
+    "next": "charge:0",
+    "guide": null,
+    "edges": {}
+   },
+   "link_vs_rising2": {
+    "role": "link_vs_rising",
+    "next": "rising2_from_vs",
+    "guide": null,
+    "edges": {}
+   },
+   "link_wide2_rising": {
+    "role": "link_wide_rising",
+    "next": "rising2",
+    "guide": null,
+    "edges": {}
+   },
+   "link_rising2_wide": {
+    "role": "link_rising_wide",
+    "next": "wide2_from_rising2",
+    "guide": null,
+    "edges": {}
+   },
+   "tackle2_from_wide": {
+    "role": "tackle_from_wide",
+    "guide": "tackle2",
+    "edges": {
+     "Y": {
+      "at": 0.634,
+      "to": "link_tcs_charge"
+     },
+     "B": {
+      "at": 0.601,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.634,
+      "to": "dodge"
+     }
+    }
+   },
+   "strong_wide": {
+    "role": "strong_wide_lv2",
+    "guide": "strong_wide",
+    "edges": {
+     "Y": {
+      "at": 1.85,
+      "to": "link_strongwide_charge"
+     },
+     "B": {
+      "at": 2.517,
+      "to": "link_strongwide_wide2"
+     },
+     "A": {
+      "at": 1.85,
+      "to": "dodge"
+     }
+    }
+   },
+   "tackle2": {
+    "role": "tackle",
+    "guide": "tackle2",
+    "edges": {
+     "Y": {
+      "at": 0.717,
+      "to": "link_tcs_charge"
+     },
+     "B": {
+      "at": 0.684,
+      "to": "jumping_wide"
+     },
+     "A": {
+      "at": 0.717,
+      "to": "dodge"
+     }
+    }
+   }
+  },
+  "links": {
+   "link_side_charge": "charge:0",
+   "link_vs_wide": "wide_from_vs",
+   "link_vs_rising": "rising_from_vs",
+   "link_vs_strong": "charge:1",
+   "link_wide_charge": "charge:0",
+   "link_wide_rising": "rising_slash",
+   "link_rising_charge": "charge:0",
+   "link_rising_wide": "wide_from_rising",
+   "link_jw_side": "side_blow_from_jw",
+   "link_strong_charge": "charge:1",
+   "link_side2_charge": "charge:1",
+   "link_strongwide_charge": "charge:1",
+   "link_strongwide_wide2": "wide2_from_sw",
+   "link_wide2_charge": "charge:1",
+   "link_rising2_charge": "charge:1",
+   "link_vs_tcs": "charge:2",
+   "link_tcs_charge": "charge:2",
+   "link_kick_tackle": "tackle_from_kick",
+   "charge_entry": "charge:0"
+  },
+  "charge": {
+   "levels_s": [
+    0.55,
+    1.6,
+    2.35
+   ],
+   "overcharge_s": 2.035,
+   "auto_release_s": 3.0,
+   "auto_release_level": 2,
+   "hold": [
+    "charge",
+    "strong_charge",
+    "tcs_charge"
+   ],
+   "over": [
+    "overcharge",
+    "strong_overcharge",
+    "tcs_overcharge"
+   ],
+   "release": [
+    [
+     "vslash_lv0",
+     "vslash_lv1",
+     "vslash_lv2",
+     "vslash_lv3"
+    ],
+    [
+     "strong_vslash_lv1",
+     "strong_vslash_lv1",
+     "strong_vslash_lv2",
+     "strong_vslash_lv3"
+    ],
+    [
+     "tcs_lv1",
+     "tcs_lv1",
+     "tcs_lv2",
+     "tcs_lv3"
+    ]
+   ],
+   "tackle": [
+    "tackle",
+    "tackle2",
+    "tackle2"
+   ],
+   "tackle_level": [
+    1,
+    2,
+    2
+   ],
+   "guide": [
+    "charge",
+    "charge_strong",
+    "charge_true"
+   ],
+   "comment": "levels from the start of the wind-up / entry link (lab: released before 0.65 s = Overhead Slash 128 entered at frame 11; 0.7-1.6 Lv1; 1.7-2.4 Lv2; 2.5+ Lv3; the Lv3 pose (tree 1:3) at 2.035; held on, MHW releases at 3.0 s as Lv2 - the same for the Strong and True charges). B during a hold (MHW needs a few frames of it) = Tackle into the next stage."
+  },
+  "neutral": {
+   "windup": "idle_to_charge",
+   "windup_hold_s": 0.534,
+   "windup_tap_s": 0.768,
+   "tap": "vslash_tap",
+   "entry": "charge_entry",
+   "wide": "wide_slash",
+   "rising": "rising_slash",
+   "dodge": "dodge",
+   "dodge_y_early": [
+    0.62,
+    0.633,
+    "tackle_from_roll"
+   ],
+   "dodge_late_s": 0.884,
+   "dodge_b_early": [
+    0.62,
+    0.633,
+    "wide_slash"
+   ],
+   "dodge_again_s": 1.1,
+   "guard": [
+    "guard_start",
+    "guard",
+    "guard_end"
+   ],
+   "kick": "kick",
+   "kick_from_s": 0.3,
+   "walk": [
+    "walk_start",
+    "walk_drawn",
+    "walk_end"
+   ]
+  },
+  "evidence": "extracted/mhw/hunter/gs_lab_seq*_20261129.txt, wp00_fsm_dump.txt"
+ }
+}

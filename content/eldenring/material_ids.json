@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "note": "Exact source materials whose names collide with different Nightreign definitions. Per-model same-width private names; native materials remain intact.",
+  "models": {
+    "c8730": {"P[FG_A_0000]_teeth": "P[FG_A_8730]_teeth"},
+    "c8830": {"C[c3110]_Belts": "C[c8830]_Belts"}
+  }
+}

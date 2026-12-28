@@ -1,0 +1,703 @@
+{
+  "absolute_radiance": {
+    "level459:861": {
+      "name": "Absolute Radiance",
+      "radius": 1.15922,
+      "height": 1.9609,
+      "npc": 68440000,
+      "model": "c8464"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440001,
+      "model": "c8440"
+    },
+    "sharedassets407.assets:67": {
+      "name": "Dream Mage Lord Phase2",
+      "radius": 0.74302,
+      "height": 1.42824,
+      "npc": 68440002,
+      "model": "c8460"
+    }
+  },
+  "failed_champion": {
+    "level431:49": {
+      "name": "False Knight Dream",
+      "radius": 0.59871,
+      "height": 1.33453,
+      "npc": 68440003,
+      "model": "c8455"
+    },
+    "level431:56": {
+      "name": "Head",
+      "radius": 0.36,
+      "height": 0.7695,
+      "npc": 68440004,
+      "model": "c8450"
+    },
+    "level431:61": {
+      "name": "Tinger",
+      "radius": 0.65443,
+      "height": 1.10809,
+      "npc": 68440005,
+      "model": "c8458"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440006,
+      "model": "c8440"
+    }
+  },
+  "god_tamer": {
+    "level441:164": {
+      "name": "Lancer",
+      "radius": 0.23847,
+      "height": 1.32179,
+      "npc": 68440007,
+      "model": "c8443"
+    },
+    "level441:173": {
+      "name": "Lobster",
+      "radius": 1.14722,
+      "height": 1.65431,
+      "npc": 68440008,
+      "model": "c8463"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440009,
+      "model": "c8440"
+    }
+  },
+  "great_nailsage_sly": {
+    "level460:387": {
+      "name": "Sly Boss",
+      "radius": 0.19795,
+      "height": 0.60794,
+      "npc": 68440010,
+      "model": "c8442"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440011,
+      "model": "c8440"
+    }
+  },
+  "grey_prince_zote": {
+    "level442:154": {
+      "name": "Zote Balloon (3)",
+      "radius": 0.297,
+      "height": 0.594,
+      "npc": 68440012,
+      "model": "c8446"
+    },
+    "level442:159": {
+      "name": "Zoteling (1)",
+      "radius": 0.1364,
+      "height": 0.27378,
+      "npc": 68440013,
+      "model": "c8441"
+    },
+    "level442:161": {
+      "name": "Zoteling (3)",
+      "radius": 0.1364,
+      "height": 0.27378,
+      "npc": 68440014,
+      "model": "c8441"
+    },
+    "level442:162": {
+      "name": "Grey Prince",
+      "radius": 0.59414,
+      "height": 1.6875,
+      "npc": 68440015,
+      "model": "c8454"
+    },
+    "level442:165": {
+      "name": "Zoteling (2)",
+      "radius": 0.1364,
+      "height": 0.27378,
+      "npc": 68440016,
+      "model": "c8441"
+    },
+    "level442:171": {
+      "name": "Zote Balloon (1)",
+      "radius": 0.297,
+      "height": 0.594,
+      "npc": 68440017,
+      "model": "c8446"
+    },
+    "level442:173": {
+      "name": "Zote Balloon",
+      "radius": 0.297,
+      "height": 0.594,
+      "npc": 68440018,
+      "model": "c8446"
+    },
+    "level442:180": {
+      "name": "Zote Balloon (2)",
+      "radius": 0.297,
+      "height": 0.594,
+      "npc": 68440019,
+      "model": "c8446"
+    },
+    "level442:181": {
+      "name": "Zoteling",
+      "radius": 0.1364,
+      "height": 0.27378,
+      "npc": 68440020,
+      "model": "c8441"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440021,
+      "model": "c8440"
+    }
+  },
+  "hornet_sentinel": {
+    "level449:74": {
+      "name": "Hornet Boss 2",
+      "radius": 0.31355,
+      "height": 0.52028,
+      "npc": 68440022,
+      "model": "c8448"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440023,
+      "model": "c8440"
+    }
+  },
+  "lost_kin": {
+    "level450:64": {
+      "name": "Lost Kin",
+      "radius": 0.3928,
+      "height": 0.82032,
+      "npc": 68440024,
+      "model": "c8451"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440025,
+      "model": "c8440"
+    },
+    "sharedassets343.assets:43": {
+      "name": "Parasite Balloon Spawner",
+      "radius": 0.324,
+      "height": 0.648,
+      "npc": 68440026,
+      "model": "c8449"
+    }
+  },
+  "nightmare_king_grimm": {
+    "level444:702": {
+      "name": "Nightmare Grimm Boss",
+      "radius": 0.25312,
+      "height": 2.35547,
+      "npc": 68440027,
+      "model": "c8445"
+    },
+    "level444:734": {
+      "name": "Real Bat",
+      "radius": 0.24225,
+      "height": 0.5,
+      "npc": 68440028,
+      "model": "c8444"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440029,
+      "model": "c8440"
+    }
+  },
+  "paintmaster_sheo": {
+    "level457:299": {
+      "name": "Sheo Boss",
+      "radius": 0.75221,
+      "height": 1.8805,
+      "npc": 68440030,
+      "model": "c8461"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440031,
+      "model": "c8440"
+    }
+  },
+  "pure_vessel": {
+    "level447:262": {
+      "name": "HK Prime",
+      "radius": 0.57463,
+      "height": 2.06887,
+      "npc": 68440032,
+      "model": "c8453"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440033,
+      "model": "c8440"
+    }
+  },
+  "silksong_cogwork_dancers": {
+    "CAB-41853aba7be14c699c3bee3f0ea6e54d:687": {
+      "name": "Dancer B",
+      "radius": 0.22852,
+      "height": 1.72266,
+      "npc": 68440059,
+      "model": "c8468"
+    },
+    "CAB-41853aba7be14c699c3bee3f0ea6e54d:688": {
+      "name": "Dancer A",
+      "radius": 0.22852,
+      "height": 1.72266,
+      "npc": 68440060,
+      "model": "c8468"
+    }
+  },
+  "silksong_grand_mother_silk": {
+    "CAB-b982b95f3aacbf537897354265be916e:1962": {
+      "name": "Silk Boss",
+      "radius": 0.46055,
+      "height": 2.73516,
+      "npc": 68440092,
+      "model": "c8498"
+    }
+  },
+  "silksong_karmelita": {
+    "CAB-a6531c70173bc2755adbac85d809f41b:-4395246964110005787": {
+      "name": "Coral Hunter",
+      "radius": 0.28828,
+      "height": 1.09688,
+      "npc": 68440061,
+      "model": "c8482"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1458": {
+      "name": "Bone Hunter Fly",
+      "radius": 0.28283,
+      "height": 0.9127,
+      "npc": 68440062,
+      "model": "c8481"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1459": {
+      "name": "Bone Hunter Fly Chief",
+      "radius": 0.42539,
+      "height": 1.23047,
+      "npc": 68440063,
+      "model": "c8483"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1460": {
+      "name": "Bone Hunter Fly Chief (1)",
+      "radius": 0.42539,
+      "height": 1.23047,
+      "npc": 68440064,
+      "model": "c8483"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1724": {
+      "name": "Hunter Queen Boss",
+      "radius": 0.57245,
+      "height": 0.95981,
+      "npc": 68440065,
+      "model": "c8484"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1774": {
+      "name": "Bone Hunter",
+      "radius": 0.26357,
+      "height": 1.40423,
+      "npc": 68440066,
+      "model": "c8480"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1775": {
+      "name": "Bone Hunter (1)",
+      "radius": 0.26357,
+      "height": 1.40423,
+      "npc": 68440067,
+      "model": "c8480"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1950": {
+      "name": "Bone Hunter Child",
+      "radius": 0.23201,
+      "height": 0.83542,
+      "npc": 68440068,
+      "model": "c8469"
+    },
+    "CAB-a6bc2ad8c6771a152baa9545609fb006:1951": {
+      "name": "Bone Hunter Child (1)",
+      "radius": 0.23201,
+      "height": 0.83542,
+      "npc": 68440069,
+      "model": "c8469"
+    }
+  },
+  "silksong_last_judge": {
+    "CAB-282b99cf93b65d9c927bcd982325c912:497": {
+      "name": "Last Judge",
+      "radius": 1.11176,
+      "height": 2.51855,
+      "npc": 68440070,
+      "model": "c8485"
+    }
+  },
+  "silksong_lost_lace": {
+    "CAB-d01c8b93f3f0012c4b5022fd71ed3315:919": {
+      "name": "Lost Lace Boss",
+      "radius": 0.18633,
+      "height": 1.15312,
+      "npc": 68440057,
+      "model": "c8466"
+    }
+  },
+  "silksong_moorwing": {
+    "CAB-03cdbdd2ca61fecf2be8b99f34b8df1a:-322844142981861729": {
+      "name": "Roachfeeder Short",
+      "radius": 0.22836,
+      "height": 0.61986,
+      "npc": 68440073,
+      "model": "c8487"
+    },
+    "CAB-4b56f4e270013b65b6e8d2e8ef4fba72:3095714613505199894": {
+      "name": "Pinstress Boss",
+      "radius": 0.45054,
+      "height": 0.48007,
+      "npc": 68440074,
+      "model": "c8493"
+    },
+    "CAB-c21482b6ddb802238e9c60f0935835a9:25": {
+      "name": "Vampire Gnat",
+      "radius": 0.65021,
+      "height": 1.22274,
+      "npc": 68440075,
+      "model": "c8495"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2366": {
+      "name": "Slab Fly Large Cage",
+      "radius": 0.49943,
+      "height": 1.57286,
+      "npc": 68440076,
+      "model": "c8494"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2558": {
+      "name": "Farmer Catcher (3)",
+      "radius": 0.31435,
+      "height": 0.97581,
+      "npc": 68440077,
+      "model": "c8491"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2559": {
+      "name": "Farmer Centipede (1)",
+      "radius": 0.31032,
+      "height": 0.8044,
+      "npc": 68440078,
+      "model": "c8490"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2560": {
+      "name": "Farmer Scissors",
+      "radius": 0.25994,
+      "height": 1.16268,
+      "npc": 68440079,
+      "model": "c8489"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2561": {
+      "name": "Farmer Centipede Act 3",
+      "radius": 0.31032,
+      "height": 0.8044,
+      "npc": 68440080,
+      "model": "c8490"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2562": {
+      "name": "Farmer Catcher (2)",
+      "radius": 0.31435,
+      "height": 0.97581,
+      "npc": 68440081,
+      "model": "c8491"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2821": {
+      "name": "Mitefly (5)",
+      "radius": 0.23926,
+      "height": 0.51438,
+      "npc": 68440082,
+      "model": "c8488"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2822": {
+      "name": "Mitefly (2)",
+      "radius": 0.23926,
+      "height": 0.51438,
+      "npc": 68440083,
+      "model": "c8488"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2823": {
+      "name": "Mitefly (1)",
+      "radius": 0.23926,
+      "height": 0.51438,
+      "npc": 68440084,
+      "model": "c8488"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2824": {
+      "name": "Mitefly (6)",
+      "radius": 0.23926,
+      "height": 0.51438,
+      "npc": 68440085,
+      "model": "c8488"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2825": {
+      "name": "Mitefly (3)",
+      "radius": 0.3399,
+      "height": 0.69082,
+      "npc": 68440086,
+      "model": "c8492"
+    },
+    "CAB-f5008c8fa71a1caf59815b10599b0d80:2826": {
+      "name": "Mitefly (7)",
+      "radius": 0.23926,
+      "height": 0.51438,
+      "npc": 68440087,
+      "model": "c8488"
+    }
+  },
+  "silksong_savage_beastfly": {
+    "CAB-03cdbdd2ca61fecf2be8b99f34b8df1a:-322844142981861729": {
+      "name": "Roachfeeder Short",
+      "radius": 0.22836,
+      "height": 0.61986,
+      "npc": 68440088,
+      "model": "c8487"
+    },
+    "CAB-ea37db7750e1167c6a6d9b12f9ae5db3:192": {
+      "name": "Bone Spitter",
+      "radius": 0.24609,
+      "height": 0.55547,
+      "npc": 68440089,
+      "model": "c8496"
+    },
+    "CAB-ea37db7750e1167c6a6d9b12f9ae5db3:193": {
+      "name": "Bone Spitter (1)",
+      "radius": 0.24609,
+      "height": 0.55547,
+      "npc": 68440090,
+      "model": "c8496"
+    },
+    "CAB-ea37db7750e1167c6a6d9b12f9ae5db3:194": {
+      "name": "Bone Flyer Giant",
+      "radius": 0.61102,
+      "height": 1.22203,
+      "npc": 68440091,
+      "model": "c8497"
+    }
+  },
+  "silksong_seth": {
+    "CAB-10d1ecfbad917af81aa729ef50ffc8ff:1156": {
+      "name": "Seth",
+      "radius": 0.33198,
+      "height": 1.41177,
+      "npc": 68440056,
+      "model": "c8465"
+    }
+  },
+  "silksong_trobbio": {
+    "CAB-216270d4e7be3a79712276ba4194ee4c:1684": {
+      "name": "Tormented Trobbio",
+      "radius": 0.30612,
+      "height": 1.43278,
+      "npc": 68440071,
+      "model": "c8486"
+    },
+    "CAB-216270d4e7be3a79712276ba4194ee4c:2472": {
+      "name": "Trobbio",
+      "radius": 0.30612,
+      "height": 1.43278,
+      "npc": 68440072,
+      "model": "c8486"
+    }
+  },
+  "silksong_widow": {
+    "CAB-3b7865bcdeffddc6763d5b91d9eb3ca4:1106": {
+      "name": "Spinner Boss",
+      "radius": 0.2707,
+      "height": 1.88438,
+      "npc": 68440058,
+      "model": "c8467"
+    }
+  },
+  "sisters_of_battle": {
+    "level486:148": {
+      "name": "Mantis Lord",
+      "radius": 0.30234,
+      "height": 1.07578,
+      "npc": 68440034,
+      "model": "c8447"
+    },
+    "level486:157": {
+      "name": "Mantis Lord S2",
+      "radius": 0.30234,
+      "height": 1.07578,
+      "npc": 68440035,
+      "model": "c8447"
+    },
+    "level486:25": {
+      "name": "Mantis Lord S1",
+      "radius": 0.30234,
+      "height": 1.07578,
+      "npc": 68440036,
+      "model": "c8447"
+    },
+    "level486:47": {
+      "name": "Mantis Lord S3",
+      "radius": 0.30234,
+      "height": 1.07578,
+      "npc": 68440037,
+      "model": "c8447"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440038,
+      "model": "c8440"
+    },
+    "sharedassets486.assets:10": {
+      "name": "Mimic Spider",
+      "radius": 1.01332,
+      "height": 1.58084,
+      "npc": 68440039,
+      "model": "c8462"
+    }
+  },
+  "soul_tyrant": {
+    "level462:42": {
+      "name": "Dream Mage Lord Phase2",
+      "radius": 0.74302,
+      "height": 1.42824,
+      "npc": 68440040,
+      "model": "c8460"
+    },
+    "level462:65": {
+      "name": "Dream Mage Lord",
+      "radius": 0.74302,
+      "height": 1.42824,
+      "npc": 68440041,
+      "model": "c8460"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440042,
+      "model": "c8440"
+    }
+  },
+  "watcher_knights": {
+    "level468:109": {
+      "name": "Black Knight 6",
+      "radius": 0.66445,
+      "height": 1.54688,
+      "npc": 68440043,
+      "model": "c8459"
+    },
+    "level468:175": {
+      "name": "Black Knight 1",
+      "radius": 0.66445,
+      "height": 1.54688,
+      "npc": 68440044,
+      "model": "c8459"
+    },
+    "level468:44": {
+      "name": "Black Knight 2",
+      "radius": 0.66445,
+      "height": 1.54688,
+      "npc": 68440045,
+      "model": "c8459"
+    },
+    "level468:673": {
+      "name": "Black Knight 3",
+      "radius": 0.66445,
+      "height": 1.54688,
+      "npc": 68440046,
+      "model": "c8459"
+    },
+    "level468:699": {
+      "name": "Black Knight 5",
+      "radius": 0.66445,
+      "height": 1.54688,
+      "npc": 68440047,
+      "model": "c8459"
+    },
+    "level468:719": {
+      "name": "Black Knight 4",
+      "radius": 0.62227,
+      "height": 1.30078,
+      "npc": 68440048,
+      "model": "c8457"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440049,
+      "model": "c8440"
+    }
+  },
+  "white_defender": {
+    "level469:269": {
+      "name": "White Defender",
+      "radius": 0.60328,
+      "height": 1.57781,
+      "npc": 68440050,
+      "model": "c8456"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440051,
+      "model": "c8440"
+    }
+  },
+  "winged_nosk": {
+    "level487:517": {
+      "name": "Hornet Nosk",
+      "radius": 0.5643,
+      "height": 1.214,
+      "npc": 68440052,
+      "model": "c8452"
+    },
+    "resources.assets:4541": {
+      "name": "Hollow Shade",
+      "radius": 0.1125,
+      "height": 0.513,
+      "npc": 68440053,
+      "model": "c8440"
+    },
+    "sharedassets343.assets:43": {
+      "name": "Parasite Balloon Spawner",
+      "radius": 0.324,
+      "height": 0.648,
+      "npc": 68440054,
+      "model": "c8449"
+    },
+    "sharedassets486.assets:10": {
+      "name": "Mimic Spider",
+      "radius": 1.01332,
+      "height": 1.58084,
+      "npc": 68440055,
+      "model": "c8462"
+    }
+  }
+}

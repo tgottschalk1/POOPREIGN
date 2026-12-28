@@ -1,0 +1,133 @@
+{
+  "id": "ds2.guardiandragon",
+  "display_name": "Guardian Dragon",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6410",
+    "npc_param": 66410000,
+    "think_param": 66410000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Guardian Dragon",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c2120",
+    "enemy_param": 212000,
+    "behaviour": 212000,
+    "evidence": "m10_15_00_0 generator 21200000 -> EnemyParam 212000 (hp 5270), logic 212010/212000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3464,
+    "source_hp": 5270,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65041050": [
+        63,
+        64
+      ],
+      "65081010": [
+        72,
+        73
+      ],
+      "65081020": [
+        79,
+        80
+      ],
+      "65141010": [
+        87,
+        89
+      ],
+      "65141020": [
+        90,
+        91,
+        94
+      ],
+      "65141030": [
+        95,
+        98
+      ],
+      "65151010": [
+        100,
+        102
+      ],
+      "65151020": [
+        103,
+        104,
+        107
+      ],
+      "65151030": [
+        108,
+        111
+      ],
+      "65171010": [
+        115,
+        117,
+        118
+      ],
+      "65201010": [
+        119,
+        120,
+        126,
+        127
+      ],
+      "65211010": [
+        128,
+        129,
+        130
+      ],
+      "65221010": [
+        133,
+        134,
+        135
+      ],
+      "65231010": [
+        137,
+        138,
+        139
+      ],
+      "65241010": [
+        142,
+        143,
+        149,
+        150
+      ],
+      "65251010": [
+        151,
+        156,
+        157
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 10 of 10 DS2 effect(s) converted as DLsE billboards / lights",
+      "EzState AI weights read from the character's own battle loop: 2 distance band(s), 3 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "4 attack(s) are not in the source EzState table and were given weight 1: 90008, 90010, 90011, 90018",
+      "EzState: band 0.0-13.0 m: 1 roll range(s) repeat one above them in machine 2147483619 state 4 and never fire",
+      "EzState: band 0.0-13.0 m: 2 roll range(s) are a second table behind tests [5091]: not read, the first table is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [] (machine 2147483619 state 21): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [5091] (machine 2147483619 state 33): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [] (machine 2147483619 state 22): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [] (machine 2147483619 state 23): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [] (machine 2147483619 state 24): not read, the unconditional one is used",
+      "EzState: band 15.0-999.0 m: 1 roll range(s) repeat one above them in machine 2147483619 state 4 and never fire",
+      "EzState: band 15.0-999.0 m: 2 roll range(s) are a second table behind tests [5091]: not read, the first table is used",
+      "EzState: a second table for distance 15.0 m sits behind tests [] (machine 2147483619 state 23): not read, the unconditional one is used",
+      "EzState: a second table for distance 15.0 m sits behind tests [] (machine 2147483619 state 24): not read, the unconditional one is used",
+      "EzState: unresolved game-state tests gating some branches: [7003] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 112 clips (clean-room NSA decoder); 19 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

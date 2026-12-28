@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "settings": {
+    "enabled": true,
+    "first_check_s": 180,
+    "global_cooldown_s": 120,
+    "failed_check_bonus": 0.05,
+    "max_check_chance": 0.65,
+    "max_events_per_expedition": 3,
+    "max_events_per_day": 2,
+    "max_active_actors": 24
+  },
+  "schedule": [
+    {
+      "min_loop": 1,
+      "day": 1,
+      "interval_min_s": 240.0,
+      "interval_max_s": 300.0,
+      "chance": 0.15
+    },
+    {
+      "min_loop": 1,
+      "day": 2,
+      "interval_min_s": 180.0,
+      "interval_max_s": 240.0,
+      "chance": 0.25
+    },
+    {
+      "min_loop": 4,
+      "day": 1,
+      "interval_min_s": 150.0,
+      "interval_max_s": 210.0,
+      "chance": 0.3
+    },
+    {
+      "min_loop": 4,
+      "day": 2,
+      "interval_min_s": 120.0,
+      "interval_max_s": 180.0,
+      "chance": 0.35
+    }
+  ],
+  "entries": [
+    {
+      "id": "invasion.example_pillagers",
+      "name": "Example Pillager Raid",
+      "status": "DRAFT",
+      "enabled": false,
+      "weight": 1,
+      "days": [
+        1,
+        2
+      ],
+      "min_loop": 1,
+      "max_loop": 0,
+      "max_per_expedition": 1,
+      "cooldown_s": 600.0,
+      "spawn_distance_m": 14,
+      "timeout_s": 300.0,
+      "description": "Disabled editing example: a patrol, then reinforcements.",
+      "mechanics_notes": "Wave 2 begins after every required member of wave 1 is defeated.",
+      "reward_notes": "Additional event rewards are ideas only in this version.",
+      "notes": "Copy or replace this example; it does not enter automatic selection.",
+      "waves": [
+        {
+          "delay_s": 0.0,
+          "actors": [
+            {
+              "id": "minecraft.pillager",
+              "count": 4,
+              "notes": ""
+            }
+          ],
+          "notes": "Opening patrol"
+        },
+        {
+          "delay_s": 5.0,
+          "actors": [
+            {
+              "id": "minecraft.vindicator",
+              "count": 2,
+              "notes": ""
+            }
+          ],
+          "notes": "Reinforcements"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "ds3.pontiff_knight_sword",
+  "display_name": "Pontiff Knight (curved sword)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6344",
+    "npc_param": 66344000,
+    "think_param": 66344000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pontiff Knight (curved sword)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2030",
+    "npc_param": 203001,
+    "think_param": 203000,
+    "battle_goal": 203000,
+    "goal_name": "GOAL_DeathGodOfSullivan_sword_203000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement(s) of NpcParam 203001 ('Pontiff Knight - Curved Sword'), think 203000 -> goal 203000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 591,
+    "source_hp": 226,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {
+      "2030100": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030110": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030120": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030130": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030140": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030150": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030160": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030170": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030180": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030240": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "2030241": {
+        "ds3": 24004,
+        "native": 24004,
+        "freezeAttackPower": 50
+      }
+    },
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3013": [
+        230
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 208 clips; AI from GOAL_DeathGodOfSullivan_sword_203000_Battle (6 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

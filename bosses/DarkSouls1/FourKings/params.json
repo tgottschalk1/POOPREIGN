@@ -1,0 +1,43 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign. Magic: source physics/damage on the 10301000 emitter with resident dark effects - Eternal Darkness nova (3008), Night Shard homing orbs (3009), Night Maiden's Mist tracking orb (3010). Projectile ids 95275000+ (95270000/95270100 belong to Ornstein).",
+  "name": "Four Kings",
+  "npc_id": 95270000,
+  "think_id": 95270000,
+  "donor_think": 46000000,
+  "behavior_variation": 95270,
+  "atk_base": 9527000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1080,
+  "poise": 80,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "53900": {
+      "id": 95275000,
+      "donor_bullet": 10301000,
+      "attack_id": 95275000,
+      "donor_attack": 4600350,
+      "sfx_bullet": 523252,
+      "sfx_hit": -1
+    },
+    "53901": {
+      "id": 95275100,
+      "donor_bullet": 10301000,
+      "attack_id": 95275100,
+      "donor_attack": 4600350,
+      "sfx_bullet": 523242,
+      "sfx_hit": 523243,
+      "aim": true
+    },
+    "53902": {
+      "id": 95275200,
+      "donor_bullet": 10301000,
+      "attack_id": 95275200,
+      "donor_attack": 4600350,
+      "sfx_bullet": 523582,
+      "sfx_hit": -1,
+      "aim": true
+    }
+  }
+}

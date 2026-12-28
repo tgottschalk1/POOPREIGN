@@ -1,0 +1,66 @@
+{
+  "id": "ds3.demon",
+  "display_name": "Demon",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6323",
+    "npc_param": 66323000,
+    "think_param": 66323000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Demon",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3060",
+    "npc_param": 306000,
+    "think_param": 306000,
+    "battle_goal": 306000,
+    "goal_name": "GOAL_DaemonFirewood_306000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m31_00_00_00 placement(s) of NpcParam 306000 ('Demon - Undead Settlement'), think 306000 -> goal 306000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 1390,
+    "source_hp": 1098,
+    "area_scaling": {
+      "id": 7020,
+      "hp": 1.266,
+      "atkPhys": 1.257,
+      "atkMag": 1.257,
+      "atkFire": 1.257,
+      "atkThun": 1.257,
+      "atkDark": 1.257
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3003": [
+        700,
+        701
+      ],
+      "3007": [
+        710
+      ],
+      "3020": [
+        800,
+        801
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 48 clips; AI from GOAL_DaemonFirewood_306000_Battle (14 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

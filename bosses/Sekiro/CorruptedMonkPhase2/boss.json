@@ -1,0 +1,84 @@
+{
+  "id": "sekiro.corrupted_monk_phase2",
+  "display_name": "Corrupted Monk (Second Life)",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c5001",
+    "npc_param": 65001000,
+    "think_param": 65001000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Corrupted Monk (Second Life)",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5000",
+    "npc_param": 50000000,
+    "think_param": 50000000,
+    "battle_goal": 500000,
+    "behavior_variation": 50000,
+    "anim_group": 100
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 3832,
+    "source_hp": 2555,
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "100003005": [
+        980
+      ],
+      "100003007": [
+        980
+      ],
+      "100003039": [
+        981
+      ],
+      "100003040": [
+        400,
+        401,
+        402,
+        980
+      ],
+      "100003061": [
+        980
+      ],
+      "100003067": [
+        980
+      ],
+      "100003069": [
+        980
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/212 clips; AI from source goal 500000 (37 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    964
+  ],
+  "intro": [
+    20015
+  ],
+  "companions": [
+    {
+      "id": "sekiro.corrupted_monk_clone",
+      "offset_m": [
+        3.0,
+        3.0
+      ],
+      "join_after_s": 2.0
+    }
+  ]
+}

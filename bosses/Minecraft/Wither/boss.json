@@ -1,0 +1,64 @@
+{
+  "id": "minecraft.wither",
+  "display_name": "Wither",
+  "source_game": "Minecraft",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8511",
+    "npc_param": 68511000,
+    "think_param": 68511000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Wither",
+  "test_arena": {
+    "spawn_distance_m": 14.0
+  },
+  "source": {
+    "entity": "net.minecraft.world.entity.boss.wither.WitherBoss",
+    "layer": "minecraft:wither#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 7500,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 110,
+        "kind": "blast",
+        "damage": 4435
+      },
+      {
+        "judge": 111,
+        "kind": "blast",
+        "damage": 3265
+      },
+      {
+        "judge": 112,
+        "kind": "blast",
+        "damage": 2065
+      },
+      {
+        "judge": 113,
+        "kind": "blast",
+        "damage": 1090
+      },
+      {
+        "judge": 114,
+        "kind": "blast",
+        "damage": 340
+      }
+    ]
+  },
+  "notes": "Minecraft Wither: the game's own model, texture and setupAnim clips (19), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

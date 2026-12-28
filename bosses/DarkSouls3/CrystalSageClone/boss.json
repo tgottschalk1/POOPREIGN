@@ -1,0 +1,85 @@
+{
+  "id": "ds3.crystal_sage_clone",
+  "display_name": "Crystal Sage (illusion)",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6312",
+    "npc_param": 66312010,
+    "think_param": 66312010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Crystal Sage (illusion)",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c1320",
+    "npc_param": 132010,
+    "think_param": 132010,
+    "battle_goal": 132000,
+    "goal_name": "GOAL_OldmanCrystal_132000_Battle",
+    "anim_group": 1,
+    "effects": [
+      5020
+    ],
+    "evidence": "m33 placements 3300851-3300853 (NpcParam 132010, think 132010: the clone branch of 132000_battle.lua). Event 13305866: any damage makes a clone vanish (3013): hp_scale leaves a few HP so one hit kills it; death clip 20002 = the vanish fade."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 40,
+    "source_hp": 7320,
+    "area_scaling": {
+      "id": 7030,
+      "hp": 1.55,
+      "atkPhys": 1.345,
+      "atkMag": 1.345,
+      "atkFire": 1.345,
+      "atkThun": 1.345,
+      "atkDark": 1.345
+    },
+    "statuses": {},
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3001": [
+        50
+      ],
+      "3003": [
+        190
+      ],
+      "1003000": [
+        170
+      ],
+      "1003002": [
+        112
+      ],
+      "1003004": [
+        140
+      ],
+      "1003005": [
+        150
+      ],
+      "1003006": [
+        160
+      ],
+      "1003008": [
+        180
+      ],
+      "1003014": [
+        155
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 95 clips; AI from GOAL_OldmanCrystal_132000_Battle (16 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "support"
+}

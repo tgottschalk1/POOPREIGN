@@ -1,0 +1,193 @@
+{
+  "id": "ds3.corvian_knight_talons",
+  "display_name": "Corvian Knight (talons)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6348",
+    "npc_param": 66348010,
+    "think_param": 66348010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Corvian Knight (talons)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6070",
+    "npc_param": 607010,
+    "think_param": 607010,
+    "battle_goal": 607010,
+    "goal_name": "GOAL_CrowKnight_Claw_607010_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m45_00_00_00 placement(s) of NpcParam 607010 ('Corvian Knight - Talons - Ariandel'), think 607010 -> goal 607010 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 1853,
+    "source_hp": 415,
+    "area_scaling": {
+      "id": 7150,
+      "hp": 4.466,
+      "atkPhys": 2.367,
+      "atkMag": 2.367,
+      "atkFire": 2.367,
+      "atkThun": 2.367,
+      "atkDark": 2.367
+    },
+    "statuses": {
+      "6070210": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070220": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070230": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070240": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070250": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070251": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070260": {
+        "ds3": 22005,
+        "native": 22005,
+        "bloodAttackPower": 60
+      },
+      "6070270": {
+        "ds3": 22006,
+        "native": 22006,
+        "bloodAttackPower": 70
+      },
+      "6070350": {
+        "ds3": 22008,
+        "native": 22008,
+        "bloodAttackPower": 90
+      },
+      "6070380": {
+        "ds3": 22004,
+        "native": 22004,
+        "bloodAttackPower": 50
+      },
+      "6070390": {
+        "ds3": 22006,
+        "native": 22006,
+        "bloodAttackPower": 70
+      },
+      "6070400": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070401": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070410": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070411": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070420": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070430": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070431": {
+        "ds3": 22002,
+        "native": 22002,
+        "bloodAttackPower": 30
+      },
+      "6070440": {
+        "ds3": 22005,
+        "native": 22005,
+        "bloodAttackPower": 60
+      },
+      "6070450": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070451": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070452": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070453": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070454": {
+        "ds3": 22003,
+        "native": 22003,
+        "bloodAttackPower": 40
+      },
+      "6070455": {
+        "ds3": 22004,
+        "native": 22004,
+        "bloodAttackPower": 50
+      }
+    },
+    "poise": 60,
+    "skipped_judges": [
+      {
+        "judge": 300,
+        "reason": "paired grab without a converted family"
+      },
+      {
+        "judge": 301,
+        "reason": "paired grab without a converted family"
+      },
+      {
+        "judge": 330,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 152 clips; AI from GOAL_CrowKnight_Claw_607010_Battle (16 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

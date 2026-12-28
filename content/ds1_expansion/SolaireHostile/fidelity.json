@@ -1,0 +1,10 @@
+{
+  "status": "SOURCE_IDENTIFIED_NOT_IMPORTED",
+  "limitations": [
+    "Existing ds1-model accepts a creature FLVER; it does not assemble c0000 armor, face, skin, weapon and shield parts.",
+    "NPC_ATK symbolic actions in source6000 must resolve through player weapon motion groups, not creature3000 animation IDs.",
+    "Original one/two-hand modes, guard behavior, stamina, weapon switching, lightning miracle, Great Heal, reactions and death need a DS1 NPC adapter.",
+    "Original FXR v1 spell resources and FMOD events have not been converted or installed.",
+    "No permanent-hostility runtime implementation, animations.json, converted package or catalog registration exists for this character."
+  ]
+}

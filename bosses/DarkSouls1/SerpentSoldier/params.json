@@ -1,0 +1,15 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Man-Serpent Soldier",
+  "npc_id": 95390000,
+  "think_id": 95390000,
+  "behavior_variation": 95390,
+  "atk_base": 9539000,
+  "hp": 215,
+  "poise": 0
+}

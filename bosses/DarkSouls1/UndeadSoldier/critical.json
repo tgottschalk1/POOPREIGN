@@ -1,0 +1,330 @@
+{
+  "id": "ds1.undead_soldier",
+  "source_chr": "c2550",
+  "source_mode": "both",
+  "source_parry_windows": [
+    {
+      "animation": 3000,
+      "windows": [
+        [
+          0.8333333,
+          0.8666667
+        ]
+      ],
+      "associated_judges": [
+        100
+      ]
+    },
+    {
+      "animation": 3001,
+      "windows": [
+        [
+          1.1,
+          1.1333333
+        ]
+      ],
+      "associated_judges": [
+        110
+      ]
+    },
+    {
+      "animation": 3002,
+      "windows": [
+        [
+          1.2333333,
+          1.2666667
+        ]
+      ],
+      "associated_judges": [
+        120
+      ]
+    },
+    {
+      "animation": 3003,
+      "windows": [
+        [
+          0.8666667,
+          0.9
+        ]
+      ],
+      "associated_judges": [
+        130
+      ]
+    },
+    {
+      "animation": 3004,
+      "windows": [
+        [
+          0.36666667,
+          0.4
+        ]
+      ],
+      "associated_judges": [
+        140
+      ]
+    },
+    {
+      "animation": 3005,
+      "windows": [
+        [
+          0.6666667,
+          0.7
+        ]
+      ],
+      "associated_judges": [
+        150
+      ]
+    },
+    {
+      "animation": 3006,
+      "windows": [
+        [
+          0.46666667,
+          0.5
+        ]
+      ],
+      "associated_judges": [
+        160
+      ]
+    },
+    {
+      "animation": 3007,
+      "windows": [
+        [
+          0.9,
+          0.93333334
+        ],
+        [
+          1.7,
+          1.7333333
+        ],
+        [
+          2.5,
+          2.5333333
+        ]
+      ],
+      "associated_judges": [
+        170
+      ]
+    },
+    {
+      "animation": 3008,
+      "windows": [
+        [
+          0.8333333,
+          0.8666667
+        ]
+      ],
+      "associated_judges": [
+        180
+      ]
+    },
+    {
+      "animation": 13000,
+      "windows": [
+        [
+          0.8333333,
+          0.8666667
+        ]
+      ],
+      "associated_judges": [
+        300
+      ]
+    },
+    {
+      "animation": 13001,
+      "windows": [
+        [
+          0.7,
+          0.73333335
+        ]
+      ],
+      "associated_judges": [
+        310
+      ]
+    },
+    {
+      "animation": 13002,
+      "windows": [
+        [
+          0.8666667,
+          0.9
+        ]
+      ],
+      "associated_judges": [
+        320
+      ]
+    },
+    {
+      "animation": 13003,
+      "windows": [
+        [
+          0.8333333,
+          0.8666667
+        ],
+        [
+          1.5,
+          1.5333333
+        ]
+      ],
+      "associated_judges": [
+        330
+      ]
+    },
+    {
+      "animation": 13004,
+      "windows": [
+        [
+          2,
+          2.0333333
+        ]
+      ],
+      "associated_judges": [
+        340
+      ]
+    },
+    {
+      "animation": 13005,
+      "windows": [
+        [
+          1,
+          1.0333333
+        ]
+      ],
+      "associated_judges": [
+        350
+      ]
+    }
+  ],
+  "source_receiver_throws": [
+    {
+      "id": 12550,
+      "AtkChrId": 0,
+      "DefChrId": 2550,
+      "Dist": 1.5,
+      "DiffAngMin": 0.0,
+      "DiffAngMax": 60.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 90.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3400,
+      "defAnimId": 2500,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 230,
+      "defSorbDmyId": 0,
+      "throwType": 0,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 22550,
+      "AtkChrId": 0,
+      "DefChrId": 2550,
+      "Dist": 1.5,
+      "DiffAngMin": 90.0,
+      "DiffAngMax": 180.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 60.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3201,
+      "defAnimId": 2510,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 231,
+      "defSorbDmyId": 0,
+      "throwType": 8,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 112550,
+      "AtkChrId": 0,
+      "DefChrId": 2550,
+      "Dist": 1.5,
+      "DiffAngMin": 0.0,
+      "DiffAngMax": 60.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 90.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3402,
+      "defAnimId": 2500,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 230,
+      "defSorbDmyId": 0,
+      "throwType": 11,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 122550,
+      "AtkChrId": 0,
+      "DefChrId": 2550,
+      "Dist": 1.5,
+      "DiffAngMin": 90.0,
+      "DiffAngMax": 180.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 60.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3203,
+      "defAnimId": 2510,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 231,
+      "defSorbDmyId": 0,
+      "throwType": 12,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    }
+  ],
+  "runtime_status": "PAIRED_CRITICALS_VERIFIED",
+  "limitations": "Native Buckler parry ->1500->2510, damage98+376 ->lethal2511->2250 verified. Rear2500 damage86+230 ->158HP ->idle0 verified. Reset/respawn verified. Other weapon families and detailed visual alignment remain to audit.",
+  "runtime_verified": true,
+  "configured_enabled": true,
+  "parry_reaction_verified": true,
+  "runtime_evidence": [
+    "logs/soldier_native_keys_runtime.txt",
+    "logs/soldier_native_keys_parry.json",
+    "logs/soldier_native_backstab.png",
+    "logs/soldier_backstab_recovered.png"
+  ],
+  "backstab_verified": true,
+  "riposte_verified": true
+}

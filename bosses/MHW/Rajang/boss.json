@@ -1,0 +1,320 @@
+{
+ "id": "mhw.rajang",
+ "display_name": "Rajang",
+ "source_game": "Monster Hunter: World",
+ "kind": "boss",
+ "origin": "import",
+ "status": "IMPLEMENTED_PENDING_USER_TEST",
+ "spawnable": true,
+ "spawn": {
+  "model": "c6718",
+  "npc_param": 66718000,
+  "think_param": 66718000,
+  "chara_init_param": -1
+ },
+ "health_bar_name": "Rajang",
+ "spawn_difficulty": {
+  "rating": 9.6,
+  "role": "boss",
+  "weight": 1,
+  "confidence": "estimated",
+  "source_progression": "MHW Iceborne Master Rank 6 star: Reveal Thyself, Destroyer (Iceborne)",
+  "basis": "Progression: first quest tier on the full MHW + Iceborne route (9.6). Combat pressure +0.0: fast combos, grabs and the enraged beam. Editorial estimate, not measured Nightreign difficulty.",
+  "progression_rating": 9.6,
+  "challenge_adjustment": 0.0,
+  "evidence_scope": "individual_or_encounter",
+  "research_date": "2026-11-05",
+  "source_urls": "https://mhw.poedb.tw/eng/monster/91/Rajang\nhttps://monsterhunterworld.wiki.fextralife.com/Rajang"
+ },
+ "test_arena": {
+  "spawn_distance_m": 15.0
+ },
+ "open_arena": true,
+ "source": {
+  "em": "em023",
+  "variant": "00"
+ },
+ "controller": {
+  "type": "import-table",
+  "config": "ai.json"
+ },
+ "pipeline": {
+  "tool": "tools/mhw/build_mhw_enemy.py",
+  "size": "large",
+  "physics": "fitted-capsules",
+  "critical": "none",
+  "hp": 40000,
+  "poise": 100,
+  "attacks": [
+   {
+    "judge": 101,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 102,
+    "kind": "melee",
+    "damage": 0
+   },
+   {
+    "judge": 103,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 104,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 105,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 106,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 107,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 108,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 109,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 110,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 111,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 112,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 113,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 114,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 115,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 116,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 117,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 118,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 119,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 120,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 121,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 122,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 123,
+    "kind": "melee",
+    "damage": 101
+   },
+   {
+    "judge": 124,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 125,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 126,
+    "kind": "melee",
+    "damage": 76
+   },
+   {
+    "judge": 127,
+    "kind": "melee",
+    "damage": 76
+   },
+   {
+    "judge": 128,
+    "kind": "melee",
+    "damage": 76
+   },
+   {
+    "judge": 129,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 130,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 131,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 132,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 133,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 134,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 135,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 136,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 137,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 138,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 139,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 140,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 141,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 142,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 143,
+    "kind": "projectile",
+    "damage": 109,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 144,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 145,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 146,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 147,
+    "kind": "melee",
+    "damage": 84
+   },
+   {
+    "judge": 148,
+    "kind": "melee",
+    "damage": 84
+   }
+  ],
+  "version": 1
+ },
+ "notes": "MHW Rajang: original model, textures, motions and sounds (own readers), recorded action chains from the reference lab; MHW's own think tables drive it (think mode, docs/MHW_MONSTER_AI.md). Build config DRAFTED from the recording (tools/mhw/mhw_autocfg.py), not hand-tuned yet."
+}

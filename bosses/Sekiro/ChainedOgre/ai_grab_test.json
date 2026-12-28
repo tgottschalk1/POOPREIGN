@@ -1,0 +1,217 @@
+{
+  "comment": "All original released melee clips and both native paired grabs. Source range bands adapted to center distances; counter kicks provisionally weighted, HP-damage posture threshold adaptation. Full-fight certification pending.",
+  "idle": 100000000,
+  "death": 100010000,
+  "walk": 100405000,
+  "run": 100205000,
+  "run_distance": 9.0,
+  "turn_speed_deg": 135.0,
+  "turn": {
+    "left90": 100005400,
+    "right90": 100005401,
+    "left180": 100005402,
+    "right180": 100005403
+  },
+  "attacks": {
+    "3000": {
+      "animation": 100003000,
+      "min": 2.8,
+      "max": 4,
+      "combo": 3015,
+      "combo_chance": 50,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "animation": 100003001,
+      "min": 2.5,
+      "max": 4,
+      "aim_tolerance_deg": 5,
+      "track_until": 1
+    },
+    "3002": {
+      "animation": 100003002,
+      "min": 0,
+      "max": 3.8,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "animation": 100003003,
+      "min": 0,
+      "max": 5.9,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "animation": 100003004,
+      "min": 0,
+      "max": 9.6,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "animation": 100003005,
+      "min": 0,
+      "max": 1.3,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "animation": 100003006,
+      "min": 2.0,
+      "max": 3.9,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.867
+    },
+    "3007": {
+      "animation": 100003007,
+      "min": 0,
+      "max": 8.5,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "animation": 100003008,
+      "min": 0,
+      "max": 5.4,
+      "aim_tolerance_deg": 5
+    },
+    "3011": {
+      "animation": 100003011,
+      "min": 2.4,
+      "max": 4.2,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.9
+    },
+    "3013": {
+      "animation": 100003013,
+      "min": 0,
+      "max": 5.4,
+      "aim_tolerance_deg": 5
+    },
+    "3014": {
+      "animation": 100003014,
+      "min": 0,
+      "max": 9.4,
+      "aim_tolerance_deg": 5
+    },
+    "3015": {
+      "animation": 100003015,
+      "min": 2.5,
+      "max": 4,
+      "aim_tolerance_deg": 5,
+      "track_until": 1
+    },
+    "3016": {
+      "animation": 100003016,
+      "min": 1.9,
+      "max": 2,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.767
+    },
+    "3017": {
+      "animation": 100003017,
+      "min": 1.8,
+      "max": 2,
+      "track_until": 0.767
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 7,
+      "weights": {
+        "3004": 200,
+        "3007": 50,
+        "3014": 100
+      }
+    },
+    {
+      "min_dist": 5,
+      "weights": {
+        "3003": 100,
+        "3007": 100,
+        "3014": 100
+      }
+    },
+    {
+      "min_dist": 3,
+      "weights": {
+        "3000": 100,
+        "3001": 100,
+        "3002": 100,
+        "3003": 100,
+        "3008": 100,
+        "3011": 100,
+        "3013": 100
+      }
+    },
+    {
+      "min_dist": 1.3,
+      "weights": {
+        "3000": 100,
+        "3001": 100,
+        "3006": 100,
+        "3007": 100,
+        "3011": 100,
+        "3013": 100,
+        "3016": 40,
+        "3017": 40
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3005": 200,
+        "3006": 200,
+        "3011": 100,
+        "3008": 50,
+        "3016": 40,
+        "3017": 40
+      }
+    }
+  ],
+  "reposition": {
+    "step_back": 100405001,
+    "strafe_left": 100405002,
+    "strafe_right": 100405003,
+    "leave": 100405001,
+    "step_back_weight": 50,
+    "strafe_weight": 50,
+    "leave_weight": 0,
+    "strafe_time": 1
+  },
+  "reposition_odds": {},
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    0.8
+  ],
+  "reactions": [
+    8700,
+    100008200,
+    100008300,
+    100008301,
+    100008900
+  ],
+  "critical_reactions": [
+    4100,
+    4101,
+    4102,
+    4103,
+    4110,
+    4111,
+    4112,
+    4113,
+    11050,
+    11051,
+    100004100,
+    100004101,
+    100004110,
+    100004111
+  ],
+  "stagger": {
+    "threshold": 400,
+    "reset_time": 3,
+    "clips": [
+      100008300
+    ]
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

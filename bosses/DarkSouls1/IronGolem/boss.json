@@ -1,0 +1,41 @@
+{
+  "id": "ds1.iron_golem",
+  "display_name": "Iron Golem",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2320",
+    "npc_param": 23200000,
+    "think_param": 23200000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Iron Golem",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c2320",
+    "npc_param": 232000,
+    "think_param": 232000,
+    "battle_goal": 232000,
+    "behavior_variation": 23200
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "PARTIAL frontal melee subset: source Act00 70% single/30%3000->3001; Act01 75% single/25%3002->3008; Act02 single3003. Retained source baseline relative weights for these actions only, region multiplier assumed1. Below1.4m uses provisional nearest forward band. No source post-action spacing. Excluded conditional limb spheres/facing, cooldown grabs and stomps, rear signed ranges, startup/ranged3012 projectiles, knockdown3300/3310 and fall states; require further support. Not full source AI.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

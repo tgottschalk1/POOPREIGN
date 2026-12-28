@@ -1,0 +1,102 @@
+{
+  "id": "ds3.judicator",
+  "display_name": "Judicator",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6325",
+    "npc_param": 66325000,
+    "think_param": 66325000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Judicator",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6280",
+    "npc_param": 628000,
+    "think_param": 628000,
+    "battle_goal": 628000,
+    "goal_name": "GOAL_GiantNorm628000_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m51_00_00_00 placement(s) of NpcParam 628000 ('Judicator - Ringed City'), think 628000 -> goal 628000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 2221,
+    "source_hp": 410,
+    "area_scaling": {
+      "id": 7170,
+      "hp": 5.417,
+      "atkPhys": 2.544,
+      "atkMag": 2.544,
+      "atkFire": 2.544,
+      "atkThun": 2.544,
+      "atkDark": 2.544
+    },
+    "statuses": {},
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "1003010": [
+        310
+      ],
+      "1003011": [
+        310,
+        900
+      ],
+      "1003013": [
+        310
+      ],
+      "1003024": [
+        310
+      ],
+      "1003025": [
+        310
+      ],
+      "1003026": [
+        900
+      ],
+      "1003027": [
+        900
+      ],
+      "1003028": [
+        390,
+        399
+      ],
+      "1003029": [
+        310
+      ],
+      "1003030": [
+        310
+      ],
+      "1003035": [
+        310,
+        320,
+        900
+      ],
+      "1003036": [
+        340
+      ],
+      "1003037": [
+        340
+      ],
+      "1003038": [
+        390,
+        399
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 88 clips; AI from GOAL_GiantNorm628000_Battle (29 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

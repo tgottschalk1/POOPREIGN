@@ -1,0 +1,15 @@
+{
+  "comment": "Native template c4600 animation3000 judge101. Source c2700 bullet events (force-enabled, attachment 1).",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "force_enable": true,
+  "attach_type": 1,
+  "animations": {
+    "3006": [
+      160
+    ],
+    "3007": [
+      170
+    ]
+  }
+}

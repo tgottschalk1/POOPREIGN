@@ -1,0 +1,285 @@
+{
+  "comment": "Reviewed DSR254000 sword Activate distance bands8/4/2.5/0. Act01=3010, Act02 common3000, Act03=3003 with exact queued follow-up branches20% none,35%3004,45%3004->3009. Act07 distance/random flattening: at>=8.4 20%3007 then50% of remaining3006 else3005; at>=5.7 50%3006 else3005. Ground weights preserve source actions. CommonAct02 reviewed with common_battle_func HumanCommon_Approach_and_ComboAtk:5% single,15% double,80% triple3000->3001->3002. Guard approach, event waiting, firebomb branch(weight0 in normal Activate), after-attack spacing and interrupts remain incomplete; after-attack25% matches75% no-action;4/13/8 step/side/back weights approximate original4%backstep+4%sidestep+9%back/side+8%back.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 6,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 180,
+  "attacks": {
+    "3000": {
+      "min": 0.1,
+      "max": 1.6,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 15,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 80,
+          "clips": [
+            3001,
+            3002
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 0.3,
+      "max": 2.2,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 35,
+          "clips": [
+            3004
+          ]
+        },
+        {
+          "chance": 45,
+          "clips": [
+            3004,
+            3009
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5,
+      "track_until": 1.233
+    },
+    "3005": {
+      "min": 3.5,
+      "max": 4.2,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 6.8,
+      "max": 7.625,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 8.5,
+      "max": 10.0,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 2.0,
+      "max": 5.7,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 1.1,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.1,
+      "max": 1.7,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.1,
+      "max": 2.2,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 0,
+      "max": 1.9,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.333
+    },
+    "3009": {
+      "min": 0.2,
+      "max": 2.2,
+      "aim_tolerance_deg": 5,
+      "track_until": 2.033
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8.4,
+      "weights": {
+        "3010": 5,
+        "3000": 35,
+        "3003": 20,
+        "3007": 8,
+        "3006": 16,
+        "3005": 16
+      }
+    },
+    {
+      "min_dist": 8,
+      "weights": {
+        "3010": 5,
+        "3000": 35,
+        "3003": 20,
+        "3006": 20,
+        "3005": 20
+      }
+    },
+    {
+      "min_dist": 5.7,
+      "weights": {
+        "3010": 20,
+        "3000": 100,
+        "3003": 50,
+        "3006": 15,
+        "3005": 15
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3010": 10,
+        "3000": 50,
+        "3003": 25,
+        "3005": 15
+      }
+    },
+    {
+      "min_dist": 2.5,
+      "weights": {
+        "3010": 30,
+        "3000": 50,
+        "3003": 15,
+        "3005": 5
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3010": 20,
+        "3000": 50,
+        "3003": 30
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 25,
+    "3003": 0,
+    "3005": 25,
+    "3006": 25,
+    "3007": 25,
+    "3008": 25,
+    "3010": 25,
+    "3001": 25,
+    "3002": 25,
+    "3004": 0,
+    "3009": 25
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 4,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 13,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 8,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1510,
+    1520,
+    1521,
+    1610,
+    1620,
+    1621,
+    1750,
+    1751,
+    1760,
+    1770,
+    1771,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2030,
+    2031,
+    2032,
+    2040,
+    2050,
+    2051,
+    2052,
+    2053,
+    2080,
+    2081,
+    2082,
+    2083,
+    2100
+  ],
+  "death": 2200,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 1.6
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 2.2
+    },
+    "3005": {
+      "min": 2.9,
+      "max": 4.2
+    },
+    "3006": {
+      "min": 5.7,
+      "max": 6.8
+    },
+    "3007": {
+      "min": 8.4,
+      "max": 10.0
+    },
+    "3008": {
+      "min": 2.0,
+      "max": 5.7
+    },
+    "3010": {
+      "min": 1.1,
+      "max": 2.0
+    }
+  },
+  "critical_reactions": [
+    1500,
+    2250,
+    2500,
+    2501,
+    2510,
+    2511
+  ],
+  "stagger": {
+    "threshold": 0,
+    "clips": [
+      2000
+    ],
+    "reset_time": 3.0,
+    "comment": "Controller poise: break after non-lethal damage >= DS1 poise x4 within reset_time; clips are source reactions (front/back/left/right when four)."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

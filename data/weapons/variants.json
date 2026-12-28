@@ -1,0 +1,365 @@
+{
+ "comment": "MHW weapons that share a class moveset (tools/weapons/mhw_variants.py)",
+ "weapons": [
+  {
+   "key": "mhw_sns_fatalis",
+   "base": "mhw_sns",
+   "name": "True Fatalis Sword",
+   "class": "Sword and Shield",
+   "id": 92210000,
+   "model": 9121,
+   "trigger": 66990621,
+   "award_event": 9990621,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 350,
+    "attack": 490
+   },
+   "source": "wp/one/one034/mod/one034",
+   "left": "wp/one/one034/mod/sld034",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_sns_teostra",
+   "base": "mhw_sns",
+   "name": "Teostra's Emblem",
+   "class": "Sword and Shield",
+   "id": 92410000,
+   "model": 9141,
+   "trigger": 66990641,
+   "award_event": 9990641,
+   "damage": 1.382,
+   "mhw": {
+    "rarity": 8,
+    "true_raw": 190,
+    "attack": 266
+   },
+   "source": "wp/one/one001/mod/one001",
+   "left": "wp/one/one001/mod/sld001",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_db_fatalis",
+   "base": "mhw_db",
+   "name": "Fatalis Dual Skies",
+   "class": "Dual Blades",
+   "id": 92220000,
+   "model": 9122,
+   "trigger": 66990622,
+   "award_event": 9990622,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 370,
+    "attack": 518
+   },
+   "source": "wp/sou/sou032/mod/sou_r032",
+   "left": "wp/sou/sou032/mod/sou032",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_db_zireael",
+   "base": "mhw_db",
+   "name": "Zireael+",
+   "class": "Dual Blades",
+   "id": 92420000,
+   "model": 9142,
+   "trigger": 66990642,
+   "award_event": 9990642,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 260,
+    "attack": 364
+   },
+   "source": "wp/sou/sou029/mod/sou_r029",
+   "left": "wp/sou/sou029/mod/sou029",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_ls_fatalis",
+   "base": "mhw_ls",
+   "name": "Fatalis Zaggespanon",
+   "class": "Long Sword",
+   "id": 92230000,
+   "model": 9123,
+   "trigger": 66990623,
+   "award_event": 9990623,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 350,
+    "attack": 1155
+   },
+   "source": "wp/swo/swo034/mod/swo034"
+  },
+  {
+   "key": "mhw_ls_rathalos",
+   "base": "mhw_ls",
+   "name": "Wyvern Blade \"Blood\"",
+   "class": "Long Sword",
+   "id": 92430000,
+   "model": 9143,
+   "trigger": 66990643,
+   "award_event": 9990643,
+   "damage": 1.273,
+   "mhw": {
+    "rarity": 6,
+    "true_raw": 160,
+    "attack": 528
+   },
+   "source": "wp/swo/swo003/mod/swo003"
+  },
+  {
+   "key": "mhw_hammer_fatalis",
+   "base": "mhw_hammer",
+   "name": "Fatalis Demolisher",
+   "class": "Hammer",
+   "id": 92240000,
+   "model": 9124,
+   "trigger": 66990624,
+   "award_event": 9990624,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 350,
+    "attack": 1820
+   },
+   "source": "wp/ham/ham033/mod/ham033"
+  },
+  {
+   "key": "mhw_hammer_nergigante",
+   "base": "mhw_hammer",
+   "name": "Ruinous Obliteration",
+   "class": "Hammer",
+   "id": 92440000,
+   "model": 9144,
+   "trigger": 66990644,
+   "award_event": 9990644,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 290,
+    "attack": 1508
+   },
+   "source": "wp/ham/ham011/mod/ham011"
+  },
+  {
+   "key": "mhw_hh_fatalis",
+   "base": "mhw_hh",
+   "name": "Fatalis Menace Wailer",
+   "class": "Hunting Horn",
+   "id": 92250000,
+   "model": 9125,
+   "trigger": 66990625,
+   "award_event": 9990625,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 350,
+    "attack": 1470
+   },
+   "source": "wp/hue/hue029/mod/hue029"
+  },
+  {
+   "key": "mhw_hh_nergigante",
+   "base": "mhw_hh",
+   "name": "Ruinous Desolation",
+   "class": "Hunting Horn",
+   "id": 92450000,
+   "model": 9145,
+   "trigger": 66990645,
+   "award_event": 9990645,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 290,
+    "attack": 1218
+   },
+   "source": "wp/hue/hue011/mod/hue011"
+  },
+  {
+   "key": "mhw_lance_fatalis",
+   "base": "mhw_lance",
+   "name": "True Fatalis Lance",
+   "class": "Lance",
+   "id": 92260000,
+   "model": 9126,
+   "trigger": 66990626,
+   "award_event": 9990626,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 370,
+    "attack": 851
+   },
+   "source": "wp/lan/lan030/mod/lan030",
+   "left": "wp/lan/lan030/mod/sld030",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_lance_rathalos",
+   "base": "mhw_lance",
+   "name": "Red Tail",
+   "class": "Lance",
+   "id": 92460000,
+   "model": 9146,
+   "trigger": 66990646,
+   "award_event": 9990646,
+   "damage": 1.273,
+   "mhw": {
+    "rarity": 6,
+    "true_raw": 170,
+    "attack": 391
+   },
+   "source": "wp/lan/lan001/mod/lan001",
+   "left": "wp/lan/lan001/mod/sld001",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_gl_fatalis",
+   "base": "mhw_gl",
+   "name": "True Fatalis Gunlance",
+   "class": "Gunlance",
+   "id": 92270000,
+   "model": 9127,
+   "trigger": 66990627,
+   "award_event": 9990627,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 390,
+    "attack": 897
+   },
+   "source": "wp/gun/gun030/mod/gun030",
+   "left": "wp/gun/gun030/mod/sld030",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_gl_rathalos",
+   "base": "mhw_gl",
+   "name": "Red Rook",
+   "class": "Gunlance",
+   "id": 92470000,
+   "model": 9147,
+   "trigger": 66990647,
+   "award_event": 9990647,
+   "damage": 1.273,
+   "mhw": {
+    "rarity": 6,
+    "true_raw": 150,
+    "attack": 345
+   },
+   "source": "wp/gun/gun002/mod/gun002",
+   "left": "wp/gun/gun002/mod/sld002",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_sa_fatalis",
+   "base": "mhw_sa",
+   "name": "True Fatalis End",
+   "class": "Switch Axe",
+   "id": 92280000,
+   "model": 9128,
+   "trigger": 66990628,
+   "award_event": 9990628,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 350,
+    "attack": 1225
+   },
+   "source": "wp/saxe/saxe025/mod/saxe025"
+  },
+  {
+   "key": "mhw_sa_hades",
+   "base": "mhw_sa",
+   "name": "Axe of Hades",
+   "class": "Switch Axe",
+   "id": 92480000,
+   "model": 9148,
+   "trigger": 66990648,
+   "award_event": 9990648,
+   "damage": 1.491,
+   "mhw": {
+    "rarity": 10,
+    "true_raw": 290,
+    "attack": 1015
+   },
+   "source": "wp/saxe/saxe007/mod/saxe007"
+  },
+  {
+   "key": "mhw_cb_fatalis",
+   "base": "mhw_cb",
+   "name": "True Fatalis Charger",
+   "class": "Charge Blade",
+   "id": 92290000,
+   "model": 9129,
+   "trigger": 66990629,
+   "award_event": 9990629,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 340,
+    "attack": 1224
+   },
+   "source": "wp/caxe/caxe031/mod/caxe031",
+   "left": "wp/caxe/caxe031/mod/sld031",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_cb_dante",
+   "base": "mhw_cb",
+   "name": "Dante's Devil Sword+",
+   "class": "Charge Blade",
+   "id": 92490000,
+   "model": 9149,
+   "trigger": 66990649,
+   "award_event": 9990649,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 280,
+    "attack": 1008
+   },
+   "source": "wp/caxe/caxe009/mod/caxe009",
+   "left": "wp/caxe/caxe009/mod/sld009",
+   "paired_style": 3
+  },
+  {
+   "key": "mhw_ig_fatalis",
+   "base": "mhw_ig",
+   "name": "True Fatalis Dyaus",
+   "class": "Insect Glaive",
+   "id": 92300000,
+   "model": 9130,
+   "trigger": 66990630,
+   "award_event": 9990630,
+   "damage": 1.6,
+   "mhw": {
+    "rarity": 12,
+    "true_raw": 355,
+    "attack": 1100
+   },
+   "source": "wp/rod/rod029/mod/rod029"
+  },
+  {
+   "key": "mhw_ig_rathalos",
+   "base": "mhw_ig",
+   "name": "Azure Flightmaster",
+   "class": "Insect Glaive",
+   "id": 92500000,
+   "model": 9150,
+   "trigger": 66990650,
+   "award_event": 9990650,
+   "damage": 1.491,
+   "mhw": {
+    "rarity": 10,
+    "true_raw": 240,
+    "attack": 744
+   },
+   "source": "wp/rod/rod026/mod/rod026"
+  }
+ ]
+}

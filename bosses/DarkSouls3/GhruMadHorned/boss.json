@@ -1,0 +1,63 @@
+{
+  "id": "ds3.ghru_mad_horned",
+  "display_name": "Mad Ghru (horned)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6340",
+    "npc_param": 66340030,
+    "think_param": 66340030,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Mad Ghru (horned)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1210",
+    "npc_param": 121030,
+    "think_param": 121030,
+    "battle_goal": 121030,
+    "goal_name": "GOAL_BlueMan_Estrus_121030_battle",
+    "anim_group": 3,
+    "effects": [],
+    "evidence": "m33_00_00_00 placement(s) of NpcParam 121030 ('Ghru - Mad and Horned - Farron Keep'), think 121030 -> goal 121030 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 636,
+    "source_hp": 234,
+    "area_scaling": {
+      "id": 7070,
+      "hp": 2.716,
+      "atkPhys": 2.046,
+      "atkMag": 2.046,
+      "atkFire": 2.046,
+      "atkThun": 2.046,
+      "atkDark": 2.046
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [
+      {
+        "judge": 420,
+        "reason": "paired grab without a converted family"
+      },
+      {
+        "judge": 430,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 361 clips; AI from GOAL_BlueMan_Estrus_121030_battle (4 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

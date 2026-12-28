@@ -1,0 +1,102 @@
+{
+  "id": "sekiro.isshin_phase3",
+  "display_name": "Isshin, the Sword Saint (Lightning)",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c5402",
+    "npc_param": 65402000,
+    "think_param": 65402000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Isshin, the Sword Saint (Lightning)",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5400",
+    "npc_param": 54000000,
+    "think_param": 54000100,
+    "battle_goal": 540010,
+    "behavior_variation": 54000,
+    "anim_group": 100
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 3360,
+    "source_hp": 2240,
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "100003006": [
+        987
+      ],
+      "100003008": [
+        631
+      ],
+      "100003014": [
+        987
+      ],
+      "100003016": [
+        986
+      ],
+      "100003018": [
+        810,
+        811,
+        812,
+        813
+      ],
+      "100003019": [
+        800
+      ],
+      "100003021": [
+        986
+      ],
+      "100003023": [
+        810,
+        811,
+        812,
+        813
+      ],
+      "100003025": [
+        810,
+        811
+      ],
+      "100003029": [
+        681
+      ],
+      "100003055": [
+        986
+      ],
+      "100003056": [
+        986
+      ],
+      "100003090": [
+        691,
+        692,
+        693,
+        694
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/276 clips; AI from source goal 540010 (48 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    950,
+    964
+  ],
+  "intro": [
+    100020200
+  ]
+}

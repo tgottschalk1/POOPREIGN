@@ -1,0 +1,242 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 GreaterWispArmature|Idle",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 GreaterWispArmature|Death2",
+   "duration": 2.033333333333333,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 GreaterWisp|Stunned",
+   "duration": 2.2666666666666666,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 GreaterWispArmature|Spawn2",
+   "duration": 2.2,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 GreaterWispArmature|aimHorizontal",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 GreaterWispArmature|aimVertical",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack",
+   "duration": 1.8666666666666667,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch3",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch2",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch1",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 GreaterWisp|Stunned",
+   "duration": 2.2666666666666666,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack + idle",
+   "duration": 1.8666666666666667,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack + idle",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch3 + idle",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch2 + idle",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 GreaterWispArmature|Flinch1 + idle",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 Glide (idle pose, travel)",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack (x1.07 ChargeCannons)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack (moving forward)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack (moving back)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack (moving left)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 GreaterWispArmature|ChargeAttack (moving right)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack (x1.36 FireCannons)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack (moving forward)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack (moving back)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack (moving left)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 GreaterWispArmature|FireAttack (moving right)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 Glide (idle pose, travel) (back x1.0, root motion 2.87 m/s)",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20019
+  },
+  {
+   "id": 3031,
+   "name": "Risk of Rain 2 Glide (idle pose, travel) (forward x1.0, root motion 2.87 m/s)",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20020
+  },
+  {
+   "id": 3032,
+   "name": "Risk of Rain 2 Glide (idle pose, travel) (left x1.0, root motion 2.87 m/s)",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20021
+  },
+  {
+   "id": 3033,
+   "name": "Risk of Rain 2 Glide (idle pose, travel) (right x1.0, root motion 2.87 m/s)",
+   "duration": 2.1666666666666665,
+   "loop": true,
+   "request": 20022
+  }
+ ]
+}

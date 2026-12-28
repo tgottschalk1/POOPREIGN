@@ -1,0 +1,81 @@
+{
+ "comment": "Minecraft 26.3: Vindicator.registerGoals (4 VindicatorMeleeAttackGoal = MeleeAttackGoal(1.0), 8 stroll 0.6, 9 LookAtPlayer(3), 10 LookAtPlayer(Mob 8); targets HurtBy(Raider), NearestAttackableTarget(Player)), getArmPose (ATTACKING while aggressive, else CROSSED), the axe drawn only while aggressive; measured (data/reference/minecraft/vindicator.json): chase 5.40 b/s (= 2.204 x 0.35^2 b/t), 13 damage (5 + iron axe), swing 8",
+ "mob": "vindicator",
+ "clips": {
+  "Idle": 3000,
+  "IdleAggressive": 3001,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "IdleAggressiveHurt": 3041,
+  "WalkHurt": 3042,
+  "ChaseHurt": 3043
+ },
+ "speeds": {
+  "Walk": 1.944,
+  "Chase": 5.4,
+  "AttackMoving": 5.4,
+  "WalkHurt": 1.944,
+  "ChaseHurt": 5.4
+ },
+ "health": 24,
+ "damage": 13,
+ "width": 0.6,
+ "height": 1.95,
+ "eye_height": 1.6575,
+ "follow_range": 12,
+ "movement_speed": 0.35,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 30,
+ "swing_ticks": 8,
+ "look_at_player_range": 3,
+ "stroll_interval": 120,
+ "turn_deg_s": 360,
+ "attack_windup_ticks": 10,
+ "sounds": {
+  "ambient": {
+   "event": "entity.vindicator.ambient",
+   "files": [
+    "mob_vindication_illager_idle1.wav",
+    "mob_vindication_illager_idle2.wav",
+    "mob_vindication_illager_idle3.wav",
+    "mob_vindication_illager_idle4.wav",
+    "mob_vindication_illager_idle5.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.vindicator.hurt",
+   "files": [
+    "mob_vindication_illager_hurt1.wav",
+    "mob_vindication_illager_hurt2.wav",
+    "mob_vindication_illager_hurt3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.vindicator.death",
+   "files": [
+    "mob_vindication_illager_death1.wav",
+    "mob_vindication_illager_death2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

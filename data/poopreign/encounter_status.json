@@ -1,0 +1,2690 @@
+[
+ {
+  "id": "night.ornstein",
+  "name": "Ornstein",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 6.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.ornstein [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.ornstein"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.moder",
+  "name": "Moder",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.moder"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.gwyn",
+  "name": "Gwyn",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.gwyn [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.gwyn"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.ender_dragon",
+  "name": "Ender Dragon",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.ender_dragon"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.corrupted_monk",
+  "name": "Corrupted Monk",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.corrupted_monk"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.genichiro_ashina",
+  "name": "Genichiro Ashina",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.genichiro"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.guardian_ape",
+  "name": "Guardian Ape",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.guardian_ape"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.wither",
+  "name": "Wither",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.wither"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.manus",
+  "name": "Manus",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 8.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.manus [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.manus"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.demon_of_hatred",
+  "name": "Demon of Hatred",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 8.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.owl_father",
+  "name": "Owl (Father)",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 8.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.owl_father"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.mithrix_king_of_nothing",
+  "name": "Mithrix, King of Nothing",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night2"
+  ],
+  "difficulty": 10.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.brother"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.voidling",
+  "name": "Voidling",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night2"
+  ],
+  "difficulty": 10.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.voidraidcrab"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.isshin_the_sword_saint",
+  "name": "Isshin, the Sword Saint",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night2"
+  ],
+  "difficulty": 10.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.isshin_sword_saint"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.beetle_queen_beetle_swarm",
+  "name": "Beetle Queen + Beetle Swarm",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 6.0,
+  "status": "PENDING_DESIGN",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Beetles and Beetle Guards (count: 'tune to avoid overload')"
+  ],
+  "required": [
+   "ror2.beetlequeen"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.imp_overlord_imp_swarm",
+  "name": "Imp Overlord + Imp Swarm",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "PENDING_DESIGN",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Imps supporting the Imp Overlord (count not given)"
+  ],
+  "required": [
+   "ror2.impboss"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.grandparent_lemurian_swarm",
+  "name": "Grandparent + Lemurian Swarm",
+  "sheet": "Night Bosses",
+  "pools": [
+   "night1"
+  ],
+  "difficulty": 7.0,
+  "status": "PENDING_DESIGN",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Lemurians / Elder Lemurians (count not given)"
+  ],
+  "required": [
+   "ror2.grandparent"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "night.the_ape_convention",
+  "name": "The Ape Convention",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Sekiro monkeys"
+  ],
+  "unverified": [],
+  "design": [
+   "Chained Ogres (count not given)"
+  ],
+  "required": [
+   "sekiro.guardian_ape"
+  ],
+  "interpreted": false,
+  "notes": "10 Guardian Apes with staggered entrances (entrance spacing not given). Moved to custom.nightlord.the_ape_convention; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_ape_convention"
+ },
+ {
+  "id": "night.troll_toll",
+  "name": "Troll Toll",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Elden Ring soldiers"
+  ],
+  "unverified": [],
+  "design": [
+   "Greydwarfs (count not given)",
+   "Sekiro soldiers (count not given)"
+  ],
+  "required": [
+   "sekiro.chained_ogre",
+   "valheim.troll",
+   "valheim.troll_log",
+   "vanilla.troll"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.troll_toll; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.troll_toll"
+ },
+ {
+  "id": "night.pillager_raid",
+  "name": "Pillager Raid",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Pillager / Ravager waves (counts not given)",
+   "Pillagers, Vindicators, Ravager (counts not given)"
+  ],
+  "required": [
+   "minecraft.evoker"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.pillager_raid; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.pillager_raid"
+ },
+ {
+  "id": "night.black_forest_army",
+  "name": "Black Forest Army",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Black Forest reinforcements (count not given)",
+   "Greydwarfs, Brutes, Shamans, Skeletons, Trolls (counts not given)"
+  ],
+  "required": [
+   "valheim.elder"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.black_forest_army; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.black_forest_army"
+ },
+ {
+  "id": "night.dragon_party",
+  "name": "Dragon Party",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Bayle",
+   "Dragon cultists",
+   "Drakes",
+   "Flying enemies",
+   "Kalameet",
+   "Midir",
+   "Placidusax"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.ender_dragon",
+   "valheim.moder"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.dragon_party; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.dragon_party"
+ },
+ {
+  "id": "night.ornstein_smough",
+  "name": "Ornstein & Smough",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Silver Knights",
+   "Super Ornstein / Super Smough (survivor power-up)"
+  ],
+  "unverified": [
+   "ds1.ornstein [PARTIAL]",
+   "ds1.smough [PARTIAL]"
+  ],
+  "design": [
+   "Sentinels (count not given)"
+  ],
+  "required": [
+   "ds1.ornstein",
+   "ds1.smough"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.ornstein_smough; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.ornstein_smough"
+ },
+ {
+  "id": "night.bell_gargoyles",
+  "name": "Bell Gargoyles",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 6.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [
+   "ds1.bell_gargoyles [PARTIAL]"
+  ],
+  "design": [
+   "Balder Knights (count not given)",
+   "Undead Soldiers (count not given)"
+  ],
+  "required": [
+   "ds1.bell_gargoyles"
+  ],
+  "interpreted": false,
+  "notes": "ds1.bell_gargoyles is the DS1 encounter (second gargoyle joins midfight in its own controller). Moved to custom.nightlord.bell_gargoyles; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.bell_gargoyles"
+ },
+ {
+  "id": "night.headless_ape_duo",
+  "name": "Headless Ape Duo",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Sekiro monkeys"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.guardian_ape",
+   "sekiro.headless_ape"
+  ],
+  "interpreted": false,
+  "notes": "sekiro.headless_ape brings sekiro.brown_ape as its registry companion. Moved to custom.nightlord.headless_ape_duo; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.headless_ape_duo"
+ },
+ {
+  "id": "night.the_four_kings",
+  "name": "The Four Kings",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 9.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Darkwraiths",
+   "Four Kings x4",
+   "Ghosts (DS1)"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_four_kings; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_four_kings"
+ },
+ {
+  "id": "night.the_monkey_business",
+  "name": "The Monkey Business",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Runebear",
+   "Sekiro monkeys"
+  ],
+  "unverified": [],
+  "design": [
+   "Greydwarfs (count not given)",
+   "Minecraft Spiders (count not given)"
+  ],
+  "required": [
+   "sekiro.blazing_bull",
+   "sekiro.guardian_ape"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_monkey_business; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_monkey_business"
+ },
+ {
+  "id": "night.the_undead_union",
+  "name": "The Undead Union",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "DS1 Skeletons",
+   "Elden Ring undead",
+   "Gravelord Nito"
+  ],
+  "unverified": [],
+  "design": [
+   "Minecraft Zombies",
+   "Valheim Draugr",
+   "undead reinforcements (count not given)"
+  ],
+  "required": [
+   "valheim.bonemass"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_undead_union; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_undead_union"
+ },
+ {
+  "id": "night.bugged_out",
+  "name": "Bugged Out",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Fallingstar Beast",
+   "Kindred of Rot"
+  ],
+  "unverified": [],
+  "design": [
+   "Minecraft Spiders",
+   "RoR2 Beetles"
+  ],
+  "required": [
+   "ror2.beetlequeen"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.bugged_out; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.bugged_out"
+ },
+ {
+  "id": "night.lightning_round",
+  "name": "Lightning Round",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Leyndell Knights",
+   "Placidusax",
+   "lightning enemies"
+  ],
+  "unverified": [],
+  "design": [
+   "Minecraft Skeletons"
+  ],
+  "required": [
+   "sekiro.genichiro",
+   "valheim.eikthyr"
+  ],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.lightning_round; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.lightning_round"
+ },
+ {
+  "id": "night.the_worm_problem",
+  "name": "The Worm Problem",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Magma Wyrm",
+   "fire enemies",
+   "miners"
+  ],
+  "unverified": [],
+  "design": [
+   "RoR2 Lemurians"
+  ],
+  "required": [
+   "ror2.magmaworm"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_worm_problem; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_worm_problem"
+ },
+ {
+  "id": "night.the_swordmasters",
+  "name": "The Swordmasters",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Banished Knights",
+   "DS1 Black Knights (only ds1.black_knight_sword is registered)",
+   "Malenia"
+  ],
+  "unverified": [],
+  "design": [
+   "Sekiro soldiers"
+  ],
+  "required": [
+   "sekiro.isshin_sword_saint"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_swordmasters; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_swordmasters"
+ },
+ {
+  "id": "night.the_abyss",
+  "name": "The Abyss",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Darkwraiths",
+   "RoR2 Void enemies (only Void Jailer is registered)",
+   "shadows"
+  ],
+  "unverified": [
+   "ds1.manus [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.manus",
+   "ror2.voidraidcrab"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_abyss; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_abyss"
+ },
+ {
+  "id": "night.the_worst_zoo",
+  "name": "The Worst Zoo",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Elden Ring animals",
+   "Red Wolf",
+   "Sekiro monkeys",
+   "Valheim Wolves"
+  ],
+  "unverified": [
+   "ds1.sif [PARTIAL]"
+  ],
+  "design": [
+   "Minecraft Spiders"
+  ],
+  "required": [
+   "ds1.sif",
+   "sekiro.guardian_ape"
+  ],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.the_worst_zoo; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_worst_zoo"
+ },
+ {
+  "id": "night.the_fire_department",
+  "name": "The Fire Department",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Surtlings",
+   "fire enemies"
+  ],
+  "unverified": [],
+  "design": [
+   "Lemurians"
+  ],
+  "required": [
+   "ror2.grandparent",
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_fire_department; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_fire_department"
+ },
+ {
+  "id": "night.the_skeleton_olympics",
+  "name": "The Skeleton Olympics",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Bonewheel Skeleton waves",
+   "Bonewheel Skeletons",
+   "Elden Ring Skeletons",
+   "Gravelord Nito"
+  ],
+  "unverified": [],
+  "design": [
+   "Minecraft Skeletons"
+  ],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_skeleton_olympics; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_skeleton_olympics"
+ },
+ {
+  "id": "night.the_royal_rumble",
+  "name": "The Royal Rumble",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Elite knights and champions",
+   "Godfrey"
+  ],
+  "unverified": [
+   "ds1.gwyn [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.gwyn",
+   "sekiro.owl_father"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_royal_rumble; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_royal_rumble"
+ },
+ {
+  "id": "night.the_bug_kingdom",
+  "name": "The Bug Kingdom",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Greydwarfs",
+   "Minecraft Spiders",
+   "RoR2 Beetles",
+   "swarms (counts not given)"
+  ],
+  "required": [
+   "ror2.beetlequeen",
+   "ror2.impboss"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_bug_kingdom; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_bug_kingdom"
+ },
+ {
+  "id": "night.the_clay_army",
+  "name": "The Clay Army",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Clay Apothecaries",
+   "clay enemies"
+  ],
+  "unverified": [],
+  "design": [
+   "Clay Templars",
+   "Clay Templars (count not given)"
+  ],
+  "required": [
+   "ror2.clayboss",
+   "ror2.titan"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_clay_army; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_clay_army"
+ },
+ {
+  "id": "night.impocalypse",
+  "name": "Impocalypse",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Greater Wisps",
+   "Imp reinforcements (count not given)",
+   "RoR2 Imps"
+  ],
+  "required": [
+   "ror2.impboss"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.impocalypse; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.impocalypse"
+ },
+ {
+  "id": "night.solar_catastrophe",
+  "name": "Solar Catastrophe",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 7.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "fire enemies"
+  ],
+  "unverified": [],
+  "design": [
+   "Elder Lemurians",
+   "Lemurian waves (counts not given)",
+   "Lemurians"
+  ],
+  "required": [
+   "ror2.grandparent"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.solar_catastrophe; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.solar_catastrophe"
+ },
+ {
+  "id": "night.the_flying_circus",
+  "name": "The Flying Circus",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Minecraft Phantoms",
+   "Sanctuary Guardian",
+   "Valheim Drakes",
+   "flying Elden Ring enemies"
+  ],
+  "unverified": [
+   "ds1.bell_gargoyles [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.bell_gargoyles",
+   "valheim.moder"
+  ],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.the_flying_circus; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_flying_circus"
+ },
+ {
+  "id": "night.the_final_exam",
+  "name": "The Final Exam",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [
+   "ds1.gwyn [PARTIAL]"
+  ],
+  "design": [
+   "Mixed elite waves"
+  ],
+  "required": [
+   "ds1.gwyn",
+   "sekiro.genichiro",
+   "sekiro.isshin_sword_saint",
+   "sekiro.owl_father"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_final_exam; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_final_exam"
+ },
+ {
+  "id": "night.ashina_palace_army",
+  "name": "Ashina Palace Army",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "30 Ashina troops (swordsmen + gunners; split not given)",
+   "several Chained Ogres"
+  ],
+  "required": [
+   "sekiro.genichiro",
+   "sekiro.isshin_sword_saint"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.ashina_palace_army; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.ashina_palace_army"
+ },
+ {
+  "id": "night.eat_my_butthole",
+  "name": "Eat My Butthole",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Promised Consort Radahn",
+   "Promised Consort Radahn (second appearance)",
+   "Radagon / Elden Beast",
+   "Valheim final boss (not imported)"
+  ],
+  "unverified": [
+   "ds1.gwyn [PARTIAL]"
+  ],
+  "design": [
+   "A gauntlet of elite enemies from all imported games"
+  ],
+  "required": [
+   "ds1.gwyn",
+   "minecraft.ender_dragon",
+   "ror2.brother",
+   "ror2.voidraidcrab",
+   "sekiro.isshin_sword_saint"
+  ],
+  "interpreted": false,
+  "notes": "Final bosses per imported game as read here: DS1 Gwyn, Sekiro Isshin, RoR2 Mithrix + Voidling, Minecraft Ender Dragon, Elden Ring Radagon/Elden Beast, Promised Consort Radahn twice; Valheim's final boss is not imported. Moved to custom.nightlord.eat_my_butthole; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.eat_my_butthole"
+ },
+ {
+  "id": "night.demon_princes",
+  "name": "Demon Princes",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Demons and fire enemies (DS1 / Sekiro / Elden Ring)"
+  ],
+  "unverified": [
+   "ds1.demon_firesage [PARTIAL]",
+   "ds1.stray_demon [PARTIAL]"
+  ],
+  "design": [
+   "and other demonic bosses (not listed)"
+  ],
+  "required": [
+   "ds1.asylum_demon",
+   "ds1.capra_demon",
+   "ds1.demon_firesage",
+   "ds1.stray_demon",
+   "ds1.taurus_demon",
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.demon_princes; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.demon_princes"
+ },
+ {
+  "id": "night.the_monkey_industrial_complex",
+  "name": "The Monkey Industrial Complex",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Brown Ape (separate from the Headless Ape's companion) x2",
+   "Monkeys",
+   "Runebear x2"
+  ],
+  "unverified": [],
+  "design": [
+   "Blazing Bulls",
+   "Chained Ogres"
+  ],
+  "required": [
+   "sekiro.guardian_ape",
+   "sekiro.headless_ape"
+  ],
+  "interpreted": false,
+  "notes": "sekiro.headless_ape spawns its own Brown Ape companion: the design's 2 Brown Apes need a check against the 3 companions. Moved to custom.nightlord.the_monkey_industrial_complex; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_monkey_industrial_complex"
+ },
+ {
+  "id": "night.oops_all_malenias",
+  "name": "Oops! All Malenias",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Cleanrot Knights",
+   "Haligtree soldiers",
+   "Malenia (with phase transitions) x3"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.oops_all_malenias; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.oops_all_malenias"
+ },
+ {
+  "id": "night.the_fire_nation_attacks",
+  "name": "The Fire Nation Attacks",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Bayle",
+   "Black Flame Monks",
+   "Surtlings",
+   "fire knights"
+  ],
+  "unverified": [],
+  "design": [
+   "Lemurians"
+  ],
+  "required": [
+   "ror2.grandparent",
+   "ror2.magmaworm",
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_fire_nation_attacks; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_fire_nation_attacks"
+ },
+ {
+  "id": "night.the_skeleton_war",
+  "name": "The Skeleton War",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Gravelord Nito",
+   "Hundreds of skeletons incl. Bonewheel Skeletons",
+   "skeleton champions"
+  ],
+  "unverified": [],
+  "design": [
+   "reinforcements"
+  ],
+  "required": [
+   "valheim.bonemass"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_skeleton_war; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_skeleton_war"
+ },
+ {
+  "id": "night.the_elden_ring_experience",
+  "name": "The Elden Ring Experience",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "A gauntlet of iconic Elden Ring enemies",
+   "Fire Giant",
+   "Godfrey",
+   "Godrick",
+   "Maliketh",
+   "Margit",
+   "Morgott",
+   "Radagon / Elden Beast",
+   "Radahn",
+   "Rennala"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_elden_ring_experience; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_elden_ring_experience"
+ },
+ {
+  "id": "night.the_abyss_watches_back",
+  "name": "The Abyss Watches Back",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Darkwraiths",
+   "Four Kings x4",
+   "Void Reavers",
+   "shadow enemies"
+  ],
+  "unverified": [
+   "ds1.manus [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.manus",
+   "minecraft.wither",
+   "ror2.voidraidcrab"
+  ],
+  "interpreted": true,
+  "notes": "'overlapping stages': each joins at half health of the previous (interpretation). Moved to custom.nightlord.the_abyss_watches_back; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_abyss_watches_back"
+ },
+ {
+  "id": "night.the_family_reunion",
+  "name": "The Family Reunion",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Knight Artorias (Nightreign's own; not DLL-spawnable)",
+   "Knights and elite humanoid enemies"
+  ],
+  "unverified": [
+   "ds1.gwyn [PARTIAL]",
+   "ds1.ornstein [PARTIAL]",
+   "ds1.sif [PARTIAL]",
+   "ds1.smough [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.gwyn",
+   "ds1.ornstein",
+   "ds1.sif",
+   "ds1.smough"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_family_reunion; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_family_reunion"
+ },
+ {
+  "id": "night.performance_test",
+  "name": "Performance Test",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Bayle (Performance Test roster)",
+   "Bonewheel Skeleton waves (Performance Test roster)",
+   "Brown Ape (Performance Test roster)",
+   "Divine Beast Dancing Lion (Performance Test roster)",
+   "Fallingstar Beast (Performance Test roster)",
+   "Fire Giant (Performance Test roster)",
+   "Four Kings (Performance Test roster)",
+   "God-Devouring Serpent-style enemies (Performance Test roster)",
+   "Godfrey (Performance Test roster)",
+   "Godrick (Performance Test roster)",
+   "Gravelord Nito (Performance Test roster)",
+   "Kalameet (Performance Test roster)",
+   "Knight Artorias (Performance Test roster)",
+   "Magma Wyrm (Performance Test roster)",
+   "Malenia (Performance Test roster)",
+   "Maliketh (Performance Test roster)",
+   "Margit (Performance Test roster)",
+   "Messmer (Performance Test roster)",
+   "Messmer the Impaler (Performance Test roster)",
+   "Metyr, Mother of Fingers (Performance Test roster)",
+   "Midir (Performance Test roster)",
+   "Midra (Performance Test roster)",
+   "Morgott (Performance Test roster)",
+   "Placidusax (Performance Test roster)",
+   "Promised Consort Radahn (Performance Test roster)",
+   "Radagon / Elden Beast (Performance Test roster)",
+   "Radahn (Performance Test roster)",
+   "Red Wolf (Performance Test roster)",
+   "Rellana (Performance Test roster)",
+   "Rennala (Performance Test roster)",
+   "Romina (Performance Test roster)",
+   "Runebear (Performance Test roster)",
+   "Rykard (Performance Test roster)",
+   "Sanctuary Guardian (Performance Test roster)",
+   "Starscourge Radahn (Performance Test roster)",
+   "Super Ornstein / Super Smough (Performance Test roster)",
+   "Valheim final boss (Performance Test roster)",
+   "skeleton champions (Performance Test roster)"
+  ],
+  "unverified": [],
+  "design": [
+   "Increasing waves of mixed enemies from every imported game"
+  ],
+  "required": [
+   "ds1.asylum_demon",
+   "ds1.bell_gargoyles",
+   "ds1.capra_demon",
+   "ds1.demon_firesage",
+   "ds1.gwyn",
+   "ds1.iron_golem",
+   "ds1.manus",
+   "ds1.ornstein",
+   "ds1.sif",
+   "ds1.smough",
+   "ds1.stray_demon",
+   "ds1.taurus_demon",
+   "minecraft.ender_dragon",
+   "minecraft.evoker",
+   "minecraft.wither",
+   "ror2.beetlequeen",
+   "ror2.brother",
+   "ror2.clayboss",
+   "ror2.grandparent",
+   "ror2.impboss",
+   "ror2.magmaworm",
+   "ror2.titan",
+   "ror2.vagrant",
+   "ror2.voidraidcrab",
+   "sekiro.blazing_bull",
+   "sekiro.chained_ogre",
+   "sekiro.corrupted_monk",
+   "sekiro.demon_of_hatred",
+   "sekiro.genichiro",
+   "sekiro.guardian_ape",
+   "sekiro.gyoubu",
+   "sekiro.headless_ape",
+   "sekiro.isshin_sword_saint",
+   "sekiro.owl_father",
+   "valheim.bonemass",
+   "valheim.eikthyr",
+   "valheim.elder",
+   "valheim.fuling",
+   "valheim.moder",
+   "valheim.troll",
+   "valheim.troll_log",
+   "vanilla.troll"
+  ],
+  "interpreted": false,
+  "notes": "Required roster = every boss named by the approved design (night + field sheets); groups of five until all are defeated. Moved to custom.nightlord.performance_test; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.performance_test"
+ },
+ {
+  "id": "night.fat_cuck_nesting_doll",
+  "name": "Fat Cuck Nesting Doll",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 9.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "demonic enemies and hollows (count not given; DS1 hollows are registered, 'demonic enemies' are not)"
+  ],
+  "unverified": [
+   "ds1.demon_firesage [PARTIAL]",
+   "ds1.stray_demon [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.asylum_demon",
+   "ds1.demon_firesage",
+   "ds1.stray_demon"
+  ],
+  "interpreted": false,
+  "notes": "1 Asylum Demon -> 2 Stray Demons at once -> each Stray Demon's death -> 2 Demon Firesages; 7 bosses; victory when all died. Moved to custom.nightlord.fat_cuck_nesting_doll; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.fat_cuck_nesting_doll"
+ },
+ {
+  "id": "night.silly_goblin_extreme",
+  "name": "Silly Goblin EXTREME",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [
+   "Fuling raiding party (count not given)"
+  ],
+  "required": [
+   "valheim.fuling"
+  ],
+  "interpreted": false,
+  "notes": "10 waves x 50 Fulings (all 50 at once), a random eligible boss encounter between waves 1-9 (9 total), no recursion. Moved to custom.nightlord.silly_goblin_extreme; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.silly_goblin_extreme"
+ },
+ {
+  "id": "night.messmer_s_birthday_party",
+  "name": "Messmer's Birthday Party",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Black Knights",
+   "Fire Knights",
+   "Messmer Soldiers",
+   "Messmer the Impaler",
+   "Messmer the Impaler (second)",
+   "flame-themed enemies"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.magmaworm",
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.messmer_s_birthday_party; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.messmer_s_birthday_party"
+ },
+ {
+  "id": "night.radahn_s_daycare",
+  "name": "Radahn's Daycare",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Lion Guardians x3",
+   "Promised Consort Radahn",
+   "Redmane Knights x5",
+   "Redmane Soldiers x30",
+   "Starscourge Radahn"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.radahn_s_daycare; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.radahn_s_daycare"
+ },
+ {
+  "id": "night.the_snake_pit",
+  "name": "The Snake Pit",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "God-Devouring Serpent-style enemies x2",
+   "Man-Serpents",
+   "Messmer",
+   "Messmer Soldiers",
+   "Rykard",
+   "snakes"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_snake_pit; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_snake_pit"
+ },
+ {
+  "id": "night.the_ultimate_gank_squad",
+  "name": "The Ultimate Gank Squad",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Cleanrot Knights",
+   "Crucible Knights",
+   "Fire Knights",
+   "Malenia",
+   "Messmer",
+   "Promised Consort Radahn",
+   "Rellana"
+  ],
+  "unverified": [],
+  "design": [
+   "elite Ashina soldiers"
+  ],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_ultimate_gank_squad; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_ultimate_gank_squad"
+ },
+ {
+  "id": "night.furnace_of_nightmares",
+  "name": "Furnace of Nightmares",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Fire Giant",
+   "Fire Knights",
+   "Messmer",
+   "Messmer Soldiers",
+   "Surtlings"
+  ],
+  "unverified": [],
+  "design": [
+   "Lemurians",
+   "Magma Worms joining later (count / timing not given)"
+  ],
+  "required": [
+   "sekiro.demon_of_hatred"
+  ],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.furnace_of_nightmares; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.furnace_of_nightmares"
+ },
+ {
+  "id": "night.the_divine_beast_circus",
+  "name": "The Divine Beast Circus",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Divine Beast Dancing Lion",
+   "Divine Beast Dancing Lion (second)",
+   "Divine Beast Warriors",
+   "Horned Warriors",
+   "giant animal enemies"
+  ],
+  "unverified": [
+   "ds1.sif [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.sif",
+   "sekiro.guardian_ape"
+  ],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.the_divine_beast_circus; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_divine_beast_circus"
+ },
+ {
+  "id": "night.the_dlc_final_exam",
+  "name": "The DLC Final Exam",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "An elite gauntlet of Shadow Realm enemies",
+   "Bayle",
+   "Divine Beast Dancing Lion",
+   "Messmer",
+   "Midra",
+   "Promised Consort Radahn",
+   "Rellana",
+   "Romina"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.the_dlc_final_exam; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_dlc_final_exam"
+ },
+ {
+  "id": "night.the_lord_of_frenzied_flame",
+  "name": "The Lord of Frenzied Flame",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 11.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Massive waves of Frenzied Flame enemies",
+   "Midra",
+   "Midra (second)",
+   "Midra (third, overlapping the second)"
+  ],
+  "unverified": [],
+  "design": [],
+  "required": [],
+  "interpreted": true,
+  "notes": " Moved to custom.nightlord.the_lord_of_frenzied_flame; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.the_lord_of_frenzied_flame"
+ },
+ {
+  "id": "night.tickle_my_toes",
+  "name": "Tickle My Toes",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Finger Ruins enemies",
+   "Fire Giant",
+   "Fire Giant-associated fire enemies",
+   "Metyr, Mother of Fingers x5"
+  ],
+  "unverified": [],
+  "design": [
+   "Fingercreepers"
+  ],
+  "required": [],
+  "interpreted": false,
+  "notes": " Moved to custom.nightlord.tickle_my_toes; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.tickle_my_toes"
+ },
+ {
+  "id": "night.finger_your_butthole",
+  "name": "Finger Your Butthole",
+  "sheet": "Night Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 12.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [
+   "Metyr, Mother of Fingers x5",
+   "Sekiro monkeys"
+  ],
+  "unverified": [],
+  "design": [
+   "Chained Ogres guarding the approach",
+   "Fingercreepers"
+  ],
+  "required": [
+   "sekiro.headless_ape"
+  ],
+  "interpreted": false,
+  "notes": "5 Headless Ape Duos = sekiro.headless_ape x5 (each brings its Brown Ape companion: 10 apes). Moved to custom.nightlord.finger_your_butthole; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.finger_your_butthole"
+ },
+ {
+  "id": "field.asylum_demon",
+  "name": "Asylum Demon",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.asylum_demon"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.taurus_demon",
+  "name": "Taurus Demon",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.taurus_demon"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.beetle_queen",
+  "name": "Beetle Queen",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.beetlequeen"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.eikthyr",
+  "name": "Eikthyr",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.eikthyr"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.capra_demon",
+  "name": "Capra Demon",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.capra_demon"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.clay_dunestrider",
+  "name": "Clay Dunestrider",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.clayboss"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.stone_titan",
+  "name": "Stone Titan",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.titan"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.wandering_vagrant",
+  "name": "Wandering Vagrant",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.vagrant"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.demon_firesage",
+  "name": "Demon Firesage",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.demon_firesage [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.demon_firesage"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.iron_golem",
+  "name": "Iron Golem",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.iron_golem [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.iron_golem"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.stray_demon",
+  "name": "Stray Demon",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.stray_demon [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.stray_demon"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.imp_overlord",
+  "name": "Imp Overlord",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.impboss"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.magma_worm",
+  "name": "Magma Worm",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.magmaworm"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.the_elder",
+  "name": "The Elder",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.elder"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.bell_gargoyles",
+  "name": "Bell Gargoyles",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.bell_gargoyles [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.bell_gargoyles"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.sif",
+  "name": "Sif",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.sif [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.sif"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.smough",
+  "name": "Smough",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.smough [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.smough"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.grandparent",
+  "name": "Grandparent",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.grandparent"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.gyoubu_masataka_oniwa",
+  "name": "Gyoubu Masataka Oniwa",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.gyoubu"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "field.bonemass",
+  "name": "Bonemass",
+  "sheet": "Field Bosses",
+  "pools": [
+   "field_boss"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.bonemass"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.clay_templar",
+  "name": "Clay Templar",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.claybruiser"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.elder_lemurian",
+  "name": "Elder Lemurian",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.lemurianbruiser"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.void_jailer",
+  "name": "Void Jailer",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.voidjailer"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.blazing_bull",
+  "name": "Blazing Bull",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.blazing_bull"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.chained_ogre",
+  "name": "Chained Ogre",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.chained_ogre"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.long_arm_centipede_giraffe",
+  "name": "Long-arm Centipede Giraffe",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.long_arm_centipede_giraffe"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.mist_noble",
+  "name": "Mist Noble",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 1.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.mist_noble"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "enemy.shichimen_warrior",
+  "name": "Shichimen Warrior",
+  "sheet": "Regular Enemies",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 8.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.shichimen_warrior"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.hollow_patrol",
+  "name": "Hollow Patrol",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.armored_hollow",
+   "ds1.balder_knight_sword",
+   "ds1.undead_soldier"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.black_knight_s_retinue",
+  "name": "Black Knight's Retinue",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 6.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.black_knight_sword [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.balder_knight_sword",
+   "ds1.black_knight_sword",
+   "ds1.undead_soldier"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.butcher_s_kitchen",
+  "name": "Butcher's Kitchen",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.butcher [PARTIAL]",
+   "ds1.engorged_zombie [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.butcher",
+   "ds1.engorged_zombie",
+   "ds1.undead_assassin"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.crystal_guardians",
+  "name": "Crystal Guardians",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.crystal_golem",
+   "ds1.golden_crystal_golem"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.undead_ambush",
+  "name": "Undead Ambush",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 4.0,
+  "status": "PENDING_VERIFICATION",
+  "missing": [],
+  "unverified": [
+   "ds1.infested_barbarian_club [PARTIAL]"
+  ],
+  "design": [],
+  "required": [
+   "ds1.armored_hollow",
+   "ds1.infested_barbarian_club",
+   "ds1.undead_assassin"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.zombie_horde",
+  "name": "Zombie Horde",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 2.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.zombie"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.skeleton_firing_squad",
+  "name": "Skeleton Firing Squad",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.skeleton",
+   "minecraft.spider"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.creeper_infestation",
+  "name": "Creeper Infestation",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.creeper",
+   "minecraft.zombie"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.pillager_patrol",
+  "name": "Pillager Patrol",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "roaming"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.pillager",
+   "minecraft.vindicator"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.illager_outpost",
+  "name": "Illager Outpost",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.evoker",
+   "minecraft.pillager",
+   "minecraft.ravager",
+   "minecraft.vindicator"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.iron_golem_defense",
+  "name": "Iron Golem Defense",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.iron_golem",
+   "minecraft.skeleton",
+   "minecraft.zombie"
+  ],
+  "interpreted": false,
+  "notes": "'conditional faction behavior' of the Iron Golems is not ported (they attack the player like the others)."
+ },
+ {
+  "id": "group.enderman_gathering",
+  "name": "Enderman Gathering",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "minecraft.enderman"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.beetle_nest",
+  "name": "Beetle Nest",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.beetle",
+   "ror2.beetleguard"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.lemurian_hunting_pack",
+  "name": "Lemurian Hunting Pack",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "roaming"
+  ],
+  "difficulty": 4.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.lemurian",
+   "ror2.lemurianbruiser"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.wisp_cloud",
+  "name": "Wisp Cloud",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "roaming"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.greaterwisp",
+   "ror2.wisp"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.stone_formation",
+  "name": "Stone Formation",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.golem",
+   "ror2.jellyfish"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.imp_ambush",
+  "name": "Imp Ambush",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi",
+   "roaming"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ror2.imp",
+   "ror2.parent"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.ashina_garrison",
+  "name": "Ashina Garrison",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.ashina_gunner",
+   "sekiro.ashina_sword_soldier",
+   "sekiro.taro_hammer"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.ashina_heavy_patrol",
+  "name": "Ashina Heavy Patrol",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "roaming"
+  ],
+  "difficulty": 7.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.ashina_gunner",
+   "sekiro.ashina_sword_soldier",
+   "sekiro.chained_ogre",
+   "sekiro.taro_bell"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.temple_assassins",
+  "name": "Temple Assassins",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "sekiro.long_arm_centipede_giraffe",
+   "sekiro.senpou_rat"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.greydwarf_camp",
+  "name": "Greydwarf Camp",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 3.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.greydwarf",
+   "valheim.greydwarf_brute",
+   "valheim.greydwarf_shaman"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.troll_escort",
+  "name": "Troll Escort",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "roaming"
+  ],
+  "difficulty": 6.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.greydwarf",
+   "valheim.troll",
+   "valheim.troll_log"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.draugr_graveyard",
+  "name": "Draugr Graveyard",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.blob",
+   "valheim.draugr",
+   "valheim.draugr_archer"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.skeleton_crypt",
+  "name": "Skeleton Crypt",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "poi"
+  ],
+  "difficulty": 5.0,
+  "status": "IMPLEMENTED",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.ghost",
+   "valheim.rancid_remains",
+   "valheim.skeleton",
+   "valheim.skeleton_archer"
+  ],
+  "interpreted": false,
+  "notes": ""
+ },
+ {
+  "id": "group.silly_goblin_time",
+  "name": "Silly Goblin Time",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 8.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "valheim.fuling"
+  ],
+  "interpreted": false,
+  "notes": "Rare POI: 50 Fulings at once, shared bar 'Silly Goblin Time'. Moved to custom.nightlord.silly_goblin_time; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.silly_goblin_time"
+ },
+ {
+  "id": "group.demon_ruins",
+  "name": "Demon Ruins",
+  "sheet": "Enemy Groups and POI Bosses",
+  "pools": [
+   "custom_nightlord"
+  ],
+  "difficulty": 10.0,
+  "status": "MOVED_TO_CUSTOM_NIGHTLORD",
+  "missing": [],
+  "unverified": [],
+  "design": [],
+  "required": [
+   "ds1.taurus_demon"
+  ],
+  "interpreted": false,
+  "notes": "Rare POI: all 50 Taurus Demons at the POI spawn area at once, shared bar 'DEMON RUINS'. Moved to custom.nightlord.demon_ruins; final adapter pending. Original placement is historical.",
+  "migrated_to": "custom.nightlord.demon_ruins"
+ }
+]

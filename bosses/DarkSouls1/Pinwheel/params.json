@@ -1,0 +1,53 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign. Fireballs 33200/33202 (20 m/s) and homing 33201/33203 (10 m/s, drop): source physics/damage, native Flame Sling effects (524002/524003, charged 524007/524008) on the 10301000 emitter, aimed by the RoR2 bullet search + early homing.",
+  "name": "Pinwheel",
+  "npc_id": 95240000,
+  "think_id": 95240000,
+  "donor_think": 46000000,
+  "behavior_variation": 95240,
+  "atk_base": 9524000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 780,
+  "poise": 100,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "33200": {
+      "id": 95240000,
+      "donor_bullet": 10301000,
+      "attack_id": 95240000,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524002,
+      "sfx_hit": 524003
+    },
+    "33201": {
+      "id": 95240100,
+      "donor_bullet": 10301000,
+      "attack_id": 95240100,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524007,
+      "sfx_hit": 524008
+    },
+    "33202": {
+      "id": 95240200,
+      "donor_bullet": 10301000,
+      "attack_id": 95240200,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524002,
+      "sfx_hit": 524003
+    },
+    "33203": {
+      "id": 95240300,
+      "donor_bullet": 10301000,
+      "attack_id": 95240300,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524007,
+      "sfx_hit": 524008
+    }
+  }
+}

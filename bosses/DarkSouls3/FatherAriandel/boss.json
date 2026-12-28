@@ -1,0 +1,87 @@
+{
+  "id": "ds3.father_ariandel",
+  "display_name": "Father Ariandel",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6317",
+    "npc_param": 66317000,
+    "think_param": 66317000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Father Ariandel",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c6010",
+    "npc_param": 601001,
+    "think_param": 601000,
+    "battle_goal": 601000,
+    "goal_name": "GOAL_BossFather_601000_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m45 placement 4500802 (NpcParam 601001 'Heat Up', think 601000 -> goal 601000 GOAL_BossFather), boss bar 906021; BGM region 4504802 (after the first stage)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 7150,
+    "source_hp": 1601,
+    "area_scaling": {
+      "id": 7150,
+      "hp": 4.466,
+      "atkPhys": 2.367,
+      "atkMag": 2.367,
+      "atkFire": 2.367,
+      "atkThun": 2.367,
+      "atkDark": 2.367
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [
+      {
+        "judge": 820,
+        "reason": "missing attack"
+      }
+    ],
+    "projectile_events": {
+      "1003015": [
+        700
+      ],
+      "1003016": [
+        710
+      ],
+      "1003019": [
+        720
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 55 clips; AI from GOAL_BossFather_601000_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "phase",
+  "companions": [
+    {
+      "id": "ds3.friede_with_ariandel",
+      "offset_m": [
+        3.0,
+        0.0
+      ]
+    }
+  ],
+  "successor": {
+    "id": "ds3.blackflame_friede",
+    "delay_s": 4.0,
+    "skip_death": false,
+    "at_hp_ratio": 0.0,
+    "carry_hp": false,
+    "animation": 20002
+  }
+}

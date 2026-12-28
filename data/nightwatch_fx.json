@@ -1,0 +1,760 @@
+{
+ "comment": "Part F, written by tools/nightwatch/audio/make_fx_json.py. sounds: file relative to mod/. fx: Nightreign's own effect ids, all in the always-loaded common bank.",
+ "sounds": {
+  "dive": "audio/nightwatch/dive_1.wav",
+  "dive_1": "audio/nightwatch/dive_1.wav",
+  "dive_2": "audio/nightwatch/dive_2.wav",
+  "land": "audio/nightwatch/land_1.wav",
+  "land_1": "audio/nightwatch/land_1.wav",
+  "land_2": "audio/nightwatch/land_2.wav",
+  "beacon_throw": "audio/nightwatch/beacon_throw.wav",
+  "beacon_land": "audio/nightwatch/beacon_land.wav",
+  "warning": "audio/nightwatch/warning.wav",
+  "blast_small": "audio/nightwatch/blast_small_1.wav",
+  "blast_small_1": "audio/nightwatch/blast_small_1.wav",
+  "blast_small_2": "audio/nightwatch/blast_small_2.wav",
+  "blast_small_3": "audio/nightwatch/blast_small_3.wav",
+  "blast_big": "audio/nightwatch/blast_big.wav",
+  "lantern_shot": "audio/nightwatch/lantern_shot_1.wav",
+  "lantern_shot_1": "audio/nightwatch/lantern_shot_1.wav",
+  "lantern_shot_2": "audio/nightwatch/lantern_shot_2.wav",
+  "lantern_shot_3": "audio/nightwatch/lantern_shot_3.wav",
+  "hearth_loop": "audio/nightwatch/hearth_loop.wav",
+  "st_beam": "audio/nightwatch/st_beam.wav",
+  "st_rocket": "audio/nightwatch/st_rocket.wav",
+  "st_rumble": "audio/nightwatch/st_rumble.wav",
+  "st_spike": "audio/nightwatch/st_spike.wav",
+  "st_thud": "audio/nightwatch/st_thud.wav",
+  "st_whistle": "audio/nightwatch/st_whistle.wav",
+  "st_whistle_big": "audio/nightwatch/st_whistle_big.wav",
+  "nw_gravebloom_shot": "audio/nightwatch/nw_gravebloom_shot_1.wav",
+  "nw_gravebloom_shot_1": "audio/nightwatch/nw_gravebloom_shot_1.wav",
+  "nw_gravebloom_shot_2": "audio/nightwatch/nw_gravebloom_shot_2.wav",
+  "nw_gravebloom_shot_3": "audio/nightwatch/nw_gravebloom_shot_3.wav",
+  "nw_gravebloom_shot_4": "audio/nightwatch/nw_gravebloom_shot_4.wav",
+  "nw_gravebloom_hit": "audio/nightwatch/nw_gravebloom_hit_1.wav",
+  "nw_gravebloom_hit_1": "audio/nightwatch/nw_gravebloom_hit_1.wav",
+  "nw_gravebloom_hit_2": "audio/nightwatch/nw_gravebloom_hit_2.wav",
+  "nw_gravebloom_hit_3": "audio/nightwatch/nw_gravebloom_hit_3.wav",
+  "nw_gravebloom_empty": "audio/nightwatch/nw_gravebloom_empty.wav",
+  "nw_gravebloom_reload_out": "audio/nightwatch/nw_gravebloom_reload_out.wav",
+  "nw_gravebloom_reload_in": "audio/nightwatch/nw_gravebloom_reload_in_1.wav",
+  "nw_gravebloom_reload_in_1": "audio/nightwatch/nw_gravebloom_reload_in_1.wav",
+  "nw_gravebloom_reload_in_2": "audio/nightwatch/nw_gravebloom_reload_in_2.wav",
+  "nw_gravebloom_reload_in_3": "audio/nightwatch/nw_gravebloom_reload_in_3.wav",
+  "nw_gravebloom_reload_ready": "audio/nightwatch/nw_gravebloom_reload_ready.wav",
+  "nw_gravebloom_cycle": "audio/nightwatch/nw_gravebloom_cycle_1.wav",
+  "nw_gravebloom_cycle_1": "audio/nightwatch/nw_gravebloom_cycle_1.wav",
+  "nw_gravebloom_cycle_2": "audio/nightwatch/nw_gravebloom_cycle_2.wav",
+  "ar_dustwarden_shot": "audio/nightwatch/ar_dustwarden_shot_1.wav",
+  "ar_dustwarden_shot_1": "audio/nightwatch/ar_dustwarden_shot_1.wav",
+  "ar_dustwarden_shot_2": "audio/nightwatch/ar_dustwarden_shot_2.wav",
+  "ar_dustwarden_shot_3": "audio/nightwatch/ar_dustwarden_shot_3.wav",
+  "ar_dustwarden_shot_4": "audio/nightwatch/ar_dustwarden_shot_4.wav",
+  "ar_dustwarden_hit": "audio/nightwatch/ar_dustwarden_hit_1.wav",
+  "ar_dustwarden_hit_1": "audio/nightwatch/ar_dustwarden_hit_1.wav",
+  "ar_dustwarden_hit_2": "audio/nightwatch/ar_dustwarden_hit_2.wav",
+  "ar_dustwarden_hit_3": "audio/nightwatch/ar_dustwarden_hit_3.wav",
+  "ar_dustwarden_empty": "audio/nightwatch/ar_dustwarden_empty.wav",
+  "ar_dustwarden_reload_out": "audio/nightwatch/ar_dustwarden_reload_out.wav",
+  "ar_dustwarden_reload_in": "audio/nightwatch/ar_dustwarden_reload_in.wav",
+  "ar_dustwarden_reload_ready": "audio/nightwatch/ar_dustwarden_reload_ready.wav",
+  "ar_tollkeeper_shot": "audio/nightwatch/ar_tollkeeper_shot_1.wav",
+  "ar_tollkeeper_shot_1": "audio/nightwatch/ar_tollkeeper_shot_1.wav",
+  "ar_tollkeeper_shot_2": "audio/nightwatch/ar_tollkeeper_shot_2.wav",
+  "ar_tollkeeper_shot_3": "audio/nightwatch/ar_tollkeeper_shot_3.wav",
+  "ar_tollkeeper_shot_4": "audio/nightwatch/ar_tollkeeper_shot_4.wav",
+  "ar_tollkeeper_hit": "audio/nightwatch/ar_tollkeeper_hit_1.wav",
+  "ar_tollkeeper_hit_1": "audio/nightwatch/ar_tollkeeper_hit_1.wav",
+  "ar_tollkeeper_hit_2": "audio/nightwatch/ar_tollkeeper_hit_2.wav",
+  "ar_tollkeeper_hit_3": "audio/nightwatch/ar_tollkeeper_hit_3.wav",
+  "ar_tollkeeper_empty": "audio/nightwatch/ar_tollkeeper_empty.wav",
+  "ar_tollkeeper_reload_out": "audio/nightwatch/ar_tollkeeper_reload_out.wav",
+  "ar_tollkeeper_reload_in": "audio/nightwatch/ar_tollkeeper_reload_in.wav",
+  "ar_tollkeeper_reload_ready": "audio/nightwatch/ar_tollkeeper_reload_ready.wav",
+  "nw_cinderhail_shot": "audio/nightwatch/nw_cinderhail_shot_1.wav",
+  "nw_cinderhail_shot_1": "audio/nightwatch/nw_cinderhail_shot_1.wav",
+  "nw_cinderhail_shot_2": "audio/nightwatch/nw_cinderhail_shot_2.wav",
+  "nw_cinderhail_shot_3": "audio/nightwatch/nw_cinderhail_shot_3.wav",
+  "nw_cinderhail_shot_4": "audio/nightwatch/nw_cinderhail_shot_4.wav",
+  "nw_cinderhail_hit": "audio/nightwatch/nw_cinderhail_hit_1.wav",
+  "nw_cinderhail_hit_1": "audio/nightwatch/nw_cinderhail_hit_1.wav",
+  "nw_cinderhail_hit_2": "audio/nightwatch/nw_cinderhail_hit_2.wav",
+  "nw_cinderhail_hit_3": "audio/nightwatch/nw_cinderhail_hit_3.wav",
+  "nw_cinderhail_empty": "audio/nightwatch/nw_cinderhail_empty.wav",
+  "nw_cinderhail_reload_out": "audio/nightwatch/nw_cinderhail_reload_out.wav",
+  "nw_cinderhail_reload_in": "audio/nightwatch/nw_cinderhail_reload_in.wav",
+  "nw_cinderhail_reload_ready": "audio/nightwatch/nw_cinderhail_reload_ready.wav",
+  "ar_palisade_shot": "audio/nightwatch/ar_palisade_shot_1.wav",
+  "ar_palisade_shot_1": "audio/nightwatch/ar_palisade_shot_1.wav",
+  "ar_palisade_shot_2": "audio/nightwatch/ar_palisade_shot_2.wav",
+  "ar_palisade_shot_3": "audio/nightwatch/ar_palisade_shot_3.wav",
+  "ar_palisade_shot_4": "audio/nightwatch/ar_palisade_shot_4.wav",
+  "ar_palisade_hit": "audio/nightwatch/ar_palisade_hit_1.wav",
+  "ar_palisade_hit_1": "audio/nightwatch/ar_palisade_hit_1.wav",
+  "ar_palisade_hit_2": "audio/nightwatch/ar_palisade_hit_2.wav",
+  "ar_palisade_hit_3": "audio/nightwatch/ar_palisade_hit_3.wav",
+  "ar_palisade_empty": "audio/nightwatch/ar_palisade_empty.wav",
+  "ar_palisade_reload_out": "audio/nightwatch/ar_palisade_reload_out.wav",
+  "ar_palisade_reload_in": "audio/nightwatch/ar_palisade_reload_in.wav",
+  "ar_palisade_reload_ready": "audio/nightwatch/ar_palisade_reload_ready.wav",
+  "ar_threshold_shot": "audio/nightwatch/ar_threshold_shot_1.wav",
+  "ar_threshold_shot_1": "audio/nightwatch/ar_threshold_shot_1.wav",
+  "ar_threshold_shot_2": "audio/nightwatch/ar_threshold_shot_2.wav",
+  "ar_threshold_shot_3": "audio/nightwatch/ar_threshold_shot_3.wav",
+  "ar_threshold_shot_4": "audio/nightwatch/ar_threshold_shot_4.wav",
+  "ar_threshold_hit": "audio/nightwatch/ar_threshold_hit_1.wav",
+  "ar_threshold_hit_1": "audio/nightwatch/ar_threshold_hit_1.wav",
+  "ar_threshold_hit_2": "audio/nightwatch/ar_threshold_hit_2.wav",
+  "ar_threshold_hit_3": "audio/nightwatch/ar_threshold_hit_3.wav",
+  "ar_threshold_empty": "audio/nightwatch/ar_threshold_empty.wav",
+  "ar_threshold_reload_out": "audio/nightwatch/ar_threshold_reload_out.wav",
+  "ar_threshold_reload_in": "audio/nightwatch/ar_threshold_reload_in.wav",
+  "ar_threshold_reload_ready": "audio/nightwatch/ar_threshold_reload_ready.wav",
+  "nw_longvigil_shot": "audio/nightwatch/nw_longvigil_shot_1.wav",
+  "nw_longvigil_shot_1": "audio/nightwatch/nw_longvigil_shot_1.wav",
+  "nw_longvigil_shot_2": "audio/nightwatch/nw_longvigil_shot_2.wav",
+  "nw_longvigil_shot_3": "audio/nightwatch/nw_longvigil_shot_3.wav",
+  "nw_longvigil_shot_4": "audio/nightwatch/nw_longvigil_shot_4.wav",
+  "nw_longvigil_hit": "audio/nightwatch/nw_longvigil_hit_1.wav",
+  "nw_longvigil_hit_1": "audio/nightwatch/nw_longvigil_hit_1.wav",
+  "nw_longvigil_hit_2": "audio/nightwatch/nw_longvigil_hit_2.wav",
+  "nw_longvigil_hit_3": "audio/nightwatch/nw_longvigil_hit_3.wav",
+  "nw_longvigil_empty": "audio/nightwatch/nw_longvigil_empty.wav",
+  "nw_longvigil_reload_out": "audio/nightwatch/nw_longvigil_reload_out.wav",
+  "nw_longvigil_reload_in": "audio/nightwatch/nw_longvigil_reload_in.wav",
+  "nw_longvigil_reload_ready": "audio/nightwatch/nw_longvigil_reload_ready.wav",
+  "nw_longvigil_cycle": "audio/nightwatch/nw_longvigil_cycle_1.wav",
+  "nw_longvigil_cycle_1": "audio/nightwatch/nw_longvigil_cycle_1.wav",
+  "nw_longvigil_cycle_2": "audio/nightwatch/nw_longvigil_cycle_2.wav",
+  "ar_stillwater_shot": "audio/nightwatch/ar_stillwater_shot_1.wav",
+  "ar_stillwater_shot_1": "audio/nightwatch/ar_stillwater_shot_1.wav",
+  "ar_stillwater_shot_2": "audio/nightwatch/ar_stillwater_shot_2.wav",
+  "ar_stillwater_shot_3": "audio/nightwatch/ar_stillwater_shot_3.wav",
+  "ar_stillwater_shot_4": "audio/nightwatch/ar_stillwater_shot_4.wav",
+  "ar_stillwater_hit": "audio/nightwatch/ar_stillwater_hit_1.wav",
+  "ar_stillwater_hit_1": "audio/nightwatch/ar_stillwater_hit_1.wav",
+  "ar_stillwater_hit_2": "audio/nightwatch/ar_stillwater_hit_2.wav",
+  "ar_stillwater_hit_3": "audio/nightwatch/ar_stillwater_hit_3.wav",
+  "ar_stillwater_empty": "audio/nightwatch/ar_stillwater_empty.wav",
+  "ar_stillwater_reload_out": "audio/nightwatch/ar_stillwater_reload_out.wav",
+  "ar_stillwater_reload_in": "audio/nightwatch/ar_stillwater_reload_in.wav",
+  "ar_stillwater_reload_ready": "audio/nightwatch/ar_stillwater_reload_ready.wav",
+  "ar_lastword_shot": "audio/nightwatch/ar_lastword_shot_1.wav",
+  "ar_lastword_shot_1": "audio/nightwatch/ar_lastword_shot_1.wav",
+  "ar_lastword_shot_2": "audio/nightwatch/ar_lastword_shot_2.wav",
+  "ar_lastword_shot_3": "audio/nightwatch/ar_lastword_shot_3.wav",
+  "ar_lastword_shot_4": "audio/nightwatch/ar_lastword_shot_4.wav",
+  "ar_lastword_hit": "audio/nightwatch/ar_lastword_hit_1.wav",
+  "ar_lastword_hit_1": "audio/nightwatch/ar_lastword_hit_1.wav",
+  "ar_lastword_hit_2": "audio/nightwatch/ar_lastword_hit_2.wav",
+  "ar_lastword_hit_3": "audio/nightwatch/ar_lastword_hit_3.wav",
+  "ar_lastword_empty": "audio/nightwatch/ar_lastword_empty.wav",
+  "ar_lastword_reload_out": "audio/nightwatch/ar_lastword_reload_out.wav",
+  "ar_lastword_reload_in": "audio/nightwatch/ar_lastword_reload_in.wav",
+  "ar_lastword_reload_ready": "audio/nightwatch/ar_lastword_reload_ready.wav",
+  "ar_lastword_cycle": "audio/nightwatch/ar_lastword_cycle_1.wav",
+  "ar_lastword_cycle_1": "audio/nightwatch/ar_lastword_cycle_1.wav",
+  "ar_lastword_cycle_2": "audio/nightwatch/ar_lastword_cycle_2.wav",
+  "nw_kilnmouth_shot": "audio/nightwatch/nw_kilnmouth_shot_1.wav",
+  "nw_kilnmouth_shot_1": "audio/nightwatch/nw_kilnmouth_shot_1.wav",
+  "nw_kilnmouth_shot_2": "audio/nightwatch/nw_kilnmouth_shot_2.wav",
+  "nw_kilnmouth_shot_3": "audio/nightwatch/nw_kilnmouth_shot_3.wav",
+  "nw_kilnmouth_shot_4": "audio/nightwatch/nw_kilnmouth_shot_4.wav",
+  "nw_kilnmouth_hit": "audio/nightwatch/nw_kilnmouth_hit_1.wav",
+  "nw_kilnmouth_hit_1": "audio/nightwatch/nw_kilnmouth_hit_1.wav",
+  "nw_kilnmouth_hit_2": "audio/nightwatch/nw_kilnmouth_hit_2.wav",
+  "nw_kilnmouth_hit_3": "audio/nightwatch/nw_kilnmouth_hit_3.wav",
+  "nw_kilnmouth_empty": "audio/nightwatch/nw_kilnmouth_empty.wav",
+  "nw_kilnmouth_reload_out": "audio/nightwatch/nw_kilnmouth_reload_out.wav",
+  "nw_kilnmouth_reload_in": "audio/nightwatch/nw_kilnmouth_reload_in.wav",
+  "nw_kilnmouth_reload_ready": "audio/nightwatch/nw_kilnmouth_reload_ready.wav",
+  "ar_kingsfall_shot": "audio/nightwatch/ar_kingsfall_shot_1.wav",
+  "ar_kingsfall_shot_1": "audio/nightwatch/ar_kingsfall_shot_1.wav",
+  "ar_kingsfall_shot_2": "audio/nightwatch/ar_kingsfall_shot_2.wav",
+  "ar_kingsfall_shot_3": "audio/nightwatch/ar_kingsfall_shot_3.wav",
+  "ar_kingsfall_shot_4": "audio/nightwatch/ar_kingsfall_shot_4.wav",
+  "ar_kingsfall_hit": "audio/nightwatch/ar_kingsfall_hit_1.wav",
+  "ar_kingsfall_hit_1": "audio/nightwatch/ar_kingsfall_hit_1.wav",
+  "ar_kingsfall_hit_2": "audio/nightwatch/ar_kingsfall_hit_2.wav",
+  "ar_kingsfall_hit_3": "audio/nightwatch/ar_kingsfall_hit_3.wav",
+  "ar_kingsfall_empty": "audio/nightwatch/ar_kingsfall_empty.wav",
+  "ar_kingsfall_reload_out": "audio/nightwatch/ar_kingsfall_reload_out.wav",
+  "ar_kingsfall_reload_in": "audio/nightwatch/ar_kingsfall_reload_in.wav",
+  "ar_kingsfall_reload_ready": "audio/nightwatch/ar_kingsfall_reload_ready.wav",
+  "ar_wasp_shot": "audio/nightwatch/ar_wasp_shot_1.wav",
+  "ar_wasp_shot_1": "audio/nightwatch/ar_wasp_shot_1.wav",
+  "ar_wasp_shot_2": "audio/nightwatch/ar_wasp_shot_2.wav",
+  "ar_wasp_shot_3": "audio/nightwatch/ar_wasp_shot_3.wav",
+  "ar_wasp_shot_4": "audio/nightwatch/ar_wasp_shot_4.wav",
+  "ar_wasp_hit": "audio/nightwatch/ar_wasp_hit_1.wav",
+  "ar_wasp_hit_1": "audio/nightwatch/ar_wasp_hit_1.wav",
+  "ar_wasp_hit_2": "audio/nightwatch/ar_wasp_hit_2.wav",
+  "ar_wasp_hit_3": "audio/nightwatch/ar_wasp_hit_3.wav",
+  "ar_wasp_empty": "audio/nightwatch/ar_wasp_empty.wav",
+  "ar_wasp_reload_out": "audio/nightwatch/ar_wasp_reload_out.wav",
+  "ar_wasp_reload_in": "audio/nightwatch/ar_wasp_reload_in.wav",
+  "ar_wasp_reload_ready": "audio/nightwatch/ar_wasp_reload_ready.wav",
+  "ar_curfew_shot": "audio/nightwatch/ar_curfew_shot_1.wav",
+  "ar_curfew_shot_1": "audio/nightwatch/ar_curfew_shot_1.wav",
+  "ar_curfew_shot_2": "audio/nightwatch/ar_curfew_shot_2.wav",
+  "ar_curfew_shot_3": "audio/nightwatch/ar_curfew_shot_3.wav",
+  "ar_curfew_shot_4": "audio/nightwatch/ar_curfew_shot_4.wav",
+  "ar_curfew_hit": "audio/nightwatch/ar_curfew_hit_1.wav",
+  "ar_curfew_hit_1": "audio/nightwatch/ar_curfew_hit_1.wav",
+  "ar_curfew_hit_2": "audio/nightwatch/ar_curfew_hit_2.wav",
+  "ar_curfew_hit_3": "audio/nightwatch/ar_curfew_hit_3.wav",
+  "ar_curfew_empty": "audio/nightwatch/ar_curfew_empty.wav",
+  "ar_curfew_reload_out": "audio/nightwatch/ar_curfew_reload_out.wav",
+  "ar_curfew_reload_in": "audio/nightwatch/ar_curfew_reload_in.wav",
+  "ar_curfew_reload_ready": "audio/nightwatch/ar_curfew_reload_ready.wav",
+  "ar_ironvow_shot": "audio/nightwatch/ar_ironvow_shot_1.wav",
+  "ar_ironvow_shot_1": "audio/nightwatch/ar_ironvow_shot_1.wav",
+  "ar_ironvow_shot_2": "audio/nightwatch/ar_ironvow_shot_2.wav",
+  "ar_ironvow_shot_3": "audio/nightwatch/ar_ironvow_shot_3.wav",
+  "ar_ironvow_shot_4": "audio/nightwatch/ar_ironvow_shot_4.wav",
+  "ar_ironvow_hit": "audio/nightwatch/ar_ironvow_hit_1.wav",
+  "ar_ironvow_hit_1": "audio/nightwatch/ar_ironvow_hit_1.wav",
+  "ar_ironvow_hit_2": "audio/nightwatch/ar_ironvow_hit_2.wav",
+  "ar_ironvow_hit_3": "audio/nightwatch/ar_ironvow_hit_3.wav",
+  "ar_ironvow_empty": "audio/nightwatch/ar_ironvow_empty.wav",
+  "ar_ironvow_reload_out": "audio/nightwatch/ar_ironvow_reload_out.wav",
+  "ar_ironvow_reload_in": "audio/nightwatch/ar_ironvow_reload_in.wav",
+  "ar_ironvow_reload_ready": "audio/nightwatch/ar_ironvow_reload_ready.wav",
+  "nw_longvigil_charge": "audio/nightwatch/nw_longvigil_charge.wav",
+  "nw_longvigil_charge_full": "audio/nightwatch/nw_longvigil_charge_full.wav",
+  "nw_longvigil_charge_release": "audio/nightwatch/nw_longvigil_charge_release.wav",
+  "nw_gravebloom_reload": "audio/nightwatch/nw_gravebloom_reload_out.wav",
+  "ar_dustwarden_reload": "audio/nightwatch/ar_dustwarden_reload_out.wav",
+  "ar_tollkeeper_reload": "audio/nightwatch/ar_tollkeeper_reload_out.wav",
+  "nw_cinderhail_reload": "audio/nightwatch/nw_cinderhail_reload_out.wav",
+  "ar_palisade_reload": "audio/nightwatch/ar_palisade_reload_out.wav",
+  "ar_threshold_reload": "audio/nightwatch/ar_threshold_reload_out.wav",
+  "nw_longvigil_reload": "audio/nightwatch/nw_longvigil_reload_out.wav",
+  "ar_stillwater_reload": "audio/nightwatch/ar_stillwater_reload_out.wav",
+  "ar_lastword_reload": "audio/nightwatch/ar_lastword_reload_out.wav",
+  "nw_kilnmouth_reload": "audio/nightwatch/nw_kilnmouth_reload_out.wav",
+  "ar_kingsfall_reload": "audio/nightwatch/ar_kingsfall_reload_out.wav",
+  "ar_wasp_reload": "audio/nightwatch/ar_wasp_reload_out.wav",
+  "ar_curfew_reload": "audio/nightwatch/ar_curfew_reload_out.wav",
+  "ar_ironvow_reload": "audio/nightwatch/ar_ironvow_reload_out.wav"
+ },
+ "variants": {
+  "dive": [
+   "audio/nightwatch/dive_1.wav",
+   "audio/nightwatch/dive_2.wav"
+  ],
+  "land": [
+   "audio/nightwatch/land_1.wav",
+   "audio/nightwatch/land_2.wav"
+  ],
+  "blast_small": [
+   "audio/nightwatch/blast_small_1.wav",
+   "audio/nightwatch/blast_small_2.wav",
+   "audio/nightwatch/blast_small_3.wav"
+  ],
+  "lantern_shot": [
+   "audio/nightwatch/lantern_shot_1.wav",
+   "audio/nightwatch/lantern_shot_2.wav",
+   "audio/nightwatch/lantern_shot_3.wav"
+  ],
+  "nw_gravebloom_shot": [
+   "audio/nightwatch/nw_gravebloom_shot_1.wav",
+   "audio/nightwatch/nw_gravebloom_shot_2.wav",
+   "audio/nightwatch/nw_gravebloom_shot_3.wav",
+   "audio/nightwatch/nw_gravebloom_shot_4.wav"
+  ],
+  "nw_gravebloom_hit": [
+   "audio/nightwatch/nw_gravebloom_hit_1.wav",
+   "audio/nightwatch/nw_gravebloom_hit_2.wav",
+   "audio/nightwatch/nw_gravebloom_hit_3.wav"
+  ],
+  "nw_gravebloom_reload_in": [
+   "audio/nightwatch/nw_gravebloom_reload_in_1.wav",
+   "audio/nightwatch/nw_gravebloom_reload_in_2.wav",
+   "audio/nightwatch/nw_gravebloom_reload_in_3.wav"
+  ],
+  "nw_gravebloom_cycle": [
+   "audio/nightwatch/nw_gravebloom_cycle_1.wav",
+   "audio/nightwatch/nw_gravebloom_cycle_2.wav"
+  ],
+  "ar_dustwarden_shot": [
+   "audio/nightwatch/ar_dustwarden_shot_1.wav",
+   "audio/nightwatch/ar_dustwarden_shot_2.wav",
+   "audio/nightwatch/ar_dustwarden_shot_3.wav",
+   "audio/nightwatch/ar_dustwarden_shot_4.wav"
+  ],
+  "ar_dustwarden_hit": [
+   "audio/nightwatch/ar_dustwarden_hit_1.wav",
+   "audio/nightwatch/ar_dustwarden_hit_2.wav",
+   "audio/nightwatch/ar_dustwarden_hit_3.wav"
+  ],
+  "ar_tollkeeper_shot": [
+   "audio/nightwatch/ar_tollkeeper_shot_1.wav",
+   "audio/nightwatch/ar_tollkeeper_shot_2.wav",
+   "audio/nightwatch/ar_tollkeeper_shot_3.wav",
+   "audio/nightwatch/ar_tollkeeper_shot_4.wav"
+  ],
+  "ar_tollkeeper_hit": [
+   "audio/nightwatch/ar_tollkeeper_hit_1.wav",
+   "audio/nightwatch/ar_tollkeeper_hit_2.wav",
+   "audio/nightwatch/ar_tollkeeper_hit_3.wav"
+  ],
+  "nw_cinderhail_shot": [
+   "audio/nightwatch/nw_cinderhail_shot_1.wav",
+   "audio/nightwatch/nw_cinderhail_shot_2.wav",
+   "audio/nightwatch/nw_cinderhail_shot_3.wav",
+   "audio/nightwatch/nw_cinderhail_shot_4.wav"
+  ],
+  "nw_cinderhail_hit": [
+   "audio/nightwatch/nw_cinderhail_hit_1.wav",
+   "audio/nightwatch/nw_cinderhail_hit_2.wav",
+   "audio/nightwatch/nw_cinderhail_hit_3.wav"
+  ],
+  "ar_palisade_shot": [
+   "audio/nightwatch/ar_palisade_shot_1.wav",
+   "audio/nightwatch/ar_palisade_shot_2.wav",
+   "audio/nightwatch/ar_palisade_shot_3.wav",
+   "audio/nightwatch/ar_palisade_shot_4.wav"
+  ],
+  "ar_palisade_hit": [
+   "audio/nightwatch/ar_palisade_hit_1.wav",
+   "audio/nightwatch/ar_palisade_hit_2.wav",
+   "audio/nightwatch/ar_palisade_hit_3.wav"
+  ],
+  "ar_threshold_shot": [
+   "audio/nightwatch/ar_threshold_shot_1.wav",
+   "audio/nightwatch/ar_threshold_shot_2.wav",
+   "audio/nightwatch/ar_threshold_shot_3.wav",
+   "audio/nightwatch/ar_threshold_shot_4.wav"
+  ],
+  "ar_threshold_hit": [
+   "audio/nightwatch/ar_threshold_hit_1.wav",
+   "audio/nightwatch/ar_threshold_hit_2.wav",
+   "audio/nightwatch/ar_threshold_hit_3.wav"
+  ],
+  "nw_longvigil_shot": [
+   "audio/nightwatch/nw_longvigil_shot_1.wav",
+   "audio/nightwatch/nw_longvigil_shot_2.wav",
+   "audio/nightwatch/nw_longvigil_shot_3.wav",
+   "audio/nightwatch/nw_longvigil_shot_4.wav"
+  ],
+  "nw_longvigil_hit": [
+   "audio/nightwatch/nw_longvigil_hit_1.wav",
+   "audio/nightwatch/nw_longvigil_hit_2.wav",
+   "audio/nightwatch/nw_longvigil_hit_3.wav"
+  ],
+  "nw_longvigil_cycle": [
+   "audio/nightwatch/nw_longvigil_cycle_1.wav",
+   "audio/nightwatch/nw_longvigil_cycle_2.wav"
+  ],
+  "ar_stillwater_shot": [
+   "audio/nightwatch/ar_stillwater_shot_1.wav",
+   "audio/nightwatch/ar_stillwater_shot_2.wav",
+   "audio/nightwatch/ar_stillwater_shot_3.wav",
+   "audio/nightwatch/ar_stillwater_shot_4.wav"
+  ],
+  "ar_stillwater_hit": [
+   "audio/nightwatch/ar_stillwater_hit_1.wav",
+   "audio/nightwatch/ar_stillwater_hit_2.wav",
+   "audio/nightwatch/ar_stillwater_hit_3.wav"
+  ],
+  "ar_lastword_shot": [
+   "audio/nightwatch/ar_lastword_shot_1.wav",
+   "audio/nightwatch/ar_lastword_shot_2.wav",
+   "audio/nightwatch/ar_lastword_shot_3.wav",
+   "audio/nightwatch/ar_lastword_shot_4.wav"
+  ],
+  "ar_lastword_hit": [
+   "audio/nightwatch/ar_lastword_hit_1.wav",
+   "audio/nightwatch/ar_lastword_hit_2.wav",
+   "audio/nightwatch/ar_lastword_hit_3.wav"
+  ],
+  "ar_lastword_cycle": [
+   "audio/nightwatch/ar_lastword_cycle_1.wav",
+   "audio/nightwatch/ar_lastword_cycle_2.wav"
+  ],
+  "nw_kilnmouth_shot": [
+   "audio/nightwatch/nw_kilnmouth_shot_1.wav",
+   "audio/nightwatch/nw_kilnmouth_shot_2.wav",
+   "audio/nightwatch/nw_kilnmouth_shot_3.wav",
+   "audio/nightwatch/nw_kilnmouth_shot_4.wav"
+  ],
+  "nw_kilnmouth_hit": [
+   "audio/nightwatch/nw_kilnmouth_hit_1.wav",
+   "audio/nightwatch/nw_kilnmouth_hit_2.wav",
+   "audio/nightwatch/nw_kilnmouth_hit_3.wav"
+  ],
+  "ar_kingsfall_shot": [
+   "audio/nightwatch/ar_kingsfall_shot_1.wav",
+   "audio/nightwatch/ar_kingsfall_shot_2.wav",
+   "audio/nightwatch/ar_kingsfall_shot_3.wav",
+   "audio/nightwatch/ar_kingsfall_shot_4.wav"
+  ],
+  "ar_kingsfall_hit": [
+   "audio/nightwatch/ar_kingsfall_hit_1.wav",
+   "audio/nightwatch/ar_kingsfall_hit_2.wav",
+   "audio/nightwatch/ar_kingsfall_hit_3.wav"
+  ],
+  "ar_wasp_shot": [
+   "audio/nightwatch/ar_wasp_shot_1.wav",
+   "audio/nightwatch/ar_wasp_shot_2.wav",
+   "audio/nightwatch/ar_wasp_shot_3.wav",
+   "audio/nightwatch/ar_wasp_shot_4.wav"
+  ],
+  "ar_wasp_hit": [
+   "audio/nightwatch/ar_wasp_hit_1.wav",
+   "audio/nightwatch/ar_wasp_hit_2.wav",
+   "audio/nightwatch/ar_wasp_hit_3.wav"
+  ],
+  "ar_curfew_shot": [
+   "audio/nightwatch/ar_curfew_shot_1.wav",
+   "audio/nightwatch/ar_curfew_shot_2.wav",
+   "audio/nightwatch/ar_curfew_shot_3.wav",
+   "audio/nightwatch/ar_curfew_shot_4.wav"
+  ],
+  "ar_curfew_hit": [
+   "audio/nightwatch/ar_curfew_hit_1.wav",
+   "audio/nightwatch/ar_curfew_hit_2.wav",
+   "audio/nightwatch/ar_curfew_hit_3.wav"
+  ],
+  "ar_ironvow_shot": [
+   "audio/nightwatch/ar_ironvow_shot_1.wav",
+   "audio/nightwatch/ar_ironvow_shot_2.wav",
+   "audio/nightwatch/ar_ironvow_shot_3.wav",
+   "audio/nightwatch/ar_ironvow_shot_4.wav"
+  ],
+  "ar_ironvow_hit": [
+   "audio/nightwatch/ar_ironvow_hit_1.wav",
+   "audio/nightwatch/ar_ironvow_hit_2.wav",
+   "audio/nightwatch/ar_ironvow_hit_3.wav"
+  ]
+ },
+ "reload_steps": {
+  "nw_gravebloom": [
+   "nw_gravebloom_reload_out",
+   "nw_gravebloom_reload_in",
+   "nw_gravebloom_reload_ready"
+  ],
+  "ar_dustwarden": [
+   "ar_dustwarden_reload_out",
+   "ar_dustwarden_reload_in",
+   "ar_dustwarden_reload_ready"
+  ],
+  "ar_tollkeeper": [
+   "ar_tollkeeper_reload_out",
+   "ar_tollkeeper_reload_in",
+   "ar_tollkeeper_reload_ready"
+  ],
+  "nw_cinderhail": [
+   "nw_cinderhail_reload_out",
+   "nw_cinderhail_reload_in",
+   "nw_cinderhail_reload_ready"
+  ],
+  "ar_palisade": [
+   "ar_palisade_reload_out",
+   "ar_palisade_reload_in",
+   "ar_palisade_reload_ready"
+  ],
+  "ar_threshold": [
+   "ar_threshold_reload_out",
+   "ar_threshold_reload_in",
+   "ar_threshold_reload_ready"
+  ],
+  "nw_longvigil": [
+   "nw_longvigil_reload_out",
+   "nw_longvigil_reload_in",
+   "nw_longvigil_reload_ready"
+  ],
+  "ar_stillwater": [
+   "ar_stillwater_reload_out",
+   "ar_stillwater_reload_in",
+   "ar_stillwater_reload_ready"
+  ],
+  "ar_lastword": [
+   "ar_lastword_reload_out",
+   "ar_lastword_reload_in",
+   "ar_lastword_reload_ready"
+  ],
+  "nw_kilnmouth": [
+   "nw_kilnmouth_reload_out",
+   "nw_kilnmouth_reload_in",
+   "nw_kilnmouth_reload_ready"
+  ],
+  "ar_kingsfall": [
+   "ar_kingsfall_reload_out",
+   "ar_kingsfall_reload_in",
+   "ar_kingsfall_reload_ready"
+  ],
+  "ar_wasp": [
+   "ar_wasp_reload_out",
+   "ar_wasp_reload_in",
+   "ar_wasp_reload_ready"
+  ],
+  "ar_curfew": [
+   "ar_curfew_reload_out",
+   "ar_curfew_reload_in",
+   "ar_curfew_reload_ready"
+  ],
+  "ar_ironvow": [
+   "ar_ironvow_reload_out",
+   "ar_ironvow_reload_in",
+   "ar_ironvow_reload_ready"
+  ]
+ },
+ "fx": {
+  "nw_cinderhail_shot": 515000,
+  "nw_cinderhail_tracer": 334088,
+  "nw_cinderhail_hit": 480020,
+  "nw_gravebloom_shot": 515010,
+  "nw_gravebloom_tracer": 334088,
+  "nw_gravebloom_hit": 480020,
+  "nw_longvigil_shot": 515010,
+  "nw_longvigil_tracer": 675715,
+  "nw_longvigil_hit": 300523,
+  "nw_longvigil_charge": 334004,
+  "nw_longvigil_charged_hit": 524102,
+  "nw_kilnmouth_shot": 334012,
+  "nw_kilnmouth_tracer": 300121,
+  "nw_kilnmouth_hit": 300125,
+  "beacon_throw": 303071,
+  "beacon_land": 440512,
+  "beacon_light": 303078,
+  "warning": 440092,
+  "warning_edge": 675715,
+  "blast_small": 300125,
+  "blast_big": 524028,
+  "blast_big_edge": 300125,
+  "lantern_light": 303078,
+  "lantern_shot": 675715,
+  "lantern_hit": 480020,
+  "lantern_muzzle": 515000,
+  "hearth_loop": 302132
+ },
+ "fx_layout": {
+  "blast_big": "524028 at the centre plus 5 x blast_big_edge on a 3.5 m circle, 0.03 s apart: no amber native blast is 6 m wide without a full-screen glow",
+  "warning": "440092 (about 3 m) at the centre plus 12 x warning_edge on the 6 m circle; respawn nothing, both loop until stopped"
+ },
+ "native": {
+  "comment": "tools/nightwatch/strikes/make_native.py; docs/GUNS_V2.md",
+  "effects": {
+   "blast_small": {
+    "id": 300125,
+    "source": "Fire Pot, the thrown pot's blast",
+    "bullet": 13030001,
+    "radius": 4,
+    "sound": 300122,
+    "use": "Iron Rain; a round that bursts"
+   },
+   "blast_flame": {
+    "id": 524008,
+    "source": "burst of a charged Flame Sling; also an unnamed enemy's fire burst",
+    "bullet": 100091105,
+    "radius": 2,
+    "sound": 524008,
+    "use": "smaller than the pot, no smoke"
+   },
+   "blast_medium": {
+    "id": 524028,
+    "source": "charged Giantsflame Take Thee (the Fire Giant's flame)",
+    "bullet": 10610051,
+    "radius": 3.5,
+    "sound": 524028,
+    "use": "Scatterwing; a light rocket"
+   },
+   "barrel": {
+    "id": 800140,
+    "source": "EXPLOSIVE BARREL: AssetEnvironmentGeometryParam 217060, 217062-217065, 568451, 4698 break into bullet 87001000",
+    "bullet": 87001000,
+    "radius": 5,
+    "sound": 800140,
+    "use": "Marching Thunder, Talon Volley, ring of Widowbell; rockets"
+   },
+   "enemy_fireblast": {
+    "id": 800601,
+    "source": "enemy or trap blast without a name; leaves ground_fire behind",
+    "bullet": 100911,
+    "radius": 4,
+    "sound": 800601,
+    "use": "alternative to the barrel with burning ground"
+   },
+   "blast_large": {
+    "id": 460000,
+    "source": "Wylder's charged Onslaught Stake: the largest amber explosion with smoke",
+    "bullet": 30900001,
+    "radius": 4.5,
+    "sound": 460000,
+    "use": "Titan Barrage, Judgement Spike, Widowbell; heavy rockets"
+   },
+   "blast_large_b": {
+    "id": 460010,
+    "source": "Wylder's uncharged Onslaught Stake",
+    "bullet": 30900006,
+    "radius": 3,
+    "sound": 460010,
+    "use": "same look, two thirds of the size: rockets"
+   },
+   "blast_huge": {
+    "id": 450633,
+    "source": "Devourer of Worlds (Rykard's serpent weapon): burst 10 m wide with a very bright glow",
+    "bullet": 2116,
+    "radius": 10,
+    "sound": 0,
+    "use": "centre of Widowbell only: the glow fills the screen when close"
+   },
+   "fire_column": {
+    "id": 450342,
+    "source": "Taker's Flames (Rykard's Blasphemous Blade): pillar of fire about 12 m high, 1.2 s",
+    "bullet": 2031,
+    "radius": 1.7,
+    "sound": 450342,
+    "use": "foot of Skyfire Lance, Judgement Spike"
+   },
+   "ground_fire": {
+    "id": 800602,
+    "source": "burning ground left by enemy_fireblast",
+    "bullet": 100912,
+    "radius": 5,
+    "sound": 800602,
+    "use": "burns 3 s with its bullet; then ends by itself"
+   },
+   "ground_magma": {
+    "id": 450012,
+    "source": "Eruption, lava pool",
+    "bullet": 2015,
+    "radius": 1.5,
+    "sound": 524504,
+    "use": "burns as long as its bullet lives (4 s there)"
+   },
+   "dust_small": {
+    "id": 690003,
+    "source": "golem stomp: dust ring",
+    "bullet": 205260232,
+    "radius": 3.5,
+    "sound": 0,
+    "use": "under small blasts"
+   },
+   "dust_medium": {
+    "id": 690006,
+    "source": "Valiant Gargoyle landing",
+    "bullet": 4770253,
+    "radius": 5,
+    "sound": 0,
+    "use": "under large blasts"
+   },
+   "dust_large": {
+    "id": 690009,
+    "source": "Ancient Dragon landing",
+    "bullet": 4510921,
+    "radius": 8,
+    "sound": 0,
+    "use": "Judgement Spike"
+   },
+   "dust_huge": {
+    "id": 690011,
+    "source": "Walking Mausoleum stomp",
+    "bullet": 4450230,
+    "radius": 11,
+    "sound": 0,
+    "use": "Widowbell"
+   },
+   "shell_big": {
+    "id": 524027,
+    "source": "charged Giantsflame Take Thee in flight: 1.2 m fireball with trail and light",
+    "bullet": 10610050,
+    "radius": 0.4,
+    "sound": 524027,
+    "use": "falling shells; a burning rocket"
+   },
+   "shell_small": {
+    "id": 524002,
+    "source": "Flame Sling in flight",
+    "bullet": 10601000,
+    "radius": 0.2,
+    "sound": 524002,
+    "use": "small falling shells"
+   },
+   "rocket_flame": {
+    "id": 524007,
+    "source": "charged Flame Sling in flight",
+    "bullet": 10601050,
+    "radius": 0.3,
+    "sound": 524007,
+    "use": "engine flame of a rocket"
+   },
+   "muzzle": {
+    "id": 515000,
+    "source": "native muzzle flash, small (already used by the guns)",
+    "bullet": null,
+    "radius": 0.5,
+    "sound": 0,
+    "use": "guns"
+   },
+   "muzzle_big": {
+    "id": 515010,
+    "source": "native muzzle flash, large (already used by the guns)",
+    "bullet": null,
+    "radius": 1,
+    "sound": 0,
+    "use": "guns, launcher"
+   }
+  },
+  "strikes": {
+   "st_skylance": {
+    "blast": 9281100,
+    "fire": 9281104
+   },
+   "st_titan": {
+    "blast": 9281110,
+    "with": [
+     9281111
+    ],
+    "fire": 9281114,
+    "shell": 9281115,
+    "shell_speed": 90.0
+   },
+   "st_marching": {
+    "blast": 9281120,
+    "with": [
+     9281121
+    ],
+    "shell": 9281125,
+    "shell_speed": 90.0
+   },
+   "st_judgement": {
+    "blast": 9281130,
+    "with": [
+     9281131,
+     9281132
+    ]
+   },
+   "st_ironrain": {
+    "blast": 9281140,
+    "shell": 9281145,
+    "shell_speed": 90.0
+   },
+   "st_widowbell": {
+    "blast": 9281150,
+    "with": [
+     9281151,
+     9281152
+    ],
+    "ring": 9281153,
+    "ring_count": 6,
+    "fire": 9281154,
+    "land": 9281156
+   },
+   "st_scatter": {
+    "blast": 9281160,
+    "shell": 9281165,
+    "shell_speed": 90.0
+   },
+   "st_talon": {
+    "blast": 9281170,
+    "with": [
+     9281171
+    ]
+   }
+  }
+ }
+}

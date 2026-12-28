@@ -1,0 +1,15 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Sentinel",
+  "npc_id": 28700000,
+  "think_id": 28700000,
+  "donor_think": 46000000,
+  "behavior_variation": 28701,
+  "atk_base": 2870000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 255,
+  "poise": 80.0,
+  "damage_scale": 1.0
+}

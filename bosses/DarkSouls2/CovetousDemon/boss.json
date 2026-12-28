@@ -1,0 +1,80 @@
+{
+  "id": "ds2.covetousdemon",
+  "display_name": "Covetous Demon",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6404",
+    "npc_param": 66404000,
+    "think_param": 66404000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Covetous Demon",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c5000",
+    "enemy_param": 500000,
+    "behaviour": 500000,
+    "evidence": "m10_17_00_0 generator 50000000 -> EnemyParam 500000 (hp 4440), logic 500010/500000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3117,
+    "source_hp": 4440,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65091010": [
+        22,
+        24
+      ],
+      "65181010": [
+        69,
+        70,
+        71,
+        72,
+        75,
+        76,
+        77,
+        78
+      ],
+      "65191010": [
+        81,
+        82,
+        83,
+        84,
+        87,
+        88,
+        89,
+        90,
+        93,
+        94,
+        95,
+        96
+      ],
+      "65201010": [
+        97,
+        98,
+        99
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 4 of 4 DS2 effect(s) converted as DLsE billboards / lights (6 native effects); not converted: model particle",
+      "65051010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "65061010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "EzState attack weights not read (no resolvable distance/roll table): every attack is equally likely"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 65 clips (clean-room NSA decoder); 10 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

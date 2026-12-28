@@ -1,0 +1,767 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 45,
+    "moving_fraction": 0.786,
+    "speed_median": 4.002,
+    "speed_p90": 6.0,
+    "speed_max": 6.007,
+    "speed_mean_moving": 4.241,
+    "locomotion_speed_mean": 4.424,
+    "locomotion_seconds": 3.6,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 121.861,
+    "turn_rate_max_deg_s": 1049.562,
+    "model_vs_body_horizontal_max": 0.242,
+    "model_above_foot_median": -0.035,
+    "lockon_vs_body_horizontal_median": 0.094,
+    "locomotion_clips": [
+     "ClayBruiserArmature|aimYaw",
+     "ClayBruiserArmature|Idle, Additive Loop",
+     "ClayBruiserArmature|WalkForward",
+     "ClayBruiserArmature|FireSonicBoom, Additive",
+     "ClayBruiserArmature|WeaponReady",
+     "ClayBruiserArmature|WeaponUnready"
+    ],
+    "walkSpeed_param_median": 6.0,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 21.98,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 6.33,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.607,
+    "distance_min": 0.028,
+    "height_above_target_median": 2.312
+   },
+   "ai_timeline": [
+    {
+     "t": 0.95,
+     "driver": "BlastAway",
+     "dist": 20.13
+    },
+    {
+     "t": 2.12,
+     "driver": "WalkAndShoot",
+     "dist": 20.43
+    },
+    {
+     "t": 6.15,
+     "driver": "BlastAway",
+     "dist": 6.24
+    },
+    {
+     "t": 8.24,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.58
+    },
+    {
+     "t": 8.82,
+     "driver": "WalkAndShoot",
+     "dist": 10.26
+    },
+    {
+     "t": 10.85,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.7
+    },
+    {
+     "t": 11.62,
+     "driver": "BlastAway",
+     "dist": 3.26
+    },
+    {
+     "t": 14.28,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.04
+    },
+    {
+     "t": 17.59,
+     "driver": "BlastAway",
+     "dist": 3.37
+    },
+    {
+     "t": 17.97,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.91
+    },
+    {
+     "t": 18.35,
+     "driver": "WalkAndShoot",
+     "dist": 11.89
+    },
+    {
+     "t": 20.37,
+     "driver": "WalkTowardsTarget",
+     "dist": 5.17
+    },
+    {
+     "t": 21.31,
+     "driver": "BlastAway",
+     "dist": 3.33
+    }
+   ],
+   "damage_events_to_player": 46
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 45,
+    "moving_fraction": 0.886,
+    "speed_median": 4.002,
+    "speed_p90": 6.001,
+    "speed_max": 6.007,
+    "speed_mean_moving": 4.646,
+    "locomotion_speed_mean": 5.731,
+    "locomotion_seconds": 5.55,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 59.75,
+    "turn_rate_max_deg_s": 1025.533,
+    "model_vs_body_horizontal_max": 0.129,
+    "model_above_foot_median": -0.036,
+    "lockon_vs_body_horizontal_median": 0.095,
+    "locomotion_clips": [
+     "ClayBruiserArmature|aimYaw",
+     "ClayBruiserArmature|Idle, Additive Loop",
+     "ClayBruiserArmature|WalkForward",
+     "ClayBruiserArmature|WeaponUnready",
+     "ClayBruiserArmature|WalkLeft",
+     "ClayBruiserArmature|WeaponReady"
+    ],
+    "walkSpeed_param_median": 4.0,
+    "base_layer_speed_median": 0.72,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "ClayBruiserArmature|WalkLeft"
+    ],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 6.33,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 13.232,
+    "distance_min": 2.353,
+    "height_above_target_median": 1.911
+   },
+   "ai_timeline": [
+    {
+     "t": 0.55,
+     "driver": "BlastAway",
+     "dist": 20.13
+    },
+    {
+     "t": 2.08,
+     "driver": "WalkAndShoot",
+     "dist": 20.38
+    },
+    {
+     "t": 4.1,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.2
+    },
+    {
+     "t": 4.5,
+     "driver": "WalkAndShoot",
+     "dist": 7.65
+    },
+    {
+     "t": 6.52,
+     "driver": "BlastAway",
+     "dist": 19.85
+    },
+    {
+     "t": 7.48,
+     "driver": "WalkAndShoot",
+     "dist": 15.54
+    },
+    {
+     "t": 9.5,
+     "driver": "BlastAway",
+     "dist": 14.57
+    }
+   ],
+   "damage_events_to_player": 1
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 45,
+    "moving_fraction": 0.884,
+    "speed_median": 4.002,
+    "speed_p90": 6.001,
+    "speed_max": 6.009,
+    "speed_mean_moving": 4.29,
+    "locomotion_speed_mean": 5.479,
+    "locomotion_seconds": 1.78,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 60.656,
+    "turn_rate_max_deg_s": 1012.298,
+    "model_vs_body_horizontal_max": 0.145,
+    "model_above_foot_median": -0.035,
+    "lockon_vs_body_horizontal_median": 0.094,
+    "locomotion_clips": [
+     "ClayBruiserArmature|aimYaw",
+     "ClayBruiserArmature|Idle, Additive Loop",
+     "ClayBruiserArmature|WalkForward",
+     "ClayBruiserArmature|WeaponReady",
+     "ClayBruiserArmature|FireSonicBoom, Additive",
+     "ClayBruiserArmature|aimPitch"
+    ],
+    "walkSpeed_param_median": 4.0,
+    "base_layer_speed_median": 0.72,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "ClayBruiserArmature|WalkBackwards"
+    ],
+    "recorded_seconds": 17.98,
+    "capsule": {
+     "capsuleRadius": 2,
+     "capsuleHeight": 6.33,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 6.447,
+    "distance_min": 2.191,
+    "height_above_target_median": 2.071
+   },
+   "ai_timeline": [
+    {
+     "t": 0.62,
+     "driver": "BlastAway",
+     "dist": 20.13
+    },
+    {
+     "t": 2.18,
+     "driver": "WalkAndShoot",
+     "dist": 20.81
+    },
+    {
+     "t": 6.22,
+     "driver": "BlastAway",
+     "dist": 7.18
+    },
+    {
+     "t": 8.5,
+     "driver": "WalkTowardsTarget",
+     "dist": 4.37
+    },
+    {
+     "t": 11.02,
+     "driver": "WalkAndShoot",
+     "dist": 11.55
+    },
+    {
+     "t": 13.03,
+     "driver": "BlastAway",
+     "dist": 6.59
+    },
+    {
+     "t": 15.62,
+     "driver": "WalkTowardsTarget",
+     "dist": 3.59
+    },
+    {
+     "t": 16.73,
+     "driver": "WalkAndShoot",
+     "dist": 12.07
+    }
+   ],
+   "damage_events_to_player": 32
+  }
+ },
+ "body": "ClayBruiserBody",
+ "master": "ClayBruiserMaster",
+ "ai_drivers": [
+  {
+   "name": "BlastAway",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 20,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "WalkAndShoot",
+   "skillSlot": "Primary",
+   "minDistance": 10,
+   "maxDistance": 75,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "WalkTowardsTarget",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 60,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "Gun",
+   "state": "EntityStates.ClayBruiser.Weapon.MinigunSpinUp",
+   "machine": "Weapon",
+   "recharge": 0,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Knockback",
+   "state": "EntityStates.ClayBruiser.Weapon.FireSonicBoom",
+   "machine": "Weapon",
+   "recharge": 2,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 720,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlClayBruiser"
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "HeadHurtbox",
+   "path": "ClayBruiserArmature/ROOT/base/stomach/chest/neck/head/HeadHurtbox",
+   "bullseye": false,
+   "local": [
+    3.7478,
+    -8.2063,
+    1.997
+   ],
+   "scale": [
+    2,
+    2,
+    2
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "BodyHurtbox",
+   "path": "ClayBruiserArmature/ROOT/BodyHurtbox",
+   "bullseye": true,
+   "local": [
+    -0.0314,
+    -0.313,
+    -0.0003
+   ],
+   "scale": [
+    2,
+    2,
+    2
+   ],
+   "shape": "capsule",
+   "r": 0.88,
+   "h": 2.44,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "BodyHurtbox",
+ "states": {
+  "Weapon/FireSonicBoom": {
+   "state": "EntityStates.ClayBruiser.Weapon.FireSonicBoom",
+   "count": 4,
+   "duration_median": 1.317,
+   "events": {
+    "anim:Gesture, Additive,-43800740": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_clayBruiser_attack2_shoot": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:ClayShockwaveEffect": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:Muzzle": {
+     "t_median": 0.017,
+     "per_run": 0.25
+    },
+    "attach:ClayShockwaveEffect_000": {
+     "t_median": 0.017,
+     "per_run": 1.75
+    },
+    "sound:Play_clayBruiser_step": {
+     "t_median": 0.8,
+     "per_run": 2.5
+    },
+    "damage_to_player": {
+     "t_median": 0.0,
+     "per_run": 0.75
+    }
+   },
+   "facing_error_entry_median_deg": 5.548,
+   "facing_error_during_p90_deg": 81.46,
+   "aim_error_during_median_deg": 2.818,
+   "fields": {
+    "sound": "Play_clayBruiser_attack2_shoot",
+    "muzzle": "Muzzle",
+    "fireEffectPrefab": "ClayShockwaveEffect",
+    "baseDuration": 1.3,
+    "fieldOfView": 40,
+    "backupDistance": 3,
+    "maxDistance": 20,
+    "idealDistanceToPlaceTargets": 20,
+    "liftVelocity": 3,
+    "slowDuration": 4,
+    "groundKnockbackDistance": 0,
+    "airKnockbackDistance": 0,
+    "duration": 1.3,
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 6
+   },
+   "displacement_median": 5.273,
+   "displacement_dir_vs_facing_median_deg": -10.453,
+   "turn_during_median_deg": 15.055,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.017,
+      "ClayBruiserArmature|FireSonicBoom, Additive"
+     ]
+    ]
+   },
+   "first_hit": null
+  },
+  "Weapon/MinigunSpinUp": {
+   "state": "EntityStates.ClayBruiser.Weapon.MinigunSpinUp",
+   "count": 3,
+   "duration_median": 1.021,
+   "events": {
+    "sound:Play_clayBruiser_attack1_windUp": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:Muzzle": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "attach:ChargeClayBruiserMinigun(Clone)": {
+     "t_median": 0.017,
+     "per_run": 6.0
+    },
+    "sound:Play_clayBruiser_step": {
+     "t_median": 0.283,
+     "per_run": 2.33
+    },
+    "sound:Play_clayBruiser_attack1_shootLoop": {
+     "t_median": 1.021,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,FireMinigun,0.2": {
+     "t_median": 1.021,
+     "per_run": 1.0
+    },
+    "sound:Play_clayBruiser_attack1_shoot_bullet": {
+     "t_median": 1.021,
+     "per_run": 1.0
+    },
+    "bullet:TracerClayBruiserMinigun": {
+     "t_median": 1.021,
+     "per_run": 1.0
+    },
+    "damage_to_player": {
+     "t_median": 1.021,
+     "per_run": 2.0
+    }
+   },
+   "facing_error_entry_median_deg": 6.51,
+   "facing_error_during_p90_deg": 6.685,
+   "aim_error_during_median_deg": 2.919,
+   "fields": {
+    "chargeInstance": "ChargeClayBruiserMinigun(Clone)",
+    "duration": 1,
+    "muzzleTransform": "Muzzle",
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 6
+   },
+   "displacement_median": 4.038,
+   "displacement_dir_vs_facing_median_deg": 30.276,
+   "turn_during_median_deg": 8.3,
+   "bullets": {
+    "per_run": 1.0,
+    "t_median": 1.021,
+    "count": 2,
+    "min_spread": 0,
+    "max_spread": 4,
+    "radius": 0,
+    "max_distance": 300,
+    "tracer": "TracerClayBruiserMinigun"
+   },
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "ClayBruiserArmature|FireSonicBoom, Additive"
+     ]
+    ]
+   },
+   "first_hit": 1.021
+  },
+  "Weapon/MinigunFire": {
+   "state": "EntityStates.ClayBruiser.Weapon.MinigunFire",
+   "count": 3,
+   "duration_median": 0.383,
+   "events": {
+    "sound:Play_clayBruiser_attack1_shootLoop": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,FireMinigun,0.2": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_clayBruiser_attack1_shoot_bullet": {
+     "t_median": 0.55,
+     "per_run": 8.67
+    },
+    "bullet:TracerClayBruiserMinigun": {
+     "t_median": 0.55,
+     "per_run": 8.67
+    },
+    "damage_to_player": {
+     "t_median": 0.4,
+     "per_run": 14.33
+    },
+    "attach:Muzzle": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "attach:ClayMinigunVFX(Clone)": {
+     "t_median": 0.017,
+     "per_run": 7.0
+    },
+    "fx:TracerClayBruiserMinigun": {
+     "t_median": 0.567,
+     "per_run": 17.33
+    },
+    "sound:Play_clayBruiser_step": {
+     "t_median": 0.996,
+     "per_run": 0.67
+    },
+    "sound:Stop_clayBruiser_attack1_shootLoop": {
+     "t_median": 0.383,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,BufferEmpty,0.2": {
+     "t_median": 0.383,
+     "per_run": 1.0
+    },
+    "sound:Play_clayBruiser_attack1_windDown": {
+     "t_median": 0.383,
+     "per_run": 2.0
+    }
+   },
+   "facing_error_entry_median_deg": 2.38,
+   "facing_error_during_p90_deg": 3.322,
+   "aim_error_during_median_deg": 1.935,
+   "fields": {
+    "fireTimer": 0,
+    "muzzleVfxTransform": "ClayMinigunVFX(Clone)",
+    "baseFireRate": 10,
+    "baseBulletsPerSecond": 20,
+    "muzzleTransform": "Muzzle",
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 4
+   },
+   "displacement_median": 1.6,
+   "displacement_dir_vs_facing_median_deg": 0.068,
+   "turn_during_median_deg": 2.108,
+   "bullets": {
+    "per_run": 8.67,
+    "t_median": 0.55,
+    "count": 2,
+    "min_spread": 0,
+    "max_spread": 4,
+    "radius": 0,
+    "max_distance": 300,
+    "tracer": "TracerClayBruiserMinigun"
+   },
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "ClayBruiserArmature|FireSonicBoom, Additive"
+     ],
+     [
+      0.2,
+      "ClayBruiserArmature|FireGatling, Additive"
+     ]
+    ]
+   },
+   "first_hit": 0.0
+  },
+  "Weapon/MinigunSpinDown": {
+   "state": "EntityStates.ClayBruiser.Weapon.MinigunSpinDown",
+   "count": 3,
+   "duration_median": 2.016,
+   "events": {
+    "attach:Muzzle": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:ClayMinigunVFX(Clone)": {
+     "t_median": 0.0,
+     "per_run": 7.0
+    },
+    "fx:TracerClayBruiserMinigun": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "sound:Stop_clayBruiser_attack1_shootLoop": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,BufferEmpty,0.2": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_clayBruiser_attack1_windDown": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "sound:Play_clayBruiser_step": {
+     "t_median": 1.016,
+     "per_run": 3.0
+    },
+    "sound:Play_clayBruiser_idle_VO": {
+     "t_median": 0.883,
+     "per_run": 0.33
+    }
+   },
+   "facing_error_entry_median_deg": 23.599,
+   "facing_error_during_p90_deg": 140.592,
+   "aim_error_during_median_deg": 49.863,
+   "fields": {
+    "duration": 2,
+    "muzzleTransform": "Muzzle",
+    "attackSpeedStat": 1,
+    "damageStat": 16,
+    "critStat": 0,
+    "moveSpeedStat": 4
+   },
+   "displacement_median": 7.627,
+   "displacement_dir_vs_facing_median_deg": 20.018,
+   "turn_during_median_deg": 74.985,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "ClayBruiserArmature|FireSonicBoom, Additive"
+     ]
+    ]
+   },
+   "first_hit": null
+  }
+ },
+ "lines": {},
+ "projectiles": {},
+ "effects": {
+  "ClayShockwaveEffect": 8,
+  "TracerClayBruiserMinigun": 124
+ },
+ "attached_effects": {
+  "Muzzle": 21,
+  "ClayShockwaveEffect_000": 7,
+  "ChargeClayBruiserMinigun(Clone)": 54,
+  "ClayMinigunVFX(Clone)": 63,
+  "ClayShockwaveEffect_001": 7,
+  "ClayShockwaveEffect_002": 7
+ }
+}

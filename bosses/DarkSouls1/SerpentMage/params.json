@@ -1,0 +1,34 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Man-Serpent Mage",
+  "npc_id": 95400000,
+  "think_id": 95400000,
+  "behavior_variation": 95400,
+  "atk_base": 9540000,
+  "hp": 145,
+  "poise": 0,
+  "projectiles": {
+    "27000": {
+      "id": 95400000,
+      "donor_bullet": 10301000,
+      "attack_id": 95400000,
+      "donor_attack": 4600350,
+      "sfx_bullet": 524102,
+      "sfx_hit": -1
+    },
+    "27001": {
+      "id": 95400100,
+      "donor_bullet": 10301000,
+      "attack_id": 95400100,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 524002,
+      "sfx_hit": 524003
+    }
+  }
+}

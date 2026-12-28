@@ -1,0 +1,21 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). DSR body fire (animation 0, types 100 / 109).",
+  "resident": [
+    {
+      "fx": 11035,
+      "dummy": 8
+    },
+    {
+      "fx": 11030,
+      "dummy": 100
+    },
+    {
+      "fx": 11031,
+      "dummy": 103
+    },
+    {
+      "fx": 11032,
+      "dummy": 102
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "method": "native_median_runes_per_rating",
+  "role_multipliers": {"enemy": 1.0, "boss": 1.0},
+  "comment": "Base runes are proportional to the defeated actor's explicit spawn difficulty. Calibrate enemy and boss rates separately from the owner's native Nightreign NPC rewards. Each native model/phase-chain identity gets one vote. Required companions earn their own rewards; phases pay once on their terminal body; optional helpers pay zero. Native contextual/player rune bonuses remain engine-owned."
+}

@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py",
+ "origin": "Valheim",
+ "runner": "native",
+ "key": "mc_vh_atgeir_blackmetal",
+ "weapon": {
+  "id": 92910000,
+  "icon": 29201,
+  "trigger": 66990791,
+  "award_event": 9990791,
+  "leaf": 460000240,
+  "model": 9194,
+  "name": "Black Metal Atgeir",
+  "caption": "A long polearm with a broad blade of dark metal.\nThree stabs, the last one the hardest. The strong attack whirls it in a full circle.\nSkill: Spinning Slash. Whirl the blade in a full circle to keep a crowd at bay.",
+  "tier": 1
+ }
+}

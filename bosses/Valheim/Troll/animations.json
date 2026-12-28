@@ -1,0 +1,165 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Walk Angry",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Walk",
+   "duration": 1.5,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Idle_Breathing",
+   "duration": 7.5,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Idle_Smelling_Something",
+   "duration": 9.566666666666666,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Idle_oooh a piece of Candy",
+   "duration": 9.166666666666666,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Valheim SlaveSquat",
+   "duration": 10.833333333333334,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Turn L",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3007,
+   "name": "Valheim Turn R",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20015
+  },
+  {
+   "id": 3008,
+   "name": "Valheim Treading Water",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20016
+  },
+  {
+   "id": 3009,
+   "name": "Valheim Swimming",
+   "duration": 4.533333333333333,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3010,
+   "name": "Valheim Zombie Attack",
+   "duration": 2.9,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3011,
+   "name": "Valheim Mutant Jumping",
+   "duration": 3.1666666666666665,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3012,
+   "name": "Valheim Zombie Attack2",
+   "duration": 2.066666666666667,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Throw",
+   "duration": 2.2,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Mace-Attack-R2",
+   "duration": 3.2,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3015,
+   "name": "Valheim Sword-Attack-R2",
+   "duration": 3.2,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3016,
+   "name": "Valheim stagger2",
+   "duration": 1.2333333333333334,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3017,
+   "name": "Valheim Spawn Roar",
+   "duration": 3.7333333333333334,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3018,
+   "name": "Valheim Sleeping",
+   "duration": 3.3333333333333335,
+   "loop": true,
+   "request": 20025
+  },
+  {
+   "id": 3019,
+   "name": "Valheim Wakeup",
+   "duration": 5.333333333333333,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3020,
+   "name": "Valheim Loco Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3021,
+   "name": "Valheim Loco Run",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3022,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

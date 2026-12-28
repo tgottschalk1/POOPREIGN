@@ -1,0 +1,4 @@
+{
+ "comment": "Share of its table damage a Nightreign weapon keeps after an enemy's defence (def_phys 100 on every NPC). Monster Hunter weapons, guns and thrown tridents skip that defence, so their damage is multiplied by this. Measured in the game, see docs/GUNS_V2.md",
+ "native_share": 0.6
+}

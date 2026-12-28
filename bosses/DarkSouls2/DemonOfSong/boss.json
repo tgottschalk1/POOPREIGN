@@ -1,0 +1,90 @@
+{
+  "id": "ds2.demonofsong",
+  "display_name": "Demon of Song",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6409",
+    "npc_param": 66409000,
+    "think_param": 66409000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Demon of Song",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6020",
+    "enemy_param": 602000,
+    "behaviour": 602000,
+    "evidence": "m20_11_00_0 generator 60200000 -> EnemyParam 602000 (hp 6180), logic 602010/602000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3844,
+    "source_hp": 6180,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65031050": [
+        5,
+        7
+      ],
+      "65041050": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "65071010": [
+        22
+      ],
+      "65071020": [
+        24
+      ],
+      "65071030": [
+        26
+      ],
+      "65081010": [
+        28
+      ],
+      "65081020": [
+        30
+      ],
+      "65081030": [
+        32
+      ],
+      "65141020": [
+        65,
+        67,
+        70
+      ],
+      "65201010": [
+        72
+      ],
+      "65211010": [
+        74,
+        78,
+        85
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 6 of 6 DS2 effect(s) converted as DLsE billboards / lights (10 native effects)",
+      "EzState AI weights read from the character's own battle loop: 3 distance band(s), 7 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65141010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "6 attack(s) are not in the source EzState table and were given weight 1: 90002, 90005, 90011, 90012, 90013, 90015",
+      "EzState: unresolved game-state tests gating some branches: [5091] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 76 clips (clean-room NSA decoder); 14 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

@@ -1,0 +1,15 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Smough",
+  "npc_id": 23600000,
+  "think_id": 23600000,
+  "donor_think": 46000000,
+  "behavior_variation": 23600,
+  "atk_base": 2360000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1260,
+  "poise": 110.0,
+  "damage_scale": 1.0
+}

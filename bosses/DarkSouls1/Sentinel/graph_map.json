@@ -1,0 +1,138 @@
+{
+  "comment": "Shared DS1 locomotion conventions; only source-present roles retained. All other clips use spare forced request slots.",
+  "roles": {
+    "0": {
+      "to": 0,
+      "role": "idle (default)"
+    },
+    "20": {
+      "to": 0,
+      "role": "idle (battle) - DS1 Taurus has one idle"
+    },
+    "2000": {
+      "to": 200,
+      "role": "walk forward (battle)"
+    },
+    "2001": {
+      "to": 201,
+      "role": "walk back"
+    },
+    "2002": {
+      "to": 202,
+      "role": "walk left"
+    },
+    "2003": {
+      "to": 203,
+      "role": "walk right"
+    },
+    "2300": {
+      "to": 200,
+      "role": "walk forward (default)"
+    },
+    "2100": {
+      "to": 500,
+      "role": "run"
+    },
+    "5000": {
+      "to": 602,
+      "role": "turn left 90 (battle)"
+    },
+    "5001": {
+      "to": 603,
+      "role": "turn right 90 (battle)"
+    },
+    "5002": {
+      "to": 604,
+      "role": "turn left 180 (battle)"
+    },
+    "5003": {
+      "to": 605,
+      "role": "turn right 180 (battle)"
+    },
+    "5010": {
+      "to": 602,
+      "role": "turn left 90 (default)"
+    },
+    "5011": {
+      "to": 603,
+      "role": "turn right 90 (default)"
+    },
+    "5012": {
+      "to": 604,
+      "role": "turn left 180 (default)"
+    },
+    "5013": {
+      "to": 605,
+      "role": "turn right 180 (default)"
+    },
+    "6001": {
+      "to": 701,
+      "role": "step back"
+    },
+    "8700": {
+      "to": 1750,
+      "role": "super armour break (stagger)"
+    },
+    "10000": {
+      "to": 2200,
+      "role": "death"
+    },
+    "10001": {
+      "to": 2250,
+      "role": "death idle (dead pose)"
+    },
+    "3000": {
+      "to": 3000,
+      "role": "attack"
+    },
+    "3001": {
+      "to": 3001,
+      "role": "attack"
+    },
+    "3002": {
+      "to": 3002,
+      "role": "attack"
+    },
+    "3003": {
+      "to": 3003,
+      "role": "attack"
+    },
+    "3004": {
+      "to": 3004,
+      "role": "attack"
+    },
+    "3005": {
+      "to": 3005,
+      "role": "attack"
+    },
+    "3006": {
+      "to": 3006,
+      "role": "attack"
+    },
+    "3007": {
+      "to": 3007,
+      "role": "attack"
+    },
+    "3008": {
+      "to": 3008,
+      "role": "attack"
+    },
+    "3009": {
+      "to": 3009,
+      "role": "attack"
+    },
+    "3010": {
+      "to": 3010,
+      "role": "attack"
+    },
+    "3011": {
+      "to": 3011,
+      "role": "attack"
+    },
+    "3012": {
+      "to": 3012,
+      "role": "attack"
+    }
+  },
+  "event_slot_prefix": "Event2"
+}

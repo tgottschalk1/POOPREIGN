@@ -1,0 +1,6 @@
+{
+  "comment": "Donor (Nightreign) bone name -> this boss's bone name, for tools/NrTool nr-rig-retarget. Only bones whose names differ beyond case/space/underscore. NR rigs: Master > Root_Sencer > Root > {Pelvis, Spine}; DS1 rigs: master > Pelvis > {Spine, thighs, tail}, so NR 'Root' (root of the spine chain) is DS1 'Pelvis'. NR IK helper bones (*_Target*, Root_Sencer) have no DS1 equivalent and are left unmapped on purpose (features using them are removed).",
+  "bones": {
+    "Root": "Pelvis"
+  }
+}

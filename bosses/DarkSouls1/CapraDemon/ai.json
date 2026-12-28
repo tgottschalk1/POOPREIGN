@@ -1,0 +1,160 @@
+{
+  "comment": "DSR 224000 battle bytecode: ranges from Att3000-3005_Dist_min/max; acts 1->3000+3001 (80% combo), 2->3005, 3->3002, 4->3003, 7->3004. Distance bands reconstructed from Activate. Act08 close-range spacing is approximated by reposition. Audio/VFX pending. Source224000 Act04 lines169-173 restores20%single/80%3003->3005. Both source-queued combo openers bypass the extra DLL range veto; untested change.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 1.8,
+      "max": 3.5,
+      "combo": 3001,
+      "combo_chance": 80,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.167
+    },
+    "3001": {
+      "min": 2.1,
+      "max": 3.5,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.167
+    },
+    "3002": {
+      "min": 2.4,
+      "max": 3.5,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.967
+    },
+    "3003": {
+      "min": 1.8,
+      "max": 3.5,
+      "combo": 3005,
+      "combo_chance": 80,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.167
+    },
+    "3004": {
+      "min": 5.0,
+      "max": 6.5,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.267
+    },
+    "3005": {
+      "min": 2.1,
+      "max": 3,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.233
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8,
+      "weights": {
+        "3005": 10,
+        "3003": 10,
+        "3004": 80
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3000": 15,
+        "3005": 25,
+        "3002": 15,
+        "3003": 25,
+        "3004": 20
+      }
+    },
+    {
+      "min_dist": 2,
+      "weights": {
+        "3000": 20,
+        "3005": 30,
+        "3002": 20,
+        "3003": 30
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 15,
+        "3005": 20,
+        "3002": 15,
+        "3003": 20
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 100,
+    "3001": 100,
+    "3002": 100,
+    "3003": 100,
+    "3004": 100,
+    "3005": 100
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    2432,
+    2433,
+    2200,
+    2202,
+    2207,
+    2080,
+    2081,
+    2082,
+    2083,
+    1610,
+    2250,
+    1620,
+    2004,
+    1750,
+    2005,
+    2006,
+    2007,
+    1500,
+    1760,
+    1510,
+    1770,
+    1520,
+    2430,
+    2431
+  ],
+  "death": 2200,
+  "stagger": {
+    "threshold": 320,
+    "clips": [
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "reset_time": 3.0,
+    "comment": "Controller poise: break after non-lethal damage >= DS1 poise x4 within reset_time; clips are source reactions (front/back/left/right when four)."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

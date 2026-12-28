@@ -1,0 +1,41 @@
+{
+  "id": "ds1.demon_firesage",
+  "display_name": "Demon Firesage",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2231",
+    "npc_param": 22310000,
+    "think_param": 22310000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Demon Firesage",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c2231",
+    "npc_param": 223100,
+    "think_param": 223100,
+    "battle_goal": 223100,
+    "behavior_variation": 22310
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Fresh24-clip build c2231-20261005-084433-898601 passed; independently reviewed source bands and combos. Runtime pending after regulation restart; blast bullets/fire effects/interrupts incomplete. Independently reviewed battle223100 bands14/10/6/2/.5/0; differs from Stray Demon close weights. Source80%3000->3001 and90%3002->3003 combos,25%post-spacing with60%side40%backstep. Signed close ranges3005/3007 clamped0 pending capsule checks; blast bullets, fire VFX/audio, interrupts remain incomplete. No full source AI certification.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

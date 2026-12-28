@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "owner_revision": "2026-11-09 accepted workbook placements and castle slot strength",
+  "vanilla_site_weight": 1,
+  "theme_weight": 1,
+  "elite_field_min_rating": 6.5,
+  "normal_field_min_rating": 1,
+  "elite_field_max_rating": 10,
+  "preserve_installed_nights": true,
+  "spawn_testing": {
+    "enabled": true,
+    "include": [
+      "ds1.capra_demon",
+      "granny.granny"
+    ]
+  },
+  "unique_imported_themes": true,
+  "shifting_earth": "vanilla",
+  "castle_piece_ids": [
+    4941,
+    4942,
+    4943
+  ],
+  "castle_boss_piece_ids": [
+    4652,
+    4653,
+    4654,
+    4656,
+    4663,
+    4664,
+    4666,
+    4667,
+    4668,
+    4674,
+    4681,
+    4682,
+    4686,
+    4687,
+    4688,
+    4691,
+    4695
+  ],
+  "open_arena_registry_ids": [
+    "ds3.midir",
+    "ds2.ancientdragon",
+    "ds2.guardiandragon",
+    "ds2.giantlord"
+  ],
+  "castle_themes": [
+    {
+      "id": "castle.minecraft_mansion",
+      "name": "Minecraft mansion",
+      "approved_option": 1,
+      "enemy_ids": [
+        "minecraft.pillager",
+        "minecraft.vindicator",
+        "minecraft.evoker",
+        "minecraft.iron_golem"
+      ],
+      "slot_rosters": {
+        "common": [
+          "minecraft.pillager",
+          "minecraft.vindicator"
+        ],
+        "knight": [
+          "minecraft.vindicator"
+        ],
+        "heavy": [
+          "minecraft.evoker",
+          "minecraft.iron_golem"
+        ]
+      },
+      "max_per_layout": {
+        "minecraft.evoker": 1
+      },
+      "retain_native_common_guards": false
+    },
+    {
+      "id": "castle.ashina",
+      "name": "Ashina fortress",
+      "approved_option": 2,
+      "enemy_ids": [
+        "sekiro.ashina_sword_soldier",
+        "sekiro.ashina_gunner",
+        "sekiro.taro_hammer",
+        "sekiro.taro_bell",
+        "sekiro.chained_ogre"
+      ],
+      "slot_rosters": {
+        "common": [
+          "sekiro.ashina_sword_soldier",
+          "sekiro.ashina_gunner"
+        ],
+        "knight": [
+          "sekiro.taro_hammer",
+          "sekiro.taro_bell"
+        ],
+        "heavy": [
+          "sekiro.chained_ogre"
+        ]
+      },
+      "max_per_layout": {},
+      "retain_native_common_guards": false
+    },
+    {
+      "id": "castle.royal_court",
+      "name": "Corrupted royal castle",
+      "approved_option": 4,
+      "enemy_ids": [
+        "ds3.winged_knight_halberd",
+        "ds3.winged_knight_twinaxes",
+        "ds3.cathedral_knight_greatsword",
+        "ds3.mimic",
+        "ds3.pus_of_man",
+        "ds3.pus_of_man_castle"
+      ],
+      "slot_rosters": {
+        "common": [],
+        "knight": [
+          "ds3.winged_knight_halberd",
+          "ds3.winged_knight_twinaxes",
+          "ds3.cathedral_knight_greatsword",
+          "ds3.mimic"
+        ],
+        "heavy": [
+          "ds3.pus_of_man",
+          "ds3.pus_of_man_castle"
+        ]
+      },
+      "max_per_layout": {
+        "ds3.mimic": 1
+      },
+      "leader_recipe_id": "castle_leader.aldrich",
+      "retain_native_common_guards": true
+    },
+    {
+      "id": "castle.frozen_court",
+      "name": "Frozen court",
+      "approved_option": 5,
+      "enemy_ids": [
+        "ds3.pontiff_knight_sword",
+        "ds3.pontiff_knight_scythe",
+        "ds3.fire_witch",
+        "ds3.giant_slave",
+        "ds3.boreal_outrider_knight",
+        "ds3.sulyvahns_beast"
+      ],
+      "slot_rosters": {
+        "common": [],
+        "knight": [
+          "ds3.pontiff_knight_sword",
+          "ds3.pontiff_knight_scythe"
+        ],
+        "heavy": [
+          "ds3.fire_witch",
+          "ds3.giant_slave",
+          "ds3.boreal_outrider_knight",
+          "ds3.sulyvahns_beast"
+        ]
+      },
+      "max_per_layout": {
+        "ds3.fire_witch": 1,
+        "ds3.sulyvahns_beast": 1
+      },
+      "leader_recipe_id": "poi_leader.pontiff_castle",
+      "retain_native_common_guards": true,
+      "member_weights": {
+        "ds3.sulyvahns_beast": 0.25
+      },
+      "member_weight_notes": "Owner 2026-11-30: Sulyvahns beast should be in frozen court castle but shoudl be less common ig. Default rarity: quarter weight relative to each other eligible heavy guard, max one per layout."
+    },
+    {
+      "id": "castle.fallen_knights",
+      "name": "Fallen knight fortress",
+      "approved_option": 6,
+      "enemy_ids": [
+        "ds2.charredloyceknight",
+        "ds3.ringed_knight_sword",
+        "ds3.ringed_knight_spear",
+        "ds3.ringed_knight_greatswords",
+        "ds3.judicator"
+      ],
+      "slot_rosters": {
+        "common": [],
+        "knight": [
+          "ds2.charredloyceknight"
+        ],
+        "heavy": [
+          "ds3.ringed_knight_sword",
+          "ds3.ringed_knight_spear",
+          "ds3.ringed_knight_greatswords",
+          "ds3.judicator"
+        ]
+      },
+      "max_per_layout": {
+        "ds3.judicator": 1
+      },
+      "leader_recipe_id": "castle_leader.dragonslayer_armour",
+      "retain_native_common_guards": true
+    }
+  ],
+  "poi_variant_holds": {
+    "granny.granny": "Owner requested a much weaker POI variant; its separate HP calibration has not been authored. Never use full night-boss HP as a substitute."
+  },
+  "comment": "Owner placement choices constrain sites. Castle common/knight/heavy slots have separate rosters; heavy is original Troll/Crucible only. Evokers and other specialist casters capped per native alternative layout. Native ordinary castle guards remain where an approved theme has no common troop type. Named castle leaders follow explicit owner notes; other castle themes retain independent elite field choices.",
+  "castle_heavy_models": [
+    "c4600",
+    "c2500"
+  ],
+  "castle_knight_models": [
+    "c3010",
+    "c4270"
+  ],
+  "theme_weight_overrides": {
+    "poi_group.darkroot_basin": 4,
+    "poi_group.sens_fortress": 4
+  },
+  "theme_weight_overrides_note": "2026-11-16 agent (owner-delegated DS1 integration): the two new DS1 themes are offered at few sites; weight 4 so they appear."
+}

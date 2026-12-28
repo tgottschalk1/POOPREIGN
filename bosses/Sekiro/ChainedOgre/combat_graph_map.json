@@ -1,0 +1,25 @@
+{
+  "comment": "Incremental Ogre combat prototype. Original released group100 clips; original source root motion establishes walk/turn directions. Grabs and reactions remain pending and enemy is not complete.",
+  "roles": {
+    "0": {"to": 100000000, "role": "released idle"},
+    "20": {"to": 100000000, "role": "released battle idle"},
+    "2000": {"to": 100405000, "role": "forward combat walk"},
+    "2001": {"to": 100405001, "role": "backward combat walk"},
+    "2002": {"to": 100405002, "role": "left combat walk"},
+    "2003": {"to": 100405003, "role": "right combat walk"},
+    "2300": {"to": 100005000, "role": "default forward walk"},
+    "2100": {"to": 100205000, "role": "forward movement"},
+    "5000": {"to": 100005400, "role": "left90 turn"},
+    "5001": {"to": 100005401, "role": "right90 turn"},
+    "5002": {"to": 100005402, "role": "left180 turn"},
+    "5003": {"to": 100005403, "role": "right180 turn"},
+    "10000": {"to": 100010000, "role": "original death"},
+    "10001": {"to": 100010001, "role": "original dead pose"},
+    "3000": {"to": 100003000, "role": "original attack"},
+    "3001": {"to": 100003001, "role": "original attack"},
+    "3002": {"to": 100003002, "role": "original attack"},
+    "3003": {"to": 100003003, "role": "original attack"},
+    "3004": {"to": 100003004, "role": "original attack"}
+  },
+  "request_priority": [100000000,100405000,100405001,100405002,100405003,100205000,100005400,100005401,100005402,100005403,100010000,100010001,100003000,100003001,100003002,100003003,100003004,100003015,100003005,100003006,100003007,100003008,100003011,100003013,100003014]
+}

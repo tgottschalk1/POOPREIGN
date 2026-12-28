@@ -1,0 +1,189 @@
+{
+  "id": "er.rykard",
+  "display_name": "Rykard, Lord of Blasphemy",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4710",
+  "health_bar_name": "Rykard, Lord of Blasphemy",
+  "spawn": {
+    "model": "c8810",
+    "npc_param": 1147101038,
+    "think_param": 1147100000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 22.5
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.rykard",
+  "encounter_role": "phase",
+  "source_actor": {
+    "entity_id": 16000800,
+    "model": "c4710",
+    "npc_param": 47101038,
+    "think_param": 47100000
+  },
+  "source_events": [
+    {
+      "event": 16002812,
+      "steps": [
+        {
+          "add": 11902
+        }
+      ],
+      "hp_ratio_le": 0.5
+    },
+    {
+      "event": 16002822,
+      "steps": [
+        {
+          "wait": 3.0
+        },
+        {
+          "add": 11930
+        },
+        {
+          "wait": 1.0
+        }
+      ],
+      "any": [
+        11901,
+        11902
+      ],
+      "has": [
+        11940
+      ],
+      "lacks": [
+        11930,
+        11931,
+        11941,
+        11946,
+        11947
+      ],
+      "restart": true
+    },
+    {
+      "event": 16002824,
+      "steps": [
+        {
+          "wait": 3.0
+        },
+        {
+          "add": 11931
+        },
+        {
+          "remove": 11930
+        },
+        {
+          "wait": 1.0
+        }
+      ],
+      "any": [
+        11901,
+        11902
+      ],
+      "has": [
+        11940,
+        11930
+      ],
+      "lacks": [
+        11931,
+        11941,
+        11946,
+        11947
+      ],
+      "restart": true
+    },
+    {
+      "event": 16002826,
+      "steps": [
+        {
+          "wait": 3.0
+        },
+        {
+          "add": 11941
+        },
+        {
+          "remove": 11931
+        },
+        {
+          "wait": 1.0
+        }
+      ],
+      "any": [
+        11901,
+        11902
+      ],
+      "has": [
+        11940,
+        11931
+      ],
+      "lacks": [
+        11930,
+        11941,
+        11946,
+        11947
+      ],
+      "restart": true
+    },
+    {
+      "event": 16002830,
+      "steps": [
+        {
+          "remove": 11941
+        },
+        {
+          "add": 11947
+        },
+        {
+          "wait": 25.0
+        },
+        {
+          "add": 11945
+        },
+        {
+          "wait": 1.0
+        }
+      ],
+      "has": [
+        11942
+      ],
+      "restart": true
+    },
+    {
+      "event": 16002832,
+      "steps": [
+        {
+          "remove": 11941
+        },
+        {
+          "remove": 11945
+        },
+        {
+          "remove": 11947
+        },
+        {
+          "remove": 11946
+        },
+        {
+          "wait": 1.0
+        }
+      ],
+      "has": [
+        11946
+      ],
+      "restart": true
+    }
+  ],
+  "native_ai": true,
+  "open_arena": true
+}

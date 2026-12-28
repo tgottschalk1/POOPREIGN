@@ -1,0 +1,71 @@
+{
+  "id": "sekiro.isshin_sword_saint",
+  "display_name": "Isshin, the Sword Saint",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c5400",
+    "npc_param": 65400000,
+    "think_param": 65400000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Isshin, the Sword Saint",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5400",
+    "npc_param": 54000000,
+    "think_param": 54000000,
+    "battle_goal": 540000,
+    "behavior_variation": 54000,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 3360,
+    "source_hp": 2240,
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3003": [
+        980
+      ],
+      "3005": [
+        981
+      ],
+      "3026": [
+        980
+      ],
+      "3045": [
+        270,
+        275
+      ],
+      "3050": [
+        360
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/276 clips; AI from source goal 540000 (32 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    950,
+    964
+  ],
+  "successor": {
+    "id": "sekiro.isshin_phase2",
+    "delay_s": 0.0,
+    "skip_death": true
+  }
+}

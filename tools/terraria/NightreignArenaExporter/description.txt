@@ -1,0 +1,3 @@
+Read-only arena snapshot export for the Nightreign Boss Mashup research project.
+Select two corners and a player entry with /nrarena, then export tile data.
+Does not change your world, spawn bosses, or implement the Nightreign runtime.

@@ -1,0 +1,55 @@
+{
+  "id": "sekiro.taro_bell",
+  "display_name": "Taro Troop (Bell)",
+  "source_game": "Sekiro",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1189",
+    "npc_param": 61189000,
+    "think_param": 61189000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Taro Troop (Bell)",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c1180",
+    "npc_param": 11801100,
+    "think_param": 11800200,
+    "battle_goal": 118020,
+    "behavior_variation": 11802,
+    "anim_group": 200
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry+backstab",
+    "hp": 831,
+    "source_hp": 2077,
+    "poise": 240,
+    "skipped_judges": [],
+    "projectile_events": {
+      "200003008": [
+        980
+      ],
+      "200003010": [
+        981
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/341 clips; AI from source goal 118020 (7 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    272,
+    964
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ds1.pinwheel_clone",
+  "display_name": "Pinwheel (clone)",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c9524",
+    "npc_param": 95240010,
+    "think_param": 95240000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Pinwheel",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c3320",
+    "npc_param": 332001,
+    "think_param": 332000,
+    "battle_goal": 332000,
+    "behavior_variation": 33200
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9524-20261116-092052-713648",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "DS1 clone body (DSR NpcParam 332001: 1 HP, same model / behaviour / think as Pinwheel 332000). Summoned by Pinwheel's own source clips only: 3008 escape (INTERUPT_Damaged, 50 %, 5 s timer) and the 30 % split 3004 (FFX 13314 on the six clone dummies 240-245).",
+  "kind": "miniboss",
+  "origin": "import",
+  "open_arena": false,
+  "role_note": "summon-only helper of ds1.pinwheel"
+}

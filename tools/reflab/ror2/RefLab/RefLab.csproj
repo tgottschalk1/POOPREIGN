@@ -1,0 +1,34 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- RoR2 reference-lab BepInEx plugin (see docs/REFERENCE_LAB.md). Built by tools/reflab/ror2/setup_reflab.py
+       against the lab copy's managed assemblies: -p:GameManaged=<game>/Risk of Rain 2_Data/Managed
+       -p:BepInExCore=<game>/BepInEx/core -->
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>RefLab</AssemblyName>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <NoWarn>CS0436;CS1701;CS1702</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(BepInExCore)\BepInEx.dll" Private="false" />
+    <Reference Include="$(BepInExCore)\0Harmony.dll" Private="false" />
+    <Reference Include="$(GameManaged)\RoR2.dll" Private="false" />
+    <Reference Include="$(GameManaged)\KinematicCharacterController.dll" Private="false" />
+    <Reference Include="$(GameManaged)\HGCSharpUtils.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Zio.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Facepunch.Steamworks.dll" Private="false" />
+    <Reference Include="$(GameManaged)\com.unity.multiplayer-hlapi.Runtime.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.CoreModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.AnimationModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.PhysicsModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.ParticleSystemModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.ScreenCaptureModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\UnityEngine.ImageConversionModule.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.Addressables.dll" Private="false" />
+    <Reference Include="$(GameManaged)\Unity.ResourceManager.dll" Private="false" />
+  </ItemGroup>
+</Project>

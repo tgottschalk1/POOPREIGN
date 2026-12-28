@@ -1,0 +1,96 @@
+{
+  "id": "ds3.angel",
+  "display_name": "Angel",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6330",
+    "npc_param": 66330000,
+    "think_param": 66330000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Angel",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6250",
+    "npc_param": 625000,
+    "think_param": 625000,
+    "battle_goal": 625000,
+    "goal_name": "GOAL_HumanWorm_Adult_625000_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m50_00_00_00 placement(s) of NpcParam 625000 ('Pilgrim Angel - Dreg Heap'), think 625000 -> goal 625000 (extracted/ds3/identify/summary.txt). Fights airborne on clip group a001 (idle 1000020, turns 1005000-1005003, flight loop 1002030; no ground walk exists); death 20001."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 2210,
+    "source_hp": 421,
+    "area_scaling": {
+      "id": 7160,
+      "hp": 5.25,
+      "atkPhys": 2.489,
+      "atkMag": 2.489,
+      "atkFire": 2.489,
+      "atkThun": 2.489,
+      "atkDark": 2.489
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [
+      {
+        "judge": 760,
+        "reason": "source Bullet 6250760 absent in source params"
+      }
+    ],
+    "projectile_events": {
+      "1003000": [
+        100,
+        101,
+        103,
+        110,
+        111,
+        113
+      ],
+      "1003001": [
+        200,
+        201,
+        203,
+        210,
+        211,
+        213
+      ],
+      "1003002": [
+        300,
+        301,
+        302,
+        303,
+        310,
+        311,
+        312,
+        313
+      ],
+      "1003003": [
+        760
+      ],
+      "1003004": [
+        740,
+        800
+      ],
+      "1003006": [
+        750
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 47 clips; AI from GOAL_HumanWorm_Adult_625000_Battle (22 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

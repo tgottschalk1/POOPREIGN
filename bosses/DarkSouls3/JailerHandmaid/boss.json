@@ -1,0 +1,70 @@
+{
+  "id": "ds3.jailer_handmaid",
+  "display_name": "Jailer Handmaid",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6347",
+    "npc_param": 66347000,
+    "think_param": 66347000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Jailer Handmaid",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2230",
+    "npc_param": 223010,
+    "think_param": 223020,
+    "battle_goal": 223020,
+    "goal_name": "GOAL_Jailer_223020_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m39_00_00_00 placement(s) of NpcParam 223010 ('Jailer Handmaid'), think 223020 -> goal 223020 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 727,
+    "source_hp": 271,
+    "area_scaling": {
+      "id": 7090,
+      "hp": 2.683,
+      "atkPhys": 1.953,
+      "atkMag": 1.953,
+      "atkFire": 1.953,
+      "atkThun": 1.953,
+      "atkDark": 1.953
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3011": [
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229
+      ],
+      "3012": [
+        230
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 115 clips; AI from GOAL_Jailer_223020_Battle (7 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

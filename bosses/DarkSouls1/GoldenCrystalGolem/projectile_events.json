@@ -1,0 +1,10 @@
+{
+  "comment": "Native template c4600 animation3000 judge101 (body dummy, zero offset). Crystal burst 3004 chain (12-way spread) uses native Shattering Crystal visuals.",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3004": [
+      140
+    ]
+  }
+}

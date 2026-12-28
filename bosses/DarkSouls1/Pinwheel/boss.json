@@ -1,0 +1,54 @@
+{
+  "id": "ds1.pinwheel",
+  "display_name": "Pinwheel",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9524",
+    "npc_param": 95240000,
+    "think_param": 95240000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Pinwheel",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c3320",
+    "npc_param": 332000,
+    "think_param": 332000,
+    "battle_goal": 332000,
+    "behavior_variation": 33200
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9524-20261116-092052-713648",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Pinwheel: original model/rig/clips, source battle332000 selection (fireballs 3000/3001/3006/3007, close flame 3003), source fireball physics/damage with native Flame Sling visuals, original FMOD cues. 2026-12-08: hit escape 3008 (50 % when hurt, 5 s timer: vanish, teleport, two 1-HP clones ds1.pinwheel_clone) and the 30 % split 3004 (+4 clones) added; original FXR1 visuals missing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawn_difficulty": {
+    "rating": 4.0,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "The Catacombs; optional early-mid boss guarding the Rite of Kindling, widely regarded as one of DS1's easiest bosses",
+    "basis": "Primary DSR map m13_00_00_00 and source NPC332000 / think332000 in extracted/ds1_expansion/source/c3320. Project source-progression estimate; clone/teleport encounter adapter pending.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": false
+}

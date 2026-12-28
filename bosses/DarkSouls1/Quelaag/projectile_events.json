@@ -1,0 +1,32 @@
+{
+  "comment": "Native template c4600 animation3000 judge101. Source c5280 TAE bullet events (all Enable 0 in DS1, attachment 0): spits 3003/3004/3005 (130/140/150, dummy 15), spray 3006 (160/161), eruption 3010 (200), leg flames 3011 (210), leap spray 3012 (220/221).",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "force_enable": true,
+  "attach_type": 1,
+  "animations": {
+    "3003": [
+      130
+    ],
+    "3004": [
+      140
+    ],
+    "3005": [
+      150
+    ],
+    "3006": [
+      160,
+      161
+    ],
+    "3010": [
+      200
+    ],
+    "3011": [
+      210
+    ],
+    "3012": [
+      220,
+      221
+    ]
+  }
+}

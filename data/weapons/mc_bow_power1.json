@@ -1,0 +1,16 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_bow_power1",
+ "weapon": {
+  "id": 92780000,
+  "model": 9181,
+  "icon": 29188,
+  "trigger": 66990778,
+  "award_event": 9990778,
+  "leaf": 460000227,
+  "name": "Bow (Power I)",
+  "caption": "A simple bow of wood and string from another world.\nDraw it for a full second for its strongest shot. Power makes its arrows hit harder.",
+  "tier": 0
+ }
+}

@@ -1,0 +1,61 @@
+{
+  "stagger_recovery": {
+    "status": "GAMEPLAY_VERIFIED",
+    "root_cause": "Unconditional reaction yield prevented scripted Event reaction completion; graph retains final non-looping pose until a new request.",
+    "regression": "Actual BossController: 30 damage cycles, retained pose, AI attack resumption, critical preemption, pause and natural death",
+    "runtime_evidence": "logs/stagger_recovery_runtime.log",
+    "characters": {
+      "ds1.smough": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 3,
+        "clips": [
+          2004
+        ],
+        "completed_at": [
+          "2026-10-05 22:07:50.271",
+          "2026-10-05 22:08:20.140",
+          "2026-10-05 22:09:01.074"
+        ]
+      },
+      "ds1.gwyn": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 3,
+        "clips": [
+          2004,
+          2005
+        ],
+        "completed_at": [
+          "2026-10-05 22:10:52.682",
+          "2026-10-05 22:11:22.467",
+          "2026-10-05 22:11:25.784"
+        ]
+      },
+      "ds1.taurus_demon": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 2,
+        "clips": [
+          2000
+        ],
+        "completed_at": [
+          "2026-10-05 22:15:02.113",
+          "2026-10-05 22:15:36.565"
+        ]
+      }
+    }
+  },
+  "audio": {
+    "status": "SYSTEMIC_ATTENUATION_APPLIED",
+    "master_gain": 0.8,
+    "decibels": -1.9382,
+    "runtime_evidence": "2026-10-05 22:17:47.468 audio engine48000Hz gain0.8; logs/bosslab.log",
+    "limitation": "Subjective comparison with native mix not independently listening-certified."
+  },
+  "gwyn_original_vfx": {
+    "status": "DEFERRED_BY_USER_DS1_FREEZE",
+    "reason": "Latest user explicitly accepts remaining imperfections and directs immediate Sekiro pivot. Placeholder implementations preserved."
+  },
+  "firesage_original_vfx": {
+    "status": "DEFERRED_BY_USER_DS1_FREEZE",
+    "reason": "Latest user explicitly accepts remaining imperfections and directs immediate Sekiro pivot. Placeholder implementations preserved."
+  }
+}

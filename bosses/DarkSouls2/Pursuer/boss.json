@@ -1,0 +1,72 @@
+{
+  "id": "ds2.pursuer",
+  "display_name": "The Pursuer",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6400",
+    "npc_param": 66400000,
+    "think_param": 66400000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "The Pursuer",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3180",
+    "enemy_param": 318020,
+    "behaviour": 318000,
+    "evidence": "m10_19_00_0 generator 31801000 -> EnemyParam 318020 (hp 5740), logic 318010/318000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3660,
+    "source_hp": 5740,
+    "poise": 108,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65201010": [
+        14
+      ],
+      "65241010": [
+        15,
+        16,
+        17
+      ],
+      "65251010": [
+        18,
+        19,
+        20,
+        21
+      ],
+      "65261010": [
+        22,
+        23,
+        24,
+        25,
+        26
+      ]
+    },
+    "limitations": [
+      "critical receivers: critical plays the character's own DS2 CatchBackStabSlash (79020010); it has no CatchGuardBreakSlash",
+      "source effects: 10 of 10 DS2 effect(s) converted as DLsE billboards / lights; not converted: tracer",
+      "EzState AI weights read from the character's own battle loop: 3 distance band(s), 9 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65131010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "5 attack(s) are not in the source EzState table and were given weight 1: 90010, 90012, 90013, 90014, 90018",
+      "EzState: band 12.0-999.0 m: 1 roll range(s) repeat one above them in machine 2147483623 state 1 and never fire",
+      "EzState: band 5.0-12.0 m: 1 roll range(s) repeat one above them in machine 2147483619 state 1 and never fire",
+      "EzState: band 0.0-5.0 m: 1 roll range(s) repeat one above them in machine 2147483618 state 1 and never fire",
+      "EzState: unresolved game-state tests gating some branches: [5004, 5091, 5093, 5900] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 124 clips (clean-room NSA decoder); 13 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

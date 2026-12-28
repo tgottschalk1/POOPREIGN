@@ -1,0 +1,10 @@
+{
+  "id": "ds1.artorias",
+  "source_chr": "c4100",
+  "source_mode": "neither",
+  "source_parry_windows": [],
+  "source_receiver_throws": [],
+  "runtime_status": "PENDING",
+  "runtime_verified": false,
+  "limitations": "Source eligibility only. Associated judges may include auxiliary fire/effect hitboxes; review before enabling. Native receiver graph, target ThrowParam, damage events, alignment and recovery still require validation."
+}

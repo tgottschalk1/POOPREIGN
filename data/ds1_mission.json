@@ -1,0 +1,143 @@
+{
+  "status": "ACTIVE",
+  "scope": "CURATED_ONLY",
+  "active_phase": "ds1_optimization_and_roster_completion",
+  "phase_1": [
+    "generic_parry_backstab",
+    "gwyn_parry",
+    "gwyn_flaming_sword",
+    "audit_existing_imports"
+  ],
+  "excluded": [
+    "Ceaseless Discharge",
+    "Bed of Chaos",
+    "Moonlight Butterfly"
+  ],
+  "preserve_existing": true,
+  "discord": "Ignored local configuration connected; concise polish milestones",
+  "phase_1_status": "Stagger recovery gameplay-verified on Smough/Gwyn/Taurus; source criticals verified for all9 eligible. Original audio bus now0.8 (-1.94dB), runtime engine confirms. Original Gwyn/Firesage VFX deferred by user; no completion claim.",
+  "current_tasks": [
+    "Audit and optimize the existing DS1 imports",
+    "Implement the owner-requested DS1 roster using source evidence",
+    "Agent offline checks and repairs followed by independent Codex local/runtime verification"
+  ],
+  "frozen_source_roster": [
+    "c2540",
+    "c4100",
+    "c2520",
+    "c2232",
+    "c2560",
+    "c5350",
+    "c2790",
+    "c2660",
+    "c2240",
+    "c2710",
+    "c2231",
+    "c2840",
+    "c2711",
+    "c5370",
+    "c2810",
+    "c2320",
+    "c4500",
+    "c5270",
+    "c2870",
+    "c5210",
+    "c2360",
+    "c2230",
+    "c2250",
+    "c2550"
+  ],
+  "stop_condition": "DS1 completion requires faithful, stable encounters and explicit remaining-limitations evidence; proceed game by game only after DS1 verification.",
+  "previous_curated_phases": {
+    "2": [
+      "c4100",
+      "c4500",
+      "c5270",
+      "c2360",
+      "ornstein_smough_duo",
+      "c5210",
+      "c4510"
+    ],
+    "3": [
+      "c5280",
+      "c5220",
+      "c5290",
+      "c3471",
+      "c2730",
+      "c5320",
+      "c5390",
+      "c3320"
+    ],
+    "4": [
+      "c2690",
+      "c2700",
+      "c2370",
+      "c2260",
+      "c2330",
+      "c2390",
+      "c2300",
+      "c2930",
+      "c2310",
+      "c2270",
+      "c3240",
+      "c4180"
+    ]
+  },
+  "previous_frozen_scope": {
+    "status": "FROZEN_BY_USER",
+    "scope": "POLISH_ONLY",
+    "active_phase": "sekiro_chained_ogre",
+    "stop_condition": "DS1 frozen immediately by latest user instruction; preserve implemented imports and known limitations. No further DS1 polish or roster expansion unless explicitly requested.",
+    "current_tasks": [
+      "Sekiro Chained Ogre only: inspect actual source archives/formats",
+      "Extract original Ogre assets",
+      "Build reusable Sekiro conversion incrementally"
+    ],
+    "next_phase": {
+      "game": "Sekiro: Shadows Die Twice",
+      "prototype": "Chained Ogre",
+      "status": "ACTIVE",
+      "additional_characters_allowed": false,
+      "objective": "Polished functional Chained Ogre in Nightreign and a documented reusable Sekiro import foundation",
+      "requirements": [
+        "Investigate source and target model, skeleton, animation and behavior formats",
+        "Extract actual Chained Ogre assets and preserve model, textures, scale and visuals",
+        "Support original animations and faithful AI, attacks and movement",
+        "Implement grabs, hitboxes, damage, reactions, targeting and stable lifecycle",
+        "Adapt Sekiro-specific mechanics while preserving enemy identity",
+        "Document conversion discoveries and reusable tooling",
+        "Send meaningful Discord progress updates"
+      ]
+    }
+  },
+  "phases": {
+    "requested_bosses": [
+      "c5280",
+      "c5320",
+      "c3320",
+      "c5220",
+      "c5290",
+      "c5390",
+      "c3471",
+      "c4510"
+    ],
+    "requested_enemies": [
+      "c0000",
+      "c3460",
+      "c3461",
+      "c2910",
+      "c2930",
+      "c2270",
+      "c2280",
+      "c3530",
+      "c3531",
+      "c4170",
+      "c4171",
+      "c4172",
+      "c2690",
+      "c2700"
+    ]
+  },
+  "authorization": "Owner explicitly reopened DS1 optimization and named roster additions on 2026-10-30.",
+  "progress_file": "DS1_OPTIMIZATION_PROGRESS.md"
+}

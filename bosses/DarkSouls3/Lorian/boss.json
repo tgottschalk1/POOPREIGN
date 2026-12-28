@@ -1,0 +1,72 @@
+{
+  "id": "ds3.lorian",
+  "display_name": "Lorian, Elder Prince",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6313",
+    "npc_param": 66313000,
+    "think_param": 66313000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lorian, Elder Prince",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c5250",
+    "npc_param": 525000,
+    "think_param": 525000,
+    "battle_goal": 525000,
+    "goal_name": "GOAL_DarknessBigBrother_525000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m34_01_00_00 placement entity 3410832 (NpcParam 525000), boss bar 905250; m34_01 event 13415831: at HP < 1 % the cutscene 34010000 swaps him for entity 3410830 (NpcParam 525001) carrying Lothric 3410831."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 4294,
+    "source_hp": 976,
+    "area_scaling": {
+      "id": 7135,
+      "hp": 4.4,
+      "atkPhys": 2.308,
+      "atkMag": 2.308,
+      "atkFire": 2.308,
+      "atkThun": 2.308,
+      "atkDark": 2.308
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3013": [
+        720
+      ],
+      "3023": [
+        700,
+        702
+      ],
+      "3034": [
+        740
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 72 clips; AI from GOAL_DarknessBigBrother_525000_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.lorian_and_lothric",
+    "delay_s": 3.0,
+    "skip_death": false,
+    "at_hp_ratio": 0.0,
+    "carry_hp": false
+  }
+}

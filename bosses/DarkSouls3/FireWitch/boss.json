@@ -1,0 +1,67 @@
+{
+  "id": "ds3.fire_witch",
+  "display_name": "Fire Witch",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6345",
+    "npc_param": 66345000,
+    "think_param": 66345000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Fire Witch",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c5240",
+    "npc_param": 524000,
+    "think_param": 524000,
+    "battle_goal": 524000,
+    "goal_name": "GOAL_MoonLightWitch_524000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement(s) of NpcParam 524000 ('Irithyll Fire Witch - Irithyll'), think 524000 -> goal 524000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 793,
+    "source_hp": 303,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3000": [
+        210
+      ],
+      "3002": [
+        225
+      ],
+      "3003": [
+        230
+      ],
+      "3004": [
+        200
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 97 clips; AI from GOAL_MoonLightWitch_524000_Battle (8 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

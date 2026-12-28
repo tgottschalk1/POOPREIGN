@@ -1,0 +1,186 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 BeetleQueenArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 BeetleQueenArmature|spawn",
+   "duration": 3.3,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 BeetleQueenArmature|walkForward",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnRight90",
+   "duration": 3.7,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnLeft90",
+   "duration": 3.7,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnRight135",
+   "duration": 3.566666666666667,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnLeft135",
+   "duration": 3.566666666666667,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnLeft45",
+   "duration": 2.033333333333333,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 BeetleQueenArmature|TurnRight45",
+   "duration": 2.033333333333333,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 BeetleQueenArmature|WeakStateEnter",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 BeetleQueenArmature|WeakStateBreathe",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 BeetleQueenArmature|WeakStateLeave",
+   "duration": 2.3666666666666667,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 BeetleQueenArmature|IdleToWalk",
+   "duration": 1.3333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 BeetleQueenArmature|Death",
+   "duration": 3.7666666666666666,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 BeetleQueenArmature|aimHorizontal",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 BeetleQueenArmature|aimVertical",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 BeetleQueenArmature|fireSpit",
+   "duration": 1.9666666666666666,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 BeetleQueenArmature|chargeSpit",
+   "duration": 1.9,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 BeetleQueenArmature|warcry",
+   "duration": 10.666666666666666,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 BeetleQueenArmature|SpawnWards",
+   "duration": 4.366666666666666,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 BeetleQueenArmature|Flinch3",
+   "duration": 0.23333333333333334,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 BeetleQueenArmature|Flinch2",
+   "duration": 0.23333333333333334,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 BeetleQueenArmature|Flinch1",
+   "duration": 0.23333333333333334,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 BeetleQueenArmature|SpawnWards (x1.37 SpawnWards)",
+   "duration": 6.0,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 BeetleQueenArmature|chargeSpit (x1.05 ChargeSpit)",
+   "duration": 1.9999999999999998,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 BeetleQueenArmature|walkForward (forward x1.0, root motion 1.60 m/s)",
+   "duration": 2.6666666666666665,
+   "loop": true,
+   "request": 20019
+  }
+ ]
+}

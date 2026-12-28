@@ -1,0 +1,15 @@
+{
+  "animations": {},
+  "category_by_range": [
+    {
+      "from": 3000,
+      "to": 3999,
+      "category": "attack"
+    },
+    {
+      "from": 2200,
+      "to": 2299,
+      "category": "death"
+    }
+  ]
+}

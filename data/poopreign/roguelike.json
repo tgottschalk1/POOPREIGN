@@ -1,0 +1,36 @@
+{
+ "version": 1,
+ "coefficient": {"per_minute": 0.045, "per_loop": 1.15, "save_every_seconds": 10},
+ "loop": {
+  "comment": "Endless run of the Daybreak addon. 'enabled' is false here so the standalone mod never uses it; tools/daybreak/loop_stream.py ships it switched on. Tier = loop number, past the top tier the two hardest together.",
+  "enabled": false,
+  "limveld_from_loop": 2,
+  "great_hollow_rows": [1004, 1014, 1024, 1034, 1044, 1054, 1064, 1074, 1084, 1094],
+  "nightlords": [
+   {"menu_row": 0, "name": "Gladius", "tier": 1},
+   {"menu_row": 1, "name": "Adel", "tier": 1},
+   {"menu_row": 2, "name": "Gnoster", "tier": 1},
+   {"menu_row": 3, "name": "Maris", "tier": 2},
+   {"menu_row": 4, "name": "Libra", "tier": 2},
+   {"menu_row": 6, "name": "Caligo", "tier": 2},
+   {"menu_row": 5, "name": "Fulghor", "tier": 3},
+   {"menu_row": 7, "name": "Heolstor", "tier": 3},
+   {"menu_row": 8, "name": "Harmonia", "tier": 3},
+   {"menu_row": 9, "name": "Straghess", "tier": 4},
+   {"menu_row": 10, "name": "Everdark Gladius", "tier": 4},
+   {"menu_row": 11, "name": "Everdark Adel", "tier": 4},
+   {"menu_row": 12, "name": "Everdark Gnoster", "tier": 4},
+   {"menu_row": 13, "name": "Everdark Maris", "tier": 4},
+   {"menu_row": 14, "name": "Everdark Libra", "tier": 5},
+   {"menu_row": 15, "name": "Everdark Fulghor", "tier": 5},
+   {"menu_row": 16, "name": "Everdark Caligo", "tier": 5},
+   {"menu_row": 18, "name": "Salvation's Standard-Bearers (Harmonia)", "tier": 5}
+  ],
+  "secret_menu": {"hidden_unlock_flag": 999999000, "anonymous_text_id": 0, "anonymous_icon_id": 41812, "anonymous_large_icon_id": 0, "anonymous_background_id": 40427},
+  "enemy_scaling": {
+   "comment": "multiplier = coefficient ^ exponent. SpEffect rows base+1..base+steps are step^k (written by loop_stream.py).",
+   "from_loop": 2, "hp_exponent_common": 0.8, "hp_exponent_boss": 0.55, "damage_exponent": 0.35, "boss_min_hp": 3000,
+   "hp_effect_base": 99993000, "hp_steps": 80, "damage_effect_base": 99993100, "damage_steps": 60, "step": 1.08
+  }
+ }
+}

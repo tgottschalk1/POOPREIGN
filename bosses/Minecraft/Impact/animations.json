@@ -1,0 +1,725 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 14.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft Chase",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3100,
+   "name": "Minecraft StrikeArrow",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3101,
+   "name": "Minecraft StrikeBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3102,
+   "name": "Minecraft StrikeFang",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3103,
+   "name": "Minecraft StrikeWitherSkull",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3104,
+   "name": "Minecraft StrikeDragonBreathStrong",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3105,
+   "name": "Minecraft StrikeDragonBreath",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3106,
+   "name": "Minecraft StrikeDragonHead",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3107,
+   "name": "Minecraft StrikeDragonWing",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3108,
+   "name": "Minecraft StrikeVhTrollThrowProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3109,
+   "name": "Minecraft StrikeVhGreydwarfThrowProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3110,
+   "name": "Minecraft StrikeVhDraugrBowProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3111,
+   "name": "Minecraft StrikeVhDragonIceProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3112,
+   "name": "Minecraft StrikeVhGdkingRootProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3113,
+   "name": "Minecraft StrikeVhBonemassAoe",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3114,
+   "name": "Minecraft StrikeVhBonemassThrowProjectile",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3115,
+   "name": "Minecraft StrikeHd2TrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3116,
+   "name": "Minecraft StrikeHd2TrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3117,
+   "name": "Minecraft StrikeHd2TrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3118,
+   "name": "Minecraft StrikeHd2TrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3119,
+   "name": "Minecraft StrikeHd2DevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3120,
+   "name": "Minecraft StrikeHd2RocketDevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3121,
+   "name": "Minecraft StrikeHd2HeavyDevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3122,
+   "name": "Minecraft StrikeHd2CommissarBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3123,
+   "name": "Minecraft StrikeHd2CommissarGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3124,
+   "name": "Minecraft StrikeHd2CommissarGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3125,
+   "name": "Minecraft StrikeHd2CommissarGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3126,
+   "name": "Minecraft StrikeHd2HulkBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3127,
+   "name": "Minecraft StrikeHd2ClawTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3128,
+   "name": "Minecraft StrikeHd2ClawTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3129,
+   "name": "Minecraft StrikeHd2ClawTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3130,
+   "name": "Minecraft StrikeHd2ShotgunTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3131,
+   "name": "Minecraft StrikeHd2ShotgunTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3132,
+   "name": "Minecraft StrikeHd2ShotgunTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3133,
+   "name": "Minecraft StrikeHd2ShotgunTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3134,
+   "name": "Minecraft StrikeHd2ScoutTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3135,
+   "name": "Minecraft StrikeHd2ScoutTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3136,
+   "name": "Minecraft StrikeHd2ScoutTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3137,
+   "name": "Minecraft StrikeHd2ScoutTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3138,
+   "name": "Minecraft StrikeHd2PyroTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 3139,
+   "name": "Minecraft StrikeHd2PyroTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 3140,
+   "name": "Minecraft StrikeHd2PyroTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 3141,
+   "name": "Minecraft StrikeHd2JetTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 3142,
+   "name": "Minecraft StrikeHd2JetTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 3143,
+   "name": "Minecraft StrikeHd2JetTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 3144,
+   "name": "Minecraft StrikeHd2JetTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 3145,
+   "name": "Minecraft StrikeHd2PyroTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 3146,
+   "name": "Minecraft StrikeHd2ScoutStriderBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 3147,
+   "name": "Minecraft StrikeHd2HulkScorcherBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 3148,
+   "name": "Minecraft StrikeHd2HulkBruiserBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 3149,
+   "name": "Minecraft StrikeHd2HulkObliteratorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 3150,
+   "name": "Minecraft StrikeHd2HulkFirebomberBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 3151,
+   "name": "Minecraft StrikeHd2JetBerserkerGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 3152,
+   "name": "Minecraft StrikeHd2JetBerserkerGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 3153,
+   "name": "Minecraft StrikeHd2JetBerserkerGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 3154,
+   "name": "Minecraft StrikeHd2JetDevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 3155,
+   "name": "Minecraft StrikeHd2JetDevastatorGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 3156,
+   "name": "Minecraft StrikeHd2JetDevastatorGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 3157,
+   "name": "Minecraft StrikeHd2JetDevastatorGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3201
+  },
+  {
+   "id": 3158,
+   "name": "Minecraft StrikeHd2JetCommissarBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3202
+  },
+  {
+   "id": 3159,
+   "name": "Minecraft StrikeHd2JetCommissarGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3203
+  },
+  {
+   "id": 3160,
+   "name": "Minecraft StrikeHd2JetCommissarGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3204
+  },
+  {
+   "id": 3161,
+   "name": "Minecraft StrikeHd2JetCommissarGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3500
+  },
+  {
+   "id": 3162,
+   "name": "Minecraft StrikeHd2JetClawTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3501
+  },
+  {
+   "id": 3163,
+   "name": "Minecraft StrikeHd2JetClawTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3502
+  },
+  {
+   "id": 3164,
+   "name": "Minecraft StrikeHd2JetClawTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3503
+  },
+  {
+   "id": 3165,
+   "name": "Minecraft StrikeHd2JetClawTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3504
+  },
+  {
+   "id": 3166,
+   "name": "Minecraft StrikeHd2JetHulkBruiserBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20000
+  },
+  {
+   "id": 3167,
+   "name": "Minecraft StrikeHd2JetHulkBruiserGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20001
+  },
+  {
+   "id": 3168,
+   "name": "Minecraft StrikeHd2JetHulkBruiserGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20003
+  },
+  {
+   "id": 3169,
+   "name": "Minecraft StrikeHd2JetHulkBruiserGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20004
+  },
+  {
+   "id": 3170,
+   "name": "Minecraft StrikeHd2JetHulkScorcherBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3000
+  },
+  {
+   "id": 3171,
+   "name": "Minecraft StrikeHd2JetHulkScorcherGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3001
+  },
+  {
+   "id": 3172,
+   "name": "Minecraft StrikeHd2JetHulkScorcherGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3002
+  },
+  {
+   "id": 3173,
+   "name": "Minecraft StrikeHd2JetHulkScorcherGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3003
+  },
+  {
+   "id": 3174,
+   "name": "Minecraft StrikeHd2IncinerationTrooperBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3004
+  },
+  {
+   "id": 3175,
+   "name": "Minecraft StrikeHd2IncinerationTrooperGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3005
+  },
+  {
+   "id": 3176,
+   "name": "Minecraft StrikeHd2IncinerationTrooperGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3006
+  },
+  {
+   "id": 3177,
+   "name": "Minecraft StrikeHd2IncinerationTrooperGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3007
+  },
+  {
+   "id": 3178,
+   "name": "Minecraft StrikeHd2ConflagrationDevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3008
+  },
+  {
+   "id": 3179,
+   "name": "Minecraft StrikeHd2IcShieldDevastatorBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3009
+  },
+  {
+   "id": 3180,
+   "name": "Minecraft StrikeHd2CyborgEliteBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3010
+  },
+  {
+   "id": 3181,
+   "name": "Minecraft StrikeHd2CyborgEliteGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3011
+  },
+  {
+   "id": 3182,
+   "name": "Minecraft StrikeHd2CyborgEliteGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3012
+  },
+  {
+   "id": 3183,
+   "name": "Minecraft StrikeHd2CyborgEliteGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3013
+  },
+  {
+   "id": 3184,
+   "name": "Minecraft StrikeHd2RocketStriderBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3014
+  },
+  {
+   "id": 3185,
+   "name": "Minecraft StrikeHd2CyborgRusherBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3015
+  },
+  {
+   "id": 3186,
+   "name": "Minecraft StrikeHd2WarStriderGrenade0",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3016
+  },
+  {
+   "id": 3187,
+   "name": "Minecraft StrikeHd2WarStriderGrenade1",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3017
+  },
+  {
+   "id": 3188,
+   "name": "Minecraft StrikeHd2WarStriderGrenade2",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3018
+  },
+  {
+   "id": 3189,
+   "name": "Minecraft StrikeHd2FactoryStriderBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3019
+  },
+  {
+   "id": 3190,
+   "name": "Minecraft StrikeHd2AnnihilatorTankBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3020
+  },
+  {
+   "id": 3191,
+   "name": "Minecraft StrikeHd2ShredderTankBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3021
+  },
+  {
+   "id": 3192,
+   "name": "Minecraft StrikeHd2GunshipBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3022
+  },
+  {
+   "id": 3193,
+   "name": "Minecraft StrikeHd2AaEmplacementBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3023
+  },
+  {
+   "id": 3194,
+   "name": "Minecraft StrikeHd2HmgEmplacementBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3024
+  },
+  {
+   "id": 3195,
+   "name": "Minecraft StrikeHd2MgEmplacementBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3025
+  },
+  {
+   "id": 3196,
+   "name": "Minecraft StrikeHd2BunkerHmgBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3026
+  },
+  {
+   "id": 3197,
+   "name": "Minecraft StrikeHd2WarStriderBolt",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3027
+  }
+ ]
+}

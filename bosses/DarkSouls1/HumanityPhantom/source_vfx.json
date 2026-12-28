@@ -1,0 +1,13 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). The source model has no mesh: its body IS effects 14260 (dummy 130) / 14261 (dummy 135).",
+  "resident": [
+    {
+      "fx": 14260,
+      "dummy": 130
+    },
+    {
+      "fx": 14261,
+      "dummy": 135
+    }
+  ]
+}

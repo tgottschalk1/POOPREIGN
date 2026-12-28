@@ -1,0 +1,21 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). DSR dark shroud: animation-0 slot effects 15225 / 15223 (type 100) and 15220 / 15221 (type 109).",
+  "resident": [
+    {
+      "fx": 15225,
+      "dummy": 240
+    },
+    {
+      "fx": 15223,
+      "dummy": -1
+    },
+    {
+      "fx": 15220,
+      "dummy": 250
+    },
+    {
+      "fx": 15221,
+      "dummy": 251
+    }
+  ]
+}

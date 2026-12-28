@@ -1,0 +1,64 @@
+{
+  "id": "minecraft.end_crystal",
+  "display_name": "End Crystal",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8514",
+    "npc_param": 68514000,
+    "think_param": 68514000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "",
+  "test_arena": {
+    "spawn_distance_m": 6.0
+  },
+  "source": {
+    "entity": "net.minecraft.world.entity.boss.enderdragon.EndCrystal",
+    "layer": "minecraft:end_crystal#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 1000,
+    "poise": 60,
+    "attacks": [
+      {
+        "judge": 110,
+        "kind": "blast",
+        "damage": 3730
+      },
+      {
+        "judge": 111,
+        "kind": "blast",
+        "damage": 2660
+      },
+      {
+        "judge": 112,
+        "kind": "blast",
+        "damage": 1620
+      },
+      {
+        "judge": 113,
+        "kind": "blast",
+        "damage": 780
+      },
+      {
+        "judge": 114,
+        "kind": "blast",
+        "damage": 200
+      }
+    ]
+  },
+  "notes": "Minecraft End Crystal: the game's own model, texture and setupAnim clips (9), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

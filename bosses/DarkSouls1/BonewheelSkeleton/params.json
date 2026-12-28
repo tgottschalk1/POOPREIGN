@@ -1,0 +1,15 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign.",
+  "name": "Bonewheel Skeleton",
+  "npc_id": 95300000,
+  "think_id": 95300000,
+  "donor_think": 46000000,
+  "behavior_variation": 95300,
+  "atk_base": 9530000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 79,
+  "poise": 0,
+  "damage_scale": 1.0
+}

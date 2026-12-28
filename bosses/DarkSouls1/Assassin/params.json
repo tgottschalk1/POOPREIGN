@@ -1,0 +1,63 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Undead Assassin",
+  "npc_id": 25200000,
+  "think_id": 25200000,
+  "donor_think": 46000000,
+  "behavior_variation": 25200,
+  "atk_base": 2520000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 115,
+  "poise": 0.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "25200": {
+      "id": 92520000,
+      "attack_id": 92520000,
+      "donor_bullet": 10170000,
+      "donor_attack": 4600350
+    }
+  },
+  "critical": {
+    "mode": "both",
+    "enabled": true,
+    "parry_judges": [
+      100,
+      110,
+      120,
+      130,
+      140,
+      150
+    ],
+    "receiver_rows": [
+      {
+        "kind": "backstab",
+        "id": 11252000,
+        "copy_from": 11435000,
+        "set": {
+          "DefChrId": 2520,
+          "Dist": 1.5,
+          "defAnimId": 11000,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65,
+          "defSorbDmyId": 990
+        }
+      },
+      {
+        "kind": "riposte",
+        "id": 13252000,
+        "copy_from": 13435000,
+        "set": {
+          "DefChrId": 2520,
+          "Dist": 1.5,
+          "defAnimId": 11010,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      }
+    ],
+    "comment": "Source-eligible physical attacks; Soldier-tested native state protocol and character-derived receiver IDs. Per-character gameplay pending."
+  }
+}

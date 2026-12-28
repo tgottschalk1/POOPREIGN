@@ -1,0 +1,59 @@
+{
+  "id": "ds3.mimic",
+  "display_name": "Mimic",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6333",
+    "npc_param": 66333000,
+    "think_param": 66333000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Mimic",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c2120",
+    "npc_param": 212000,
+    "think_param": 212000,
+    "battle_goal": 212000,
+    "goal_name": "GOAL_Mimic_212000_Battle",
+    "anim_group": 2,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 212000 ('Mimic - High Wall of Lothric'), think 212000 -> goal 212000 (extracted/ds3/identify/summary.txt). Resident SpEffect 5405 is the closed-chest disguise (212000 Mimic.lua only waits while it is set); the fight state is evaluated without it."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 977,
+    "source_hp": 458,
+    "area_scaling": {
+      "id": 7060,
+      "hp": 2.133,
+      "atkPhys": 1.687,
+      "atkMag": 1.687,
+      "atkFire": 1.687,
+      "atkThun": 1.687,
+      "atkDark": 1.687
+    },
+    "statuses": {},
+    "poise": 75,
+    "skipped_judges": [
+      {
+        "judge": 220,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 107 clips; AI from GOAL_Mimic_212000_Battle (4 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

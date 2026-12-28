@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "note": "Original persistent music flags reproduced from source EMEVD predicates. These are encounter latches, never inferred HP-only substitutions.",
+  "rules": {
+    "er.malenia": {"state": 1, "effects": [18000], "map": "m15_00_00_00", "event": 15002811, "flag": 15002802, "source_action": "AddSpecialEffect(15000800, 18000)"},
+    "er.starscourge_radahn": {"state": 1, "effects": [13906], "map": "m60_52_38_00", "event": 1252382820, "flag": 1252382895},
+    "er.morgott": {"state": 1, "effects": [16205], "map": "m11_00_00_00", "event": 11002811, "flag": 11002802},
+    "er.placidusax": {"state": 1, "effects": [5029], "map": "m13_00_00_00", "event": 13002840, "flag": 13002832},
+    "er.fortissax": {"state": 1, "effects": [14875], "map": "m12_03_00_00", "event": 12032862, "flag": 12032852},
+    "er.rellana": {"state": 1, "effects": [20012001], "map": "m61_48_44_00", "event": 2048442811, "flag": 2048442802},
+    "er.bayle": {"state": 1, "effects": [20010826], "map": "m61_54_39_00", "event": 2054390811, "flag": 2054392802},
+    "er.romina": {"state": 1, "effects": [10010050], "map": "m61_44_45_00", "event": 2044452811, "flag": 2044452802},
+    "er.metyr": {"state": 1, "effects": [20010890], "map": "m25_00_00_00", "event": 25002812, "flag": 25002802},
+    "er.putrescent_knight": {"state": 1, "effects": [20010050], "max_hp": 0.6499999761581421, "map": "m22_00_00_00", "event": 22002811, "flag": 22002802},
+    "er.midra": {"state": 2, "effects": [20010298], "map": "m28_00_00_00", "event": 28002823, "flag": 28002823},
+    "er.gaius": {"state": 1, "effects": [10010048], "map": "m61_49_48_00", "event": 2049482811, "flag": 2049482802}
+  }
+}

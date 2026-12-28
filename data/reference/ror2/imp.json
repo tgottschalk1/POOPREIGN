@@ -1,0 +1,1006 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 10,
+    "base_acceleration": 30,
+    "moving_fraction": 0.93,
+    "speed_median": 8.17,
+    "speed_p90": 12.24,
+    "speed_max": 38.435,
+    "speed_mean_moving": 8.167,
+    "locomotion_speed_mean": 6.983,
+    "locomotion_seconds": 10.66,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 148.937,
+    "turn_rate_max_deg_s": 242.98,
+    "model_vs_body_horizontal_max": 0.703,
+    "model_above_foot_median": 0.129,
+    "lockon_vs_body_horizontal_median": 0.24,
+    "locomotion_clips": [
+     "ImpArmature|RunForward",
+     "ImpArmature|AimYaw",
+     "ImpArmature|AimPitch",
+     "ImpArmature|Idle, Additive",
+     "ImpArmature|Blink, Override",
+     "ImpArmature|DoubleSlash, Override"
+    ],
+    "walkSpeed_param_median": 10.0,
+    "base_layer_speed_median": 0.8,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "ImpArmature|RunForward"
+    ],
+    "recorded_seconds": 22.0,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 3.404,
+    "distance_min": 0.153,
+    "height_above_target_median": 0.008
+   },
+   "ai_timeline": [
+    {
+     "t": 0.5,
+     "driver": "BlinkBecauseClose",
+     "dist": 20.0
+    },
+    {
+     "t": 1.52,
+     "driver": "PathToTarget",
+     "dist": 20.5
+    },
+    {
+     "t": 1.7,
+     "driver": "BlinkBecauseClose",
+     "dist": 23.01
+    },
+    {
+     "t": 2.72,
+     "driver": "LeaveNodegraph",
+     "dist": 11.33
+    },
+    {
+     "t": 2.9,
+     "driver": "BlinkBecauseClose",
+     "dist": 9.62
+    },
+    {
+     "t": 3.92,
+     "driver": "Slash",
+     "dist": 1.0
+    },
+    {
+     "t": 5.44,
+     "driver": "BlinkBecauseClose",
+     "dist": 8.14
+    },
+    {
+     "t": 6.46,
+     "driver": "Slash",
+     "dist": 1.0
+    },
+    {
+     "t": 7.97,
+     "driver": "LeaveNodegraph",
+     "dist": 9.1
+    },
+    {
+     "t": 8.91,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 8.19
+    },
+    {
+     "t": 9.09,
+     "driver": "Slash",
+     "dist": 6.52
+    },
+    {
+     "t": 10.61,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.79
+    },
+    {
+     "t": 11.58,
+     "driver": "Slash",
+     "dist": 5.04
+    },
+    {
+     "t": 13.09,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.41
+    },
+    {
+     "t": 13.84,
+     "driver": "Slash",
+     "dist": 4.55
+    },
+    {
+     "t": 15.35,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 3.11
+    },
+    {
+     "t": 16.3,
+     "driver": "Slash",
+     "dist": 4.83
+    },
+    {
+     "t": 17.82,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.72
+    },
+    {
+     "t": 18.77,
+     "driver": "Slash",
+     "dist": 5.16
+    },
+    {
+     "t": 20.29,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.72
+    },
+    {
+     "t": 21.25,
+     "driver": "Slash",
+     "dist": 5.7
+    }
+   ],
+   "damage_events_to_player": 0
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 10,
+    "base_acceleration": 30,
+    "moving_fraction": 0.915,
+    "speed_median": 8.793,
+    "speed_p90": 11.494,
+    "speed_max": 55.212,
+    "speed_mean_moving": 9.42,
+    "locomotion_speed_mean": 7.576,
+    "locomotion_seconds": 11.63,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 112.649,
+    "turn_rate_max_deg_s": 280.27,
+    "model_vs_body_horizontal_max": 0.999,
+    "model_above_foot_median": 0.129,
+    "lockon_vs_body_horizontal_median": 0.219,
+    "locomotion_clips": [
+     "ImpArmature|AimYaw",
+     "ImpArmature|AimPitch",
+     "ImpArmature|Idle, Additive",
+     "ImpArmature|RunForward",
+     "ImpArmature|Blink, Override",
+     "ImpArmature|BlinkEnd, Additive"
+    ],
+    "walkSpeed_param_median": 10.0,
+    "base_layer_speed_median": 0.8,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "ImpArmature|RunForward"
+    ],
+    "recorded_seconds": 18.0,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 16.124,
+    "distance_min": 0.433,
+    "height_above_target_median": -2.725
+   },
+   "ai_timeline": [
+    {
+     "t": 0.87,
+     "driver": "BlinkBecauseClose",
+     "dist": 20.0
+    },
+    {
+     "t": 1.89,
+     "driver": "PathToTarget",
+     "dist": 23.02
+    },
+    {
+     "t": 2.09,
+     "driver": "BlinkBecauseClose",
+     "dist": 22.04
+    },
+    {
+     "t": 3.11,
+     "driver": "Slash",
+     "dist": 8.02
+    },
+    {
+     "t": 4.62,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 7.97
+    },
+    {
+     "t": 4.81,
+     "driver": "BlinkBecauseClose",
+     "dist": 7.1
+    },
+    {
+     "t": 5.82,
+     "driver": "LeaveNodegraph",
+     "dist": 18.34
+    },
+    {
+     "t": 6.01,
+     "driver": "PathToTarget",
+     "dist": 14.71
+    },
+    {
+     "t": 7.76,
+     "driver": "LeaveNodegraph",
+     "dist": 30.22
+    },
+    {
+     "t": 7.94,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 17.87
+    },
+    {
+     "t": 8.14,
+     "driver": "LeaveNodegraph",
+     "dist": 17.11
+    },
+    {
+     "t": 8.71,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 14.82
+    },
+    {
+     "t": 8.89,
+     "driver": "LeaveNodegraph",
+     "dist": 9.2
+    },
+    {
+     "t": 9.46,
+     "driver": "Slash",
+     "dist": 15.99
+    },
+    {
+     "t": 10.97,
+     "driver": "BlinkBecauseClose",
+     "dist": 9.81
+    },
+    {
+     "t": 12.0,
+     "driver": "LeaveNodegraph",
+     "dist": 18.47
+    },
+    {
+     "t": 12.2,
+     "driver": "BlinkBecauseClose",
+     "dist": 16.98
+    },
+    {
+     "t": 13.21,
+     "driver": "Slash",
+     "dist": 12.4
+    },
+    {
+     "t": 14.73,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 7.83
+    },
+    {
+     "t": 15.1,
+     "driver": "PathToTarget",
+     "dist": 7.54
+    },
+    {
+     "t": 16.64,
+     "driver": "LeaveNodegraph",
+     "dist": 28.34
+    },
+    {
+     "t": 17.4,
+     "driver": "BlinkBecauseClose",
+     "dist": 12.91
+    }
+   ],
+   "damage_events_to_player": 0
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 10,
+    "base_acceleration": 30,
+    "moving_fraction": 0.911,
+    "speed_median": 9.196,
+    "speed_p90": 13.774,
+    "speed_max": 70.28,
+    "speed_mean_moving": 10.062,
+    "locomotion_speed_mean": 7.727,
+    "locomotion_seconds": 9.52,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 141.562,
+    "turn_rate_max_deg_s": 247.92,
+    "model_vs_body_horizontal_max": 1.091,
+    "model_above_foot_median": 0.13,
+    "lockon_vs_body_horizontal_median": 0.25,
+    "locomotion_clips": [
+     "ImpArmature|RunForward",
+     "ImpArmature|AimYaw",
+     "ImpArmature|AimPitch",
+     "ImpArmature|Idle, Additive",
+     "ImpArmature|Blink, Override",
+     "ImpArmature|DoubleSlash, Override"
+    ],
+    "walkSpeed_param_median": 10.0,
+    "base_layer_speed_median": 0.8,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "ImpArmature|RunForward"
+    ],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 4.756,
+    "distance_min": 0.412,
+    "height_above_target_median": 0.037
+   },
+   "ai_timeline": [
+    {
+     "t": 0.93,
+     "driver": "BlinkBecauseClose",
+     "dist": 20.0
+    },
+    {
+     "t": 1.95,
+     "driver": "PathToTarget",
+     "dist": 33.44
+    },
+    {
+     "t": 2.92,
+     "driver": "BlinkBecauseClose",
+     "dist": 24.1
+    },
+    {
+     "t": 3.94,
+     "driver": "LeaveNodegraph",
+     "dist": 13.17
+    },
+    {
+     "t": 4.12,
+     "driver": "BlinkBecauseClose",
+     "dist": 8.0
+    },
+    {
+     "t": 5.14,
+     "driver": "Slash",
+     "dist": 4.45
+    },
+    {
+     "t": 6.65,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 1.86
+    },
+    {
+     "t": 7.6,
+     "driver": "Slash",
+     "dist": 4.98
+    },
+    {
+     "t": 9.12,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 4.84
+    },
+    {
+     "t": 10.1,
+     "driver": "Slash",
+     "dist": 7.32
+    },
+    {
+     "t": 11.62,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 2.22
+    },
+    {
+     "t": 12.38,
+     "driver": "BlinkBecauseClose",
+     "dist": 8.88
+    },
+    {
+     "t": 13.41,
+     "driver": "Slash",
+     "dist": 3.7
+    },
+    {
+     "t": 14.92,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 4.17
+    },
+    {
+     "t": 15.91,
+     "driver": "Slash",
+     "dist": 2.82
+    },
+    {
+     "t": 17.42,
+     "driver": "StrafeBecausePrimaryIsntReady",
+     "dist": 7.24
+    }
+   ],
+   "damage_events_to_player": 0
+  }
+ },
+ "body": "ImpBody",
+ "master": "ImpMaster",
+ "ai_drivers": [
+  {
+   "name": "Slash",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 9,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1.5,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "BlinkBecauseClose",
+   "skillSlot": "Utility",
+   "minDistance": 8,
+   "maxDistance": 25,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1,
+   "noRepeat": true,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "StrafeBecausePrimaryIsntReady",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": 10,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "LeaveNodegraph",
+   "skillSlot": "None",
+   "minDistance": 10,
+   "maxDistance": 20,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "BlinkToTraverse",
+   "skillSlot": "Utility",
+   "minDistance": 50,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1,
+   "noRepeat": true,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "PathToTarget",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.2,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "DoubleSlash",
+   "state": "EntityStates.ImpMonster.DoubleSlash",
+   "machine": "Weapon",
+   "recharge": 1,
+   "maxStock": 1
+  },
+  {
+   "slot": "Utility",
+   "skill": "Blink",
+   "state": "EntityStates.ImpMonster.BlinkState",
+   "machine": "Body",
+   "recharge": 5,
+   "maxStock": 3
+  }
+ ],
+ "direction": {
+  "turnSpeed": 180,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlImp"
+ },
+ "hit_boxes": [
+  {
+   "group": "HandL",
+   "boxes": [
+    {
+     "name": "HandL",
+     "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/hand.l/HandL",
+     "local": [
+      0.0885,
+      -2.9888,
+      -0.4255
+     ],
+     "scale": [
+      2.47,
+      3.5815,
+      2.47
+     ]
+    }
+   ]
+  },
+  {
+   "group": "HandR",
+   "boxes": [
+    {
+     "name": "HandR",
+     "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/hand.r/HandR",
+     "local": [
+      -0.2655,
+      -3.0509,
+      0.4414
+     ],
+     "scale": [
+      2.47,
+      3.5815,
+      2.47
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/pelvis/thigh.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.006,
+    -2.3843,
+    -0.3579
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/pelvis/thigh.l/calf.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.2919,
+    -3.2157,
+    -0.3853
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/pelvis/thigh.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.3017,
+    -2.3843,
+    0.2103
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/pelvis/thigh.r/calf.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.5147,
+    -3.2283,
+    0.0589
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/pelvis/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.1183,
+    -2.1927,
+    -0.056
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.15,
+   "h": 0.47,
+   "dir": 0,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/stomach/chest/Hurtbox",
+   "bullseye": true,
+   "local": [
+    -0.1862,
+    -1.8927,
+    -0.0937
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.31,
+   "h": 0.71,
+   "dir": 1,
+   "c": [
+    0,
+    0.15,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.2684,
+    -1.4487,
+    -0.7562
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.l/upper_arm.l/lower_arm.l/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    0.2025,
+    -2.066,
+    -0.5545
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.7854,
+    -1.4497,
+    0.1975
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "ImpArmature/ROOT/base/stomach/chest/clavicle.r/upper_arm.r/lower_arm.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.4428,
+    -2.1292,
+    0.4514
+   ],
+   "scale": [
+    1.9,
+    1.9,
+    1.9
+   ],
+   "shape": "capsule",
+   "r": 0.09,
+   "h": 0.47,
+   "dir": 1,
+   "c": [
+    0,
+    0.21,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox",
+ "states": {
+  "Body/BlinkState": {
+   "state": "EntityStates.ImpMonster.BlinkState",
+   "count": 6,
+   "duration_median": 0.2,
+   "events": {
+    "sound:Play_imp_attack_blink": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,1621260000": {
+     "t_median": 0.2,
+     "per_run": 1.0
+    }
+   },
+   "facing_error_entry_median_deg": 30.207,
+   "facing_error_during_p90_deg": 127.57,
+   "aim_error_during_median_deg": 7.82,
+   "fields": {
+    "modelTransform": "mdlImp",
+    "stopwatch": 0,
+    "animator": "mdlImp",
+    "characterModel": "mdlImp",
+    "hurtboxGroup": "mdlImp",
+    "attackSpeedStat": 1,
+    "damageStat": 10,
+    "critStat": 0,
+    "moveSpeedStat": 10
+   },
+   "displacement_median": 6.739,
+   "displacement_dir_vs_facing_median_deg": 77.855,
+   "turn_during_median_deg": 12.751,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "ImpArmature|BlinkEnd, Additive"
+     ]
+    ]
+   },
+   "first_hit": null
+  },
+  "Weapon/DoubleSlash": {
+   "state": "EntityStates.ImpMonster.DoubleSlash",
+   "count": 7,
+   "duration_median": 1.217,
+   "events": {
+    "sound:Play_imp_attack_tell": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:3,285377200,1622499000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:2,285377200,1622499000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_imp_attack": {
+     "t_median": 0.566,
+     "per_run": 2.0
+    },
+    "overlap_active:HandR": {
+     "first": 0.467,
+     "last": 0.474,
+     "per_run": 1.0
+    },
+    "fx:ImpSwipeEffect": {
+     "t_median": 0.583,
+     "per_run": 2.0
+    },
+    "attach:model:SwipeRight": {
+     "t_median": 0.507,
+     "per_run": 0.14
+    },
+    "overlap_active:HandL": {
+     "first": 0.657,
+     "last": 0.667,
+     "per_run": 1.0
+    },
+    "attach:model:SwipeLeft": {
+     "t_median": 0.691,
+     "per_run": 0.14
+    },
+    "sound:Play_imp_idle_VO": {
+     "t_median": 0.678,
+     "per_run": 0.29
+    }
+   },
+   "facing_error_entry_median_deg": 83.779,
+   "facing_error_during_p90_deg": 129.015,
+   "aim_error_during_median_deg": 25.911,
+   "fields": {
+    "modelAnimator": "mdlImp",
+    "duration": 1.2,
+    "slashCount": 0,
+    "modelTransform": "mdlImp",
+    "attackSpeedStat": 1,
+    "damageStat": 10,
+    "critStat": 0,
+    "moveSpeedStat": 10
+   },
+   "displacement_median": 8.013,
+   "displacement_dir_vs_facing_median_deg": 67.981,
+   "turn_during_median_deg": 135.223,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": null
+  }
+ },
+ "lines": {},
+ "projectiles": {},
+ "effects": {
+  "ImpSwipeEffect": 32
+ },
+ "attached_effects": {
+  "model:SwipeRight": 3,
+  "model:SwipeLeft": 3
+ }
+}

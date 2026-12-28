@@ -1,0 +1,214 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "HELLDIVERS 2 Idle",
+   "duration": 4.1667,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "HELLDIVERS 2 CombatIdle",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3002,
+   "name": "HELLDIVERS 2 Aim",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3003,
+   "name": "HELLDIVERS 2 Walk",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3004,
+   "name": "HELLDIVERS 2 WalkF",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3005,
+   "name": "HELLDIVERS 2 WalkB",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3006,
+   "name": "HELLDIVERS 2 WalkL",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3007,
+   "name": "HELLDIVERS 2 WalkR",
+   "duration": 0.8333,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3008,
+   "name": "HELLDIVERS 2 Run",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3010,
+   "name": "HELLDIVERS 2 Reload",
+   "duration": 3.3333,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3011,
+   "name": "HELLDIVERS 2 Grenade",
+   "duration": 2.1667,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3012,
+   "name": "HELLDIVERS 2 Melee",
+   "duration": 1.3333,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3013,
+   "name": "HELLDIVERS 2 Melee2",
+   "duration": 1.3333,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3014,
+   "name": "HELLDIVERS 2 StaggerB",
+   "duration": 0.9833,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3015,
+   "name": "HELLDIVERS 2 StaggerF",
+   "duration": 0.9833,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3016,
+   "name": "HELLDIVERS 2 StaggerR",
+   "duration": 0.9833,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3017,
+   "name": "HELLDIVERS 2 StaggerL",
+   "duration": 0.9833,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3018,
+   "name": "HELLDIVERS 2 Stunned",
+   "duration": 3.3333,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3019,
+   "name": "HELLDIVERS 2 Death",
+   "duration": 3.1833,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3020,
+   "name": "HELLDIVERS 2 TurnL",
+   "duration": 0.8333,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3021,
+   "name": "HELLDIVERS 2 TurnR",
+   "duration": 0.8333,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3022,
+   "name": "HELLDIVERS 2 TurnLFast",
+   "duration": 0.6667,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3023,
+   "name": "HELLDIVERS 2 TurnRFast",
+   "duration": 0.6667,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3024,
+   "name": "HELLDIVERS 2 SpawnFalling",
+   "duration": 0.15,
+   "loop": true,
+   "request": 20027
+  },
+  {
+   "id": 3025,
+   "name": "HELLDIVERS 2 SpawnLanding",
+   "duration": 0.9833,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3200,
+   "name": "HELLDIVERS 2 Grenade0",
+   "duration": 2.1667,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3201,
+   "name": "HELLDIVERS 2 Grenade1",
+   "duration": 2.1667,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3202,
+   "name": "HELLDIVERS 2 Grenade2",
+   "duration": 2.1667,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3203,
+   "name": "HELLDIVERS 2 Grenade3",
+   "duration": 2.1667,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3210,
+   "name": "HELLDIVERS 2 FireFlare",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20033
+  }
+ ]
+}

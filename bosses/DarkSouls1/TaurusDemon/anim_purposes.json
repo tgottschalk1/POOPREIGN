@@ -1,0 +1,268 @@
+{
+  "_comment": "What each DS1 Taurus Demon animation is for. Evidence: TAE events (extracted/convert/c2250/tae_ds1.txt), root motion and duration (anim_inventory.json), DS1 enemy id conventions. confidence: confirmed = TAE/root motion leave no doubt; likely = strong evidence; unconfirmed = to be checked by eye in the Boss Lab animation test mode. Input of tools/convert/ds1_anim_list.py.",
+  "category_by_range": [
+    {
+      "from": 0,
+      "to": 99,
+      "category": "idle"
+    },
+    {
+      "from": 200,
+      "to": 599,
+      "category": "locomotion"
+    },
+    {
+      "from": 600,
+      "to": 699,
+      "category": "turn"
+    },
+    {
+      "from": 700,
+      "to": 799,
+      "category": "step"
+    },
+    {
+      "from": 1500,
+      "to": 1999,
+      "category": "reaction"
+    },
+    {
+      "from": 2000,
+      "to": 2199,
+      "category": "hit reaction"
+    },
+    {
+      "from": 2200,
+      "to": 2299,
+      "category": "death"
+    },
+    {
+      "from": 2500,
+      "to": 2599,
+      "category": "plunge / throw victim"
+    },
+    {
+      "from": 3000,
+      "to": 4999,
+      "category": "attack"
+    },
+    {
+      "from": 7000,
+      "to": 7999,
+      "category": "special"
+    },
+    {
+      "from": 9000,
+      "to": 9999,
+      "category": "event"
+    }
+  ],
+  "animations": {
+    "0": {
+      "name": "idle",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "4.0 s, first frame == last frame, breathing sounds only; plays as idle in game (E4)"
+    },
+    "200": {
+      "name": "walk forward",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "root motion z -4.07 m / 2 s, footstep stomp attacks (judge 400/410) on each step"
+    },
+    "201": {
+      "name": "walk backward",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "root motion z +3.38 m / 2 s, footsteps"
+    },
+    "202": {
+      "name": "walk left",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "root motion x +2.655 = same sign as NR Troll walk-left 2002 (x +4.82)"
+    },
+    "203": {
+      "name": "walk right",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "root motion x -2.655 = same sign as NR Troll walk-right 2003 (x -4.48)"
+    },
+    "500": {
+      "name": "run forward",
+      "loop": true,
+      "confidence": "confirmed",
+      "evidence": "root motion z -6.34 m / 1.07 s"
+    },
+    "602": {
+      "name": "turn left 90",
+      "confidence": "confirmed",
+      "evidence": "root yaw -90 deg = NR Troll TurnBattle_Left90 5000 (yaw -1.5708); TAE 7411 imports it"
+    },
+    "603": {
+      "name": "turn right 90",
+      "confidence": "confirmed",
+      "evidence": "root yaw +90 deg = NR Troll TurnBattle_Right90 5001; TAE 7412 imports it"
+    },
+    "604": {
+      "name": "turn left 180",
+      "confidence": "confirmed",
+      "evidence": "root yaw -180 deg = NR Troll TurnBattle_Left180 5002; TAE 7413 imports it"
+    },
+    "605": {
+      "name": "turn right 180",
+      "confidence": "confirmed",
+      "evidence": "root yaw +180 deg = NR Troll TurnBattle_Right180 5003; TAE 7414 imports it"
+    },
+    "701": {
+      "name": "leap back",
+      "confidence": "confirmed",
+      "evidence": "root motion z +6.80 m"
+    },
+    "1500": {
+      "name": "reaction 1500 (common behaviour 20257)",
+      "confidence": "unconfirmed",
+      "evidence": "1.33 s, single Common Behavior event judge 20257"
+    },
+    "1750": {
+      "name": "stagger (vulnerable)",
+      "confidence": "likely",
+      "evidence": "4.33 s, Jump Table 41 Vulnerable 0-2.3 s; TAE 1751 imports it"
+    },
+    "2000": {
+      "name": "hit reaction (poise break)",
+      "confidence": "likely",
+      "evidence": "2.83 s, Poise + AI cancel windows from 2.3 s; TAE 2001/2002 import it"
+    },
+    "2200": {
+      "name": "death",
+      "confidence": "confirmed",
+      "evidence": "Death State at 4.53 s, opacity fades to 0 (DS1 corpse dissolve); 1620/2202-2209 import it"
+    },
+    "2250": {
+      "name": "hidden pose (1 frame)",
+      "confidence": "confirmed",
+      "evidence": "1 frame, opacity 0 for 8 s; 1570/2252-2259 import it"
+    },
+    "2520": {
+      "name": "plunge / grab victim",
+      "confidence": "likely",
+      "evidence": "4.67 s invincible except throws, Throw Death transition at 4.0 s"
+    },
+    "2521": {
+      "name": "death after plunge",
+      "confidence": "likely",
+      "evidence": "Death State at 1.33 s, fades out, root z -2.44"
+    },
+    "2522": {
+      "name": "hidden pose after plunge (1 frame)",
+      "confidence": "likely",
+      "evidence": "1 frame, opacity 0"
+    },
+    "3000": {
+      "name": "attack 3000",
+      "confidence": "unconfirmed",
+      "evidence": "4.67 s, lunge 1.9 m, hits at 1.37-1.9 s (judge 100/101)"
+    },
+    "3001": {
+      "name": "attack 3001",
+      "confidence": "unconfirmed",
+      "evidence": "6.13 s"
+    },
+    "3002": {
+      "name": "attack 3002",
+      "confidence": "unconfirmed",
+      "evidence": "4.53 s, lunge 3.8 m"
+    },
+    "3003": {
+      "name": "attack 3003",
+      "confidence": "unconfirmed",
+      "evidence": "5.07 s"
+    },
+    "3004": {
+      "name": "attack 3004",
+      "confidence": "unconfirmed",
+      "evidence": "5.33 s, lunge 5.7 m"
+    },
+    "3005": {
+      "name": "attack 3005",
+      "confidence": "unconfirmed",
+      "evidence": "4.0 s"
+    },
+    "3006": {
+      "name": "attack 3006",
+      "confidence": "unconfirmed",
+      "evidence": "4.53 s"
+    },
+    "3007": {
+      "name": "charge attack",
+      "confidence": "likely",
+      "evidence": "lunge 8.5 m"
+    },
+    "3008": {
+      "name": "jump attack (up 7.9 m)",
+      "confidence": "likely",
+      "evidence": "root y -7.9 / z -10.0 (leap and slam)"
+    },
+    "3009": {
+      "name": "jump attack with 180 turn",
+      "confidence": "likely",
+      "evidence": "root y +7.9, z -11.8, yaw -182 deg"
+    },
+    "3010": {
+      "name": "attack 3010",
+      "confidence": "unconfirmed",
+      "evidence": "0.67 s, no root motion"
+    },
+    "3011": {
+      "name": "attack 3011",
+      "confidence": "unconfirmed",
+      "evidence": "no root motion"
+    },
+    "3012": {
+      "name": "attack 3012",
+      "confidence": "unconfirmed",
+      "evidence": "no root motion"
+    },
+    "3013": {
+      "name": "attack 3013",
+      "confidence": "unconfirmed",
+      "evidence": "no root motion"
+    },
+    "7000": {
+      "name": "special 7000 (turn-locked)",
+      "confidence": "unconfirmed",
+      "evidence": "1.67 s, turning disabled, footsteps"
+    },
+    "9000": {
+      "name": "idle (turn-locked event idle)",
+      "loop": true,
+      "confidence": "likely",
+      "evidence": "4.0 s, idle's sounds, turning disabled for the whole clip"
+    },
+    "9001": {
+      "name": "event pose (no gravity, invincible)",
+      "confidence": "likely",
+      "evidence": "2 frames, ignore gravity / collision, invincible"
+    },
+    "9060": {
+      "name": "tower leap landing slam",
+      "confidence": "likely",
+      "evidence": "attack judge 200 at 0.6 s, z -2.46"
+    },
+    "9061": {
+      "name": "tower leap (fall 11.5 m)",
+      "confidence": "likely",
+      "evidence": "root y -11.46 z -9.96, gravity/collision off"
+    },
+    "9062": {
+      "name": "tower leap variant (fall 11.5 m)",
+      "confidence": "likely",
+      "evidence": "as 9061"
+    }
+  },
+  "variant_sets": {
+    "4000-4006": "same durations and root motion as 3000-3006 but different pose data: attack variants, purpose unconfirmed",
+    "4100-4106": "same durations and root motion as 3000-3006 but different pose data: attack variants, purpose unconfirmed"
+  }
+}

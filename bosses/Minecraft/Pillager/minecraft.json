@@ -1,0 +1,146 @@
+{
+ "comment": "Minecraft 26.3: Pillager.registerGoals (3 RangedCrossbowAttackGoal(1.0, 8): approach beyond 8 blocks or unseen < 5 ticks, path every 20-40 ticks, charge 25 ticks (CrossbowItem.getChargeDuration), hold 20 + random 20, shoot; 8 stroll 0.6, 9 LookAtPlayer(15)), getArmPose (CROSSBOW_CHARGE / CROSSBOW_HOLD), performCrossbowAttack(power 1.6, inaccuracy 14 - 4 x 2); measured (data/reference/minecraft/pillager.json): chase 5.40 b/s, shots from 7.6 m every 50-58 ticks, 3-4 damage",
+ "mob": "pillager",
+ "clips": {
+  "Idle": 3000,
+  "IdleLoaded": 3001,
+  "Walk": 3002,
+  "Chase": 3003,
+  "ChaseLoaded": 3009,
+  "Charge": 3004,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "IdleLoadedHurt": 3041,
+  "WalkHurt": 3042,
+  "ChaseHurt": 3043,
+  "ChaseLoadedHurt": 3044
+ },
+ "speeds": {
+  "Walk": 1.944,
+  "Chase": 5.4,
+  "ChaseLoaded": 1.35,
+  "WalkHurt": 1.944,
+  "ChaseHurt": 5.4,
+  "ChaseLoadedHurt": 1.35
+ },
+ "health": 24,
+ "width": 0.6,
+ "height": 1.95,
+ "eye_height": 1.6575,
+ "follow_range": 32,
+ "movement_speed": 0.35,
+ "attack_radius": 8,
+ "charge_ticks": 25,
+ "bolt_speed": 1.6,
+ "arrow_inaccuracy": 6,
+ "look_at_player_range": 15,
+ "stroll_interval": 120,
+ "turn_deg_s": 360,
+ "damage": 0,
+ "impacts": {
+  "bolt": "StrikeBolt"
+ },
+ "sounds": {
+  "ambient": {
+   "event": "entity.pillager.ambient",
+   "files": [
+    "mob_pillager_idle1.wav",
+    "mob_pillager_idle2.wav",
+    "mob_pillager_idle3.wav",
+    "mob_pillager_idle4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.pillager.hurt",
+   "files": [
+    "mob_pillager_hurt1.wav",
+    "mob_pillager_hurt2.wav",
+    "mob_pillager_hurt3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.pillager.death",
+   "files": [
+    "mob_pillager_death1.wav",
+    "mob_pillager_death2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "load_start": {
+   "event": "item.crossbow.loading_start",
+   "files": [
+    "item_crossbow_loading_start.wav"
+   ],
+   "volume": 0.3,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "load_middle": {
+   "event": "item.crossbow.loading_middle",
+   "files": [
+    "item_crossbow_loading_middle1.wav",
+    "item_crossbow_loading_middle1.wav",
+    "item_crossbow_loading_middle1.wav",
+    "item_crossbow_loading_middle2.wav",
+    "item_crossbow_loading_middle2.wav",
+    "item_crossbow_loading_middle2.wav",
+    "item_crossbow_loading_middle3.wav",
+    "item_crossbow_loading_middle3.wav",
+    "item_crossbow_loading_middle3.wav",
+    "item_crossbow_loading_middle4.wav"
+   ],
+   "volume": 0.65,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "load_end": {
+   "event": "item.crossbow.loading_end",
+   "files": [
+    "item_crossbow_loading_end.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "shoot": {
+   "event": "item.crossbow.shoot",
+   "files": [
+    "item_crossbow_shoot1.wav",
+    "item_crossbow_shoot1.wav",
+    "item_crossbow_shoot1.wav",
+    "item_crossbow_shoot2.wav",
+    "item_crossbow_shoot2.wav",
+    "item_crossbow_shoot2.wav",
+    "item_crossbow_shoot3.wav",
+    "item_crossbow_shoot3.wav",
+    "item_crossbow_shoot3.wav"
+   ],
+   "volume": 0.8,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

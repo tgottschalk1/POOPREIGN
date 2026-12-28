@@ -1,0 +1,42 @@
+{
+  "id": "ds1.bell_gargoyles",
+  "display_name": "Bell Gargoyles",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c5350",
+    "npc_param": 53500000,
+    "think_param": 53500000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Bell Gargoyles",
+  "test_arena": {
+    "spawn_distance_m": 16.0
+  },
+  "source": {
+    "chr": "c5350",
+    "npc_param": 535000,
+    "think_param": 535000,
+    "battle_goal": 535000,
+    "behavior_variation": 53500
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "PARTIAL: 83 independently verified clips, 81 request mappings cover controller. Runtime menu spawn, model/idle, approach, multiple damaging ground attacks, F9 suppression, commanded death/reset/despawn. Source weights, flight/fire, tail-cut and paired encounter remain unfinished.",
+  "import": {
+    "lossless_skin_indices": true,
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

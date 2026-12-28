@@ -1,0 +1,550 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 FSArmature|Jump",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 FSArmature|BossWalkForward1",
+   "duration": 1.4333333333333333,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 FSArmature|IdleSingle",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 FSArmature|SprintForward",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeDeath1",
+   "duration": 1.0333333333333334,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeSpawn1",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 AS_FalseSonBoss_SpikeSpawn_Phase02",
+   "duration": 0.23333333333333334,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 FSArmature|AS_FalseSonBoss_SpawnIn",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 AS_FalseSonBoss_SpikeSpawn_Phase03",
+   "duration": 0.06666666666666667,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 FSArmature|SpawnIn",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 FSArmature|AS_FalseSonBoss_Idle",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 FSArmature|AirUp",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 FSArmature|AirDown",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 FSArmature|Land",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 FSArmature|AimPitch",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 FSArmature|AimYaw",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant3",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant2",
+   "duration": 0.1,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant1",
+   "duration": 0.1,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 FSArmature|Idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike, Additive",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeEnd, Override",
+   "duration": 1.5333333333333334,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazePitch, Additive",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeLoop, Additive",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeStart,Override",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike, Override",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazePitch, Override",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeLoop, Override",
+   "duration": 0.1,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 FSArmature|BossPrimarySlamEnter",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 FSArmature|BossDashEnter",
+   "duration": 1.1,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 FSArmature|BossDashLoop",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3031,
+   "name": "Risk of Rain 2 FSArmature|BossDashEnd",
+   "duration": 1.1,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3032,
+   "name": "Risk of Rain 2 FSArmature|BossLunarRain",
+   "duration": 3.966666666666667,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 3033,
+   "name": "Risk of Rain 2 FSArmature|BossPrimaryDevastator",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 3034,
+   "name": "Risk of Rain 2 FSArmature|BossDeath",
+   "duration": 3.8333333333333335,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 3035,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike,Fullbody",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 3036,
+   "name": "Risk of Rain 2 FSArmature|BossPrimarySlamWindup",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3037,
+   "name": "Risk of Rain 2 FSArmature|BossPrimarySlam",
+   "duration": 0.8666666666666667,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3038,
+   "name": "Risk of Rain 2 FSArmature|SwatAwayWindup",
+   "duration": 0.1,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 3039,
+   "name": "Risk of Rain 2 FSArmature|LunarGazeJumpOut",
+   "duration": 1.1666666666666667,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 3040,
+   "name": "Risk of Rain 2 FSArmature|LunarGazeJumpIn",
+   "duration": 1.4,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 3041,
+   "name": "Risk of Rain 2 FSArmature|SwatAwaySwing",
+   "duration": 1.5333333333333334,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 3042,
+   "name": "Risk of Rain 2 FSArmature|IdleSingle",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 3043,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeDeath1",
+   "duration": 1.0333333333333334,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 3044,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeSpawn1",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 3045,
+   "name": "Risk of Rain 2 FSArmature|SpawnIn",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 3046,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeEnd, Override",
+   "duration": 1.5333333333333334,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 3047,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeStart,Override",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 3048,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeDeath1",
+   "duration": 1.0333333333333334,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 3049,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeSpawn1",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 3050,
+   "name": "Risk of Rain 2 FSArmature|SpawnIn",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3201
+  },
+  {
+   "id": 3051,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeDeath1",
+   "duration": 1.0333333333333334,
+   "loop": false,
+   "request": 3202
+  },
+  {
+   "id": 3052,
+   "name": "Risk of Rain 2 FSArmature|BossPhaseChangeSpawn1",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3203
+  },
+  {
+   "id": 3053,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3054,
+   "name": "Risk of Rain 2 FSArmature|Land + idle",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3204
+  },
+  {
+   "id": 3055,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant3 + idle",
+   "duration": 0.16666666666666666,
+   "loop": false,
+   "request": 3500
+  },
+  {
+   "id": 3056,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant2 + idle",
+   "duration": 0.1,
+   "loop": false,
+   "request": 3501
+  },
+  {
+   "id": 3057,
+   "name": "Risk of Rain 2 FSArmature|FlinchVariant1 + idle",
+   "duration": 0.1,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3058,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike, Additive + idle",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 3502
+  },
+  {
+   "id": 3059,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike, Additive + run",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 3503
+  },
+  {
+   "id": 3060,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeEnd, Override + idle",
+   "duration": 1.5333333333333334,
+   "loop": false,
+   "request": 3504
+  },
+  {
+   "id": 3061,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeEnd, Override + run",
+   "duration": 1.5333333333333334,
+   "loop": false,
+   "request": 20000
+  },
+  {
+   "id": 3062,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazePitch, Additive + idle",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20001
+  },
+  {
+   "id": 3063,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazePitch, Additive + run",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20003
+  },
+  {
+   "id": 3064,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeLoop, Additive + idle",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20004
+  },
+  {
+   "id": 3065,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeLoop, Additive + run",
+   "duration": 1.0,
+   "loop": false,
+   "request": 3000
+  },
+  {
+   "id": 3066,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeStart,Override + idle",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 3001
+  },
+  {
+   "id": 3067,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeStart,Override + run",
+   "duration": 1.5666666666666667,
+   "loop": false,
+   "request": 3002
+  },
+  {
+   "id": 3068,
+   "name": "Risk of Rain 2 Idle hold (FissureSlamWindup)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3069,
+   "name": "Risk of Rain 2 FSArmature|BossLunarSpike,Fullbody (x1.08 TaintedOffering)",
+   "duration": 1.8000000000000003,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3070,
+   "name": "Risk of Rain 2 FSArmature|BossLunarRain (x1.26 LunarRain)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3071,
+   "name": "Risk of Rain 2 Idle hold (SwatAwayPlayersWindup)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3072,
+   "name": "Risk of Rain 2 FSArmature|SwatAwayWindup (x18.50 SwatAwayPlayersSlam)",
+   "duration": 1.85,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3073,
+   "name": "Risk of Rain 2 FSArmature|BossLunarGazeLoop, Additive (loop for 9s)",
+   "duration": 9.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3074,
+   "name": "Risk of Rain 2 FSArmature|LunarGazeJumpIn (x1.07 LunarGazeExitLeap)",
+   "duration": 1.4999999999999998,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3075,
+   "name": "Risk of Rain 2 FSArmature|BossPrimaryDevastator (x0.80 PrimeDevastator)",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3076,
+   "name": "Risk of Rain 2 FSArmature|BossWalkForward1 (forward x1.0, root motion 4.93 m/s)",
+   "duration": 1.1375660923633224,
+   "loop": true,
+   "request": 20027
+  },
+  {
+   "id": 3077,
+   "name": "Risk of Rain 2 FSArmature|SprintForward (forward x1.0 sprint, root motion 7.14 m/s)",
+   "duration": 0.9852216601959004,
+   "loop": false,
+   "request": 20028
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+  "id": "hd2.incineration_trooper",
+  "display_name": "Incineration Corps Trooper",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6823",
+    "npc_param": 66823000,
+    "think_param": 66823000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Incineration Corps Trooper",
+  "test_arena": {
+    "spawn_distance_m": 18.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/cha_conscript/cha_conscript_ivory_legion",
+    "entity": "content/fac_cyborgs/cha_conscript/cha_conscript_ivory_legion",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 400,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 2.2,
+    "role": "enemy",
+    "weight": 2,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton light infantry: present on every difficulty from Trivial (1) up; the most common bot",
+    "basis": "100 HP Incineration Corps Trooper: SMG + incendiary grenades (100 HP). Rated from the Trooper (2.0) +0.2. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Incineration_Corps"
+    ],
+    "research_date": "2026-11-08"
+  },
+  "notes": "HELLDIVERS 2 Incineration Corps Trooper: the game's own model, baked LUT material and clips (35); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

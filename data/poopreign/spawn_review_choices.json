@@ -1,0 +1,808 @@
+{
+ "schema": 1,
+ "status": "owner_review_not_installed",
+ "choices": {
+  "Group placements": {
+   "poi_group.forest_guardians": {
+    "Your POI types": "suggested",
+    "Your notes": "idk why sif is mentioned that makes no sense"
+   },
+   "poi_group.ashina_forces": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.corpulent_horrors": {
+    "Your POI types": "suggested add cathedral",
+    "Your notes": ""
+   },
+   "poi_group.royal_court": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.crypt_spectres": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.darkroot_basin": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "poi_group.deep_cult": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.fiery_demons": {
+    "Your POI types": "",
+    "Your notes": "not sure what the hell this grouping is. Split it between the ror2 enemies and demon ruins enemies please. Make it so that the demon ruins enemies can either have demon firesage or the demon ruins encounter I made to be the boss. The ror2 group should have elder lemurian as the boss."
+   },
+   "poi_group.minecraft.end": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.fallen_knights": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.frozen_court": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.valheim.plains": {
+    "Your POI types": " suggested add Open field / roaming",
+    "Your notes": ""
+   },
+   "poi_group.construct_ruins": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.hollow_settlement": {
+    "Your POI types": "suggested add cathedral",
+    "Your notes": ""
+   },
+   "poi_group.minecraft.settlement": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.minecraft.overworld": {
+    "Your POI types": "suggested add Open field / roaming",
+    "Your notes": ""
+   },
+   "poi_group.ror2_fire": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "poi_group.petrichor_elders": {
+    "Your POI types": "Major ruins",
+    "Your notes": ""
+   },
+   "poi_group.petrichor_swarms": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "poi_group.sens_fortress": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "poi_group.swamp_horde": {
+    "Your POI types": "suggested add Cathedral / great church",
+    "Your notes": ""
+   },
+   "poi_group.twisted_woodland": {
+    "Your POI types": "Cathedral / great church, Major Ruins, Village, fort/small castle",
+    "Your notes": ""
+   },
+   "poi_group.undead_garrison": {
+    "Your POI types": "suggested",
+    "Your notes": ""
+   },
+   "castle.minecraft_mansion": {
+    "Your POI types": "",
+    "Your notes": "not sure why pontiff is mentioned here. Also evokers need to be considered to be difficult enemies and therefore only replace the trolls/strong crucible night spots."
+   },
+   "castle.ashina": {
+    "Your POI types": "",
+    "Your notes": "idk why pontiff is mentioned."
+   },
+   "castle.royal_court": {
+    "Your POI types": "",
+    "Your notes": "instead of pontiff I think aldritch would work here"
+   },
+   "castle.frozen_court": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "castle.fallen_knights": {
+    "Your POI types": "",
+    "Your notes": "I think that maybe use dragonslayer armour here."
+   }
+  },
+  "Vanilla setups": {
+   "vanilla.poi.2010.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2030.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2040.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2060.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2080.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2090.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2100.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2110.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2120.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2130.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2140.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.2150.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3000.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3000.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3030.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3030.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3200.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3200.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3210.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3210.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3210.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3220.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3220.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3400.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3400.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3400.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3400.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3410.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3410.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3410.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3410.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3410.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3420.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3430.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3790.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3800.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3800.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3810.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.3810.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.5": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.6": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.7": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.8": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4000.9": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.5": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.7": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4090.8": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4100.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4101.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4101.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4130.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4300.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4300.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4301.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4301.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4302.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4340.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4340.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4341.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4341.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4350.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4401.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4500.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4501.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4650.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4650.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4650.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4650.5": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4660.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4660.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4660.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4660.5": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4660.6": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4670.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4670.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4670.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4670.3": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4670.4": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4680.0": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4680.1": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.poi.4680.2": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4600_trolls_knights_and_soldiers": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4601_large_dogs_and_crows": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4602_ants": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4603_fingercreepers": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4604_dragons": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4605_guardian_golems": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.horde.4606_royal_riders": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.castle.4941": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.castle.4942": {
+    "Your POI types": "",
+    "Your notes": ""
+   },
+   "vanilla.castle.4943": {
+    "Your POI types": "",
+    "Your notes": ""
+   }
+  },
+  "Night approaches": {
+   "curated.night1.boreal_outriders": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.corrupted_monk": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.depths_of_izalith": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.ender_dragon": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.headless_ape_duo": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.irithyll_s_rulers": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.looking_glass_knight": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.margit_the_fell_omen_vanilla_nightreign": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.moder": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.moonlight_and_lightning": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.nergigante": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.ornstein_and_smough": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.parish_and_abyss": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.rathalos": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.rellana_twin_moon_knight": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.ruin_sentinel_yahim": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.sanctuary_guardians": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.smelter_demon": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.vaal_hazak": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night1.witch_and_dragon": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.archives_of_anor_londo": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.bayle_the_dread": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.beast_clergyman": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.darkeater_midir": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.demon_prince_demon_in_pain_demon_from_below": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.dragonlord_placidusax": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.fatalis": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.fathers_and_watchers": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.godfrey_first_elden_lord": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.granny": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.isshin_the_sword_saint": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.king_of_the_storm_nameless_king": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.lorian_elder_prince": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.malenia_blade_of_miquella": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.messmer_the_impaler": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.midra_lord_of_frenzied_flame": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.mithrix_king_of_nothing": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.promised_consort_radahn": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.radagon_of_the_golden_order": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.sir_alonne": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.sister_friede": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.slave_knight_gael": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.soul_of_cinder": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.the_four_kings": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.the_last_flame_and_the_abyss": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.voidling": {
+    "Your decision": "Accept proposal",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.wither": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   },
+   "curated.night2.xeno_jiiva": {
+    "Your decision": "",
+    "Your enemy lineup": "",
+    "Your total": "",
+    "Your notes": ""
+   }
+  }
+ }
+}

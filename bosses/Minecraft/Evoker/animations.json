@@ -1,0 +1,74 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 0.6,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft Flee",
+   "duration": 0.4666666666666667,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3004,
+   "name": "Minecraft Cast",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3040,
+   "name": "Minecraft IdleHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3041,
+   "name": "Minecraft WalkHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3042,
+   "name": "Minecraft FleeHurt",
+   "duration": 0.4666666666666667,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3043,
+   "name": "Minecraft CastHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20013
+  }
+ ]
+}

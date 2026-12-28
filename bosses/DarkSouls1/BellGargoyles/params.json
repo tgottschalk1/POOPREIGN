@@ -1,0 +1,29 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Bell Gargoyles",
+  "npc_id": 53500000,
+  "think_id": 53500000,
+  "donor_think": 46000000,
+  "behavior_variation": 53500,
+  "atk_base": 5350000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1800,
+  "poise": 70,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "53500": {
+      "id": 95350000,
+      "donor_bullet": 10700000,
+      "attack_id": 95350000,
+      "donor_attack": 4600350
+    },
+    "53501": {
+      "id": 95350100,
+      "donor_bullet": 10700000,
+      "attack_id": 95350100,
+      "donor_attack": 4600350
+    }
+  }
+}

@@ -1,0 +1,5 @@
+{
+ "comment": "Imports whose registry status in data/enemies.json is still PARTIAL (melee subset seen in the lab in October, no full certificate) and that the addon uses all the same: the owner wants every enemy and boss to appear in a run (2026-12-26). Read by tools/daybreak/encounters_stream.py and build_addon.py. minecraft.impact and minecraft.impact_ror2 are invisible hosts for hit effects, not enemies, and stay out.",
+ "status": "IMPLEMENTED_PENDING_USER_TEST",
+ "ids": ["ds1.artorias", "ds1.bell_gargoyles", "ds1.black_knight_sword", "ds1.butcher", "ds1.demon_firesage", "ds1.engorged_zombie", "ds1.gwyn", "ds1.infested_barbarian_club", "ds1.iron_golem", "ds1.ornstein", "ds1.sentinel", "ds1.sif", "ds1.smough", "ds1.stray_demon"]
+}

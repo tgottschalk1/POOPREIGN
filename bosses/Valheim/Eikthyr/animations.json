@@ -1,0 +1,130 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Idle",
+   "duration": 5.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Walk",
+   "duration": 1.2666666666666666,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Turn Left",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Turn Right",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Run",
+   "duration": 0.8333333333333334,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Jump",
+   "duration": 1.1,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3006,
+   "name": "Valheim DSwimming Idle",
+   "duration": 1.5333333333333334,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3007,
+   "name": "Valheim DSwimming",
+   "duration": 1.0666666666666667,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3008,
+   "name": "Valheim AntlerAttack1",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3009,
+   "name": "Valheim HeadBut",
+   "duration": 2.8,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3010,
+   "name": "Valheim DGetHit Front L",
+   "duration": 2.033333333333333,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3011,
+   "name": "Valheim DAttackFrontLegs",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3012,
+   "name": "Valheim Spawn",
+   "duration": 2.5,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Sleep",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20020
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Thunderclap",
+   "duration": 4.466666666666667,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3015,
+   "name": "Valheim Loco Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3016,
+   "name": "Valheim Loco Run",
+   "duration": 0.6666666666666666,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3017,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

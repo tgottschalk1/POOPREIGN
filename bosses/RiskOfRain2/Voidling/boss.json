@@ -1,0 +1,88 @@
+{
+  "id": "ror2.voidraidcrab",
+  "display_name": "Voidling",
+  "source_game": "Risk of Rain 2",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8350",
+    "npc_param": 68350000,
+    "think_param": 68350000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Voidling",
+  "test_arena": {
+    "spawn_distance_m": 25.2
+  },
+  "source": {
+    "body": "MiniVoidRaidCrabBodyPhase1",
+    "master": "MiniVoidRaidCrabMasterPhase1",
+    "bundles": [
+      "voidraidcrab"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "stance",
+    "hp": 12400,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "beam",
+        "damage": 72
+      },
+      {
+        "judge": 102,
+        "kind": "bullet",
+        "damage": 36,
+        "projectile": null,
+        "speed": 256.0,
+        "blast": 6.0
+      },
+      {
+        "judge": 103,
+        "kind": "projectile",
+        "damage": 72,
+        "projectile": "VoidRaidCrabMultiBeamDotZone",
+        "speed": 25.6,
+        "blast": null
+      },
+      {
+        "judge": 104,
+        "kind": "projectile",
+        "damage": 11,
+        "projectile": "VoidRaidCrabMissileProjectile",
+        "speed": 44.8,
+        "blast": null
+      },
+      {
+        "judge": 105,
+        "kind": "blast",
+        "damage": 54
+      },
+      {
+        "judge": 106,
+        "kind": "blast",
+        "damage": 18
+      },
+      {
+        "judge": 107,
+        "kind": "blast",
+        "damage": 108
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/97 clips; RoR2 BaseAI port over 9 skill drivers and 6 skills; RoR2 effects drawn by the Boss Lab; height 12.00 m. Gameplay testing by user pending.",
+  "intro": [
+    3003
+  ]
+}

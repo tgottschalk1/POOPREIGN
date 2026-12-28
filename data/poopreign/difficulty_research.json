@@ -1,0 +1,1711 @@
+{
+  "schema": 1,
+  "researched": "2026-11-01",
+  "methodology": {
+    "formula": "rating = clamp(progression_rating + challenge_adjustment, 1, 10)",
+    "priority": "Source progression primary; ordinary opinion/mechanics adjustments usually limited to +/-1.5; weak-gimmick exceptions explicitly named.",
+    "interpretation": "All numeric ratings and deltas are this mod's design judgments, not published wiki ratings or survey averages.",
+    "community": "Convenience samples and personal opinions; no population-level consensus implied. Exclude runbacks, cheese, edition mismatches and elite/modded variants where they do not transfer.",
+    "coverage": "Area-context references are not individual enemy audits. Unresolved numeric identities remain provisional. Individual source checks do not verify Nightreign combat.",
+    "ror2": "Earliest route and typical stage are separate; director stage conditions are map-specific. No universal spawn-minute claim; current online DLC pools are not assumed identical to the owner's install."
+  },
+  "sources": {
+    "ds1_areas": {
+      "game": "Dark Souls 1",
+      "type": "progression",
+      "title": "Wikidot: connected areas and bosses",
+      "url": "https://darksouls.wikidot.com/areas",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Area connections and boss locations; flexible routes are not a strict numeric order."
+    },
+    "ds1_bosses": {
+      "game": "Dark Souls 1",
+      "type": "progression",
+      "title": "Wikidot: bosses",
+      "url": "https://darksouls.wikidot.com/bosses",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Boss locations and required/optional status."
+    },
+    "ds1_black_knight": {
+      "game": "Dark Souls 1",
+      "type": "mechanics",
+      "title": "Wikidot: Black Knight",
+      "url": "https://darksouls.wikidot.com/black-knight",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Early Burg placement is dangerous despite early access; later rows have different HP."
+    },
+    "ds1_stray": {
+      "game": "Dark Souls 1",
+      "type": "progression",
+      "title": "Wikidot: Stray Demon",
+      "url": "https://darksouls.wikidot.com/stray-demon",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Return visit to the Asylum, not Sen's Fortress."
+    },
+    "ds1_parry": {
+      "game": "Dark Souls 1",
+      "type": "mechanics",
+      "title": "Wikidot: parry",
+      "url": "https://darksouls.wikidot.com/parry",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Gwyn can be parried in DS1; that source advantage is not assumed to transfer to Nightreign."
+    },
+    "ds1_opinion": {
+      "game": "Dark Souls 1",
+      "type": "community_opinion",
+      "title": "Players compare boss difficulty",
+      "url": "https://www.reddit.com/r/darksouls/comments/1cbt5mw/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Discussion, not a representative survey. Manus/Artorias/O&S and parry-dependent Gwyn illustrate build dependence."
+    },
+    "ds2_areas": {
+      "game": "Dark Souls II",
+      "type": "progression",
+      "title": "Wikidot: areas",
+      "url": "https://darksouls2.wikidot.com/areas",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Branching route connections; Forest/Bastille versus Drangleic and DLC."
+    },
+    "ds2_bosses": {
+      "game": "Dark Souls II",
+      "type": "progression",
+      "title": "Wikidot: bosses and locations",
+      "url": "https://darksouls2.wikidot.com/bosses",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Boss location and optional status; companions are not extra independent bosses."
+    },
+    "ds2_opinion": {
+      "game": "Dark Souls II",
+      "type": "community_survey",
+      "title": "DS2 boss difficulty ranking results",
+      "url": "https://www.reddit.com/r/DarkSouls2/comments/hu0xbt/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "User-posted ranking: Covetous last, Last Giant near bottom, Darklurker/Lud and Zallen/Sir Alonne near top. Sample methodology not established."
+    },
+    "ds2_smelter": {
+      "game": "Dark Souls II",
+      "type": "progression",
+      "title": "Wikidot: Iron Keep",
+      "url": "https://darksouls2.wikidot.com/iron-keep",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Red Smelter Demon belongs to Iron Keep; blue variant is a different DLC encounter."
+    },
+    "ds3_route": {
+      "game": "Dark Souls III",
+      "type": "progression",
+      "title": "GamesRadar: boss guide",
+      "url": "https://www.gamesradar.com/dark-souls-3-boss-guide-walkthrough/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Base-game sequence and optional bosses; guide order is context, not a difficulty score."
+    },
+    "ds3_mimic": {
+      "game": "Dark Souls III",
+      "type": "progression",
+      "title": "Neoseeker: High Wall walkthrough",
+      "url": "https://www.neoseeker.com/dark-souls-iii/walkthrough/High_Wall_of_Lothric",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "The High Wall already has a Mimic. Its initial 7.5 late-game classification was wrong."
+    },
+    "ds3_ariandel": {
+      "game": "Dark Souls III",
+      "type": "progression",
+      "title": "Ashes of Ariandel content",
+      "url": "https://darksouls.fandom.com/wiki/Ashes_of_Ariandel",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Corvian Knights belong to this expansion, not the Grand Archives."
+    },
+    "ds3_opinion": {
+      "game": "Dark Souls III",
+      "type": "community_opinion",
+      "title": "Hardest DS3 boss discussion/poll",
+      "url": "https://www.reddit.com/r/darksouls3/comments/1uy2z2r/hardest_ds3_boss/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Comments favor Friede/Midir but disagree over Gael and builds. Poll totals not available in fetched text; no invented percentages."
+    },
+    "sekiro_route": {
+      "game": "Sekiro",
+      "type": "progression_and_guide",
+      "title": "PowerPyx: chronological boss guide",
+      "url": "https://www.powerpyx.com/sekiro-shadows-die-twice-boss-guide-all-bosses/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Route-dependent chronology, illusion versus True Monk, and encounter mechanics. Old stealth/cheese advice is not assumed current or portable."
+    },
+    "mist_noble": {
+      "game": "Sekiro",
+      "type": "mechanics",
+      "title": "Gamepressure: Mist Noble",
+      "url": "https://www.gamepressure.com/sekiro-shadows-die-twice/mist-noble/zfc0ff",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "A mechanically weak encounter despite its Hidden Forest location; allows a documented exception to progression."
+    },
+    "sekiro_opinion": {
+      "game": "Sekiro",
+      "type": "community_opinion",
+      "title": "Hardest bosses excluding Isshin and Demon of Hatred",
+      "url": "https://www.reddit.com/r/Sekiro/comments/1axmin1/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Discussion contains deliberate Mist Noble jokes. Jokes are not difficulty evidence; ordinary opinions are build/skill dependent."
+    },
+    "bb_world": {
+      "game": "Bloodborne",
+      "type": "progression",
+      "title": "Bloodborne Wiki: world and progression",
+      "url": "https://www.bloodborne-wiki.com/p/world.html",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "World progression context; does not imply that late access makes every boss equally difficult."
+    },
+    "bb_bosses": {
+      "game": "Bloodborne",
+      "type": "progression",
+      "title": "Bloodborne Wiki: boss index",
+      "url": "https://www.bloodborne-wiki.com/p/bosses.html",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Base-game and DLC encounter context. Bloodborne remains planned, not enabled by these ratings."
+    },
+    "bb_logarius": {
+      "game": "Bloodborne",
+      "type": "progression",
+      "title": "Bloodborne Wiki: Martyr Logarius",
+      "url": "https://www.bloodborne-wiki.com/2015/03/martyr-logarius.html",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Cainhurst optional branch."
+    },
+    "bb_ludwig": {
+      "game": "Bloodborne",
+      "type": "mechanics",
+      "title": "Bloodborne Wiki: Ludwig",
+      "url": "https://www.bloodborne-wiki.com/2015/10/ludwig.html",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "DLC boss with Accursed/Holy Blade phases."
+    },
+    "bb_orphan": {
+      "game": "Bloodborne",
+      "type": "progression",
+      "title": "Bloodborne Wiki: Orphan of Kos",
+      "url": "https://www.bloodborne-wiki.com/2015/11/orphan-of-kos.html",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Fishing Hamlet finale."
+    },
+    "bb_maria": {
+      "game": "Bloodborne",
+      "type": "progression",
+      "title": "Bloodborne Wiki: Lady Maria",
+      "url": "https://www.bloodborne-wiki.com/2015/11/lady-maria-of-astral-clocktower.html",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Astral Clocktower in The Old Hunters."
+    },
+    "bb_opinion": {
+      "game": "Bloodborne",
+      "type": "community_survey",
+      "title": "Bloodborne boss survey: hardest/easiest sections",
+      "url": "https://www.reddit.com/r/bloodborne/comments/gzam2a/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Use HARDEST/EASIEST sections, not favorites: Orphan leads hardest; Ludwig and Logarius also draw votes. Convenience sample; favorite votes are not difficulty votes."
+    },
+    "ror2_director": {
+      "game": "Risk of Rain 2",
+      "type": "spawn_data",
+      "title": "Wiki.gg: director spawn-card table",
+      "url": "https://riskofrain2.wiki.gg/wiki/Director",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Indexed spawn categories, credit costs, stage conditions and environments. Direct page access returned 403; only visible indexed excerpts were used. Do not turn stage conditions into a fixed minute."
+    },
+    "ror2_older_director": {
+      "game": "Risk of Rain 2",
+      "type": "spawn_data",
+      "title": "Fandom: earlier director table",
+      "url": "https://riskofrain2.fandom.com/wiki/Directors",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Cross-check older base/SotV pools against newer wiki.gg expansion pools; differences are version/scope caveats."
+    },
+    "ror2_greater": {
+      "game": "Risk of Rain 2",
+      "type": "mechanics",
+      "title": "Wiki.gg: Greater Wisp",
+      "url": "https://riskofrain2.wiki.gg/wiki/Greater_Wisp",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "High credit cost; not inherently a Stage 2 unlock."
+    },
+    "ror2_early_wisp": {
+      "game": "Risk of Rain 2",
+      "type": "community_observation",
+      "title": "Greater Wisp on Stage 1 reports",
+      "url": "https://www.reddit.com/r/riskofrain/comments/1mzsagi/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Players report rare Stage 1 appearances, consistent with expensive cards rather than an absolute Stage 2 gate."
+    },
+    "ror2_templar": {
+      "game": "Risk of Rain 2",
+      "type": "mechanics",
+      "title": "Wiki.gg: Clay Templar",
+      "url": "https://riskofrain2.wiki.gg/wiki/Clay_Templar",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Dangerous sustained fire, but interruptible and sensitive to cover; high cost is not a universal Stage 4 lock."
+    },
+    "ror2_opinion": {
+      "game": "Risk of Rain 2",
+      "type": "community_opinion",
+      "title": "Immediate enemy threat discussion",
+      "url": "https://www.reddit.com/r/riskofrain/comments/12yba15/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Elder Lemurians and Templars attract threat reports. Exclude elite/item modifiers when rating ordinary imports."
+    },
+    "ror2_counterpoint": {
+      "game": "Risk of Rain 2",
+      "type": "community_opinion",
+      "title": "Players disagree about enemy threat tiers",
+      "url": "https://www.reddit.com/r/riskofrain/comments/1ege7mn/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Counterexamples note Templar cover/counterplay and survivor dependence; no universal danger ranking."
+    },
+    "ror2_queen": {
+      "game": "Risk of Rain 2",
+      "type": "mechanics",
+      "title": "Wiki.gg: Beetle Queen",
+      "url": "https://riskofrain2.wiki.gg/wiki/Beetle_Queen",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Can summon Beetle Guards, allowing early summoned appearances distinct from director appearances."
+    },
+    "ror2_void_seed": {
+      "game": "Risk of Rain 2",
+      "type": "spawn_data",
+      "title": "Wiki.gg: Void Seed",
+      "url": "https://riskofrain2.wiki.gg/wiki/Seed",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Optional Void Seed context is not a fixed numbered normal stage."
+    },
+    "valheim_bosses": {
+      "game": "Valheim",
+      "type": "progression_and_guide",
+      "title": "Valheim Wiki: boss strategies",
+      "url": "https://valheim.fandom.com/wiki/Boss_strategies",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "First four biome bosses are Eikthyr, Elder, Bonemass, Moder. Preparation and resistance matter."
+    },
+    "valheim_creatures": {
+      "game": "Valheim",
+      "type": "progression",
+      "title": "Valheim Wiki: creatures by biome",
+      "url": "https://valheim.fandom.com/wiki/Creatures",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Black Forest roster includes skeletons, ghosts, rancid remains, greydwarfs and trolls."
+    },
+    "valheim_squito": {
+      "game": "Valheim",
+      "type": "mechanics",
+      "title": "Valheim Wiki: Deathsquito",
+      "url": "https://valheim.fandom.com/wiki/Deathsquito",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Plains creature; high burst and low health."
+    },
+    "valheim_plains": {
+      "game": "Valheim",
+      "type": "mechanics",
+      "title": "Windows Central: Plains enemies",
+      "url": "https://www.windowscentral.com/valheim-plains-guide",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Fuling/Deathsquito context and shield counterplay."
+    },
+    "valheim_opinion": {
+      "game": "Valheim",
+      "type": "community_opinion",
+      "title": "What was your hardest boss?",
+      "url": "https://www.reddit.com/r/valheim/comments/w47a0r/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Bonemass experiences depend heavily on preparation. Ignore modded/starred bosses and accidental double summons."
+    },
+    "valheim_squito_opinion": {
+      "game": "Valheim",
+      "type": "community_opinion",
+      "title": "Deathsquito counterplay discussion",
+      "url": "https://www.reddit.com/r/valheim/comments/1g8ckqa/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Some players find them lethal, others easy to block; avoid treating surprise deaths as universal duel difficulty."
+    },
+    "mc_evoker": {
+      "game": "Minecraft",
+      "type": "official_mechanics",
+      "title": "Mojang: Meet the Evoker",
+      "url": "https://www.minecraft.net/en-us/article/meet-evoker",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Mansion spellcaster, fangs, summoned wall-passing Vexes; source description supports a rarity/threat distinction."
+    },
+    "mc_vex": {
+      "game": "Minecraft",
+      "type": "official_mechanics",
+      "title": "Mojang: Meet the Vex",
+      "url": "https://www.minecraft.net/en-us/article/meet-vex",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Summoned flying harassment with deliberate limitations."
+    },
+    "mc_raid": {
+      "game": "Minecraft",
+      "type": "spawn_data",
+      "title": "Minecraft Wiki: raids",
+      "url": "https://minecraft.wiki/w/Raid",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Raid waves and difficulty-dependent composition; a ravager is not exclusively a final-wave mob."
+    },
+    "mc_wither": {
+      "game": "Minecraft",
+      "type": "official_mechanics",
+      "title": "Mojang: Meet the Wither",
+      "url": "https://www.minecraft.net/en-us/article/meet-wither",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Deliberately summoned boss; owner requests a high rating."
+    },
+    "mc_edition": {
+      "game": "Minecraft",
+      "type": "community_opinion",
+      "title": "Java versus Bedrock Wither discussion",
+      "url": "https://www.reddit.com/r/Minecraft/comments/1e4h7f3/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Edition matters: do not import Bedrock-only boss difficulty claims into a Java-derived roster."
+    },
+    "er_route": {
+      "game": "Elden Ring",
+      "type": "progression",
+      "title": "Eldenpedia: recommended level by location",
+      "url": "https://eldenring.wiki.gg/wiki/Recommended_Level_by_Location",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Region scaling/level context only; individual native model variants still need placement evidence."
+    },
+    "er_fire_monk": {
+      "game": "Elden Ring",
+      "type": "progression",
+      "title": "Fire Monk locations",
+      "url": "https://eldenring.fandom.com/wiki/Fire_Monk",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Fire Monks already occur in Liurnia, not only Mountaintops."
+    },
+    "er_zamor": {
+      "game": "Elden Ring",
+      "type": "progression",
+      "title": "Ancient Hero of Zamor locations",
+      "url": "https://eldenring.fandom.com/wiki/Ancient_Hero_of_Zamor",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Weeping Evergaol is an early optional variant; later Zamor enemies must not be conflated."
+    },
+    "er_opinion": {
+      "game": "Elden Ring",
+      "type": "community_opinion",
+      "title": "Malenia versus Consort Radahn discussion",
+      "url": "https://www.reddit.com/r/Eldenring/comments/1frp1km/",
+      "accessed": "2026-11-01",
+      "access": "page",
+      "notes": "Opposing build/patch-dependent views support keeping both top-tier, not declaring a universal winner."
+    },
+    "er_opinion_counter": {
+      "game": "Elden Ring",
+      "type": "community_opinion",
+      "title": "Post-nerf Consort Radahn versus Malenia",
+      "url": "https://www.reddit.com/r/Eldenring/comments/1rggnp8/is_consort_radahn_really_harder_than_malenia/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Patch state and builds change experiences; rankings remain subjective."
+    },
+    "er_maliketh_opinion": {
+      "game": "Elden Ring",
+      "type": "community_opinion",
+      "title": "Players name their hardest boss",
+      "url": "https://www.reddit.com/r/eldenringdiscussion/comments/1wwx841/which_boss_was_the_hardest_to_you/",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Includes Maliketh difficulty reports, alongside differing Messmer/Consort experiences."
+    },
+    "ror2_wisp": {
+      "game": "Risk of Rain 2",
+      "type": "spawn_data",
+      "title": "Wiki.gg: Lesser Wisp",
+      "url": "https://riskofrain2.wiki.gg/wiki/Lesser_Wisp",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "Director cost 10 in the viewed indexed entry."
+    },
+    "ror2_meridian": {
+      "game": "Risk of Rain 2",
+      "type": "progression",
+      "title": "Wiki.gg: environments and Prime Meridian",
+      "url": "https://riskofrain2.wiki.gg/wiki/Stage_4",
+      "accessed": "2026-11-01",
+      "access": "search_excerpt",
+      "notes": "False Son belongs to the Path of the Colossus finale; numerical expedition stage depends on how the route is entered."
+    }
+  },
+  "coverage": {
+    "individual_or_encounter": 92,
+    "area_context": 517,
+    "identity_unresolved": 53,
+    "owner_override": 2
+  },
+  "changes": [
+    {
+      "id": "bloodborne.blood_starved_beast",
+      "name": "Blood-starved Beast",
+      "before": 3.5,
+      "after": 4.0,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 0.5,
+      "note": "Early optional Old Yharnam fight; modest pressure adjustment.",
+      "source_refs": [
+        "bb_bosses",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.father_gascoigne",
+      "name": "Father Gascoigne",
+      "before": 2,
+      "after": 3,
+      "progression_rating": 2,
+      "challenge_adjustment": 1,
+      "note": "Opening mandatory boss; stronger combat pressure than Cleric Beast despite similar source position.",
+      "source_refs": [
+        "bb_bosses",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.gehrman",
+      "name": "Gehrman, the First Hunter",
+      "before": 10,
+      "after": 9.25,
+      "progression_rating": 10,
+      "challenge_adjustment": -0.75,
+      "note": "Finale access retained; not assigned the same combat ceiling as Orphan automatically.",
+      "source_refs": [
+        "bb_bosses",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.lady_maria",
+      "name": "Lady Maria of the Astral Clocktower",
+      "before": 9,
+      "after": 8.75,
+      "progression_rating": 9,
+      "challenge_adjustment": -0.25,
+      "note": "DLC progression stays high; popularity is not a reason to inflate difficulty.",
+      "source_refs": [
+        "bb_maria",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.ludwig",
+      "name": "Ludwig, the Accursed / Holy Blade",
+      "before": 9,
+      "after": 9.75,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.75,
+      "note": "Late-intended DLC entry boss with strong reported challenge.",
+      "source_refs": [
+        "bb_ludwig",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.martyr_logarius",
+      "name": "Martyr Logarius",
+      "before": 7,
+      "after": 7.75,
+      "progression_rating": 7,
+      "challenge_adjustment": 0.75,
+      "note": "Cainhurst optional encounter; community survey supplies supplemental challenge evidence.",
+      "source_refs": [
+        "bb_logarius",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "bloodborne.orphan_of_kos",
+      "name": "Orphan of Kos",
+      "before": 10,
+      "after": 10,
+      "progression_rating": 10,
+      "challenge_adjustment": 0,
+      "note": "DLC finale; community survey supports keeping the ceiling tier.",
+      "source_refs": [
+        "bb_orphan",
+        "bb_opinion"
+      ]
+    },
+    {
+      "id": "ds1.artorias",
+      "name": "Artorias",
+      "before": 9,
+      "after": 9.5,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.5,
+      "note": "Late DLC challenge; community difficulty is supplemental.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.asylum_demon",
+      "name": "Asylum Demon",
+      "before": 1,
+      "after": 1.5,
+      "progression_rating": 1,
+      "challenge_adjustment": 0.5,
+      "note": "Opening boss; tutorial position does not make it ordinary hollow fodder.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_areas"
+      ]
+    },
+    {
+      "id": "ds1.black_knight_sword",
+      "name": "Black Knight (Sword)",
+      "before": 2.5,
+      "after": 3.5,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 1,
+      "note": "Optional early Burg elite; avoid rating it like the surrounding hollows.",
+      "source_refs": [
+        "ds1_black_knight"
+      ]
+    },
+    {
+      "id": "ds1.capra_demon",
+      "name": "Capra Demon",
+      "before": 3.5,
+      "after": 4.0,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 0.5,
+      "note": "Early boss with a difficult source encounter context; only a modest portable adjustment.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.gwyn",
+      "name": "Gwyn",
+      "before": 10,
+      "after": 9.25,
+      "progression_rating": 10,
+      "challenge_adjustment": -0.75,
+      "note": "Finale progression retained; modest conditional adjustment rather than automatically hardest.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_parry",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.manus",
+      "name": "Manus",
+      "before": 10,
+      "after": 10,
+      "progression_rating": 10,
+      "challenge_adjustment": 0,
+      "note": "DLC finale; already at scale ceiling.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.ornstein",
+      "name": "Ornstein",
+      "before": 6.5,
+      "after": 7.0,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.5,
+      "note": "Anor Londo milestone; modest individual pressure adjustment.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.smough",
+      "name": "Smough",
+      "before": 6.5,
+      "after": 6.5,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0,
+      "note": "Anor Londo milestone; retain source progression for the individual body.",
+      "source_refs": [
+        "ds1_bosses",
+        "ds1_opinion"
+      ]
+    },
+    {
+      "id": "ds1.stray_demon",
+      "name": "Stray Demon",
+      "before": 5.5,
+      "after": 5.5,
+      "progression_rating": 5.5,
+      "challenge_adjustment": 0,
+      "note": "Correct area label without inventing a mandatory return time.",
+      "source_refs": [
+        "ds1_stray",
+        "ds1_areas"
+      ]
+    },
+    {
+      "id": "ds2.burntivoryking",
+      "name": "Burnt Ivory King",
+      "before": 10,
+      "after": 9.5,
+      "progression_rating": 10,
+      "challenge_adjustment": -0.5,
+      "note": "DLC finale remains high without claiming it is universally hardest.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.covetousdemon",
+      "name": "Covetous Demon",
+      "before": 5,
+      "after": 3.5,
+      "progression_rating": 5,
+      "challenge_adjustment": -1.5,
+      "note": "Mid-route location, unusually low combat challenge.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.darklurker",
+      "name": "Darklurker",
+      "before": 9,
+      "after": 9.5,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.5,
+      "note": "Late optional covenant encounter; group mechanics contribute.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.darklurkerclone",
+      "name": "Darklurker (clone)",
+      "before": 9,
+      "after": 9.5,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.5,
+      "note": "Late optional covenant encounter; group mechanics contribute.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.demonofsong",
+      "name": "Demon of Song",
+      "before": 7.5,
+      "after": 6.5,
+      "progression_rating": 7.5,
+      "challenge_adjustment": -1,
+      "note": "Late access does not imply top-tier duel pressure.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.giantlord",
+      "name": "Giant Lord",
+      "before": 9,
+      "after": 8,
+      "progression_rating": 9,
+      "challenge_adjustment": -1,
+      "note": "Endgame access, but lower reported combat pressure than the hardest optional bosses.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.guardiandragon",
+      "name": "Guardian Dragon",
+      "before": 7.5,
+      "after": 7.0,
+      "progression_rating": 7.5,
+      "challenge_adjustment": -0.5,
+      "note": "Optional counterplay and relatively low reported pressure temper late progression.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.lostsinner",
+      "name": "The Lost Sinner",
+      "before": 4,
+      "after": 4.25,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.25,
+      "note": "Early Great Soul branch; darkness/preparation affects source reports.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.mytha",
+      "name": "Mytha, the Baneful Queen",
+      "before": 5,
+      "after": 5,
+      "progression_rating": 5,
+      "challenge_adjustment": 0,
+      "note": "Earthen Peak route; source poison-arena preparation does not automatically transfer.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_areas"
+      ]
+    },
+    {
+      "id": "ds2.najka",
+      "name": "Scorpioness Najka",
+      "before": 5,
+      "after": 5,
+      "progression_rating": 5,
+      "challenge_adjustment": 0,
+      "note": "Shaded Woods branch, distinct from Earthen Peak.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_areas"
+      ]
+    },
+    {
+      "id": "ds2.pursuer",
+      "name": "The Pursuer",
+      "before": 2.5,
+      "after": 3.5,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 1,
+      "note": "Early encounter with stronger first-playthrough pressure.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.rotten",
+      "name": "The Rotten",
+      "before": 5,
+      "after": 5,
+      "progression_rating": 5,
+      "challenge_adjustment": 0,
+      "note": "Correct the mixed route label while retaining the current milestone rating.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_areas"
+      ]
+    },
+    {
+      "id": "ds2.ruinsentinels",
+      "name": "Ruin Sentinel (Yahim)",
+      "before": 4,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Bastille multi-body difficulty; keep individual increment modest.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.ruinsentinels_b",
+      "name": "Ruin Sentinel (Alessia)",
+      "before": 4,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Bastille multi-body difficulty; keep individual increment modest.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds2.ruinsentinels_c",
+      "name": "Ruin Sentinel (Ricce)",
+      "before": 4,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Bastille multi-body difficulty; keep individual increment modest.",
+      "source_refs": [
+        "ds2_bosses",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "ds3.blackflame_friede",
+      "name": "Blackflame Friede",
+      "before": 9,
+      "after": 9.75,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.75,
+      "note": "Late-intended Ashes of Ariandel encounter; first phase carries its complete encounter rating.",
+      "source_refs": [
+        "ds3_ariandel",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.champion_gundyr",
+      "name": "Champion Gundyr",
+      "before": 7.5,
+      "after": 8.0,
+      "progression_rating": 7.5,
+      "challenge_adjustment": 0.5,
+      "note": "Late optional rematch; more pressure than the tutorial encounter.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.corvian_knight_rapier",
+      "name": "Corvian Knight (rapier)",
+      "before": 9,
+      "after": 9.0,
+      "progression_rating": 8.5,
+      "challenge_adjustment": 0.5,
+      "note": "Correct the source area; late-intended DLC enemy despite flexible entry.",
+      "source_refs": [
+        "ds3_ariandel"
+      ]
+    },
+    {
+      "id": "ds3.corvian_knight_talons",
+      "name": "Corvian Knight (talons)",
+      "before": 9,
+      "after": 9.0,
+      "progression_rating": 8.5,
+      "challenge_adjustment": 0.5,
+      "note": "Correct the source area; late-intended DLC enemy despite flexible entry.",
+      "source_refs": [
+        "ds3_ariandel"
+      ]
+    },
+    {
+      "id": "ds3.crystal_lizard",
+      "name": "Ravenous Crystal Lizard",
+      "before": 1,
+      "after": 2.5,
+      "progression_rating": 1,
+      "challenge_adjustment": 1.5,
+      "note": "Optional opening-area Ravenous Crystal Lizard; combat pressure exceeds ordinary tutorial enemies.",
+      "source_refs": [
+        "ds3_route"
+      ]
+    },
+    {
+      "id": "ds3.father_ariandel",
+      "name": "Father Ariandel",
+      "before": 9,
+      "after": 9.75,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.75,
+      "note": "Late-intended Ashes of Ariandel encounter; first phase carries its complete encounter rating.",
+      "source_refs": [
+        "ds3_ariandel",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.friede_with_ariandel",
+      "name": "Sister Friede",
+      "before": 9,
+      "after": 9.75,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.75,
+      "note": "Late-intended Ashes of Ariandel encounter; first phase carries its complete encounter rating.",
+      "source_refs": [
+        "ds3_ariandel",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.iudex_gundyr",
+      "name": "Iudex Gundyr",
+      "before": 1,
+      "after": 2,
+      "progression_rating": 1,
+      "challenge_adjustment": 1,
+      "note": "Opening boss with a transformation; remains low-tier, above basic opening enemies.",
+      "source_refs": [
+        "ds3_route"
+      ]
+    },
+    {
+      "id": "ds3.mimic",
+      "name": "Mimic",
+      "before": 7.5,
+      "after": 4.0,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 1.5,
+      "note": "Correct first appearance: an optional High Wall elite, not a late Castle-only enemy.",
+      "source_refs": [
+        "ds3_mimic"
+      ]
+    },
+    {
+      "id": "ds3.pontiff_clone",
+      "name": "Pontiff's Phantom",
+      "before": 6.5,
+      "after": 7.25,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.75,
+      "note": "Mid-late main route; offensive pressure warrants a modest increase.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.pontiff_sulyvahn",
+      "name": "Pontiff Sulyvahn",
+      "before": 6.5,
+      "after": 7.25,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.75,
+      "note": "Mid-late main route; offensive pressure warrants a modest increase.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.sister_friede",
+      "name": "Sister Friede",
+      "before": 9,
+      "after": 9.75,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.75,
+      "note": "Late-intended Ashes of Ariandel encounter; first phase carries its complete encounter rating.",
+      "source_refs": [
+        "ds3_ariandel",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.soul_of_cinder",
+      "name": "Soul of Cinder",
+      "before": 10,
+      "after": 9.5,
+      "progression_rating": 10,
+      "challenge_adjustment": -0.5,
+      "note": "Finale position retained; combat reports do not consistently place it above late DLC bosses.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.soul_of_cinder_phase2",
+      "name": "Soul of Cinder",
+      "before": 10,
+      "after": 9.5,
+      "progression_rating": 10,
+      "challenge_adjustment": -0.5,
+      "note": "Finale position retained; combat reports do not consistently place it above late DLC bosses.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "ds3.yhorm",
+      "name": "Yhorm the Giant",
+      "before": 6.5,
+      "after": 6.0,
+      "progression_rating": 6.5,
+      "challenge_adjustment": -0.5,
+      "note": "Source Storm Ruler gimmick is contextual; use only a small downgrade.",
+      "source_refs": [
+        "ds3_route"
+      ]
+    },
+    {
+      "id": "er.maliketh",
+      "name": "Beast Clergyman",
+      "before": 9,
+      "after": 9.5,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.5,
+      "note": "Phase identity corrected: the successor belongs to the same endgame encounter, not a generic Black Blade family.",
+      "source_refs": [
+        "er_route",
+        "er_maliketh_opinion"
+      ]
+    },
+    {
+      "id": "er.maliketh.phase2",
+      "name": "Maliketh, the Black Blade",
+      "before": 6.5,
+      "after": 9.5,
+      "progression_rating": 9,
+      "challenge_adjustment": 0.5,
+      "note": "Phase identity corrected: the successor belongs to the same endgame encounter, not a generic Black Blade family.",
+      "source_refs": [
+        "er_route",
+        "er_maliketh_opinion"
+      ]
+    },
+    {
+      "id": "minecraft.evoker",
+      "name": "Evoker",
+      "before": 4.5,
+      "after": 5.0,
+      "progression_rating": 4.5,
+      "challenge_adjustment": 0.5,
+      "note": "Rare mansion/raid spellcaster chain; mobility and walls increase pressure while staying well below the two bosses.",
+      "source_refs": [
+        "mc_evoker",
+        "mc_vex"
+      ]
+    },
+    {
+      "id": "minecraft.ravager",
+      "name": "Ravager",
+      "before": 5,
+      "after": 5.25,
+      "progression_rating": 5,
+      "challenge_adjustment": 0.25,
+      "note": "Rare raid beast; correct the claim that it only appears in the latest waves.",
+      "source_refs": [
+        "mc_raid"
+      ]
+    },
+    {
+      "id": "minecraft.vex",
+      "name": "Vex",
+      "before": 4.5,
+      "after": 5.0,
+      "progression_rating": 4.5,
+      "challenge_adjustment": 0.5,
+      "note": "Rare mansion/raid spellcaster chain; mobility and walls increase pressure while staying well below the two bosses.",
+      "source_refs": [
+        "mc_evoker",
+        "mc_vex"
+      ]
+    },
+    {
+      "id": "minecraft.wither",
+      "name": "Wither",
+      "before": 9,
+      "after": 9,
+      "progression_rating": 9,
+      "challenge_adjustment": 0,
+      "note": "Keep the owner's high boss tier and the Java-derived scope.",
+      "source_refs": [
+        "mc_wither",
+        "mc_edition"
+      ]
+    },
+    {
+      "id": "native.c3900.enemy",
+      "name": "Fire Monk",
+      "before": 6.5,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Correct early source appearance rather than treating all Fire Monks as Mountaintops enemies.",
+      "source_refs": [
+        "er_fire_monk"
+      ]
+    },
+    {
+      "id": "native.c7100.boss",
+      "name": "Ancient Hero of Zamor",
+      "before": 8,
+      "after": 4.5,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 1,
+      "note": "Use the early optional boss context; do not equate every variant with late Zamor Ruins enemies.",
+      "source_refs": [
+        "er_zamor"
+      ]
+    },
+    {
+      "id": "native.c7820.boss",
+      "name": "Smelter Demon",
+      "before": 5,
+      "after": 6.5,
+      "progression_rating": 5.5,
+      "challenge_adjustment": 1,
+      "note": "Correct the earlier Brightstone Cove label; retain extra combat pressure.",
+      "source_refs": [
+        "ds2_smelter",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "native.c7910.boss",
+      "name": "King of the Storm (Nameless King)",
+      "before": 9.5,
+      "after": 9.75,
+      "progression_rating": 9.5,
+      "challenge_adjustment": 0.25,
+      "note": "Rate the complete King of Storm/Nameless encounter as one late optional fight.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "native.c7920.boss",
+      "name": "Dancer of the Boreal Valley",
+      "before": 7.5,
+      "after": 8.0,
+      "progression_rating": 7.5,
+      "challenge_adjustment": 0.5,
+      "note": "Early trigger access does not make Dancer opening fodder.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "native.encounter.4385150484ed",
+      "name": "Smelter Demon",
+      "before": 5.0,
+      "after": 6.5,
+      "progression_rating": 5.5,
+      "challenge_adjustment": 1,
+      "note": "Correct the earlier Brightstone Cove label; retain extra combat pressure.",
+      "source_refs": [
+        "ds2_smelter",
+        "ds2_opinion"
+      ]
+    },
+    {
+      "id": "native.encounter.5e6b644087cd",
+      "name": "Dancer of the Boreal Valley",
+      "before": 7.5,
+      "after": 8.0,
+      "progression_rating": 7.5,
+      "challenge_adjustment": 0.5,
+      "note": "Early trigger access does not make Dancer opening fodder.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "native.encounter.671edf574200",
+      "name": "Fire Monk",
+      "before": 6.5,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Correct early source appearance rather than treating all Fire Monks as Mountaintops enemies.",
+      "source_refs": [
+        "er_fire_monk"
+      ]
+    },
+    {
+      "id": "native.encounter.c92292aa339c.member1",
+      "name": "Fire Monk",
+      "before": 6.5,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Correct early source appearance rather than treating all Fire Monks as Mountaintops enemies.",
+      "source_refs": [
+        "er_fire_monk"
+      ]
+    },
+    {
+      "id": "native.encounter.c92292aa339c.member2",
+      "name": "Fire Monk",
+      "before": 6.5,
+      "after": 4.5,
+      "progression_rating": 4,
+      "challenge_adjustment": 0.5,
+      "note": "Correct early source appearance rather than treating all Fire Monks as Mountaintops enemies.",
+      "source_refs": [
+        "er_fire_monk"
+      ]
+    },
+    {
+      "id": "native.encounter.d397aee809d8",
+      "name": "King of the Storm (Nameless King)",
+      "before": 9.5,
+      "after": 9.75,
+      "progression_rating": 9.5,
+      "challenge_adjustment": 0.25,
+      "note": "Rate the complete King of Storm/Nameless encounter as one late optional fight.",
+      "source_refs": [
+        "ds3_route",
+        "ds3_opinion"
+      ]
+    },
+    {
+      "id": "native.encounter.dab7727c454b",
+      "name": "Ancient Hero of Zamor",
+      "before": 8.0,
+      "after": 4.5,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 1,
+      "note": "Use the early optional boss context; do not equate every variant with late Zamor Ruins enemies.",
+      "source_refs": [
+        "er_zamor"
+      ]
+    },
+    {
+      "id": "native.encounter.df69390b47de",
+      "name": "Ancient Hero of Zamor",
+      "before": 8.0,
+      "after": 4.5,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 1,
+      "note": "Use the early optional boss context; do not equate every variant with late Zamor Ruins enemies.",
+      "source_refs": [
+        "er_zamor"
+      ]
+    },
+    {
+      "id": "ror2.beetleguard",
+      "name": "Beetle Guard",
+      "before": 2.5,
+      "after": 3.0,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 0.5,
+      "note": "First-stage summons and Stage 2 normal director appearances are separate routes.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_queen"
+      ]
+    },
+    {
+      "id": "ror2.claybruiser",
+      "name": "Clay Templar",
+      "before": 7,
+      "after": 5.5,
+      "progression_rating": 4.5,
+      "challenge_adjustment": 1,
+      "note": "Aphelian Sanctuary permits an earlier normal route than the old Stage 4 label.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_templar",
+        "ror2_opinion",
+        "ror2_counterpoint"
+      ]
+    },
+    {
+      "id": "ror2.falsesonboss",
+      "name": "False Son",
+      "before": 10,
+      "after": 10,
+      "progression_rating": 9.5,
+      "challenge_adjustment": 0.5,
+      "note": "An alternate finale, not automatically an ordinary Stage 4 boss rating.",
+      "source_refs": [
+        "ror2_meridian"
+      ]
+    },
+    {
+      "id": "ror2.grandparent",
+      "name": "Grandparent",
+      "before": 8.5,
+      "after": 9.0,
+      "progression_rating": 8.5,
+      "challenge_adjustment": 0.5,
+      "note": "Retain a late-stage boss tier, with area-pressure danger.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_opinion"
+      ]
+    },
+    {
+      "id": "ror2.greaterwisp",
+      "name": "Greater Wisp",
+      "before": 4,
+      "after": 4,
+      "progression_rating": 3,
+      "challenge_adjustment": 1,
+      "note": "Stage 1 is possible; expensive cards delay practical appearances.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_greater",
+        "ror2_early_wisp"
+      ]
+    },
+    {
+      "id": "ror2.imp",
+      "name": "Imp",
+      "before": 5.5,
+      "after": 4.5,
+      "progression_rating": 4.5,
+      "challenge_adjustment": 0,
+      "note": "Baseline Stage 3 enemy; newly documented expansion routes can appear earlier.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_older_director"
+      ]
+    },
+    {
+      "id": "ror2.impboss",
+      "name": "Imp Overlord",
+      "before": 6.5,
+      "after": 6.25,
+      "progression_rating": 6,
+      "challenge_adjustment": 0.25,
+      "note": "Baseline Stage 3 boss with an earlier route in newer expansion tables.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_older_director"
+      ]
+    },
+    {
+      "id": "ror2.lemurianbruiser",
+      "name": "Elder Lemurian",
+      "before": 7,
+      "after": 6.75,
+      "progression_rating": 6,
+      "challenge_adjustment": 0.75,
+      "note": "Typical Stage 4 threat, with earlier DLC/special-route eligibility.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_older_director",
+        "ror2_opinion",
+        "ror2_counterpoint"
+      ]
+    },
+    {
+      "id": "ror2.magmaworm",
+      "name": "Magma Worm",
+      "before": 4.5,
+      "after": 6.0,
+      "progression_rating": 5.5,
+      "challenge_adjustment": 0.5,
+      "note": "Correct baseline first normal teleporter environment to Stage 3 Rallypoint Delta.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_older_director"
+      ]
+    },
+    {
+      "id": "ror2.parent",
+      "name": "Parent",
+      "before": 8,
+      "after": 6.75,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.25,
+      "note": "The old Stage-5-only claim is too strong for the expanded environment tables.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_older_director"
+      ]
+    },
+    {
+      "id": "ror2.voidjailer",
+      "name": "Void Jailer",
+      "before": 7,
+      "after": 7.25,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.75,
+      "note": "Optional Void context is not a fixed normal stage unlock.",
+      "source_refs": [
+        "ror2_director",
+        "ror2_void_seed",
+        "ror2_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.brown_ape",
+      "name": "Headless Ape Duo: Brown Ape",
+      "before": 6.5,
+      "after": 7.25,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.75,
+      "note": "Optional follow-up after Guardian Ape; simultaneous pressure is separate from source order.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.chained_ogre",
+      "name": "Chained Ogre",
+      "before": 2.5,
+      "after": 3.0,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 0.5,
+      "note": "Early miniboss with punishing grabs; small portable pressure adjustment.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.corrupted_monk",
+      "name": "Corrupted Monk",
+      "before": 8,
+      "after": 8,
+      "progression_rating": 8,
+      "challenge_adjustment": 0,
+      "note": "Registry uses the multi-life True Monk; distinguish it from the earlier illusion.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.corrupted_monk_phase2",
+      "name": "Corrupted Monk (Second Life)",
+      "before": 8,
+      "after": 8,
+      "progression_rating": 8,
+      "challenge_adjustment": 0,
+      "note": "Registry uses the multi-life True Monk; distinguish it from the earlier illusion.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.demon_of_hatred",
+      "name": "Demon of Hatred",
+      "before": 9.5,
+      "after": 9.75,
+      "progression_rating": 9.5,
+      "challenge_adjustment": 0.25,
+      "note": "Late optional encounters with strong reported challenge; maintain finale-adjacent tier.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.genichiro",
+      "name": "Genichiro Ashina",
+      "before": 5,
+      "after": 5.75,
+      "progression_rating": 5,
+      "challenge_adjustment": 0.75,
+      "note": "Castle skill-check; associated later phase inherits the first encounter's source milestone.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.guardian_ape",
+      "name": "Guardian Ape",
+      "before": 6.5,
+      "after": 7.0,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.5,
+      "note": "Midgame branch boss; complete beast/headless encounter remains one entry.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.guardian_ape_headless",
+      "name": "Guardian Ape (Headless)",
+      "before": 6.5,
+      "after": 7.0,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.5,
+      "note": "Midgame branch boss; complete beast/headless encounter remains one entry.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.headless_ape",
+      "name": "Headless Ape Duo",
+      "before": 6.5,
+      "after": 7.25,
+      "progression_rating": 6.5,
+      "challenge_adjustment": 0.75,
+      "note": "Optional follow-up after Guardian Ape; simultaneous pressure is separate from source order.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.long_arm_centipede_giraffe",
+      "name": "Long-arm Centipede Giraffe",
+      "before": 5.5,
+      "after": 5.0,
+      "progression_rating": 5.5,
+      "challenge_adjustment": -0.5,
+      "note": "Midgame route with a narrow, repeatable counterplay pattern.",
+      "source_refs": [
+        "sekiro_route"
+      ]
+    },
+    {
+      "id": "sekiro.mist_noble",
+      "name": "Mist Noble",
+      "before": 5.5,
+      "after": 1.5,
+      "progression_rating": 5,
+      "challenge_adjustment": -3.5,
+      "note": "Explicit weak-gimmick exception: midgame location but negligible direct combat pressure.",
+      "source_refs": [
+        "mist_noble",
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.owl_father",
+      "name": "Owl (Father)",
+      "before": 9.5,
+      "after": 9.75,
+      "progression_rating": 9.5,
+      "challenge_adjustment": 0.25,
+      "note": "Late optional encounters with strong reported challenge; maintain finale-adjacent tier.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "sekiro.way_of_tomoe",
+      "name": "Genichiro, Way of Tomoe",
+      "before": 5,
+      "after": 5.75,
+      "progression_rating": 5,
+      "challenge_adjustment": 0.75,
+      "note": "Castle skill-check; associated later phase inherits the first encounter's source milestone.",
+      "source_refs": [
+        "sekiro_route",
+        "sekiro_opinion"
+      ]
+    },
+    {
+      "id": "valheim.bonemass",
+      "name": "Bonemass",
+      "before": 6,
+      "after": 6.5,
+      "progression_rating": 6,
+      "challenge_adjustment": 0.5,
+      "note": "Third biome boss; preparation-sensitive rather than universally harder than every later boss.",
+      "source_refs": [
+        "valheim_bosses",
+        "valheim_opinion"
+      ]
+    },
+    {
+      "id": "valheim.deathsquito",
+      "name": "Deathsquito",
+      "before": 8.5,
+      "after": 8.0,
+      "progression_rating": 8.5,
+      "challenge_adjustment": -0.5,
+      "note": "Plains danger remains high, moderated for low health and block/counterplay.",
+      "source_refs": [
+        "valheim_squito",
+        "valheim_plains",
+        "valheim_squito_opinion"
+      ]
+    },
+    {
+      "id": "valheim.moder",
+      "name": "Moder",
+      "before": 8,
+      "after": 7.5,
+      "progression_rating": 8,
+      "challenge_adjustment": -0.5,
+      "note": "Fourth biome progression remains above Bonemass; smaller combat adjustment reflects matchup dependence.",
+      "source_refs": [
+        "valheim_bosses",
+        "valheim_opinion"
+      ]
+    },
+    {
+      "id": "valheim.rancid_remains",
+      "name": "Rancid Remains",
+      "before": 2.5,
+      "after": 3.0,
+      "progression_rating": 2.5,
+      "challenge_adjustment": 0.5,
+      "note": "Black Forest dungeon variant; keep below later Swamp/Plains enemies.",
+      "source_refs": [
+        "valheim_creatures"
+      ]
+    },
+    {
+      "id": "valheim.troll",
+      "name": "Troll",
+      "before": 3.5,
+      "after": 4.0,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 0.5,
+      "note": "Black Forest heavy enemy; ordinary biome progression with a modest combat-pressure increment.",
+      "source_refs": [
+        "valheim_creatures"
+      ]
+    },
+    {
+      "id": "valheim.troll_log",
+      "name": "Troll (log)",
+      "before": 3.5,
+      "after": 4.0,
+      "progression_rating": 3.5,
+      "challenge_adjustment": 0.5,
+      "note": "Black Forest heavy enemy; ordinary biome progression with a modest combat-pressure increment.",
+      "source_refs": [
+        "valheim_creatures"
+      ]
+    }
+  ],
+  "numeric_changes": 81,
+  "status": "DESIGN ONLY: no tests, game launch, build or install; Rathalos untouched"
+}

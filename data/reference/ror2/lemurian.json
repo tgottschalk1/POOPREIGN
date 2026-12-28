@@ -1,0 +1,1259 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 30,
+    "moving_fraction": 0.943,
+    "speed_median": 2.623,
+    "speed_p90": 7.0,
+    "speed_max": 7.007,
+    "speed_mean_moving": 4.46,
+    "locomotion_speed_mean": 6.348,
+    "locomotion_seconds": 1.3,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 157.745,
+    "turn_rate_max_deg_s": 573.116,
+    "model_vs_body_horizontal_max": 0.181,
+    "model_above_foot_median": -0.004,
+    "lockon_vs_body_horizontal_median": 0.551,
+    "locomotion_clips": [
+     "LemurianArm|aimHorizontal",
+     "LemurianArm|aimVertical",
+     "LemurianArm|Idle, Additive Loop",
+     "LemurianArm|RunForwardRM",
+     "LemurianArm|bite",
+     "LemurianArm|RunLeftRM"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 21.99,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 1.002,
+    "distance_min": 1.002,
+    "height_above_target_median": 0.001
+   },
+   "ai_timeline": [
+    {
+     "t": 0.67,
+     "driver": "StrafeAndShoot",
+     "dist": 20.0
+    },
+    {
+     "t": 8.49,
+     "driver": "PathFromAfar",
+     "dist": 13.6
+    },
+    {
+     "t": 9.62,
+     "driver": "ChaseOffNodegraph",
+     "dist": 6.74
+    },
+    {
+     "t": 9.82,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 5.33
+    },
+    {
+     "t": 10.32,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 1.83
+    }
+   ],
+   "damage_events_to_player": 19
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 30,
+    "moving_fraction": 0.931,
+    "speed_median": 6.943,
+    "speed_p90": 7.001,
+    "speed_max": 7.008,
+    "speed_mean_moving": 5.919,
+    "locomotion_speed_mean": 5.79,
+    "locomotion_seconds": 4.47,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 382.58,
+    "turn_rate_max_deg_s": 1032.628,
+    "model_vs_body_horizontal_max": 0.229,
+    "model_above_foot_median": -0.004,
+    "lockon_vs_body_horizontal_median": 1.117,
+    "locomotion_clips": [
+     "LemurianArm|aimHorizontal",
+     "LemurianArm|aimVertical",
+     "LemurianArm|Idle, Additive Loop",
+     "LemurianArm|RunForwardRM",
+     "LemurianArm|bite",
+     "LemurianArm|FireFireball"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 18.0,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 4.921,
+    "distance_min": 0.885,
+    "height_above_target_median": -0.197
+   },
+   "ai_timeline": [
+    {
+     "t": 0.63,
+     "driver": "StrafeAndShoot",
+     "dist": 20.0
+    },
+    {
+     "t": 3.09,
+     "driver": "PathFromAfar",
+     "dist": 16.3
+    },
+    {
+     "t": 3.27,
+     "driver": "StrafeAndShoot",
+     "dist": 9.69
+    },
+    {
+     "t": 4.44,
+     "driver": "PathFromAfar",
+     "dist": 34.48
+    },
+    {
+     "t": 4.64,
+     "driver": "StrafeAndShoot",
+     "dist": 36.34
+    },
+    {
+     "t": 4.82,
+     "driver": "ChaseOffNodegraph",
+     "dist": 18.44
+    },
+    {
+     "t": 5.39,
+     "driver": "StrafeAndShoot",
+     "dist": 7.2
+    },
+    {
+     "t": 5.97,
+     "driver": "PathFromAfar",
+     "dist": 27.3
+    },
+    {
+     "t": 6.74,
+     "driver": "StrafeAndShoot",
+     "dist": 48.85
+    },
+    {
+     "t": 7.32,
+     "driver": "PathFromAfar",
+     "dist": 29.07
+    },
+    {
+     "t": 7.89,
+     "driver": "StrafeAndShoot",
+     "dist": 7.49
+    },
+    {
+     "t": 9.04,
+     "driver": "PathFromAfar",
+     "dist": 13.92
+    },
+    {
+     "t": 10.74,
+     "driver": "ChaseOffNodegraph",
+     "dist": 5.96
+    },
+    {
+     "t": 10.94,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 3.7
+    },
+    {
+     "t": 11.44,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 1.77
+    },
+    {
+     "t": 11.94,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 5.51
+    },
+    {
+     "t": 14.95,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 2.98
+    },
+    {
+     "t": 15.45,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 3.94
+    },
+    {
+     "t": 17.45,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 2.23
+    },
+    {
+     "t": 17.95,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 3.19
+    }
+   ],
+   "damage_events_to_player": 3
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 30,
+    "moving_fraction": 0.931,
+    "speed_median": 6.917,
+    "speed_p90": 7.002,
+    "speed_max": 7.009,
+    "speed_mean_moving": 5.887,
+    "locomotion_speed_mean": 6.118,
+    "locomotion_seconds": 1.17,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 327.408,
+    "turn_rate_max_deg_s": 974.402,
+    "model_vs_body_horizontal_max": 0.3,
+    "model_above_foot_median": -0.004,
+    "lockon_vs_body_horizontal_median": 1.12,
+    "locomotion_clips": [
+     "LemurianArm|aimHorizontal",
+     "LemurianArm|aimVertical",
+     "LemurianArm|Idle, Additive Loop",
+     "LemurianArm|RunForwardRM",
+     "LemurianArm|bite",
+     "LemurianArm|FireFireball"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 17.99,
+    "capsule": {
+     "capsuleRadius": 0.5,
+     "capsuleHeight": 1.82,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 3.952,
+    "distance_min": 0.785,
+    "height_above_target_median": -0.135
+   },
+   "ai_timeline": [
+    {
+     "t": 0.77,
+     "driver": "StrafeAndShoot",
+     "dist": 20.0
+    },
+    {
+     "t": 3.08,
+     "driver": "PathFromAfar",
+     "dist": 40.29
+    },
+    {
+     "t": 3.67,
+     "driver": "StrafeAndShoot",
+     "dist": 37.44
+    },
+    {
+     "t": 4.63,
+     "driver": "PathFromAfar",
+     "dist": 13.65
+    },
+    {
+     "t": 4.82,
+     "driver": "StrafeAndShoot",
+     "dist": 12.88
+    },
+    {
+     "t": 5.37,
+     "driver": "PathFromAfar",
+     "dist": 17.13
+    },
+    {
+     "t": 5.92,
+     "driver": "StrafeAndShoot",
+     "dist": 11.77
+    },
+    {
+     "t": 6.87,
+     "driver": "PathFromAfar",
+     "dist": 16.62
+    },
+    {
+     "t": 7.66,
+     "driver": "StrafeAndShoot",
+     "dist": 18.81
+    },
+    {
+     "t": 10.49,
+     "driver": "PathFromAfar",
+     "dist": 14.69
+    },
+    {
+     "t": 10.85,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 7.31
+    },
+    {
+     "t": 11.35,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 2.45
+    },
+    {
+     "t": 12.35,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 3.73
+    },
+    {
+     "t": 13.85,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 3.17
+    },
+    {
+     "t": 14.35,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 3.81
+    },
+    {
+     "t": 15.35,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 1.02
+    },
+    {
+     "t": 15.85,
+     "driver": "ChaseAndBiteOffNodegraph",
+     "dist": 2.96
+    },
+    {
+     "t": 17.85,
+     "driver": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+     "dist": 2.29
+    }
+   ],
+   "damage_events_to_player": 7
+  }
+ },
+ "body": "LemurianBody",
+ "master": "LemurianMaster",
+ "ai_drivers": [
+  {
+   "name": "ChaseAndBiteOffNodegraphWhileSlowingDown",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 3,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 0.4,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 0.5,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChaseAndBiteOffNodegraph",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 6,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 0.5,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "StrafeAndShoot",
+   "skillSlot": "Primary",
+   "minDistance": 15,
+   "maxDistance": 35,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "StrafeIdley",
+   "skillSlot": "None",
+   "minDistance": 15,
+   "maxDistance": 35,
+   "movementType": "StrafeMovetarget",
+   "aimType": "MoveDirection",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChaseOffNodegraph",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": 7,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "PathFromAfar",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.05,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "Fireball",
+   "state": "EntityStates.LemurianMonster.ChargeFireball",
+   "machine": "Weapon",
+   "recharge": 0,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Bite",
+   "state": "EntityStates.LemurianMonster.Bite",
+   "machine": "Weapon",
+   "recharge": 1,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 720,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlLemurian"
+ },
+ "hit_boxes": [
+  {
+   "group": "Bite",
+   "boxes": [
+    {
+     "name": "Hitbox",
+     "path": "LemurianArm/ROOT/base/stomach/chest/neck_low/neck_high/head/Hitbox",
+     "local": [
+      -0.1383,
+      -1.7077,
+      -0.0853
+     ],
+     "scale": [
+      0.6018,
+      1.7283,
+      1.0994
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox (4)",
+   "path": "LemurianArm/ROOT/base/hip/tail1/tail2/tail3/tail4/Hurtbox (4)",
+   "bullseye": false,
+   "local": [
+    -1.8848,
+    -3.602,
+    -1.0687
+   ],
+   "scale": [
+    0.1797,
+    0.7661,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (3)",
+   "path": "LemurianArm/ROOT/base/hip/tail1/tail2/tail3/Hurtbox (3)",
+   "bullseye": false,
+   "local": [
+    -1.5549,
+    -3.6188,
+    -0.8476
+   ],
+   "scale": [
+    0.1797,
+    0.4701,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/hip/tail1/tail2/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -1.4073,
+    -3.3365,
+    -0.756
+   ],
+   "scale": [
+    0.1995,
+    0.6359,
+    0.3068
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/hip/tail1/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -1.3298,
+    -2.8614,
+    -0.7203
+   ],
+   "scale": [
+    0.4017,
+    0.8682,
+    0.4987
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/hip/thigh.l/calf.l/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -1.2642,
+    -3.5749,
+    -0.3258
+   ],
+   "scale": [
+    0.2201,
+    0.8161,
+    0.2201
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/hip/thigh.l/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -1.2499,
+    -2.9195,
+    -0.3249
+   ],
+   "scale": [
+    0.4423,
+    1.12,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/hip/thigh.r/calf.r/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -0.966,
+    -3.7046,
+    -0.8751
+   ],
+   "scale": [
+    0.2201,
+    0.8161,
+    0.2201
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/hip/thigh.r/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -0.9497,
+    -2.8902,
+    -0.8742
+   ],
+   "scale": [
+    0.4423,
+    1.12,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "LemurianArm/ROOT/base/hip/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -1.1946,
+    -2.5663,
+    -0.6541
+   ],
+   "scale": [
+    0.8857,
+    0.3375,
+    0.3749
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "LemurianArm/ROOT/base/stomach/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -1.1709,
+    -2.2441,
+    -0.6442
+   ],
+   "scale": [
+    0.5753,
+    0.7109,
+    0.4759
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/Hurtbox (1)",
+   "bullseye": true,
+   "local": [
+    -1.02,
+    -1.8874,
+    -0.5619
+   ],
+   "scale": [
+    0.8968,
+    0.732,
+    0.5113
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/neck_low/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -0.8911,
+    -1.6957,
+    -0.4927
+   ],
+   "scale": [
+    0.2853,
+    0.4558,
+    0.3065
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (4)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/neck_low/neck_high/head/Hurtbox (4)",
+   "bullseye": false,
+   "local": [
+    -0.3638,
+    -1.6648,
+    -0.2083
+   ],
+   "scale": [
+    0.4037,
+    0.8315,
+    0.4703
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (3)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/neck_low/neck_high/Hurtbox (3)",
+   "bullseye": false,
+   "local": [
+    -0.6558,
+    -1.6005,
+    -0.3666
+   ],
+   "scale": [
+    0.3296,
+    0.4352,
+    0.2923
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.l/upper_arm.l/lower_arm.l/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -1.2685,
+    -2.8512,
+    -0.044
+   ],
+   "scale": [
+    0.1995,
+    0.5988,
+    0.1995
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.l/upper_arm.l/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -1.3169,
+    -2.3818,
+    -0.0922
+   ],
+   "scale": [
+    0.1797,
+    0.6129,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -1.2022,
+    -1.8864,
+    -0.2154
+   ],
+   "scale": [
+    0.2887,
+    0.785,
+    0.2887
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.r/upper_arm.r/lower_arm.r/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -0.7478,
+    -2.8283,
+    -1.0198
+   ],
+   "scale": [
+    0.1995,
+    0.5988,
+    0.1995
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.r/upper_arm.r/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -0.7817,
+    -2.4003,
+    -1.0891
+   ],
+   "scale": [
+    0.1797,
+    0.6129,
+    0.1797
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "LemurianArm/ROOT/base/stomach/chest/shoulder.r/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.8188,
+    -1.9723,
+    -0.9857
+   ],
+   "scale": [
+    0.2887,
+    0.785,
+    0.2887
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox (1)",
+ "states": {
+  "Weapon/ChargeFireball": {
+   "state": "EntityStates.LemurianMonster.ChargeFireball",
+   "count": 8,
+   "duration_median": 0.6,
+   "events": {
+    "sound:Play_lemurian_fireball_shoot": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:3,997700500,577055100": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:LemurianChargeFire_002": {
+     "t_median": 0.017,
+     "per_run": 0.25
+    },
+    "sound:Play_lemurian_step": {
+     "t_median": 0.308,
+     "per_run": 1.5
+    },
+    "anim:3,-657920900,-811951000": {
+     "t_median": 0.6,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashFire": {
+     "t_median": 0.6,
+     "per_run": 1.0
+    },
+    "projectile:Fireball": {
+     "t_median": 0.6,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurian_idle": {
+     "t_median": 0.333,
+     "per_run": 0.25
+    }
+   },
+   "facing_error_entry_median_deg": 42.851,
+   "facing_error_during_p90_deg": 136.238,
+   "aim_error_during_median_deg": 1.429,
+   "fields": {
+    "duration": 0.6,
+    "chargeVfxInstance": "LemurianChargeFire_002",
+    "_efhChargeEffect": "LemurianChargeFire_002",
+    "attackSpeedStat": 1,
+    "damageStat": 12,
+    "critStat": 0,
+    "moveSpeedStat": 7
+   },
+   "displacement_median": 3.633,
+   "displacement_dir_vs_facing_median_deg": -10.389,
+   "turn_during_median_deg": 60.041,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.6
+  },
+  "Weapon/FireFireball": {
+   "state": "EntityStates.LemurianMonster.FireFireball",
+   "count": 8,
+   "duration_median": 0.5,
+   "events": {
+    "anim:3,-657920900,-811951000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashFire": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "projectile:Fireball": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurian_step": {
+     "t_median": 0.3,
+     "per_run": 1.5
+    },
+    "damage_to_player": {
+     "t_median": 0.291,
+     "per_run": 0.75
+    },
+    "sound:Play_lemurian_bite_attack": {
+     "t_median": 0.417,
+     "per_run": 0.25
+    },
+    "anim:3,567580200,-186673700": {
+     "t_median": 0.417,
+     "per_run": 0.12
+    }
+   },
+   "facing_error_entry_median_deg": 73.084,
+   "facing_error_during_p90_deg": 125.705,
+   "aim_error_during_median_deg": 2.389,
+   "fields": {
+    "duration": 0.5,
+    "attackSpeedStat": 1,
+    "damageStat": 12,
+    "critStat": 0,
+    "moveSpeedStat": 7
+   },
+   "displacement_median": 3.193,
+   "displacement_dir_vs_facing_median_deg": 21.336,
+   "turn_during_median_deg": 76.923,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.0
+  },
+  "Weapon/Bite": {
+   "state": "EntityStates.LemurianMonster.Bite",
+   "count": 11,
+   "duration_median": 1.017,
+   "events": {
+    "sound:Play_lemurian_bite_attack": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:3,567580200,-186673700": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_lemurian_step": {
+     "t_median": 0.567,
+     "per_run": 3.0
+    },
+    "damage_to_player": {
+     "t_median": 0.584,
+     "per_run": 1.0
+    },
+    "overlap_hit:Bite": {
+     "t_median": 0.584,
+     "per_run": 1.0
+    },
+    "fx:LemurianBiteTrail": {
+     "t_median": 0.6,
+     "per_run": 1.0
+    },
+    "overlap_active:Bite": {
+     "first": 0.583,
+     "last": 0.669,
+     "per_run": 4.91
+    },
+    "sound:Play_lemurian_idle": {
+     "t_median": 0.6,
+     "per_run": 0.18
+    }
+   },
+   "facing_error_entry_median_deg": 33.284,
+   "facing_error_during_p90_deg": 41.033,
+   "aim_error_during_median_deg": 16.943,
+   "fields": {
+    "modelAnimator": "mdlLemurian",
+    "duration": 1,
+    "attackSpeedStat": 1,
+    "damageStat": 12,
+    "critStat": 0,
+    "moveSpeedStat": 7
+   },
+   "displacement_median": 1.939,
+   "displacement_dir_vs_facing_median_deg": 18.725,
+   "turn_during_median_deg": 149.161,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.594
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "Fireball": {
+   "count": 8,
+   "speed_median": 60.008,
+   "lifetime_median": 0.283,
+   "ghost": "FireballGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileSingleTargetImpact",
+    "ProjectileDamage",
+    "TeamFilter",
+    "AkEvent",
+    "AkEvent",
+    "AkEvent",
+    "AkGameObj",
+    "AkTriggerDisable"
+   ]
+  }
+ },
+ "effects": {
+  "MuzzleflashFire": 20,
+  "LemurianBiteTrail": 26
+ },
+ "attached_effects": {
+  "LemurianChargeFire_000": 2,
+  "LemurianChargeFire_001": 2,
+  "LemurianChargeFire_002": 2
+ }
+}

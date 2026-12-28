@@ -1,0 +1,361 @@
+{
+  "id": "ds3.pontiff_sulyvahn",
+  "display_name": "Pontiff Sulyvahn",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6307",
+    "npc_param": 66307000,
+    "think_param": 66307000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pontiff Sulyvahn",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c5140",
+    "npc_param": 514000,
+    "think_param": 514000,
+    "battle_goal": 514000,
+    "goal_name": "GOAL_BlackOldKing_514000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement entity 3700850 (NpcParam 514000), boss bar 905140; BGM regions 3704851 / 3704852"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 5106,
+    "source_hp": 1952,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "1500": [
+        800,
+        801
+      ],
+      "3019": [
+        201
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 97 clips; AI from GOAL_BlackOldKing_514000_Battle (46 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "attack_leader": {
+    "id": "ds3.pontiff_clone",
+    "cues": [
+      {
+        "clip": 3000,
+        "at": 0.16666667,
+        "follow": 3000,
+        "source_effect": 10600,
+        "source_command": 10
+      },
+      {
+        "clip": 3001,
+        "at": 0.16666667,
+        "follow": 3001,
+        "source_effect": 10601,
+        "source_command": 20
+      },
+      {
+        "clip": 3002,
+        "at": 0.8333333,
+        "follow": 3002,
+        "source_effect": 10602,
+        "source_command": 30
+      },
+      {
+        "clip": 3003,
+        "at": 0.33333334,
+        "follow": 3003,
+        "source_effect": 10603,
+        "source_command": 40
+      },
+      {
+        "clip": 3004,
+        "at": 0.33333334,
+        "follow": 3004,
+        "source_effect": 10604,
+        "source_command": 50
+      },
+      {
+        "clip": 3005,
+        "at": 0.33333334,
+        "follow": 3005,
+        "source_effect": 10605,
+        "source_command": 60
+      },
+      {
+        "clip": 3007,
+        "at": 0.8333333,
+        "follow": 3007,
+        "source_effect": 10607,
+        "source_command": 80
+      },
+      {
+        "clip": 3008,
+        "at": 0.33333334,
+        "follow": 3008,
+        "source_effect": 10608,
+        "source_command": 90
+      },
+      {
+        "clip": 3009,
+        "at": 0.33333334,
+        "follow": 3009,
+        "source_effect": 10609,
+        "source_command": 100
+      },
+      {
+        "clip": 3010,
+        "at": 0.6666667,
+        "follow": 3010,
+        "source_effect": 10610,
+        "source_command": 110
+      },
+      {
+        "clip": 3011,
+        "at": 0.8333333,
+        "follow": 3011,
+        "source_effect": 10611,
+        "source_command": 120
+      },
+      {
+        "clip": 3012,
+        "at": 0.8333333,
+        "follow": 3012,
+        "source_effect": 10612,
+        "source_command": 130
+      },
+      {
+        "clip": 3013,
+        "at": 1,
+        "follow": 3013,
+        "source_effect": 10613,
+        "source_command": 140
+      },
+      {
+        "clip": 3016,
+        "at": 0.16666667,
+        "follow": 3013,
+        "source_effect": 10616,
+        "source_command": 170
+      },
+      {
+        "clip": 3017,
+        "at": 0.76666665,
+        "follow": 3017,
+        "source_effect": 10617,
+        "source_command": 180
+      },
+      {
+        "clip": 3018,
+        "at": 0.76666665,
+        "follow": 3018,
+        "source_effect": 10618,
+        "source_command": 190
+      },
+      {
+        "clip": 3019,
+        "at": 0.8333333,
+        "follow": 3019,
+        "source_effect": 10619,
+        "source_command": 200
+      },
+      {
+        "clip": 3020,
+        "at": 0.8333333,
+        "follow": 3020,
+        "source_effect": 10620,
+        "source_command": 210
+      },
+      {
+        "clip": 3021,
+        "at": 0.16666667,
+        "follow": 3021,
+        "source_effect": 10621,
+        "source_command": 220
+      },
+      {
+        "clip": 3022,
+        "at": 0.16666667,
+        "follow": 3022,
+        "source_effect": 10622,
+        "source_command": 230
+      },
+      {
+        "clip": 1003000,
+        "at": 0.16666667,
+        "follow": 3000,
+        "source_effect": 10600,
+        "source_command": 10
+      },
+      {
+        "clip": 1003001,
+        "at": 0.16666667,
+        "follow": 3001,
+        "source_effect": 10601,
+        "source_command": 20
+      },
+      {
+        "clip": 1003002,
+        "at": 0.8333333,
+        "follow": 3002,
+        "source_effect": 10602,
+        "source_command": 30
+      },
+      {
+        "clip": 1003003,
+        "at": 0.33333334,
+        "follow": 3003,
+        "source_effect": 10603,
+        "source_command": 40
+      },
+      {
+        "clip": 1003004,
+        "at": 0.33333334,
+        "follow": 3004,
+        "source_effect": 10604,
+        "source_command": 50
+      },
+      {
+        "clip": 1003005,
+        "at": 0.33333334,
+        "follow": 3005,
+        "source_effect": 10605,
+        "source_command": 60
+      },
+      {
+        "clip": 1003007,
+        "at": 0.8333333,
+        "follow": 3007,
+        "source_effect": 10607,
+        "source_command": 80
+      },
+      {
+        "clip": 1003008,
+        "at": 0.33333334,
+        "follow": 3008,
+        "source_effect": 10608,
+        "source_command": 90
+      },
+      {
+        "clip": 1003009,
+        "at": 0.33333334,
+        "follow": 3009,
+        "source_effect": 10609,
+        "source_command": 100
+      },
+      {
+        "clip": 1003010,
+        "at": 0.6666667,
+        "follow": 3010,
+        "source_effect": 10610,
+        "source_command": 110
+      },
+      {
+        "clip": 1003011,
+        "at": 0.8333333,
+        "follow": 3011,
+        "source_effect": 10611,
+        "source_command": 120
+      },
+      {
+        "clip": 1003012,
+        "at": 0.8333333,
+        "follow": 3012,
+        "source_effect": 10612,
+        "source_command": 130
+      },
+      {
+        "clip": 1003013,
+        "at": 1,
+        "follow": 3013,
+        "source_effect": 10613,
+        "source_command": 140
+      },
+      {
+        "clip": 1003016,
+        "at": 0.16666667,
+        "follow": 3013,
+        "source_effect": 10616,
+        "source_command": 170
+      },
+      {
+        "clip": 1003017,
+        "at": 0.76666665,
+        "follow": 3017,
+        "source_effect": 10617,
+        "source_command": 180
+      },
+      {
+        "clip": 1003018,
+        "at": 0.76666665,
+        "follow": 3018,
+        "source_effect": 10618,
+        "source_command": 190
+      },
+      {
+        "clip": 1003019,
+        "at": 0.8333333,
+        "follow": 3019,
+        "source_effect": 10619,
+        "source_command": 200
+      },
+      {
+        "clip": 1003020,
+        "at": 0.8333333,
+        "follow": 3020,
+        "source_effect": 10620,
+        "source_command": 210
+      },
+      {
+        "clip": 1003021,
+        "at": 0.16666667,
+        "follow": 3021,
+        "source_effect": 10621,
+        "source_command": 220
+      },
+      {
+        "clip": 1003022,
+        "at": 0.16666667,
+        "follow": 3022,
+        "source_effect": 10622,
+        "source_command": 230
+      },
+      {
+        "clip": 1003024,
+        "at": 1,
+        "follow": 3024,
+        "source_effect": 10624,
+        "source_command": 250
+      },
+      {
+        "clip": 1003025,
+        "at": 1,
+        "follow": 3025,
+        "source_effect": 10625,
+        "source_command": 260
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+ "comment": "Minecraft 26.3: Vex.registerGoals (4 VexChargeAttackGoal: 1 in reducedTickDelay(7), charge at the target's eyes at speed 1.0, hit on touch; 8 VexRandomMoveGoal: a point within 7 blocks of the bound origin at speed 0.25, 9 LookAtPlayer(3); targets HurtBy, VexCopyOwnerTarget, NearestAttackableTarget(Player)), VexMoveControl (0.05 x speed a tick, drag 0.91 -> 0.139 / 0.556 b/t), limited life 20 x (30 + random 90) ticks then 1 damage a tick; flies through blocks (held 1 m above the ground here); measured (data/reference/minecraft/evoker.json): 9 damage (4 + iron sword)",
+ "mob": "vex",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Charge": 3003,
+  "Strike": 3004,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "WalkHurt": 3041,
+  "ChargeHurt": 3042
+ },
+ "speeds": {
+  "Walk": 2.78,
+  "Charge": 11.12,
+  "WalkHurt": 2.78,
+  "ChargeHurt": 11.12
+ },
+ "health": 14,
+ "damage": 9,
+ "width": 0.4,
+ "height": 0.8,
+ "eye_height": 0.51875,
+ "follow_range": 16,
+ "movement_speed": 0.25,
+ "attack_interval_ticks": 1,
+ "look_at_player_range": 3,
+ "turn_deg_s": 720,
+ "bound_range": 7,
+ "sounds": {
+  "ambient": {
+   "event": "entity.vex.ambient",
+   "files": [
+    "mob_vex_idle1.wav",
+    "mob_vex_idle2.wav",
+    "mob_vex_idle3.wav",
+    "mob_vex_idle4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.vex.hurt",
+   "files": [
+    "mob_vex_hurt1.wav",
+    "mob_vex_hurt2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.vex.death",
+   "files": [
+    "mob_vex_death1.wav",
+    "mob_vex_death2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "charge": {
+   "event": "entity.vex.charge",
+   "files": [
+    "mob_vex_charge1.wav",
+    "mob_vex_charge2.wav",
+    "mob_vex_charge3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

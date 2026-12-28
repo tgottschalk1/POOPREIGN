@@ -1,0 +1,68 @@
+{
+  "id": "ds3.iudex_gundyr",
+  "display_name": "Iudex Gundyr",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6300",
+    "npc_param": 66300000,
+    "think_param": 66300000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Iudex Gundyr",
+  "test_arena": {
+    "spawn_distance_m": 9
+  },
+  "source": {
+    "chr": "c5110",
+    "npc_param": 511000,
+    "think_param": 511000,
+    "battle_goal": 511000,
+    "goal_name": "GOAL_Gunda_511000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m40_00_00_00 placement c5110_0000 (NpcParam 511000 'Corrupted Gundyr'); boss bar text 'Iudex Gundyr'; BGM regions 4004800 / 4004801"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 1037,
+    "source_hp": 1037,
+    "area_scaling": {
+      "id": 7000,
+      "hp": 1.0,
+      "atkPhys": 1.0,
+      "atkMag": 1.0,
+      "atkFire": 1.0,
+      "atkThun": 1.0,
+      "atkDark": 1.0
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3002": [
+        500
+      ],
+      "3008": [
+        500
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 126 clips; AI from GOAL_Gunda_511000_Battle (23 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.iudex_gundyr_phase2",
+    "at_hp_ratio": 0.55,
+    "carry_hp": true,
+    "delay_s": 0,
+    "skip_death": true
+  }
+}

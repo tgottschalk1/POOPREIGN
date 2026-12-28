@@ -1,0 +1,28 @@
+{
+  "id": "er.rennala.summon.wolf",
+  "display_name": "Rennala's spirit wolf",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "enemy",
+  "origin": "existing",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "lab_hidden": true,
+  "health_bar_name": "",
+  "encounter_role": "summon",
+  "universal_exclude_reason": "source-event summon of er.rennala (effect_helpers); never placed on its own",
+  "spawn": {
+    "model": "c4070",
+    "npc_param": 40708000,
+    "think_param": 40700000,
+    "chara_init_param": -1
+  },
+  "source_actor": {
+    "entity_id": 14000841,
+    "model": "c4070",
+    "npc_param": 40708024,
+    "think_param": 40708000
+  },
+  "native_ai": true,
+  "native_assets": true,
+  "notes": "Rennala's phase-2 spirit summon (source event 14002595/14595: four wolves at her dummies 71-74, clip 20015). ER's own summon rows 40708024/40708000 are not in NIGHTREIGN; this is NR's own native summon row 40708000 (78 HP, enemy team) with the native wolf think 40700000 (goal 407000). Spawned only by er.rennala's effect_helpers (owner 2026-12-13: 'doesn't summon anything at all')."
+}

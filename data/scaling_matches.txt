@@ -1,0 +1,138 @@
+# Vanilla Nightreign model | shared combat traits | import registry IDs
+c3500 | Skeleton infantry with weapons and light armor | valheim.skeleton valheim.skeleton_archer valheim.rancid_remains minecraft.skeleton ds1.c2900
+c3060 | Large skeleton melee pressure and reach | ds1.c2910 ds1.c2950 ds1.c2960 ds1.skeleton_beast ds1.giantskeleton
+c2140 | Large humanoid brawler with broad swings and grab pressure | sekiro.chained_ogre ds2.ogre ds2.ogre_strong ds1.infested_barbarian_club ds1.c2811
+c3250 | Heavy armored elite with a shield, sweeping weapon and lightning | ds3.dragonslayer_armour
+c4503 | Large winged dragon alternating flight, breath and ground attacks | minecraft.ender_dragon valheim.moder mhw.barioth
+c4500 | Large winged fire-breathing dragon with aerial passes and grounded sweeps | ds2.guardiandragon mhw.rathalos mhw.fatalis ds1.c3430 ds1.c3520
+c4900 | Huge winged dragon that alternates close pressure with sustained breath and arena-wide attacks | ds3.midir er.bayle er.placidusax mhw.xeno_jiiva
+c4510 | Armored ancient dragon with lightning, wing pressure and long-reaching breath | er.fortissax ds1.c4510 ds1.c3440 ds1.c3450 ds1.kalameet
+c4910 | Low-slung reptile with heavy body attacks and persistent elemental pools | mhw.dodogama mhw.great_jagras er.rykard er.rykard.serpent encounter.god_devouring_serpent ds1.c3420
+c4911 | Large crawling monster with body sweeps, breath and area denial | ror2.magmaworm ds3.oceiros ds1.c5250
+c7720 | Fast armored swordsman with gap-closing lunges, long chains and a power-up | ds1.artorias sekiro.isshin_sword_saint sekiro.isshin_phase2 sekiro.isshin_phase3 er.malenia er.malenia.phase2 ds3.slave_knight_gael ds3.slave_knight_gael_phase2 ds3.abyss_watchers_phase2 ds2.burntivoryking bloodborne.gehrman bloodborne.lady_maria
+c2500 | Armored elite with deliberate weapon chains, guarding and an empowered moveset | ds1.ornstein ds1.sentinel ds1.black_knight_sword ds2.pursuer ds2.lookingglassknight ds3.champion_gundyr ds3.iudex_gundyr er.consort_radahn er.consort_radahn.phase2 ds1.c2380 ds1.c2570 ds1.c2791 ds1.c2792 ds1.c2793 ds1.c2794 ds1.c2795 ds1.c4120 ds1.c5271 ds1.c9990 ds3.iudex_gundyr_phase2
+c3100 | Tall humanoid sword boss with forceful combos, delayed swings and ranged extension | ds1.gwyn ror2.brother ror2.brotherhurt ds3.lorian ds3.lorian_and_lothric ds3.soul_of_cinder ds3.soul_of_cinder_phase2 ds2.lostsinner er.maliketh er.radagon bloodborne.ludwig
+c7920 | Tall mobile blade wielder using flowing wide chains and elemental follow-ups | ds3.pontiff_sulyvahn ds3.pontiff_clone ds3.sister_friede ds3.blackflame_friede ds3.friede_with_ariandel er.rellana sekiro.corrupted_monk sekiro.corrupted_monk_phase2 sekiro.corrupted_monk_clone ds2.mytha
+c5810 | Agile sword duelist with rapid close-range sequences and leaps | sekiro.genichiro sekiro.way_of_tomoe sekiro.owl_father ds2.siralonne ds3.abyss_watchers ds3.abyss_watcher_add ds3.abyss_watcher_red_eye
+c2100 | Mobile light-weapon assassin with evasion and sudden lunges | ds3.corvian_knight_rapier bloodborne.father_gascoigne ds1.c2730
+c2130 | Leaping humanoid polearm and magic-weapon boss with long chained attacks | er.morgott encounter.margit er.messmer er.messmer.phase2
+c3251 | Large mounted melee fighter with wide weapon passes and charge pressure | sekiro.gyoubu er.gaius
+c3150 | Mobile polearm cavalry with a heavy sweeping moveset | er.putrescent_knight
+c7600 | Large mobile warrior with sweeping reach, charges and empowered projectiles | er.starscourge_radahn
+c4750 | Giant humanoid weapon boss with ground slams and a form change | er.godfrey er.fire_giant er.fire_giant.phase2
+c4630 | Massive aggressive brawler with grabs, forward rushes and heavy swipes | er.godfrey.hoarah_loux sekiro.guardian_ape sekiro.guardian_ape_headless sekiro.headless_ape sekiro.brown_ape encounter.headless_sword_ape encounter.brown_ape mhw.rajang ds1.c4180 bloodborne.vicar_amelia bloodborne.cleric_beast
+c7580 | Large aggressive melee Nightlord with sweeping elemental area attacks | er.maliketh.phase2 er.midra
+c4810 | Massive stout club or axe wielder with deliberate sweeps and ground slams | ds1.asylum_demon ds1.stray_demon ds1.demon_firesage ds1.smough ds3.stray_demon ror2.titan
+c7820 | Huge fire-infused melee demon with burns and explosive bursts | ds3.old_demon_king ds3.demon sekiro.demon_of_hatred
+c4770 | Stone or winged guardian with sweeping heavy attacks and area pressure | ds1.bell_gargoyles ds1.c5351 ror2.clayboss ds1.c2300
+c3400 | Muscular heavy melee with grab or weapon pressure at close range | ds1.taurus_demon ds1.butcher ds2.rotten ror2.lemurianbruiser
+c3910 | Large armored hammer or heavy-weapon bruiser with fire bursts | sekiro.taro_hammer sekiro.taro_bell hd2.hulk_scorcher hd2.jet_hulk_scorcher hd2.hulk_firebomber
+c4600 | Tall broad-shouldered giant with slow sweeps, stomps and heavy reach | valheim.troll valheim.troll_log ds2.lastgiant ds2.giantlord ds3.yhorm ds3.giant_slave ds3.massive_giant_slave ds1.c2860
+c4660 | Construct with a blocky or armored body, slow wind-ups and punishing impact | minecraft.iron_golem ror2.golem ds1.crystal_golem ds1.golden_crystal_golem hd2.war_strider
+c4460 | Armored frontal machine or heavy ranged unit with a weak approach angle | hd2.annihilator_tank hd2.shredder_tank hd2.barrager_tank hd2.rocket_strider hd2.hulk_obliterator hd2.cannon_turret hd2.mortar_emplacement hd2.autocannon_turret
+c4470 | Enclosed armored construct that attacks with mechanisms and heavy short-range bursts | hd2.scout_strider hd2.hulk hd2.hulk_bruiser hd2.jet_hulk_bruiser
+c4680 | Large plated quadruped with charges, stomps and strong ranged pressure | hd2.factory_strider mhw.nergigante mhw.diablos mhw.radobaan ds1.c3460 ds1.c3461 ds1.armoredtusk
+c5010 | Broad heavy beast with abrupt charges, bites and body slams | minecraft.ravager sekiro.blazing_bull ds2.covetousdemon mhw.anjanath mhw.deviljho
+c7510 | Huge fast low-slung beast using charges, grabs and area pressure | mhw.behemoth ds1.manus
+c4270 | Fast large quadruped with pounces, snaps and sweeping attacks | ds1.sif ds1.c5360 ds3.sulyvahns_beast mhw.teostra mhw.tobi_kadachi ds2.ludzallen ds2.zallen ds3.vordt ds1.c3470 ds1.c3471 bloodborne.darkbeast_paarl ds1.sanctuary_guardian
+c3181 | Leaping agile quadruped with quick bite chains and ranged magic | ds1.c4520
+c4070 | Fast light four-legged pursuit animal | ds1.c4530 ds1.c4531 ds1.c5361 ds1.c5362
+c4161 | Small fast dog that bites at close range | ds1.c3340 ds1.c3341 ds1.c4190
+c4101 | Big aggressive pack humanoid with light armor and crude melee | valheim.greydwarf_brute ds3.lycanthrope ds3.lycanthrope_hunter
+c4100 | Small hunched pack fighter using rushes and close-range hits | valheim.greydwarf valheim.fuling ds3.hollow_slave_axe ds3.hollow_slave_pick ds3.hollow_slave_flamberge
+c4110 | Small group caster supporting melee enemies from behind | valheim.greydwarf_shaman ds3.corvian_storyteller ds1.c4160
+c4371 | Light human infantry using short weapons or ranged pressure | sekiro.ashina_sword_soldier sekiro.ashina_gunner hd2.trooper hd2.scout_trooper hd2.commissar hd2.jet_commissar
+c4311 | Regular armed humanoid infantry with a steadier melee presence | ds1.armored_hollow ds1.undead_soldier valheim.draugr minecraft.vindicator ds1.c2800
+c3000 | Armored infantry with medium weight and strong weapon attacks | ds1.balder_knight_sword ds3.pontiff_knight_sword ds3.pontiff_knight_scythe ds2.charredloyceknight hd2.devastator hd2.jet_devastator hd2.cyborg_elite
+c3010 | Armored heavy knight using broad swings and committed multi-hit sequences | ds3.winged_knight_halberd ds3.winged_knight_twinaxes ds3.cathedral_knight_mace ds3.cathedral_knight_greatsword ds1.c2410
+c4353.enemy | Trained shield-bearing knight with substantial front protection | hd2.heavy_devastator hd2.ic_shield_devastator hd2.conflagration_devastator ds2.lookingglassphantomugs ds2.lookingglassphantomhalberd ds1.c2830
+c3020 | Heavy infantry with wide melee swings and a substantial frame | hd2.berserker hd2.jet_berserker
+c3703 | Light ranged soldier with fast shots and short-range follow-ups | minecraft.pillager valheim.draugr_archer hd2.shotgun_trooper hd2.jet_trooper hd2.cyborg_rusher hd2.mg_emplacement hd2.hmg_emplacement
+c4314 | Heavier ranged soldier with explosive or fire-coated shots | hd2.rocket_devastator hd2.aa_emplacement hd2.bunker_hmg ds3.cathedral_knight_crossbow ds1.c4110
+c3900 | Humanoid flame user with sweeping fire pressure | hd2.pyro_trooper hd2.incineration_trooper ds3.fire_witch ds1.c2750
+c4321 | Small quick ambusher with short range, lunges and evasive movement | sekiro.senpou_rat ds1.undead_assassin hd2.claw_trooper hd2.jet_claw_trooper ds1.c2400 ds1.c2530 ds1.c2820
+c3661 | Slow ragged humanoid with close swipes and low reach | minecraft.zombie ds1.engorged_zombie ds1.c2060 ds1.c2500 ds1.c4150
+c3660 | Frail civilian or passive humanoid with minimal combat ability | ds3.angel_pilgrim ds1.c2510 ds1.c2640 ds1.c2920 ds1.c5310 ds1.c5340
+c4300 | Human-sized lightly armored pedestrian or lightly armed NPC | ds1.c0000 ds1.c2590 ds1.c2591 ds1.c4090 ds1.c4091 ds1.c4095
+c3950 | Lizard or serpent humanoid with agile lunges and weapon swings | ror2.lemurian ds3.ghru_spear ds3.ghru_curved_sword ds3.ghru_dagger_talisman ds1.c2690 ds1.serpentsoldier
+c3970 | Agile feral beastman with fast lunging weapon chains | ds3.ghru_mad_horned ds3.ghru_mad_bearded ds3.darkwraith ds1.c2390
+c3450 | Feral claw or light-weapon humanoid with scrambling attacks | ds3.corvian ds3.man_grub ds3.corvian_knight_talons
+c3451 | Heavier feral humanoid with broad cleaving melee attacks | ds3.elder_ghru
+c4280 | Grounded insect or arachnid with close pincer and bite pressure | ror2.beetle minecraft.spider ds1.c3400 ds1.c3480
+c4281 | Heavy shelled arthropod with armored front and forceful melee | ror2.beetleguard ror2.voidjailer ds1.c3250
+c7800 | Large insectoid with a low many-legged body, sweeping strikes and projectile pressure | ror2.beetlequeen ds2.najka ds1.c5280 ds3.deep_accursed ds1.quelaag
+c4200 | Small airborne attacker with dives or fast swooping pressure | valheim.deathsquito minecraft.vex ds1.c3090 ds1.c3410
+c4201 | Hovering small enemy applying ranged pressure from the air | ror2.wisp ds1.c3501
+c4180 | Floating enemy with ranged pressure or burst damage | ror2.jellyfish ds1.c3230 ds1.c4170 ds1.c4171 ds1.c4172 ds1.humanityphantom
+c7540 | Floating boss with orbital projectiles, summons or denial zones | ror2.vagrant ds3.angel hd2.gunship
+c4620 | Airborne alien-looking boss using long-range beams and area pulses | ror2.voidraidcrab er.radagon.elden_beast er.metyr
+c3810 | Ranged nonhuman caster with tracking bolts and claw attacks | ds3.man_grub_caster ds1.c2700 ds1.serpentmage
+c3702 | Ranged staff caster with volleys and projectile spacing | ds3.crystal_sage ds3.crystal_sage_clone ds1.c2370 ds1.c2600
+c3704 | Large staff or heavy caster with close strikes and broad sorcery | minecraft.evoker ror2.greaterwisp ror2.claybruiser ds3.judicator ds3.cathedral_evangelist
+c7560 | Tall occult caster with persistent magical pressure and empowered stages | ror2.falsesonboss er.rennala ds2.darklurker ds2.darklurkerclone bloodborne.martyr_logarius
+c4020 | Teleporting or scrambling ambusher with rapid multi-hit strings | minecraft.enderman ror2.impboss sekiro.long_arm_centipede_giraffe ds3.pus_of_man ds3.pus_of_man_castle ds1.c3330
+c3080 | Small twitchy ambusher with sudden leaps and clustered melee | ror2.imp ds1.c2940 ds1.c3491
+c3664.enemy | Ghostlike humanoid with unnerving movement and sudden close attacks | valheim.ghost ror2.parent ds1.c2210 ds1.c2670 ds1.c2680
+c3664.boss | Shadowy boss with threatening repositioning and fast attack chains | sekiro.shichimen_warrior ds1.c5320 ds1.gwyndolin
+c3370 | Frail ritualist with staff attacks and support magic | sekiro.mist_noble ds1.c2650
+c4480 | Rooted plant caster with projectile or area control | valheim.elder er.scadutree_avatar er.scadutree_avatar.body2 er.scadutree_avatar.body3 ds1.c3350 ds1.c5230 ds1.c5231 ds1.c5400
+c4481.enemy | Small rooted plant threat with limited mobility | valheim.tentaroot ds1.c2330
+c4670 | Antlered beast using charges and elemental ranged attacks | valheim.eikthyr
+c4171 | Large malformed mass with poison, grabs or body area attacks | valheim.bonemass ds3.monstrosity_of_sin ds1.c3240
+c4170 | Amorphous slow mass with short-ranged contact attacks | valheim.blob ds1.c3200 ds1.c3380
+c4570 | Hunched unsettling enemy applying close-range status pressure | ds3.jailer_handmaid ds1.c3210
+c4580 | Large contorted boss using sweeping attacks and lingering harmful clouds | mhw.vaal_hazak ds1.c3500
+c4040 | Small low worm or slime with slow contact pressure | ds1.c3220 ds1.c5401
+c4150 | Low frog-like creature using status clouds and abrupt jumps | ds1.c3270
+c4230 | Low many-limbed animal with short lunges | ds1.c3290
+c4240 | Grasping ambush monster with long appendages and a grab | ds3.mimic ds1.c2780 ds1.c5240
+c4640 | Long twisting body with unpredictable rushes and area attacks | ds3.carthus_sand_worm ds1.c3390 ds1.c3530 ds1.c3531 ds1.c5300 ds1.c5330 ds1.hydra
+c7710 | Long segmented monster with wide sweeps and hazardous elemental attacks | er.romina
+c7711 | Secondary severable monster appendage | ds1.c5201 ds1.c2731 ds1.c3431 ds1.c4511 ds1.c5352
+c7712 | Secondary severable monster tail or wing | ds1.c5202 ds1.c3422 ds1.c3451 ds1.c3472 ds1.c5261 ds1.c5291 ds1.c5353
+c4560 | Large hostile bird with dives, long reach and aerial repositioning | ds1.c2310 ds1.c3510 ds1.c3511 mhw.bazelgeuse
+c4181 | Floating nonstandard fight object with a small individual health pool | minecraft.end_crystal
+c4191 | Small skittering crystal or loot creature with little combat pressure | ds1.c3110 ds1.c3300 ds1.c3490
+c4080 | Small fast biting vermin | ds1.c1200 ds1.c1201 ds1.c1203
+c4090 | Larger biting vermin with close pressure | ds1.c1202
+c4260 | Stiff stone-like guardian using slams or sudden movement | ds1.c2430 ds1.c4130
+c2271 | Small low side-moving creature | ds1.c3370
+c4650 | Giant hunched monster with sweeping arms and heavy reach | ds1.c2290 ds1.c3421 ror2.grandparent
+c4950 | Necromantic caster surrounded by undead support | ds1.gravelord_nito ds1.c5220 ds1.c3320 ds1.pinwheel ds1.pinwheel_clone
+c3550 | Close aggressive humanoid with blood or elemental follow-ups | bloodborne.orphan_of_kos
+c4164 | Feral four-legged attacker with lunge chains and harmful buildup | bloodborne.blood_starved_beast
+c7540 | Floating area threat with sustained air time and bursts | mhw.paolumu
+c3360 | Humanoid using large deliberate swings or a heavy bow | ds1.c2270 ds1.mushroom_parent
+c4100 | Small light pack melee enemy | ds1.c2280 ds1.mushroom_child
+c4690 | Fast multi-limbed attacks and explosive sudden openings | ds2.ruinsentinels ds2.ruinsentinels_b ds2.ruinsentinels_c
+c3460 | Agile large swordsman with aggressive leap attacks | ds3.father_ariandel
+c5820 | Spinning wheeled or rolling melee with high collision pressure | ds3.bonewheel_skeleton ds1.c2930 ds1.bonewheel_skeleton
+c3320 | Small shapeshifting blob with an aggressive self-destruct or burst analogue | minecraft.creeper
+c3560 | Tall uncanny ranged and melee humanoid with broad elemental attacks | ds3.aldrich
+c4810 | Massive slow creature using giant area attacks | ds1.c4140
+c4503 | Winged long-bodied breath and projectile boss | ds1.c5290 ds1.seath
+c4640 | Huge twisting area-pressure boss | ds1.c5390 ds1.four_kings
+c3100 | Heavy pursuing humanoid boss with relentless weapon attacks | granny.granny
+c4321 | Quick humanoid ambush with a single sudden strike | tung.tung_tung_tung_sahur encounter.tung_guest
+c4181 | Invisible shared projectile impact host, no independent offense | minecraft.impact minecraft.impact_ror2
+c4570 | Unfinished tall forest caster with summons and area pressure | mhw.leshen
+c7540 | Noncombat flying troop carrier concept | hd2.dropship
+c4480 | Stationary unit-producing structure concept | hd2.fabricator
+c4980 | Flying undead boss with bombardments and a low-health pressure increase | minecraft.wither
+c4201 | Winged demon that harries enemies from the air | ds1.c2260
+c4290 | Low fast armored swordsman with rushes and sudden dodge attacks | ds3.boreal_outrider_knight
+c2276 | Low mud-dwelling beast with water or mud projectiles and wide body attacks | mhw.jyuratodus
+c2140 | Large horned biped that rushes with heavy close weapon attacks | ds1.capra_demon
+c7720 | Agile blade fighter chaining lunges, leaps and multiple modes | hk.pure_vessel hk.nightmare_king_grimm hk.hornet_sentinel hk.great_nailsage_sly hk.paintmaster_sheo hk.silksong_seth hk.silksong_lost_lace hk.silksong_widow hk.silksong_karmelita hk.silksong_moorwing hk.silksong_savage_beastfly
+c7540 | Airborne spell boss with projectile patterns and arena hazards | hk.absolute_radiance hk.soul_tyrant hk.silksong_trobbio hk.silksong_grand_mother_silk
+c7620 | Coordinated multi-body melee boss encounter | hk.sisters_of_battle hk.watcher_knights hk.silksong_cogwork_dancers
+c3910 | Heavy armored melee and impact waves | hk.failed_champion hk.silksong_last_judge
+c3460 | Leaping aggressive melee monster | hk.lost_kin hk.grey_prince_zote
+c4650 | Large lunging body and ground shockwaves | hk.white_defender
+c4560 | Airborne monster with dives and ranged area attacks | hk.winged_nosk
+c4680 | Armored animal with rolls and charge pressure | hk.god_tamer
+c5011 | Large low amphibious mouth-first ambusher with heavy rushes | ds2.demonofsong
+c3702 | Slender ranged sorcerer who supports a melee partner | ds3.lothric
+c2500 | Owner 2026-12-08: Ringed Knights scale to Crucible Knights, including HP and poise | ds3.ringed_knight_sword ds3.ringed_knight_spear ds3.ringed_knight_greatswords
+c4680 | Ravenous Crystal Lizard is a large charging mineral beast, not a loot scarab; Fallingstar Beast supplies body attacks and stagger resistance | ds3.crystal_lizard
+c4810 | Owner tanky Iron Golem: massive stone construct with slow sweeps, stomps and heavy axe pressure | ds1.iron_golem

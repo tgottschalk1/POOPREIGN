@@ -1,0 +1,112 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Gwyn",
+  "npc_id": 53700000,
+  "think_id": 53700000,
+  "donor_think": 46000000,
+  "behavior_variation": 53700,
+  "atk_base": 5370000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1550,
+  "poise": 100.0,
+  "damage_scale": 1.0,
+  "critical": {
+    "mode": "parryable",
+    "enabled": true,
+    "parry_judges": [
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      280,
+      290
+    ],
+    "receiver_rows": [
+      {
+        "kind": "riposte",
+        "id": 13537000,
+        "copy_from": 13435000,
+        "set": {
+          "DefChrId": 5370,
+          "Dist": 1.5,
+          "defAnimId": 11010,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      }
+    ],
+    "comment": "EXPERIMENTAL native integration; source throw25370/125370 and TAE5 sword windows reviewed. Grab160, kick270, guard170, fire/auxiliary330/340 and own throwattacks excluded. No backstab rows. Runtime pending."
+  },
+  "resident_effects": [
+    {
+      "comment": "Persistent sword flame point 0: native fire VFX (Smoldering Butterfly fire, effect4500, common effects) on blade dummy300.",
+      "slot": "spEffectID17",
+      "id": 95370000,
+      "copy_from": 1710,
+      "set": {
+        "effectEndurance": 0.2
+      },
+      "vfx": {
+        "id": 95370000,
+        "copy_from": 199565,
+        "set": {
+          "midstDmyId": 300,
+          "initSfxId": -1,
+          "initDmyId": -1,
+          "isFinishFullbody": 0
+        }
+      }
+    },
+    {
+      "comment": "Persistent sword flame point 1: native fire VFX (Smoldering Butterfly fire, effect4500, common effects) on blade dummy301.",
+      "slot": "spEffectID18",
+      "id": 95370001,
+      "copy_from": 1710,
+      "set": {
+        "effectEndurance": 0.2
+      },
+      "vfx": {
+        "id": 95370001,
+        "copy_from": 199565,
+        "set": {
+          "midstDmyId": 301,
+          "initSfxId": -1,
+          "initDmyId": -1,
+          "isFinishFullbody": 0
+        }
+      }
+    },
+    {
+      "comment": "Persistent sword flame point 2: native fire VFX (Smoldering Butterfly fire, effect4500, common effects) on blade dummy302.",
+      "slot": "spEffectID19",
+      "id": 95370002,
+      "copy_from": 1710,
+      "set": {
+        "effectEndurance": 0.2
+      },
+      "vfx": {
+        "id": 95370002,
+        "copy_from": 199565,
+        "set": {
+          "midstDmyId": 302,
+          "initSfxId": -1,
+          "initDmyId": -1,
+          "isFinishFullbody": 0
+        }
+      }
+    }
+  ]
+}

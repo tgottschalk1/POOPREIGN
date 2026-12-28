@@ -1,0 +1,1410 @@
+{
+  "schema": 1,
+  "runtime_enabled": false,
+  "status": "owner_review_not_installed",
+  "max_actors": 4,
+  "source": "data/poopreign/night_encounters.json",
+  "proposals": [
+    {
+      "encounter_id": "curated.night1.boreal_outriders",
+      "encounter": "Boreal Outriders",
+      "night": 1,
+      "bosses": [
+        "Vordt of the Boreal Valley",
+        "Dancer of the Boreal Valley"
+      ],
+      "actors": [
+        {
+          "id": "ds3.hollow_slave_axe",
+          "count": 2,
+          "name": "Worker Hollow (axe)",
+          "required": true
+        },
+        {
+          "id": "ds3.pontiff_knight_sword",
+          "count": 1,
+          "name": "Pontiff Knight (curved sword)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.corrupted_monk",
+      "encounter": "Corrupted Monk",
+      "night": 1,
+      "bosses": [
+        "Corrupted Monk"
+      ],
+      "actors": [
+        {
+          "id": "sekiro.senpou_rat",
+          "count": 2,
+          "name": "Senpou Temple Rat (Assassin)",
+          "required": true
+        },
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "count": 1,
+          "name": "Ashina Soldier (Sword)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.depths_of_izalith",
+      "encounter": "Depths of Izalith",
+      "night": 1,
+      "bosses": [
+        "Gaping Dragon",
+        "Centipede Demon"
+      ],
+      "actors": [
+        {
+          "id": "ds1.undead_assassin",
+          "count": 2,
+          "name": "Undead Assassin",
+          "required": true
+        },
+        {
+          "id": "ds1.armored_hollow",
+          "count": 1,
+          "name": "Armored Hollow",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.ender_dragon",
+      "encounter": "Ender Dragon",
+      "night": 1,
+      "bosses": [
+        "Ender Dragon"
+      ],
+      "actors": [
+        {
+          "id": "minecraft.enderman",
+          "count": 3,
+          "name": "Enderman",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.headless_ape_duo",
+      "encounter": "Headless Ape Duo",
+      "night": 1,
+      "bosses": [
+        "Headless Ape Duo"
+      ],
+      "actors": [
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "count": 2,
+          "name": "Ashina Soldier (Sword)",
+          "required": true
+        },
+        {
+          "id": "sekiro.senpou_rat",
+          "count": 1,
+          "name": "Senpou Temple Rat (Assassin)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.irithyll_s_rulers",
+      "encounter": "Irithyll's Rulers",
+      "night": 1,
+      "bosses": [
+        "Aldrich, Devourer of Gods",
+        "Pontiff Sulyvahn"
+      ],
+      "actors": [
+        {
+          "id": "ds3.pontiff_knight_sword",
+          "count": 1,
+          "name": "Pontiff Knight (curved sword)",
+          "required": true
+        },
+        {
+          "id": "ds3.pontiff_knight_scythe",
+          "count": 1,
+          "name": "Pontiff Knight (scythe)",
+          "required": true
+        }
+      ],
+      "total": 2,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.looking_glass_knight",
+      "encounter": "Looking Glass Knight",
+      "night": 1,
+      "bosses": [
+        "Looking Glass Knight"
+      ],
+      "actors": [
+        {
+          "id": "ds1.undead_soldier",
+          "count": 2,
+          "name": "Undead Soldier",
+          "required": true
+        },
+        {
+          "id": "ds2.charredloyceknight",
+          "count": 1,
+          "name": "Charred Loyce Knight",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Small borrowed knight/garrison retinue. Looking Glass phantoms are shield summons DURING the fight only, never an approach wave.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.margit_the_fell_omen_vanilla_nightreign",
+      "encounter": "Margit, the Fell Omen (vanilla Nightreign)",
+      "night": 1,
+      "bosses": [
+        "Margit, the Fell Omen (vanilla Nightreign)"
+      ],
+      "actors": [
+        {
+          "id": "native.c4311.enemy",
+          "count": 3,
+          "name": "Godrick Soldier",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Optional three-soldier proposal for review only. Existing native Margit identity, approach, stats and scripting remain retained.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": true,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.moder",
+      "encounter": "Moder",
+      "night": 1,
+      "bosses": [
+        "Moder"
+      ],
+      "actors": [
+        {
+          "id": "ds1.crystal_golem",
+          "count": 2,
+          "name": "Crystal Golem",
+          "required": true
+        },
+        {
+          "id": "valheim.greydwarf_shaman",
+          "count": 1,
+          "name": "Greydwarf Shaman",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Frost/crystal guardian crossover. Actual Valheim mountain wolves/drakes are not imported; do not invent them.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.moonlight_and_lightning",
+      "encounter": "Moonlight and Lightning",
+      "night": 1,
+      "bosses": [
+        "Rennala, Queen of the Full Moon (combat phase)",
+        "Genichiro Ashina"
+      ],
+      "actors": [
+        {
+          "id": "native.c3702.enemy",
+          "count": 1,
+          "name": "Glintstone Sorcerer",
+          "required": true
+        },
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "count": 2,
+          "name": "Ashina Soldier (Sword)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.nergigante",
+      "encounter": "Nergigante",
+      "night": 1,
+      "bosses": [
+        "Nergigante"
+      ],
+      "actors": [
+        {
+          "id": "native.c4070.enemy",
+          "count": 3,
+          "name": "Wolf",
+          "required": true
+        },
+        {
+          "id": "native.c4200.enemy",
+          "count": 1,
+          "name": "Man-Bat",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Four native wildlife actors as explicit borrowed hunt prey; no MHW small-monster roster exists.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.ornstein_and_smough",
+      "encounter": "Ornstein and Smough",
+      "night": 1,
+      "bosses": [
+        "Ornstein",
+        "Smough"
+      ],
+      "actors": [
+        {
+          "id": "ds1.balder_knight_sword",
+          "count": 2,
+          "name": "Balder Knight (Sword)",
+          "required": true
+        },
+        {
+          "id": "ds1.armored_hollow",
+          "count": 1,
+          "name": "Armored Hollow",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [
+        "Ornstein/Smough survivor power-up and shared source encounter are incomplete",
+        "ds1.ornstein: PARTIAL",
+        "ds1.smough: PARTIAL"
+      ],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.parish_and_abyss",
+      "encounter": "Parish and Abyss",
+      "night": 1,
+      "bosses": [
+        "Bell Gargoyles",
+        "Knight Artorias"
+      ],
+      "actors": [
+        {
+          "id": "ds1.armored_hollow",
+          "count": 2,
+          "name": "Armored Hollow",
+          "required": true
+        },
+        {
+          "id": "ds1.balder_knight_sword",
+          "count": 1,
+          "name": "Balder Knight (Sword)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [
+        "ds1.bell_gargoyles: PARTIAL"
+      ],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.rathalos",
+      "encounter": "Rathalos",
+      "night": 1,
+      "bosses": [
+        "Rathalos"
+      ],
+      "actors": [
+        {
+          "id": "native.c4070.enemy",
+          "count": 2,
+          "name": "Wolf",
+          "required": true
+        },
+        {
+          "id": "native.c4200.enemy",
+          "count": 1,
+          "name": "Man-Bat",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Three native woodland creatures as explicit borrowed hunt prey; no MHW small-monster roster exists.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.rellana_twin_moon_knight",
+      "encounter": "Rellana, Twin Moon Knight",
+      "night": 1,
+      "bosses": [
+        "Rellana, Twin Moon Knight"
+      ],
+      "actors": [
+        {
+          "id": "native.c4311.enemy",
+          "count": 2,
+          "name": "Godrick Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c3703.enemy",
+          "count": 1,
+          "name": "Page",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.ruin_sentinel_yahim",
+      "encounter": "Ruin Sentinel (Yahim)",
+      "night": 1,
+      "bosses": [
+        "Ruin Sentinel (Yahim)"
+      ],
+      "actors": [
+        {
+          "id": "ds1.undead_soldier",
+          "count": 2,
+          "name": "Undead Soldier",
+          "required": true
+        },
+        {
+          "id": "ds2.charredloyceknight",
+          "count": 1,
+          "name": "Charred Loyce Knight",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Small armored garrison; borrow available DS1 soldiers rather than invent missing Lost Bastille troops. No Looking Glass phantoms.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.sanctuary_guardians",
+      "encounter": "Sanctuary Guardians",
+      "night": 1,
+      "bosses": [
+        "Sanctuary Guardian",
+        "Sanctuary Guardian"
+      ],
+      "actors": [
+        {
+          "id": "ds1.mushroom_child",
+          "count": 3,
+          "name": "Mushroom Child",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Darkroot / Sanctuary Garden fungus crossover: three small mushrooms before two chimeras.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.smelter_demon",
+      "encounter": "Smelter Demon",
+      "night": 1,
+      "bosses": [
+        "Smelter Demon"
+      ],
+      "actors": [
+        {
+          "id": "ds2.charredloyceknight",
+          "count": 2,
+          "name": "Charred Loyce Knight",
+          "required": true
+        }
+      ],
+      "total": 2,
+      "rationale": "Two fire-scarred knights; deliberately fewer bodies before an already demanding boss. No Looking Glass phantoms.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.vaal_hazak",
+      "encounter": "Vaal Hazak",
+      "night": 1,
+      "bosses": [
+        "Vaal Hazak"
+      ],
+      "actors": [
+        {
+          "id": "valheim.skeleton",
+          "count": 2,
+          "name": "Skeleton",
+          "required": true
+        },
+        {
+          "id": "valheim.blob",
+          "count": 1,
+          "name": "Blob",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Three rotten/swamp undead as an explicit crossover; no invented MHW small monsters.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night1.witch_and_dragon",
+      "encounter": "Witch and Dragon",
+      "night": 1,
+      "bosses": [
+        "Chaos Witch Quelaag",
+        "Black Dragon Kalameet"
+      ],
+      "actors": [
+        {
+          "id": "ds1.mushroom_parent",
+          "count": 1,
+          "name": "Mushroom Parent",
+          "required": true
+        },
+        {
+          "id": "ds1.mushroom_child",
+          "count": 2,
+          "name": "Mushroom Child",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Blighttown's swamp creatures and Royal Wood's guardians are not imported; borrowed Darkroot mushrooms, a light vanguard before two fire breathers.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.archives_of_anor_londo",
+      "encounter": "Archives of Anor Londo",
+      "night": 2,
+      "bosses": [
+        "Seath the Scaleless",
+        "Dark Sun Gwyndolin"
+      ],
+      "actors": [
+        {
+          "id": "ds1.serpentsoldier",
+          "count": 2,
+          "name": "Man-Serpent Soldier",
+          "required": true
+        },
+        {
+          "id": "ds1.serpentmage",
+          "count": 1,
+          "name": "Man-Serpent Mage",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "The Duke's Archives' own man-serpent guards.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.bayle_the_dread",
+      "encounter": "Bayle the Dread",
+      "night": 2,
+      "bosses": [
+        "Bayle the Dread"
+      ],
+      "actors": [
+        {
+          "id": "native.c3970.enemy",
+          "count": 2,
+          "name": "Azula Beastman",
+          "required": true
+        },
+        {
+          "id": "native.c4200.enemy",
+          "count": 2,
+          "name": "Man-Bat",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.beast_clergyman",
+      "encounter": "Beast Clergyman",
+      "night": 2,
+      "bosses": [
+        "Beast Clergyman"
+      ],
+      "actors": [
+        {
+          "id": "native.c3970.enemy",
+          "count": 3,
+          "name": "Azula Beastman",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.darkeater_midir",
+      "encounter": "Darkeater Midir",
+      "night": 2,
+      "bosses": [
+        "Darkeater Midir"
+      ],
+      "actors": [
+        {
+          "id": "ds3.ringed_knight_sword",
+          "count": 1,
+          "name": "Ringed Knight (straight sword and shield)",
+          "required": true
+        },
+        {
+          "id": "ds3.ringed_knight_spear",
+          "count": 1,
+          "name": "Ringed Knight (spear and greatshield)",
+          "required": true
+        },
+        {
+          "id": "ds3.hollow_slave_axe",
+          "count": 2,
+          "name": "Worker Hollow (axe)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.demon_prince_demon_in_pain_demon_from_below",
+      "encounter": "Demon Prince/Demon in Pain/Demon from Below",
+      "night": 2,
+      "bosses": [
+        "Demon Prince/Demon in Pain/Demon from Below"
+      ],
+      "actors": [
+        {
+          "id": "ds3.ghru_spear",
+          "count": 2,
+          "name": "Ghru (spear)",
+          "required": true
+        },
+        {
+          "id": "ds3.ghru_curved_sword",
+          "count": 1,
+          "name": "Ghru (curved sword)",
+          "required": true
+        },
+        {
+          "id": "ds3.ghru_mad_horned",
+          "count": 1,
+          "name": "Mad Ghru (horned)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [
+        "Complete Demon Prince phase/encounter contract remains unverified; do not substitute just the first demons"
+      ],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.dragonlord_placidusax",
+      "encounter": "Dragonlord Placidusax",
+      "night": 2,
+      "bosses": [
+        "Dragonlord Placidusax"
+      ],
+      "actors": [
+        {
+          "id": "native.c3000.enemy",
+          "count": 2,
+          "name": "Exile Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c3010.enemy",
+          "count": 1,
+          "name": "Banished Knight",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.fatalis",
+      "encounter": "Fatalis",
+      "night": 2,
+      "bosses": [
+        "Fatalis"
+      ],
+      "actors": [
+        {
+          "id": "ds1.armored_hollow",
+          "count": 3,
+          "name": "Armored Hollow",
+          "required": true
+        },
+        {
+          "id": "ds1.balder_knight_sword",
+          "count": 1,
+          "name": "Balder Knight (Sword)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Small cursed-castle garrison crossover; no MHW small-monster imports exist.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.fathers_and_watchers",
+      "encounter": "Fathers and Watchers",
+      "night": 2,
+      "bosses": [
+        "Abyss Watchers",
+        "Owl (Father)"
+      ],
+      "actors": [
+        {
+          "id": "ds3.ghru_spear",
+          "count": 2,
+          "name": "Ghru (spear)",
+          "required": true
+        },
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "count": 2,
+          "name": "Ashina Soldier (Sword)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.godfrey_first_elden_lord",
+      "encounter": "Godfrey, First Elden Lord",
+      "night": 2,
+      "bosses": [
+        "Godfrey, First Elden Lord"
+      ],
+      "actors": [
+        {
+          "id": "native.c4313.enemy",
+          "count": 3,
+          "name": "Leyndell Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c4353.enemy",
+          "count": 1,
+          "name": "Leyndell Knight",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.granny",
+      "encounter": "Granny",
+      "night": 2,
+      "bosses": [
+        "Granny"
+      ],
+      "actors": [
+        {
+          "id": "ds3.hollow_slave_axe",
+          "count": 3,
+          "name": "Worker Hollow (axe)",
+          "required": true
+        },
+        {
+          "id": "ds1.undead_assassin",
+          "count": 1,
+          "name": "Undead Assassin",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "A small haunted-village group of workers and one ambusher, not invented Granny source enemies.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.isshin_the_sword_saint",
+      "encounter": "Isshin, the Sword Saint",
+      "night": 2,
+      "bosses": [
+        "Isshin, the Sword Saint"
+      ],
+      "actors": [
+        {
+          "id": "sekiro.ashina_sword_soldier",
+          "count": 2,
+          "name": "Ashina Soldier (Sword)",
+          "required": true
+        },
+        {
+          "id": "sekiro.ashina_gunner",
+          "count": 1,
+          "name": "Ashina Soldier (Gunner)",
+          "required": true
+        },
+        {
+          "id": "sekiro.senpou_rat",
+          "count": 1,
+          "name": "Senpou Temple Rat (Assassin)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.king_of_the_storm_nameless_king",
+      "encounter": "King of the Storm (Nameless King)",
+      "night": 2,
+      "bosses": [
+        "King of the Storm (Nameless King)"
+      ],
+      "actors": [
+        {
+          "id": "native.c4200.enemy",
+          "count": 2,
+          "name": "Man-Bat",
+          "required": true
+        },
+        {
+          "id": "ds3.ringed_knight_sword",
+          "count": 2,
+          "name": "Ringed Knight (straight sword and shield)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [
+        "Native Nameless King complete phase hand-off requires verification"
+      ],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.lorian_elder_prince",
+      "encounter": "Lorian, Elder Prince",
+      "night": 2,
+      "bosses": [
+        "Lorian, Elder Prince"
+      ],
+      "actors": [
+        {
+          "id": "ds3.hollow_slave_axe",
+          "count": 2,
+          "name": "Worker Hollow (axe)",
+          "required": true
+        },
+        {
+          "id": "ds3.winged_knight_halberd",
+          "count": 1,
+          "name": "Winged Knight (halberd)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.malenia_blade_of_miquella",
+      "encounter": "Malenia, Blade of Miquella",
+      "night": 2,
+      "bosses": [
+        "Malenia, Blade of Miquella"
+      ],
+      "actors": [
+        {
+          "id": "valheim.draugr",
+          "count": 2,
+          "name": "Draugr",
+          "required": true
+        },
+        {
+          "id": "native.c4315.enemy",
+          "count": 2,
+          "name": "Mausoleum Soldier",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Rotten undead and spectral soldiers are an explicit thematic crossover, not a claim that Cleanrot Knights are imported.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.messmer_the_impaler",
+      "encounter": "Messmer the Impaler",
+      "night": 2,
+      "bosses": [
+        "Messmer the Impaler"
+      ],
+      "actors": [
+        {
+          "id": "native.c4311.enemy",
+          "count": 3,
+          "name": "Godrick Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c3900.enemy",
+          "count": 1,
+          "name": "Fire Monk",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.midra_lord_of_frenzied_flame",
+      "encounter": "Midra, Lord of Frenzied Flame",
+      "night": 2,
+      "bosses": [
+        "Midra, Lord of Frenzied Flame"
+      ],
+      "actors": [
+        {
+          "id": "ds3.hollow_slave_pick",
+          "count": 3,
+          "name": "Worker Hollow (pick)",
+          "required": true
+        },
+        {
+          "id": "native.c3900.enemy",
+          "count": 1,
+          "name": "Fire Monk",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.mithrix_king_of_nothing",
+      "encounter": "Mithrix, King of Nothing",
+      "night": 2,
+      "bosses": [
+        "Mithrix, King of Nothing"
+      ],
+      "actors": [
+        {
+          "id": "ror2.golem",
+          "count": 2,
+          "name": "Stone Golem",
+          "required": true
+        },
+        {
+          "id": "ror2.beetle",
+          "count": 2,
+          "name": "Beetle",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "A compact RoR2 construct/creature vanguard. Lunar Chimeras are not imported; do not invent them.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.promised_consort_radahn",
+      "encounter": "Promised Consort Radahn",
+      "night": 2,
+      "bosses": [
+        "Promised Consort Radahn"
+      ],
+      "actors": [
+        {
+          "id": "native.c4314.enemy",
+          "count": 3,
+          "name": "Radahn Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c4354.enemy",
+          "count": 1,
+          "name": "Redmane Knight",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.radagon_of_the_golden_order",
+      "encounter": "Radagon of the Golden Order",
+      "night": 2,
+      "bosses": [
+        "Radagon of the Golden Order"
+      ],
+      "actors": [
+        {
+          "id": "native.c4313.enemy",
+          "count": 3,
+          "name": "Leyndell Soldier",
+          "required": true
+        },
+        {
+          "id": "native.c4353.enemy",
+          "count": 1,
+          "name": "Leyndell Knight",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.sir_alonne",
+      "encounter": "Sir Alonne",
+      "night": 2,
+      "bosses": [
+        "Sir Alonne"
+      ],
+      "actors": [
+        {
+          "id": "ds2.charredloyceknight",
+          "count": 2,
+          "name": "Charred Loyce Knight",
+          "required": true
+        },
+        {
+          "id": "ds1.balder_knight_sword",
+          "count": 2,
+          "name": "Balder Knight (Sword)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Available armored retainers are an editorial DS1/DS2 crossover, not unimported Alonne Knights. No Looking Glass phantoms.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.sister_friede",
+      "encounter": "Sister Friede",
+      "night": 2,
+      "bosses": [
+        "Sister Friede"
+      ],
+      "actors": [
+        {
+          "id": "ds3.corvian",
+          "count": 2,
+          "name": "Corvian",
+          "required": true
+        },
+        {
+          "id": "ds3.corvian_storyteller",
+          "count": 1,
+          "name": "Corvian Storyteller",
+          "required": true
+        },
+        {
+          "id": "ds3.corvian_knight_rapier",
+          "count": 1,
+          "name": "Corvian Knight (rapier)",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.slave_knight_gael",
+      "encounter": "Slave Knight Gael",
+      "night": 2,
+      "bosses": [
+        "Slave Knight Gael"
+      ],
+      "actors": [
+        {
+          "id": "ds3.corvian",
+          "count": 2,
+          "name": "Corvian",
+          "required": true
+        },
+        {
+          "id": "ds3.corvian_knight_talons",
+          "count": 1,
+          "name": "Corvian Knight (talons)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.soul_of_cinder",
+      "encounter": "Soul of Cinder",
+      "night": 2,
+      "bosses": [
+        "Soul of Cinder"
+      ],
+      "actors": [
+        {
+          "id": "ds1.armored_hollow",
+          "count": 2,
+          "name": "Armored Hollow",
+          "required": true
+        },
+        {
+          "id": "ds3.ringed_knight_sword",
+          "count": 1,
+          "name": "Ringed Knight (straight sword and shield)",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.the_four_kings",
+      "encounter": "The Four Kings",
+      "night": 2,
+      "bosses": [
+        "The Four Kings",
+        "The Four Kings"
+      ],
+      "actors": [
+        {
+          "id": "ds1.humanityphantom",
+          "count": 3,
+          "name": "Humanity Phantom",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Humanity phantoms of the Abyss, the Kings' own domain.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.the_last_flame_and_the_abyss",
+      "encounter": "The Last Flame and the Abyss",
+      "night": 2,
+      "bosses": [
+        "Gwyn",
+        "Manus"
+      ],
+      "actors": [
+        {
+          "id": "ds1.armored_hollow",
+          "count": 2,
+          "name": "Armored Hollow",
+          "required": true
+        },
+        {
+          "id": "ds3.darkwraith",
+          "count": 1,
+          "name": "Darkwraith",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [
+        "ds1.gwyn: PARTIAL",
+        "ds1.manus: PARTIAL"
+      ],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.voidling",
+      "encounter": "Voidling",
+      "night": 2,
+      "bosses": [
+        "Voidling"
+      ],
+      "actors": [
+        {
+          "id": "ror2.voidjailer",
+          "count": 2,
+          "name": "Void Jailer",
+          "required": true
+        }
+      ],
+      "total": 2,
+      "rationale": "Two thematic Void Jailers; low body count offsets their pressure. Removing the daytime Void Incursion theme did not remove these source actors from night designs.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "OWNER_APPROVED_NOT_INSTALLED",
+      "owner_approach_decision": "Accept proposal",
+      "owner_approach_notes": "Owner 2026-11-30: void jailer will just show up for preboss before voidling."
+    },
+    {
+      "encounter_id": "curated.night2.wither",
+      "encounter": "Wither",
+      "night": 2,
+      "bosses": [
+        "Wither"
+      ],
+      "actors": [
+        {
+          "id": "minecraft.skeleton",
+          "count": 3,
+          "name": "Skeleton",
+          "required": true
+        },
+        {
+          "id": "minecraft.zombie",
+          "count": 1,
+          "name": "Zombie",
+          "required": true
+        }
+      ],
+      "total": 4,
+      "rationale": "Compact thematic vanguard; avoid repeated waves, independent bosses and free extra summons.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    },
+    {
+      "encounter_id": "curated.night2.xeno_jiiva",
+      "encounter": "Xeno'jiiva",
+      "night": 2,
+      "bosses": [
+        "Xeno'jiiva"
+      ],
+      "actors": [
+        {
+          "id": "ds1.crystal_golem",
+          "count": 2,
+          "name": "Crystal Golem",
+          "required": true
+        },
+        {
+          "id": "ror2.greaterwisp",
+          "count": 1,
+          "name": "Greater Wisp",
+          "required": true
+        }
+      ],
+      "total": 3,
+      "rationale": "Crystal/energy crossover, not invented MHW small monsters.",
+      "blockers": [],
+      "boss_content_holds": [],
+      "preserve_native": false,
+      "installed": false,
+      "status": "PROPOSED_FOR_OWNER_REVIEW"
+    }
+  ]
+}

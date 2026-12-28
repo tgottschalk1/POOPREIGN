@@ -1,0 +1,1061 @@
+{
+ "id": "mhw.fatalis",
+ "display_name": "Fatalis",
+ "source_game": "Monster Hunter: World",
+ "kind": "boss",
+ "origin": "import",
+ "status": "IMPLEMENTED_PENDING_USER_TEST",
+ "spawnable": true,
+ "spawn": {
+  "model": "c6717",
+  "npc_param": 66717000,
+  "think_param": 66717000,
+  "chara_init_param": -1
+ },
+ "health_bar_name": "Fatalis",
+ "spawn_difficulty": {
+  "rating": 10.0,
+  "role": "boss",
+  "weight": 1,
+  "confidence": "estimated",
+  "source_progression": "MHW Iceborne Master Rank 6 star: The Black Dragon (Castle Schrade)",
+  "basis": "Progression: first quest tier on the full MHW + Iceborne route (9.6). Combat pressure +0.4: Iceborne's final boss, the hardest fight of the game. Editorial estimate, not measured Nightreign difficulty.",
+  "progression_rating": 9.6,
+  "challenge_adjustment": 0.4,
+  "evidence_scope": "individual_or_encounter",
+  "research_date": "2026-11-05",
+  "source_urls": "https://mhw.poedb.tw/eng/monster/101/Fatalis\nhttps://monsterhunterworld.wiki.fextralife.com/Fatalis"
+ },
+ "test_arena": {
+  "spawn_distance_m": 20.0
+ },
+ "open_arena": true,
+ "source": {
+  "em": "em013",
+  "variant": "00"
+ },
+ "controller": {
+  "type": "import-table",
+  "config": "ai.json"
+ },
+ "pipeline": {
+  "tool": "tools/mhw/build_mhw_enemy.py",
+  "size": "large",
+  "physics": "fitted-capsules",
+  "critical": "none",
+  "hp": 40000,
+  "poise": 100,
+  "attacks": [
+   {
+    "judge": 101,
+    "kind": "melee",
+    "damage": 103
+   },
+   {
+    "judge": 102,
+    "kind": "melee",
+    "damage": 103
+   },
+   {
+    "judge": 103,
+    "kind": "melee",
+    "damage": 103
+   },
+   {
+    "judge": 104,
+    "kind": "melee",
+    "damage": 103
+   },
+   {
+    "judge": 105,
+    "kind": "melee",
+    "damage": 103
+   },
+   {
+    "judge": 106,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 107,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 108,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 109,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 110,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 111,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 112,
+    "kind": "melee",
+    "damage": 95
+   },
+   {
+    "judge": 113,
+    "kind": "melee",
+    "damage": 95
+   },
+   {
+    "judge": 114,
+    "kind": "melee",
+    "damage": 95
+   },
+   {
+    "judge": 115,
+    "kind": "melee",
+    "damage": 95
+   },
+   {
+    "judge": 116,
+    "kind": "melee",
+    "damage": 95
+   },
+   {
+    "judge": 117,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 118,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 119,
+    "kind": "melee",
+    "damage": 86
+   },
+   {
+    "judge": 120,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 121,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 122,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 123,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 124,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 125,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 126,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 127,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 128,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 129,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 130,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 131,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 132,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 133,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 134,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 135,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 136,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 137,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 138,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 139,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 140,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 141,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 142,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 143,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 144,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 145,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 146,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 147,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 148,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 149,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 150,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 151,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 152,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 153,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 154,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 155,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 156,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 157,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 158,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 159,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 160,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 161,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 162,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 163,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 164,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 165,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 166,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 167,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 168,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 169,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 170,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 171,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 172,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 173,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 174,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 175,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 176,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 177,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 178,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 179,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 180,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 181,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 182,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 183,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 184,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 185,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 186,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 187,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 188,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 189,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 190,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 191,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 192,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 193,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 194,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 195,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 196,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 197,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 198,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 199,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 200,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 201,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 202,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 203,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 204,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 205,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 206,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 207,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 208,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 209,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 210,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 211,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 212,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 213,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 214,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 215,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 216,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 217,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 218,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 219,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 220,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 221,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 222,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 223,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 224,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 22.59,
+    "blast": 3.5
+   },
+   {
+    "judge": 225,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 226,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 227,
+    "kind": "projectile",
+    "damage": 112,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 228,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 229,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 230,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 231,
+    "kind": "projectile",
+    "damage": 1,
+    "projectile": null,
+    "speed": 9.04,
+    "blast": 1.5
+   },
+   {
+    "judge": 232,
+    "kind": "melee",
+    "damage": 103
+   }
+  ],
+  "version": 1
+ },
+ "notes": "MHW Fatalis: original model, textures, motions and sounds (own readers), recorded action chains from the reference lab; MHW's own think tables drive it (think mode, docs/MHW_MONSTER_AI.md). Build config DRAFTED from the recording (tools/mhw/mhw_autocfg.py), not hand-tuned yet."
+}

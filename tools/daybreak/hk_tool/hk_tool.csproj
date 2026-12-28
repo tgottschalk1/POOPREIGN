@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Sky decks for the Hollow Knight arenas (tools/daybreak/hk_stream.py). Same libraries as tools/NrTool, own output,
+       so building it never touches the NrTool other workers are running. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CS8600;CS8602;CS8604</NoWarn>
+    <SmithboxDir>$(MSBuildThisFileDirectory)..\..\smithbox\</SmithboxDir>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\NrTool\NrHavok.cs" Link="NrHavok.cs" />
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="all" />
+    <Publicize Include="Havok.HKLib.Reflection" />
+    <Reference Include="$(SmithboxDir)Andre*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Havok*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)DotNext*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)CommunityToolkit.HighPerformance.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)BouncyCastle.Cryptography.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Microsoft.Extensions.Logging*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)ZstdSharp.dll" Private="true" Condition="Exists('$(SmithboxDir)ZstdSharp.dll')" />
+    <None Include="$(SmithboxDir)oo2core_*.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <None Include="$(SmithboxDir)Res\HavokTypeRegistry20180100.xml" CopyToOutputDirectory="PreserveNewest" Link="Res\HavokTypeRegistry20180100.xml" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,535 @@
+{
+ "_generated_by": "tools/convert/ds1_anim_list.py",
+ "animations": [
+  {
+   "id": 0,
+   "name": "idle",
+   "duration": 4.0,
+   "loop": true,
+   "source": "DSR a00_0000.hkx",
+   "category": "idle",
+   "converted": true,
+   "request": 20000
+  },
+  {
+   "id": 200,
+   "name": "walk forward",
+   "duration": 2.0,
+   "loop": true,
+   "source": "DSR a00_0200.hkx",
+   "category": "locomotion",
+   "converted": true,
+   "request": 20002
+  },
+  {
+   "id": 201,
+   "name": "walk backward",
+   "duration": 2.0,
+   "loop": true,
+   "source": "DSR a00_0201.hkx",
+   "category": "locomotion",
+   "converted": true,
+   "request": 20003
+  },
+  {
+   "id": 202,
+   "name": "walk left",
+   "duration": 2.0,
+   "loop": true,
+   "source": "DSR a00_0202.hkx",
+   "category": "locomotion",
+   "converted": true,
+   "request": 20004
+  },
+  {
+   "id": 203,
+   "name": "walk right",
+   "duration": 2.0,
+   "loop": true,
+   "source": "DSR a00_0203.hkx",
+   "category": "locomotion",
+   "converted": true,
+   "request": 20005
+  },
+  {
+   "id": 500,
+   "name": "run forward",
+   "duration": 1.067,
+   "loop": true,
+   "source": "DSR a00_0500.hkx",
+   "category": "locomotion",
+   "converted": true,
+   "request": 20006
+  },
+  {
+   "id": 602,
+   "name": "turn left 90",
+   "duration": 1.333,
+   "loop": false,
+   "source": "DSR a00_0602.hkx",
+   "category": "turn",
+   "converted": true,
+   "request": 20007
+  },
+  {
+   "id": 603,
+   "name": "turn right 90",
+   "duration": 1.333,
+   "loop": false,
+   "source": "DSR a00_0603.hkx",
+   "category": "turn",
+   "converted": true,
+   "request": 20008
+  },
+  {
+   "id": 604,
+   "name": "turn left 180",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_0604.hkx",
+   "category": "turn",
+   "converted": true,
+   "request": 20009
+  },
+  {
+   "id": 605,
+   "name": "turn right 180",
+   "duration": 1.5,
+   "loop": false,
+   "source": "DSR a00_0605.hkx",
+   "category": "turn",
+   "converted": true,
+   "request": 20010
+  },
+  {
+   "id": 701,
+   "name": "leap back",
+   "duration": 2.667,
+   "loop": false,
+   "source": "DSR a00_0701.hkx",
+   "category": "step",
+   "converted": true,
+   "request": 20011
+  },
+  {
+   "id": 1500,
+   "name": "reaction 1500 (common behaviour 20257) [unconfirmed]",
+   "duration": 1.333,
+   "loop": false,
+   "source": "DSR a00_1500.hkx",
+   "category": "reaction",
+   "converted": true,
+   "request": 20012
+  },
+  {
+   "id": 1750,
+   "name": "stagger (vulnerable) [likely]",
+   "duration": 4.333,
+   "loop": false,
+   "source": "DSR a00_1750.hkx",
+   "category": "reaction",
+   "converted": true,
+   "request": 20013
+  },
+  {
+   "id": 2000,
+   "name": "hit reaction (poise break) [likely]",
+   "duration": 2.833,
+   "loop": false,
+   "source": "DSR a00_2000.hkx",
+   "category": "hit reaction",
+   "converted": true,
+   "request": 20015
+  },
+  {
+   "id": 2200,
+   "name": "death",
+   "duration": 5.5,
+   "loop": false,
+   "source": "DSR a00_2200.hkx",
+   "category": "death",
+   "converted": true,
+   "request": 20016
+  },
+  {
+   "id": 2250,
+   "name": "hidden pose (1 frame)",
+   "duration": 0.033,
+   "loop": false,
+   "source": "DSR a00_2250.hkx",
+   "category": "death",
+   "converted": true,
+   "request": 20017
+  },
+  {
+   "id": 2520,
+   "name": "plunge / grab victim [likely]",
+   "duration": 4.667,
+   "loop": false,
+   "source": "DSR a00_2520.hkx",
+   "category": "plunge / throw victim",
+   "converted": true,
+   "request": 20018
+  },
+  {
+   "id": 2521,
+   "name": "death after plunge [likely]",
+   "duration": 2.667,
+   "loop": false,
+   "source": "DSR a00_2521.hkx",
+   "category": "plunge / throw victim",
+   "converted": true,
+   "request": 20019
+  },
+  {
+   "id": 2522,
+   "name": "hidden pose after plunge (1 frame) [likely]",
+   "duration": 0.033,
+   "loop": false,
+   "source": "DSR a00_2522.hkx",
+   "category": "plunge / throw victim",
+   "converted": true,
+   "request": 20020
+  },
+  {
+   "id": 3000,
+   "name": "attack 3000 [unconfirmed]",
+   "duration": 4.667,
+   "loop": false,
+   "source": "DSR a00_3000.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3000
+  },
+  {
+   "id": 3001,
+   "name": "attack 3001 [unconfirmed]",
+   "duration": 6.133,
+   "loop": false,
+   "source": "DSR a00_3001.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3001
+  },
+  {
+   "id": 3002,
+   "name": "attack 3002 [unconfirmed]",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_3002.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3002
+  },
+  {
+   "id": 3003,
+   "name": "attack 3003 [unconfirmed]",
+   "duration": 5.067,
+   "loop": false,
+   "source": "DSR a00_3003.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3003
+  },
+  {
+   "id": 3004,
+   "name": "attack 3004 [unconfirmed]",
+   "duration": 5.333,
+   "loop": false,
+   "source": "DSR a00_3004.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3004
+  },
+  {
+   "id": 3005,
+   "name": "attack 3005 [unconfirmed]",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_3005.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3005
+  },
+  {
+   "id": 3006,
+   "name": "attack 3006 [unconfirmed]",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_3006.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3006
+  },
+  {
+   "id": 3007,
+   "name": "charge attack [likely]",
+   "duration": 2.233,
+   "loop": false,
+   "source": "DSR a00_3007.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3007
+  },
+  {
+   "id": 3008,
+   "name": "jump attack (up 7.9 m) [likely]",
+   "duration": 3.833,
+   "loop": false,
+   "source": "DSR a00_3008.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3008
+  },
+  {
+   "id": 3009,
+   "name": "jump attack with 180 turn [likely]",
+   "duration": 7.833,
+   "loop": false,
+   "source": "DSR a00_3009.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3009
+  },
+  {
+   "id": 3010,
+   "name": "attack 3010 [unconfirmed]",
+   "duration": 0.667,
+   "loop": false,
+   "source": "DSR a00_3010.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20021
+  },
+  {
+   "id": 3011,
+   "name": "attack 3011 [unconfirmed]",
+   "duration": 2.0,
+   "loop": false,
+   "source": "DSR a00_3011.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3011
+  },
+  {
+   "id": 3012,
+   "name": "attack 3012 [unconfirmed]",
+   "duration": 0.9,
+   "loop": false,
+   "source": "DSR a00_3012.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3012
+  },
+  {
+   "id": 3013,
+   "name": "attack 3013 [unconfirmed]",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_3013.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3013
+  },
+  {
+   "id": 4000,
+   "name": "attack 4000 (purpose unconfirmed)",
+   "duration": 4.667,
+   "loop": false,
+   "source": "DSR a00_4000.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20022
+  },
+  {
+   "id": 4001,
+   "name": "attack 4001 (purpose unconfirmed)",
+   "duration": 6.133,
+   "loop": false,
+   "source": "DSR a00_4001.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20023
+  },
+  {
+   "id": 4002,
+   "name": "attack 4002 (purpose unconfirmed)",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_4002.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20024
+  },
+  {
+   "id": 4003,
+   "name": "attack 4003 (purpose unconfirmed)",
+   "duration": 5.067,
+   "loop": false,
+   "source": "DSR a00_4003.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20025
+  },
+  {
+   "id": 4004,
+   "name": "attack 4004 (purpose unconfirmed)",
+   "duration": 5.333,
+   "loop": false,
+   "source": "DSR a00_4004.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20026
+  },
+  {
+   "id": 4005,
+   "name": "attack 4005 (purpose unconfirmed)",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_4005.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20027
+  },
+  {
+   "id": 4006,
+   "name": "attack 4006 (purpose unconfirmed)",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_4006.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20028
+  },
+  {
+   "id": 4100,
+   "name": "attack 4100 (purpose unconfirmed)",
+   "duration": 4.667,
+   "loop": false,
+   "source": "DSR a00_4100.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20029
+  },
+  {
+   "id": 4101,
+   "name": "attack 4101 (purpose unconfirmed)",
+   "duration": 6.133,
+   "loop": false,
+   "source": "DSR a00_4101.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20030
+  },
+  {
+   "id": 4102,
+   "name": "attack 4102 (purpose unconfirmed)",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_4102.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20031
+  },
+  {
+   "id": 4103,
+   "name": "attack 4103 (purpose unconfirmed)",
+   "duration": 5.067,
+   "loop": false,
+   "source": "DSR a00_4103.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20032
+  },
+  {
+   "id": 4104,
+   "name": "attack 4104 (purpose unconfirmed)",
+   "duration": 5.333,
+   "loop": false,
+   "source": "DSR a00_4104.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20035
+  },
+  {
+   "id": 4105,
+   "name": "attack 4105 (purpose unconfirmed)",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_4105.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20036
+  },
+  {
+   "id": 4106,
+   "name": "attack 4106 (purpose unconfirmed)",
+   "duration": 4.533,
+   "loop": false,
+   "source": "DSR a00_4106.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 20037
+  },
+  {
+   "id": 7000,
+   "name": "special 7000 (turn-locked) [unconfirmed]",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_7000.hkx",
+   "category": "special",
+   "converted": true,
+   "request": 20039
+  },
+  {
+   "id": 9000,
+   "name": "idle (turn-locked event idle) [likely]",
+   "duration": 4.0,
+   "loop": true,
+   "source": "DSR a00_9000.hkx",
+   "category": "event",
+   "converted": true,
+   "request": 20040
+  },
+  {
+   "id": 9001,
+   "name": "event pose (no gravity, invincible) [likely]",
+   "duration": 0.033,
+   "loop": false,
+   "source": "DSR a00_9001.hkx",
+   "category": "event",
+   "converted": true,
+   "request": 20041
+  },
+  {
+   "id": 9060,
+   "name": "tower leap landing slam [likely]",
+   "duration": 4.667,
+   "loop": false,
+   "source": "DSR a00_9060.hkx",
+   "category": "event",
+   "converted": true,
+   "request": 20042
+  },
+  {
+   "id": 9061,
+   "name": "tower leap (fall 11.5 m) [likely]",
+   "duration": 4.167,
+   "loop": false,
+   "source": "DSR a00_9061.hkx",
+   "category": "event",
+   "converted": true,
+   "request": 20045
+  },
+  {
+   "id": 9062,
+   "name": "tower leap variant (fall 11.5 m) [likely]",
+   "duration": 4.167,
+   "loop": false,
+   "source": "DSR a00_9062.hkx",
+   "category": "event",
+   "converted": true,
+   "request": 20046
+  }
+ ]
+}

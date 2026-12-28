@@ -1,0 +1,76 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Engorged Zombie",
+  "npc_id": 28400000,
+  "think_id": 28400000,
+  "donor_think": 46000000,
+  "behavior_variation": 28400,
+  "atk_base": 2840000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 132,
+  "poise": 0.0,
+  "damage_scale": 1.0,
+  "critical": {
+    "mode": "both",
+    "enabled": true,
+    "parry_judges": [
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      170,
+      180,
+      190
+    ],
+    "receiver_rows": [
+      {
+        "kind": "backstab",
+        "id": 11284000,
+        "copy_from": 11435000,
+        "set": {
+          "DefChrId": 2840,
+          "Dist": 1.5,
+          "defAnimId": 11000,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      },
+      {
+        "kind": "riposte",
+        "id": 13284000,
+        "copy_from": 13435000,
+        "set": {
+          "DefChrId": 2840,
+          "Dist": 1.5,
+          "defAnimId": 11010,
+          "upperYRange": 0.5,
+          "lowerYRange": 0.65
+        }
+      }
+    ],
+    "comment": "Source-eligible physical attacks; Soldier-tested native state protocol and character-derived receiver IDs. Per-character gameplay pending."
+  },
+  "resident_effects": [
+    {
+      "comment": "Torch fire: native fire-weapon SpEffect1710 (visual only) -> copy of native enchant vfx51201 (effect303001) on torch-head dummy300.",
+      "slot": "spEffectID17",
+      "id": 92840000,
+      "copy_from": 1710,
+      "vfx": {
+        "id": 92840000,
+        "copy_from": 51201,
+        "set": {
+          "enchantStartDmyId_0": 300,
+          "enchantStartDmyId_1": -1
+        }
+      },
+      "set": {
+        "effectEndurance": 0.2
+      }
+    }
+  ]
+}

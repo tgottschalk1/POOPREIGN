@@ -1,0 +1,63 @@
+{
+  "id": "ds3.angel_pilgrim",
+  "display_name": "Pilgrim of the Angel",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6331",
+    "npc_param": 66331000,
+    "think_param": 66331000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pilgrim of the Angel",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6240",
+    "npc_param": 624000,
+    "think_param": 624000,
+    "battle_goal": 624000,
+    "goal_name": "GOAL_HumanWorm_Youngs_624000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m50_00 placement NpcParam 624000 ('Pilgrim Pulpa'): the angel's summoner (killing it ends the angel in DS3; here they are separate actors). The pilgrim has no walk / turn clips (it kneels and prays the angel down): every movement role is its idle 20."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 808,
+    "source_hp": 154,
+    "area_scaling": {
+      "id": 7160,
+      "hp": 5.25,
+      "atkPhys": 2.489,
+      "atkMag": 2.489,
+      "atkFire": 2.489,
+      "atkThun": 2.489,
+      "atkDark": 2.489
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 32 clips; AI from GOAL_HumanWorm_Youngs_624000_Battle (4 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "companions": [
+    {
+      "id": "ds3.angel",
+      "offset_m": [
+        0.0,
+        6.0
+      ]
+    }
+  ]
+}

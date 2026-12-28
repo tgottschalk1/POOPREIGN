@@ -1,0 +1,79 @@
+{
+  "id": "ds3.old_demon_king",
+  "display_name": "Old Demon King",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6303",
+    "npc_param": 66303000,
+    "think_param": 66303000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Old Demon King",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c3050",
+    "npc_param": 305000,
+    "think_param": 305000,
+    "battle_goal": 305000,
+    "goal_name": "GOAL_DaemonOfAsh_305000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m38_00_00_00 placement entity 3800830 (NpcParam 305000), boss bar 903050; BGM regions 3804831 / 3804832"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 5302,
+    "source_hp": 1952,
+    "area_scaling": {
+      "id": 7070,
+      "hp": 2.716,
+      "atkPhys": 2.046,
+      "atkMag": 2.046,
+      "atkFire": 2.046,
+      "atkThun": 2.046,
+      "atkDark": 2.046
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3003": [
+        700
+      ],
+      "3008": [
+        710
+      ],
+      "3011": [
+        800
+      ],
+      "3020": [
+        730
+      ],
+      "3021": [
+        740
+      ],
+      "3022": [
+        770
+      ],
+      "3023": [
+        770
+      ],
+      "3024": [
+        810
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 61 clips; AI from GOAL_DaemonOfAsh_305000_Battle (17 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

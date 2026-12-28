@@ -1,0 +1,536 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkForward",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkBackward",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkLeft",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkRight",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 ClayBossArmature|Spawn",
+   "duration": 2.933333333333333,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 ClayBossArmature|PrepTarBall",
+   "duration": 2.433333333333333,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 ClayBossArmature|FireTarBall",
+   "duration": 0.4666666666666667,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 ClayBossArmature|ExitTarBall",
+   "duration": 1.4,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 ClayBossArmature|ExitSiphon",
+   "duration": 1.8,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 ClayBossArmature|ChannelSiphon",
+   "duration": 0.13333333333333333,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 ClayBossArmature|PrepSiphon",
+   "duration": 1.8,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 ClayBossArmature|Death",
+   "duration": 1.9333333333333333,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 ClayBossArmature|AimPitch",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 ClayBossArmature|AimYaw",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Additive Loop",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 ClayBossArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment + idle",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment + run",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment + run_back",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment + run_left",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 3031,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment + run_right",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 3032,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment + idle",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 3033,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment + run",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 3201
+  },
+  {
+   "id": 3034,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment + run_back",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 3202
+  },
+  {
+   "id": 3035,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment + run_left",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 3203
+  },
+  {
+   "id": 3036,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment + run_right",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 3204
+  },
+  {
+   "id": 3037,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment + idle",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 3500
+  },
+  {
+   "id": 3038,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment + run",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 3501
+  },
+  {
+   "id": 3039,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment + run_back",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 3502
+  },
+  {
+   "id": 3040,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment + run_left",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 3503
+  },
+  {
+   "id": 3041,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment + run_right",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 3504
+  },
+  {
+   "id": 3042,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20000
+  },
+  {
+   "id": 3043,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment + run",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20001
+  },
+  {
+   "id": 3044,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment + run_back",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20003
+  },
+  {
+   "id": 3045,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment + run_left",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20004
+  },
+  {
+   "id": 3046,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment + run_right",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 3000
+  },
+  {
+   "id": 3047,
+   "name": "Risk of Rain 2 ClayBossArmature|PrepSiphon (x0.83 Recover)",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3048,
+   "name": "Risk of Rain 2 ClayBossArmature|ChannelSiphon (loop for 15s)",
+   "duration": 15.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3049,
+   "name": "Risk of Rain 2 ClayBossArmature|PrepTarBall (x1.23 PrepTarBall)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3050,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment over idle",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3051,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment over run",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3052,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment over run back",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3053,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment over run left",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3054,
+   "name": "Risk of Rain 2 ClayBossArmature|ChargeBombardment over run right",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3055,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment over idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3056,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment over run",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3057,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment over run back",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3058,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment over run left",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3059,
+   "name": "Risk of Rain 2 ClayBossArmature|FireBombardment over run right",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3060,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment over idle",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3061,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment over run",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3062,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment over run back",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3063,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment over run left",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3064,
+   "name": "Risk of Rain 2 ClayBossArmature|BeginBombardment over run right",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3065,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment over idle",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3066,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment over run",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3067,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment over run back",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3068,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment over run left",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3069,
+   "name": "Risk of Rain 2 ClayBossArmature|EndBombardment over run right",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3070,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkLeft (left x0.7, root motion 3.13 m/s)",
+   "duration": 0.02645502606081585,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3071,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkRight (right x0.7, root motion 3.13 m/s)",
+   "duration": 0.02645502606081585,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3072,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkBackward (back x1.0, root motion 4.47 m/s)",
+   "duration": 0.018518518242571093,
+   "loop": true,
+   "request": 20036
+  },
+  {
+   "id": 3073,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkForward (forward x1.0, root motion 4.47 m/s)",
+   "duration": 0.018518518242571093,
+   "loop": true,
+   "request": 20037
+  },
+  {
+   "id": 3074,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkLeft (left x1.0, root motion 4.47 m/s)",
+   "duration": 0.018518518242571093,
+   "loop": true,
+   "request": 20038
+  },
+  {
+   "id": 3075,
+   "name": "Risk of Rain 2 ClayBossArmature|WalkRight (right x1.0, root motion 4.47 m/s)",
+   "duration": 0.018518518242571093,
+   "loop": true,
+   "request": 20039
+  }
+ ]
+}

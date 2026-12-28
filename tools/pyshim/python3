@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "/c/GameMashups/NightreignBossMashup/tools/.venv/Scripts/python.exe" "$@"

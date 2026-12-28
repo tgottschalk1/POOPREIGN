@@ -1,0 +1,22 @@
+{
+  "comment": "TAE event66 keeps these SpEffects active in every animation except death/critical death (Lab spawns ignore NpcParam resident slots).",
+  "speffects": [
+    92840000
+  ],
+  "exclude_animations": [
+    2200,
+    2202,
+    2203,
+    2204,
+    2205,
+    2207,
+    2209,
+    2250,
+    2252,
+    2253,
+    2255,
+    2257,
+    2259,
+    2511
+  ]
+}

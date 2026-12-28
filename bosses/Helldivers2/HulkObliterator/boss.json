@@ -1,0 +1,57 @@
+{
+  "id": "hd2.hulk_obliterator",
+  "display_name": "Hulk Obliterator",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6815",
+    "npc_param": 66815000,
+    "think_param": 66815000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Hulk Obliterator",
+  "test_arena": {
+    "spawn_distance_m": 24.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/cha_lieutenant/cha_lieutenant",
+    "entity": "content/fac_cyborgs/cha_lieutenant/cha_lieutenant_artillery",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 7200,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 600
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 7.0,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton heavy: from Hard (4) up",
+    "basis": "1800 HP Hulk Obliterator: two rocket launchers (60 RPM, 45 m/s rockets) and the lieutenant flag. Rated from the Hulk Bruiser (6.5) +0.5. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Hulk_Obliterator"
+    ],
+    "research_date": "2026-11-08"
+  },
+  "notes": "HELLDIVERS 2 Hulk Obliterator: the game's own model, baked LUT material and clips (17); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

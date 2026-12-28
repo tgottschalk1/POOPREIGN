@@ -1,0 +1,57 @@
+{
+  "id": "hd2.cyborg_elite",
+  "display_name": "Cyborg Elite",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6826",
+    "npc_param": 66826000,
+    "think_param": 66826000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Cyborg Elite",
+  "test_arena": {
+    "spawn_distance_m": 20.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/cha_cyborg_elite/cha_cyborg_elite_rusher",
+    "entity": "content/fac_cyborgs/cha_cyborg_elite/cha_cyborg_elite",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 3000,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 3.7,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton medium infantry: from Challenging (3) up, the bots' backbone heavy unit",
+    "basis": "750 HP Cyborg Elite: cyborg rifle (700 RPM, 250 m/s, 45 dmg) + a 6 m grenade (750 HP). Rated from the Devastator (4.0) -0.3. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Automatons"
+    ],
+    "research_date": "2026-11-08"
+  },
+  "notes": "HELLDIVERS 2 Cyborg Elite: the game's own model, baked LUT material and clips (35); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

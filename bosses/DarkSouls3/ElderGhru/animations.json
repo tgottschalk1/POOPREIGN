@@ -1,0 +1,270 @@
+{
+ "animations": [
+  {
+   "id": 20,
+   "name": "original DS3 a000_000020",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 2000,
+   "name": "original DS3 a000_002000",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 2001,
+   "name": "original DS3 a000_002001",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 2002,
+   "name": "original DS3 a000_002002",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 2003,
+   "name": "original DS3 a000_002003",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 2100,
+   "name": "original DS3 a000_002100",
+   "duration": 1.0666667222976685,
+   "loop": true,
+   "request": 20007
+  },
+  {
+   "id": 3000,
+   "name": "original DS3 a000_003000",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3001,
+   "name": "original DS3 a000_003001",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3002,
+   "name": "original DS3 a000_003002",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3003,
+   "name": "original DS3 a000_003003",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3004,
+   "name": "original DS3 a000_003004",
+   "duration": 6.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3005,
+   "name": "original DS3 a000_003005",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3006,
+   "name": "original DS3 a000_003006",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3007,
+   "name": "original DS3 a000_003007",
+   "duration": 3.2333333492279053,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3009,
+   "name": "original DS3 a000_003009",
+   "duration": 4.066666603088379,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 5000,
+   "name": "original DS3 a000_005000",
+   "duration": 1.2666666507720947,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 5001,
+   "name": "original DS3 a000_005001",
+   "duration": 1.2666666507720947,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 5002,
+   "name": "original DS3 a000_005002",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 5003,
+   "name": "original DS3 a000_005003",
+   "duration": 1.8333333730697632,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 7000,
+   "name": "original DS3 a000_007000",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 7400,
+   "name": "original DS3 a000_007400",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 7600,
+   "name": "original DS3 a000_007600",
+   "duration": 4.5,
+   "loop": false,
+   "request": 20005
+  },
+  {
+   "id": 8700,
+   "name": "original DS3 a000_008700",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 8701,
+   "name": "original DS3 a000_008701",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 8702,
+   "name": "original DS3 a000_008702",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 8703,
+   "name": "original DS3 a000_008703",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 9100,
+   "name": "original DS3 a000_009100",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 9110,
+   "name": "original DS3 a000_009110",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 9120,
+   "name": "original DS3 a000_009120",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 9130,
+   "name": "original DS3 a000_009130",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 9140,
+   "name": "original DS3 a000_009140",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 9150,
+   "name": "original DS3 a000_009150",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 9160,
+   "name": "original DS3 a000_009160",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 9500,
+   "name": "original DS3 a000_009500",
+   "duration": 0.8333333134651184,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 10000,
+   "name": "original DS3 a000_010000",
+   "duration": 4.166666507720947,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 10001,
+   "name": "original DS3 a000_010001",
+   "duration": 0.1666666716337204,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 11010,
+   "name": "original DS3 a000_011010",
+   "duration": 7.333333492279053,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 11011,
+   "name": "original DS3 a000_011011",
+   "duration": 4.5,
+   "loop": false,
+   "request": 20041
+  }
+ ]
+}

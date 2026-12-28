@@ -1,0 +1,40 @@
+{
+  "id": "ds1.sif",
+  "display_name": "Sif",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c9521",
+    "npc_param": 95210000,
+    "think_param": 95210000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Sif",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5210",
+    "npc_param": 521000,
+    "think_param": 521000,
+    "battle_goal": 521000,
+    "behavior_variation": 52100
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Fresh build passed with isolated target rows; runtime pending. PARTIAL normal frontal subset battle521000: bands13.5/10/5.2/1.5/0;3000 source10%single30%double60%triple;3003->3004 and3009->3010 at70%. Source distant finalbranch uses3009 with3011 approach range, represented independentaction19009 animation3009 range8..12. Selected701 retreat retained. Source normal postspacing30%none10%leave40%backstep20%sidestep approximated70%spacing weights14/57/29, side60/40 approximated50/50. SpEffect5401 limp state/10000offset clips and rear nonspinning3007/3008 excluded; native interrupts/audio/VFX pending. Large radius3.3 means short3006/3009 source spacing needs runtime capsule-distance review; no full source certification.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawnable": true
+}

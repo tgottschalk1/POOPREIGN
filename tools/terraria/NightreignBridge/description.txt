@@ -1,0 +1,1 @@
+Runs bosses for the Nightreign 2D arena over shared memory. Worker use only.

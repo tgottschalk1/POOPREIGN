@@ -1,0 +1,228 @@
+{
+ "animations": [
+  {
+   "id": 0,
+   "name": "original DS3 a000_000000",
+   "duration": 8.0,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 20,
+   "name": "original DS3 a000_000020",
+   "duration": 8.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 1020,
+   "name": "original DS3 a000_001020",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 1040,
+   "name": "original DS3 a000_001040",
+   "duration": 1.6666666269302368,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3000,
+   "name": "original DS3 a000_003000",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3001,
+   "name": "original DS3 a000_003001",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3005,
+   "name": "original DS3 a000_003005",
+   "duration": 7.166666507720947,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3010,
+   "name": "original DS3 a000_003010",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 8010,
+   "name": "original DS3 a000_008010",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 8011,
+   "name": "original DS3 a000_008011",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 8012,
+   "name": "original DS3 a000_008012",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 8013,
+   "name": "original DS3 a000_008013",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 8020,
+   "name": "original DS3 a000_008020",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 8021,
+   "name": "original DS3 a000_008021",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 8022,
+   "name": "original DS3 a000_008022",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 8023,
+   "name": "original DS3 a000_008023",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 8300,
+   "name": "original DS3 a000_008300",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 9000,
+   "name": "original DS3 a000_009000",
+   "duration": 0.800000011920929,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 9001,
+   "name": "original DS3 a000_009001",
+   "duration": 0.800000011920929,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 9002,
+   "name": "original DS3 a000_009002",
+   "duration": 0.800000011920929,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 9003,
+   "name": "original DS3 a000_009003",
+   "duration": 0.800000011920929,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 9210,
+   "name": "original DS3 a000_009210",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 9320,
+   "name": "original DS3 a000_009320",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 9321,
+   "name": "original DS3 a000_009321",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 9322,
+   "name": "original DS3 a000_009322",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 9323,
+   "name": "original DS3 a000_009323",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 9500,
+   "name": "original DS3 a000_009500",
+   "duration": 8.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 10000,
+   "name": "original DS3 a000_010000",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20005
+  },
+  {
+   "id": 10001,
+   "name": "original DS3 a000_010001",
+   "duration": 0.03333333507180214,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 10010,
+   "name": "original DS3 a000_010010",
+   "duration": 4.333333492279053,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 20000,
+   "name": "original DS3 a000_020000",
+   "duration": 7.166666507720947,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 20001,
+   "name": "original DS3 a000_020001",
+   "duration": 7.166666507720947,
+   "loop": false,
+   "request": 20035
+  }
+ ]
+}

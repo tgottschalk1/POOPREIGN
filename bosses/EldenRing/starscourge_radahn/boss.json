@@ -1,0 +1,74 @@
+{
+  "id": "er.starscourge_radahn",
+  "display_name": "Starscourge Radahn",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4730",
+  "health_bar_name": "Starscourge Radahn",
+  "spawn": {
+    "model": "c8830",
+    "npc_param": 1147300040,
+    "think_param": 1147300000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.starscourge_radahn",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 1052380800,
+    "model": "c4730",
+    "npc_param": 47300040,
+    "think_param": 47300000
+  },
+  "source_events": [
+    {
+      "event": 1252382810,
+      "steps": [
+        {
+          "add": 13918
+        }
+      ]
+    },
+    {
+      "event": 1252382820,
+      "has": [
+        13906
+      ],
+      "restart": true,
+      "steps": [
+        {
+          "add": 13918
+        },
+        {
+          "wait": 5.0
+        },
+        {
+          "wait": 1.0
+        },
+        {
+          "move_to_player": 0.0
+        },
+        {
+          "animation": 3037
+        },
+        {
+          "wait": 1.0
+        }
+      ]
+    }
+  ],
+  "native_ai": true,
+  "open_arena": true
+}

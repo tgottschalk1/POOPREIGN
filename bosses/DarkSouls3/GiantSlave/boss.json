@@ -1,0 +1,58 @@
+{
+  "id": "ds3.giant_slave",
+  "display_name": "Giant Slave",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6327",
+    "npc_param": 66327000,
+    "think_param": 66327000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Giant Slave",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c3020",
+    "npc_param": 302000,
+    "think_param": 302000,
+    "battle_goal": 302000,
+    "goal_name": "GOAL_Golem_302000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement(s) of NpcParam 302000 ('Giant Slave - Irithyll'), think 302000 -> goal 302000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 852,
+    "source_hp": 275,
+    "area_scaling": {
+      "id": 7092,
+      "hp": 3.1,
+      "atkPhys": 2.16,
+      "atkMag": 2.16,
+      "atkFire": 2.16,
+      "atkThun": 2.16,
+      "atkDark": 2.16
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3009": [
+        192
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 124 clips; AI from GOAL_Golem_302000_Battle (10 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

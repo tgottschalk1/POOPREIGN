@@ -1,0 +1,67 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 4.5,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 4.5,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3010,
+   "name": "Minecraft Explode0",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3011,
+   "name": "Minecraft Explode1",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3012,
+   "name": "Minecraft Explode2",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3013,
+   "name": "Minecraft Explode3",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3014,
+   "name": "Minecraft Explode4",
+   "duration": 0.2,
+   "loop": false,
+   "request": 20012
+  }
+ ]
+}

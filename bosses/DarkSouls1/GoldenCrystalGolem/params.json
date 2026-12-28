@@ -1,0 +1,47 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Golden Crystal Golem",
+  "npc_id": 27110000,
+  "think_id": 27110000,
+  "donor_think": 46000000,
+  "behavior_variation": 27110,
+  "atk_base": 2711000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 544,
+  "poise": 130.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "27110": {
+      "id": 92711000,
+      "donor_bullet": 10301000,
+      "attack_id": 92711000,
+      "donor_attack": 4600350
+    },
+    "27111": {
+      "id": 92711100,
+      "donor_bullet": 10450000,
+      "attack_id": 92711100,
+      "donor_attack": 4600350
+    },
+    "27112": {
+      "id": 92711200,
+      "donor_bullet": 10450000,
+      "attack_id": 92711200,
+      "donor_attack": 4600350
+    },
+    "27113": {
+      "id": 92711300,
+      "donor_bullet": 10450000,
+      "attack_id": 92711300,
+      "donor_attack": 4600350
+    },
+    "27114": {
+      "id": 92711400,
+      "donor_bullet": 10450000,
+      "attack_id": 92711400,
+      "donor_attack": 4600350
+    }
+  }
+}

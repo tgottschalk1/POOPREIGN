@@ -1,0 +1,29 @@
+{
+  "comment": "Original DARK SOULS effects (tools/ds1/install_source_vfx.py; format tools/ds1/ds1_vfx.py build()). DSR abyss body effects (animation 0, types 99 / 109).",
+  "resident": [
+    {
+      "fx": 14490,
+      "dummy": 20
+    },
+    {
+      "fx": 14491,
+      "dummy": 21
+    },
+    {
+      "fx": 14492,
+      "dummy": 22
+    },
+    {
+      "fx": 14493,
+      "dummy": 23
+    },
+    {
+      "fx": 14494,
+      "dummy": 24
+    },
+    {
+      "fx": 14516,
+      "dummy": 100
+    }
+  ]
+}

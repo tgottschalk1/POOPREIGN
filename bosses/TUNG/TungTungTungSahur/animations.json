@@ -1,0 +1,39 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "TUNG Idle",
+   "duration": 8.3,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "TUNG Loco Roam",
+   "duration": 0.7333333333333333,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3002,
+   "name": "TUNG Loco Chase",
+   "duration": 0.5,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3003,
+   "name": "TUNG Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3004,
+   "name": "TUNG Jumpscare",
+   "duration": 2.3666666666666667,
+   "loop": false,
+   "request": 20008
+  }
+ ]
+}

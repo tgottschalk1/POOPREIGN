@@ -1,0 +1,144 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Seath the Scaleless",
+  "npc_id": 95290000,
+  "think_id": 95290000,
+  "behavior_variation": 95290,
+  "atk_base": 9529000,
+  "hp": 2210,
+  "poise": 0,
+  "projectiles": {
+    "52900": {
+      "id": 95290000,
+      "donor_bullet": 10301000,
+      "attack_id": 95290000,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "52901": {
+      "id": 95290100,
+      "donor_bullet": 10301000,
+      "attack_id": 95290100,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523937,
+      "sfx_hit": 523938
+    },
+    "52902": {
+      "id": 95290200,
+      "donor_bullet": 10301000,
+      "attack_id": 95290200,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "52903": {
+      "id": 95290300,
+      "donor_bullet": 10301000,
+      "attack_id": 95290300,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523937,
+      "sfx_hit": 523938
+    },
+    "52904": {
+      "id": 95290400,
+      "donor_bullet": 10301000,
+      "attack_id": 95290400,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "52905": {
+      "id": 95290500,
+      "donor_bullet": 10301000,
+      "attack_id": 95290500,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523937,
+      "sfx_hit": 523938
+    },
+    "52906": {
+      "id": 95290600,
+      "donor_bullet": 10301000,
+      "attack_id": 95290600,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "52908": {
+      "id": 95290700,
+      "donor_bullet": 10301000,
+      "attack_id": 95290700,
+      "donor_attack": 4600350,
+      "sfx_bullet": 523073,
+      "sfx_hit": -1
+    },
+    "52911": {
+      "id": 95290800,
+      "donor_bullet": 10301000,
+      "attack_id": 95290800,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523073,
+      "sfx_hit": -1
+    },
+    "52920": {
+      "id": 95290900,
+      "donor_bullet": 10301000,
+      "attack_id": 95290900,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "52921": {
+      "id": 95291000,
+      "donor_bullet": 10301000,
+      "attack_id": 95291000,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523937,
+      "sfx_hit": 523938
+    },
+    "52922": {
+      "id": 95291100,
+      "donor_bullet": 10301000,
+      "attack_id": 95291100,
+      "donor_attack": 4600350,
+      "sfx_bullet": 523937,
+      "sfx_hit": -1
+    },
+    "52923": {
+      "id": 95291200,
+      "donor_bullet": 10301000,
+      "attack_id": 95291200,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ],
+      "sfx_bullet": 523937,
+      "sfx_hit": -1
+    }
+  }
+}

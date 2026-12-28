@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "basis": "Owner 2026-11-08: TUNG is a super-rare enemy that can appear at any location, independently of its game/area theme.",
+  "entries": [
+    {
+      "registry": "tung.tung_tung_tung_sahur",
+      "aliases": ["encounter.tung_guest"],
+      "probability_per_enemy_slot": 0.0001,
+      "scope": "all_ordinary_hostile_enemy_locations_including_poi_camps_fields_and_night_waves",
+      "ignore_game_area_and_rating_bands": true,
+      "replace_boss_slots": false,
+      "preserve_explicit_authored_encounters": true,
+      "preserve_physical_compatibility_checks": true,
+      "hp": 1,
+      "notes": "A separate 1-in-10,000 roll per compatible enemy slot; never part of a normal weighted group. Chance is a tunable design default, not an owner-specified exact number. Baked native packages remain deterministic for their seed."
+    }
+  ]
+}

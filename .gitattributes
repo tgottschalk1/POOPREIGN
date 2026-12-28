@@ -1,0 +1,11 @@
+# Source and data are text; Git normalises line endings (Windows checkouts get CRLF where Git decides).
+* text=auto
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.sh text eol=lf
+# Binary files that are committed (small, hand-made): never merged, never line-ending converted.
+*.xlsx binary
+*.png binary
+*.jpg binary
+# Game files and generated packages are never committed (see .gitignore: extracted/, mod/, bin/, backups/).
+# No Git LFS is needed: the repository holds no large binary assets.

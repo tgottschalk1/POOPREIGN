@@ -1,0 +1,77 @@
+{
+  "id": "ds2.darklurker",
+  "display_name": "Darklurker",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6412",
+    "npc_param": 66412000,
+    "think_param": 66412000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Darklurker",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c5061",
+    "enemy_param": 506100,
+    "behaviour": 506100,
+    "evidence": "m40_03_00_0 generator 50610000 -> EnemyParam 506100 (hp 5770), logic 506110/506100 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "human",
+    "hp": 3014,
+    "source_hp": 5770,
+    "poise": 108,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65001010": [
+        1
+      ],
+      "65001030": [
+        2
+      ],
+      "65011050": [
+        3,
+        4
+      ],
+      "65021050": [
+        5,
+        6
+      ],
+      "65121010": [
+        11
+      ],
+      "65201010": [
+        12
+      ],
+      "65211010": [
+        13,
+        14,
+        15
+      ],
+      "65221010": [
+        16
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no backstab victim motion (DS2 group a79 CatchBackStabSlash/CatchBackStabThrust/CatchBackStabWide/CatchBackStabStrike/CatchBackStabHard absent), so the native backstab critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "critical receivers: the source character has no riposte victim motion (DS2 group a79 CatchParryBreakSlash/CatchGuardBreakSlash absent), so the native riposte critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 13 of 13 DS2 effect(s) converted as DLsE billboards / lights (17 native effects); not converted: tracer",
+      "EzState AI weights read from the character's own battle loop: 3 distance band(s), 8 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "2 attack(s) are not in the source EzState table and were given weight 1: 90005, 90006",
+      "EzState: band 0.0-7.0 m: 1 roll range(s) repeat one above them in machine 2147483643 state 5 and never fire",
+      "EzState: unresolved game-state tests gating some branches: [5014, 5091] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 89 clips (clean-room NSA decoder); 9 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

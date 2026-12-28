@@ -1,0 +1,41 @@
+{
+  "id": "ds1.crystal_golem",
+  "display_name": "Crystal Golem",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2710",
+    "npc_param": 27100000,
+    "think_param": 27100000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Crystal Golem",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2710",
+    "npc_param": 271000,
+    "think_param": 271000,
+    "battle_goal": 271000,
+    "behavior_variation": 27100
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "PLAYABLE:35 converted/requestable clips; visible textured blue Golem, normal incoming104/87 damage and outgoing140-188, natural429->0 sword kill (no F6), death2200, reset/despawn.3000->3001 and3007/3008 observed; short3005 executes. Native hit reactions absent with AI active/paused; source team/compound spacing, interrupts/audio/VFX remain incomplete.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

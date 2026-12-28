@@ -1,0 +1,13 @@
+{
+  "comment": "DS1 Assassin stationary backstab anchor; matching model/receiver clips must be installed together.",
+  "rows": [
+    {
+      "param": "ThrowParam",
+      "id": 11252000,
+      "amend_existing": true,
+      "set": {
+        "defSorbDmyId": 990
+      }
+    }
+  ]
+}

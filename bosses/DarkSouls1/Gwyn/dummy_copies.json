@@ -1,0 +1,8 @@
+{
+  "comment": "Native NPC weapon-enchant points 300/301/302 (hilt->tip, as on native Gladius c7500) copied from Gwyn's source blade dummies 11 (hilt), 10 (mid), 12 (tip) on sword bone 66.",
+  "copies": {
+    "300": 11,
+    "301": 10,
+    "302": 12
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "comment": "Extra gain per creature model, times master_gain and source_gain of import_audio.json. Only where the attack sounds themselves (loudest 100 ms) are far off the rest of their source game; 2026-12-27. c6826/c6827 cyborg elite/rusher and c6829 war strider: idle, death (and fire of c6827, c6829) 6 to 17 dB louder than other Helldivers. c9865 Lightreaper: 9.5 dB louder, c9853 Umbral Mama: 11 dB quieter than other Lords of the Fallen. c8513 Minecraft vex: 11 to 17 dB quieter.",
+ "c6826": 0.5,
+ "c6827": 0.5,
+ "c6829": 0.5,
+ "c9865": 0.5,
+ "c9853": 2.0,
+ "c8513": 2.5
+}

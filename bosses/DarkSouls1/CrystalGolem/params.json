@@ -1,0 +1,62 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Crystal Golem",
+  "npc_id": 27100000,
+  "think_id": 27100000,
+  "donor_think": 46000000,
+  "behavior_variation": 27100,
+  "atk_base": 2710000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 272,
+  "poise": 120.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "27100": {
+      "id": 92710000,
+      "donor_bullet": 10301000,
+      "attack_id": 92710000,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "27101": {
+      "id": 92710100,
+      "donor_bullet": 10450000,
+      "attack_id": 92710100,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "27102": {
+      "id": 92710200,
+      "donor_bullet": 10450000,
+      "attack_id": 92710200,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "27103": {
+      "id": 92710300,
+      "donor_bullet": 10450000,
+      "attack_id": 92710300,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    },
+    "27104": {
+      "id": 92710400,
+      "donor_bullet": 10450000,
+      "attack_id": 92710400,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectId0"
+      ]
+    }
+  }
+}

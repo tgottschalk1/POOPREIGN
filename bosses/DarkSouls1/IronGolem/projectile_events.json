@@ -1,0 +1,10 @@
+{
+  "comment": "Native template c4600 animation3000 judge101 (body dummy, zero offset). Ranged magic shot 3012 uses native Great Glintstone Shard visuals.",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3012": [
+      220
+    ]
+  }
+}

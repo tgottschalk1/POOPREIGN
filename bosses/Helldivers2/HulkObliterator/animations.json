@@ -1,0 +1,123 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "HELLDIVERS 2 Idle",
+   "duration": 1.1667,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "HELLDIVERS 2 CombatIdle",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3002,
+   "name": "HELLDIVERS 2 Aim",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3003,
+   "name": "HELLDIVERS 2 Walk",
+   "duration": 1.1667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3004,
+   "name": "HELLDIVERS 2 WalkF",
+   "duration": 1.1667,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3007,
+   "name": "HELLDIVERS 2 WalkR",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3008,
+   "name": "HELLDIVERS 2 Run",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3012,
+   "name": "HELLDIVERS 2 Melee",
+   "duration": 1.6167,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3013,
+   "name": "HELLDIVERS 2 Melee2",
+   "duration": 1.6667,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3014,
+   "name": "HELLDIVERS 2 StaggerB",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3015,
+   "name": "HELLDIVERS 2 StaggerF",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3016,
+   "name": "HELLDIVERS 2 StaggerR",
+   "duration": 1.1667,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3017,
+   "name": "HELLDIVERS 2 StaggerL",
+   "duration": 1.4167,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3019,
+   "name": "HELLDIVERS 2 Death",
+   "duration": 3.7,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3020,
+   "name": "HELLDIVERS 2 TurnL",
+   "duration": 1.1667,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3021,
+   "name": "HELLDIVERS 2 TurnR",
+   "duration": 1.1667,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3220,
+   "name": "HELLDIVERS 2 FireRockets",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20020
+  }
+ ]
+}

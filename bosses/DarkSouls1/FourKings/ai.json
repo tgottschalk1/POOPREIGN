@@ -1,0 +1,218 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Ja_yearl539000 attack-role, event request inactive. Original20%single/80%double3000 and40%single/60%double3004. Grab3003/3007 and magic3008/3009/3010 gated pending receiver/effect integration. Role coordination and30-60s magic cooldown remain separate. Post-action times 0 -> 3 s placeholder (check the source SidewayMove/LeaveTarget). 2026-11-16: magic 3008 nova (0-10 m), 3010 tracking orb (10-15 m), 3009 orbs (22-29 m) added at low weights standing in for the source 30-60 s magic cooldown.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 0,
+      "max": 5.5,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 80,
+          "clips": [
+            3001
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.6,
+      "max": 8.7,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0,
+      "max": 10.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.067
+    },
+    "3004": {
+      "min": 0,
+      "max": 10.4,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3005
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5,
+      "track_until": 1.167
+    },
+    "3005": {
+      "min": 0,
+      "max": 9.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.9
+    },
+    "3006": {
+      "min": 0.2,
+      "max": 11.3,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 13.0,
+      "combo_require_range": false,
+      "track_until": 2.8,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 22.0,
+      "max": 32.0,
+      "combo_require_range": false,
+      "track_until": 1.9,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 10.0,
+      "max": 18.0,
+      "combo_require_range": false,
+      "track_until": 1.8,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 22,
+      "weights": {
+        "3000": 25,
+        "3002": 25,
+        "3004": 25,
+        "3006": 20,
+        "3009": 20
+      }
+    },
+    {
+      "min_dist": 13.4,
+      "weights": {
+        "3000": 24,
+        "3002": 24,
+        "3004": 24,
+        "3006": 24,
+        "3010": 10
+      }
+    },
+    {
+      "min_dist": 8,
+      "weights": {
+        "3000": 23,
+        "3002": 23,
+        "3004": 23,
+        "3006": 19,
+        "3010": 10,
+        "3008": 5
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3000": 22,
+        "3002": 22,
+        "3004": 22,
+        "3006": 22,
+        "3008": 8
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 21,
+        "3002": 21,
+        "3004": 21,
+        "3006": 21,
+        "3008": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3002": 0,
+    "3004": 0,
+    "3005": 0,
+    "3006": 0,
+    "3008": 0,
+    "3009": 0,
+    "3010": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 3.0,
+    "leave_time": 3.0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 12.5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 10.6
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 10.4
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 11.3
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 8.0
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "3009": {
+      "min": 22.0,
+      "max": 29.0
+    },
+    "3010": {
+      "min": 10.0,
+      "max": 15.0
+    }
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

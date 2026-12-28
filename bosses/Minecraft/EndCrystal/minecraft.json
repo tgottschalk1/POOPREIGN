@@ -1,0 +1,47 @@
+{
+ "comment": "Minecraft 26.3: EndCrystal (2 x 2, not alive: any damage destroys it with explode(power 6); while it lives the nearest dragon within 32 blocks heals 1 every 10 ticks and the healing beam is drawn); native HP is only a buffer here - the first damage destroys it (health 40 so a hit never kills it natively first)",
+ "mob": "end_crystal",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Death": 3006,
+  "Hurt": 3007,
+  "Explode0": 3010,
+  "Explode1": 3011,
+  "Explode2": 3012,
+  "Explode3": 3013,
+  "Explode4": 3014
+ },
+ "speeds": {},
+ "health": 40,
+ "width": 2.0,
+ "height": 2.0,
+ "eye_height": 1.0,
+ "follow_range": 0,
+ "turn_deg_s": 0,
+ "explode_tiers": [
+  2.0,
+  4.5,
+  7.0,
+  9.5,
+  12.0
+ ],
+ "damage": 0,
+ "explosion_radius": 6.0,
+ "sounds": {
+  "explode": {
+   "event": "entity.generic.explode",
+   "files": [
+    "random_explode1.wav",
+    "random_explode2.wav",
+    "random_explode3.wav",
+    "random_explode4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

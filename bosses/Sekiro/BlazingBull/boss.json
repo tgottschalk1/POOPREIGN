@@ -1,0 +1,60 @@
+{
+  "id": "sekiro.blazing_bull",
+  "display_name": "Blazing Bull",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1370",
+    "npc_param": 61370000,
+    "think_param": 61370000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Blazing Bull",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c1370",
+    "npc_param": 13700000,
+    "think_param": 13700000,
+    "battle_goal": 137000,
+    "behavior_variation": 13700,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "large",
+    "physics": "source",
+    "critical": "stance-break only (native throwType 24/25 in SpEffect36 window)",
+    "hp": 2232,
+    "source_hp": 2232,
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3020": [
+        922
+      ],
+      "3023": [
+        922
+      ],
+      "3026": [
+        922
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/53 clips; AI from source goal 137000 (13 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    275,
+    950,
+    964
+  ]
+}

@@ -1,0 +1,214 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 14.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Minecraft IdleAim",
+   "duration": 14.0,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft ChaseAim",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3040,
+   "name": "Minecraft IdleHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3041,
+   "name": "Minecraft IdleAimHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3042,
+   "name": "Minecraft WalkHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3043,
+   "name": "Minecraft ChaseAimHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3044,
+   "name": "Minecraft StrafeFRHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3045,
+   "name": "Minecraft StrafeFLHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3046,
+   "name": "Minecraft StrafeBRHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3047,
+   "name": "Minecraft StrafeBLHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3050,
+   "name": "Minecraft StrafeFR",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3051,
+   "name": "Minecraft StrafeFL",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20019
+  },
+  {
+   "id": 3052,
+   "name": "Minecraft StrafeBR",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20020
+  },
+  {
+   "id": 3053,
+   "name": "Minecraft StrafeBL",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20021
+  },
+  {
+   "id": 3060,
+   "name": "Minecraft Draw",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3061,
+   "name": "Minecraft DrawChase",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3062,
+   "name": "Minecraft DrawStrafeFR",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3063,
+   "name": "Minecraft DrawStrafeFL",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3064,
+   "name": "Minecraft DrawStrafeBR",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3065,
+   "name": "Minecraft DrawStrafeBL",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3070,
+   "name": "Minecraft Shoot",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3071,
+   "name": "Minecraft ShootChase",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3072,
+   "name": "Minecraft ShootStrafeFR",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3073,
+   "name": "Minecraft ShootStrafeFL",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3074,
+   "name": "Minecraft ShootStrafeBR",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3075,
+   "name": "Minecraft ShootStrafeBL",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20033
+  }
+ ]
+}

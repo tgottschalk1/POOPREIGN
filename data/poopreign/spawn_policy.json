@@ -1,0 +1,52 @@
+{
+  "schema": 1,
+  "comment": "Prepared 2026-11-01; NOT installed or tested. Ratings select encounters; native context still scales stats. Bounds are strict, no high-tier leakage into starter sites.",
+  "spread": 1.5,
+  "locations": {
+    "starter_camp_church": {"min": 1, "max": 3, "target": 2, "description": "Basic encampments and flask churches; easiest enemies"},
+    "mausoleum_small_castle": {"min": 3, "max": 5, "target": 4, "description": "Mausoleums, great churches and small forts/castles"},
+    "ruins_swamp": {"min": 5, "max": 7, "target": 6, "description": "Ruins, swamp castles and rotted forts"},
+    "central_castle": {"min": 7, "max": 10, "target": 8, "description": "Main castle in the middle; strongest ordinary enemies"},
+    "shifting_earth": {"min": 7, "max": 10, "target": 8.5, "description": "Affected Shifting Earth areas; hardest tier"},
+    "open_field": {"min": 1, "max": 5, "target": 3, "description": "Ordinary roaming enemies away from named hard areas"},
+    "evergaol": {"min": 3, "max": 6, "target": 4.5, "description": "Ordinary guards; the boss uses elite_field_boss"},
+    "field_boss": {"min": 4, "max": 6, "target": 5, "description": "Normal field and ordinary POI bosses; medium"},
+    "starter_site_boss": {"min": 1, "max": 4, "target": 2.5, "description": "Early source-game bosses guarding easy encampments"},
+    "small_castle_boss": {"min": 3, "max": 6, "target": 4.5, "description": "Small castle and mausoleum leaders"},
+    "elite_field_boss": {"min": 6.5, "max": 8, "target": 7.25, "description": "Elite field bosses, evergaols and strong POI leaders"},
+    "hard_area_boss": {"min": 8, "max": 10, "target": 9, "description": "Central castle and Shifting Earth bosses"},
+    "night1": {"min": 6, "max": 7.5, "target": 7, "description": "Vanilla Night 1 design anchor; pending gameplay calibration"},
+    "night2": {"min": 8.5, "max": 10, "target": 9.5, "description": "Vanilla Nightlord design anchor; intentionally above vanilla Night 2"},
+    "night1_wave": {"min": 2, "max": 4, "target": 3, "description": "Ordinary pre-Night 1 enemies"},
+    "night2_wave": {"min": 4, "max": 6, "target": 5, "description": "Stronger ordinary pre-Night 2 enemies"}
+  },
+  "piece_tiers": {
+    "2000": "mausoleum_small_castle", "2010": "mausoleum_small_castle", "2030": "mausoleum_small_castle", "2040": "mausoleum_small_castle", "2050": "mausoleum_small_castle", "2060": "mausoleum_small_castle", "2080": "mausoleum_small_castle", "2090": "mausoleum_small_castle", "2100": "mausoleum_small_castle", "2110": "mausoleum_small_castle", "2120": "mausoleum_small_castle", "2130": "mausoleum_small_castle", "2140": "mausoleum_small_castle", "2150": "mausoleum_small_castle",
+    "3000": "mausoleum_small_castle", "3030": "ruins_swamp", "3190": "ruins_swamp",
+    "3200": "starter_camp_church", "3210": "mausoleum_small_castle", "3220": "mausoleum_small_castle",
+    "3400": "ruins_swamp", "3410": "ruins_swamp", "3420": "ruins_swamp", "3430": "ruins_swamp", "3590": "ruins_swamp", "3790": "starter_camp_church",
+    "3800": "mausoleum_small_castle", "3810": "mausoleum_small_castle",
+    "4000": "mausoleum_small_castle", "4090": "starter_camp_church", "4100": "starter_camp_church", "4101": "starter_camp_church", "4130": "starter_camp_church",
+    "4300": "starter_camp_church", "4301": "starter_camp_church", "4302": "starter_camp_church", "4330": "starter_camp_church", "4340": "starter_camp_church", "4341": "starter_camp_church", "4350": "starter_camp_church", "4401": "starter_camp_church",
+    "4650": "evergaol", "4660": "evergaol", "4670": "evergaol", "4680": "evergaol",
+    "4941": "central_castle", "4942": "central_castle", "4943": "central_castle"
+  },
+  "name_rules": [
+    {"contains": ["swamp", "rotted fort"], "location": "ruins_swamp"},
+    {"contains": ["mausoleum", "great church", "fort -"], "location": "mausoleum_small_castle"},
+    {"contains": ["ruins"], "location": "ruins_swamp"},
+    {"contains": ["church", "camp -", "encampment"], "location": "starter_camp_church"},
+    {"contains": ["castle -"], "location": "central_castle"}
+  ],
+  "elite_boss_models": ["c2500", "c3100", "c3250", "c4020", "c4021", "c4640", "c4680", "c4770", "c4910", "c4980"],
+  "central_castle_zones": [{"grid": [43, 37], "x": [-128, 128], "z": [-128, 128]}],
+  "shifting_earth_zones": [
+    {"name": "Mountaintop", "variant_family": 1, "grid_x": [42, 43], "grid_z": [38, 39]},
+    {"name": "Crater", "variant_family": 2, "grid_x": [43, 44], "grid_z": [38, 39]},
+    {"name": "Rotted Woods", "variant_family": 3, "grid_x": [44, 45], "grid_z": [36, 37]},
+    {"name": "Noklateo", "variant_family": 5, "grid_x": [42, 43], "grid_z": [36, 37]}
+  ],
+  "map_overrides": {},
+  "slot_overrides": {},
+  "mapping_status": "Map piece identities come from map_m60.json and local MapNames aliases. Main castle bounds, Shifting Earth grid bounds and elite model list are initial planning estimates, pending review; not measured runtime regions."
+}

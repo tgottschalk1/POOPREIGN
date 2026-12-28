@@ -1,0 +1,509 @@
+{
+  "description": "Fight HP budgets from native actors. Each NPC is one health pool. Split a shared native pool across fresh import bars, and count carried pools once.",
+  "profiles": {
+    "artorias": {
+      "name": "Knight Artorias",
+      "phases": 2,
+      "npcs": [
+        77200010
+      ]
+    },
+    "nameless_king": {
+      "name": "King of the Storm and Nameless King",
+      "phases": 2,
+      "npcs": [
+        79100010,
+        79000010
+      ]
+    },
+    "godrick": {
+      "name": "Godrick",
+      "phases": 2,
+      "npcs": [
+        47509010
+      ]
+    },
+    "draconic_tree_sentinel": {
+      "name": "Draconic Tree Sentinel",
+      "phases": 2,
+      "npcs": [
+        32500090
+      ]
+    },
+    "fell_omen": {
+      "name": "Fell Omen",
+      "phases": 2,
+      "npcs": [
+        21300010
+      ]
+    },
+    "dancer": {
+      "name": "Dancer of the Boreal Valley",
+      "phases": 2,
+      "npcs": [
+        79200010
+      ]
+    },
+    "caligo": {
+      "name": "Caligo",
+      "phases": 2,
+      "npcs": [
+        49000010
+      ]
+    },
+    "smelter": {
+      "name": "Smelter Demon",
+      "phases": 3,
+      "npcs": [
+        78200010
+      ]
+    },
+    "dreglord": {
+      "name": "Dreglord",
+      "phases": 3,
+      "npcs": [
+        76100020,
+        76100010
+      ]
+    },
+    "heolstor": {
+      "name": "Shape of Night and Heolstor",
+      "phases": 2,
+      "npcs": [
+        75800010,
+        75802010
+      ]
+    },
+    "libra": {
+      "name": "Libra",
+      "phases": 2,
+      "npcs": [
+        75600010
+      ]
+    },
+    "borealis": {
+      "name": "Mountaintop Ice Dragon (Borealis)",
+      "phases": 1,
+      "npcs": [
+        45030010
+      ]
+    },
+    "balancers": {
+      "name": "Balancers: seven separate native health pools",
+      "phases": 1,
+      "npcs": [
+        76200110,
+        76200110,
+        76200110,
+        76200110,
+        76200110,
+        76200110,
+        76200110
+      ]
+    }
+  },
+  "fights": {
+    "sekiro.isshin_sword_saint": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "sekiro.corrupted_monk": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "sekiro.genichiro": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "sekiro.guardian_ape": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "sekiro.demon_of_hatred": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "sekiro.owl_father": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "ror2.brother": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "ror2.voidraidcrab": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "ror2.falsesonboss": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "minecraft.ender_dragon": {
+      "profile": "borealis",
+      "phases": 1
+    },
+    "minecraft.wither": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "ds3.slave_knight_gael": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "ds3.abyss_watchers": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "ds3.lorian": {
+      "profile": "nameless_king",
+      "phases": 2
+    },
+    "ds3.soul_of_cinder": {
+      "profile": "heolstor",
+      "phases": 2
+    },
+    "ds3.sister_friede": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "ds3.iudex_gundyr": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "ds3.old_demon_king": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "ds3.pontiff_sulyvahn": {
+      "profile": "dancer",
+      "phases": 2
+    },
+    "ds3.midir": {
+      "profile": "caligo",
+      "phases": 2
+    },
+    "ds2.darklurker": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "er.malenia": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "er.maliketh": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "er.godfrey": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.radagon": {
+      "profile": "heolstor",
+      "phases": 2
+    },
+    "er.rykard.serpent": {
+      "profile": "nameless_king",
+      "phases": 2
+    },
+    "er.fire_giant": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.rennala": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "er.morgott": {
+      "profile": "fell_omen",
+      "phases": 2
+    },
+    "er.consort_radahn": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "er.messmer": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.scadutree_avatar": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "er.bayle": {
+      "profile": "caligo",
+      "phases": 2
+    },
+    "er.midra": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "mhw.fatalis": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "mhw.xeno_jiiva": {
+      "profile": "caligo",
+      "phases": 2
+    },
+    "bloodborne.father_gascoigne": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "bloodborne.blood_starved_beast": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "bloodborne.martyr_logarius": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "bloodborne.gehrman": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "bloodborne.ludwig": {
+      "profile": "nameless_king",
+      "phases": 2
+    },
+    "bloodborne.lady_maria": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "bloodborne.orphan_of_kos": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "ds3.champion_gundyr": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "ds3.vordt": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "ds3.oceiros": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "ds3.dragonslayer_armour": {
+      "profile": "draconic_tree_sentinel",
+      "phases": 2
+    },
+    "ds3.aldrich": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "ds3.yhorm": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "ds3.crystal_sage": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "ds2.lastgiant": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.starscourge_radahn": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "er.placidusax": {
+      "profile": "caligo",
+      "phases": 2
+    },
+    "er.fortissax": {
+      "profile": "caligo",
+      "phases": 2
+    },
+    "er.rellana": {
+      "profile": "dancer",
+      "phases": 2
+    },
+    "er.metyr": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "er.romina": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.putrescent_knight": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "er.gaius": {
+      "profile": "godrick",
+      "phases": 2
+    },
+    "hk.absolute_radiance": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "hk.nightmare_king_grimm": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.pure_vessel": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.failed_champion": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.soul_tyrant": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "hk.great_nailsage_sly": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "hk.hornet_sentinel": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "hk.watcher_knights": {
+      "profile": "balancers",
+      "phases": 1
+    },
+    "hk.sisters_of_battle": {
+      "profile": "balancers",
+      "phases": 1
+    },
+    "hk.silksong_seth": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.silksong_lost_lace": {
+      "profile": "dreglord",
+      "phases": 3
+    },
+    "hk.silksong_widow": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "hk.silksong_cogwork_dancers": {
+      "profile": "balancers",
+      "phases": 1
+    },
+    "hk.silksong_karmelita": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.silksong_last_judge": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.silksong_trobbio": {
+      "profile": "libra",
+      "phases": 2
+    },
+    "hk.silksong_moorwing": {
+      "profile": "artorias",
+      "phases": 2
+    },
+    "hk.silksong_savage_beastfly": {
+      "profile": "smelter",
+      "phases": 3
+    },
+    "hk.silksong_grand_mother_silk": {
+      "profile": "dreglord",
+      "phases": 3
+    }
+  },
+  "noncombat": [
+    "minecraft.impact",
+    "minecraft.impact_ror2",
+    "minecraft.end_crystal",
+    "hd2.gunship",
+    "hd2.dropship",
+    "hd2.fabricator",
+    "tung.tung_tung_tung_sahur",
+    "encounter.tung_guest"
+  ],
+  "archived_automaton_npcs": {
+    "hd2.cannon_turret": 66834000,
+    "hd2.mortar_emplacement": 66835000,
+    "hd2.aa_emplacement": 66836000,
+    "hd2.autocannon_turret": 66837000,
+    "hd2.hmg_emplacement": 66838000,
+    "hd2.mg_emplacement": 66839000,
+    "hd2.bunker_hmg": 66840000
+  },
+  "hollow_knight_source_hp": {
+    "hk.absolute_radiance": 3000,
+    "hk.failed_champion": 1260,
+    "hk.god_tamer": 750,
+    "hk.great_nailsage_sly": 800,
+    "hk.grey_prince_zote": 1200,
+    "hk.hornet_sentinel": 800,
+    "hk.lost_kin": 1200,
+    "hk.nightmare_king_grimm": 1250,
+    "hk.paintmaster_sheo": 950,
+    "hk.pure_vessel": 1600,
+    "hk.silksong_cogwork_dancers": 810,
+    "hk.silksong_grand_mother_silk": 1224,
+    "hk.silksong_karmelita": 1500,
+    "hk.silksong_last_judge": 720,
+    "hk.silksong_lost_lace": 1800,
+    "hk.silksong_moorwing": 600,
+    "hk.silksong_savage_beastfly": 650,
+    "hk.silksong_seth": 1185,
+    "hk.silksong_trobbio": 700,
+    "hk.silksong_widow": 360,
+    "hk.sisters_of_battle": 2750,
+    "hk.soul_tyrant": 1250,
+    "hk.watcher_knights": 2100,
+    "hk.white_defender": 1600,
+    "hk.winged_nosk": 750
+  },
+  "compositions": {
+    "ds1.bell_gargoyles": {
+      "members": {
+        "ds1.bell_gargoyles": 999,
+        "ds1.c5351": 480
+      },
+      "basis": "DS1 NG 999:480; second body currently absent. https://darksouls.wikidot.com/bell-gargoyles"
+    },
+    "ds1.ornstein": {
+      "members": {
+        "ds1.ornstein": 1642,
+        "ds1.smough": 2645
+      },
+      "basis": "DS1 opening pair NG 1642:2645; empowered survivor not implemented. https://darksouls.wikidot.com/dragon-slayer-ornstein-executioner-smough"
+    },
+    "ds2.ruinsentinels": {
+      "members": {
+        "ds2.ruinsentinels": 1,
+        "ds2.ruinsentinels_b": 1,
+        "ds2.ruinsentinels_c": 1
+      },
+      "basis": "Three equal source bars. https://darksouls2.wikidot.com/bosses:ruin-sentinels"
+    },
+    "ds2.ludzallen": {
+      "members": {
+        "ds2.ludzallen": 1,
+        "ds2.zallen": 1
+      },
+      "basis": "Two equal source boss bars; no repeated full fight budget. https://darksouls2.wikidot.com/bosses:lud-zallen"
+    },
+    "sekiro.headless_ape": {
+      "members": {
+        "sekiro.headless_ape": 2,
+        "sekiro.brown_ape": 1
+      },
+      "basis": "Source two Headless Ape bars versus one Brown Ape bar; exact source max HP weighting is pending."
+    }
+  },
+  "shared_pool_contracts": {
+    "ds1.four_kings": "One tier budget belongs to the shared encounter, never one full budget per King; timed multi-King/shared-HP runtime still missing. Current sole body represents that budget.",
+    "ds3.abyss_watchers": "Successor pools consume the fight budget; respawning Watcher adds have no independent completion pool.",
+    "ds1.ornstein": "Current opening pair only; empowerment/kill-order branch needs source encounter implementation.",
+    "ds1.bell_gargoyles": "Current sole body gets full available fight budget until the second body is implemented."
+  }
+}

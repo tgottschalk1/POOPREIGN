@@ -1,0 +1,324 @@
+{
+  "id": "minecraft.impact_ror2",
+  "display_name": "Risk of Rain 2 Impact",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "HELPER",
+  "spawnable": false,
+  "spawn": {
+    "model": "c8518",
+    "npc_param": 68518000,
+    "think_param": 68518000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Risk of Rain 2 Impact",
+  "test_arena": {
+    "spawn_distance_m": 8.0
+  },
+  "source": {
+    "entity": "(Boss Lab helper)",
+    "layer": "minecraft:zombie#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 1000000,
+    "poise": 60,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 59
+      },
+      {
+        "judge": 11,
+        "kind": "melee",
+        "damage": 30
+      },
+      {
+        "judge": 12,
+        "kind": "melee",
+        "damage": 19
+      },
+      {
+        "judge": 13,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 14,
+        "kind": "melee",
+        "damage": 149
+      },
+      {
+        "judge": 15,
+        "kind": "melee",
+        "damage": 118
+      },
+      {
+        "judge": 16,
+        "kind": "melee",
+        "damage": 13
+      },
+      {
+        "judge": 17,
+        "kind": "melee",
+        "damage": 109
+      },
+      {
+        "judge": 18,
+        "kind": "melee",
+        "damage": 37
+      },
+      {
+        "judge": 19,
+        "kind": "melee",
+        "damage": 25
+      },
+      {
+        "judge": 20,
+        "kind": "melee",
+        "damage": 59
+      },
+      {
+        "judge": 21,
+        "kind": "melee",
+        "damage": 59
+      },
+      {
+        "judge": 22,
+        "kind": "melee",
+        "damage": 187
+      },
+      {
+        "judge": 23,
+        "kind": "melee",
+        "damage": 59
+      },
+      {
+        "judge": 24,
+        "kind": "melee",
+        "damage": 80
+      },
+      {
+        "judge": 25,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 26,
+        "kind": "melee",
+        "damage": 149
+      },
+      {
+        "judge": 27,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 28,
+        "kind": "melee",
+        "damage": 12
+      },
+      {
+        "judge": 29,
+        "kind": "melee",
+        "damage": 14
+      },
+      {
+        "judge": 30,
+        "kind": "melee",
+        "damage": 94
+      },
+      {
+        "judge": 31,
+        "kind": "melee",
+        "damage": 47
+      },
+      {
+        "judge": 32,
+        "kind": "melee",
+        "damage": 19
+      },
+      {
+        "judge": 33,
+        "kind": "melee",
+        "damage": 64
+      },
+      {
+        "judge": 34,
+        "kind": "melee",
+        "damage": 187
+      },
+      {
+        "judge": 35,
+        "kind": "melee",
+        "damage": 149
+      },
+      {
+        "judge": 36,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 37,
+        "kind": "melee",
+        "damage": 297
+      },
+      {
+        "judge": 38,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 39,
+        "kind": "melee",
+        "damage": 118
+      },
+      {
+        "judge": 40,
+        "kind": "melee",
+        "damage": 23
+      },
+      {
+        "judge": 41,
+        "kind": "melee",
+        "damage": 187
+      },
+      {
+        "judge": 42,
+        "kind": "melee",
+        "damage": 94
+      },
+      {
+        "judge": 43,
+        "kind": "melee",
+        "damage": 23
+      },
+      {
+        "judge": 44,
+        "kind": "melee",
+        "damage": 74
+      },
+      {
+        "judge": 45,
+        "kind": "melee",
+        "damage": 23
+      },
+      {
+        "judge": 46,
+        "kind": "melee",
+        "damage": 37
+      },
+      {
+        "judge": 47,
+        "kind": "melee",
+        "damage": 11
+      },
+      {
+        "judge": 48,
+        "kind": "melee",
+        "damage": 55
+      },
+      {
+        "judge": 49,
+        "kind": "melee",
+        "damage": 19
+      },
+      {
+        "judge": 50,
+        "kind": "melee",
+        "damage": 109
+      },
+      {
+        "judge": 51,
+        "kind": "melee",
+        "damage": 10
+      },
+      {
+        "judge": 52,
+        "kind": "melee",
+        "damage": 69
+      },
+      {
+        "judge": 53,
+        "kind": "melee",
+        "damage": 87
+      },
+      {
+        "judge": 54,
+        "kind": "melee",
+        "damage": 128
+      },
+      {
+        "judge": 55,
+        "kind": "melee",
+        "damage": 174
+      },
+      {
+        "judge": 56,
+        "kind": "melee",
+        "damage": 87
+      },
+      {
+        "judge": 57,
+        "kind": "melee",
+        "damage": 43
+      },
+      {
+        "judge": 58,
+        "kind": "melee",
+        "damage": 43
+      },
+      {
+        "judge": 59,
+        "kind": "melee",
+        "damage": 87
+      },
+      {
+        "judge": 60,
+        "kind": "melee",
+        "damage": 128
+      },
+      {
+        "judge": 61,
+        "kind": "melee",
+        "damage": 236
+      },
+      {
+        "judge": 62,
+        "kind": "melee",
+        "damage": 149
+      },
+      {
+        "judge": 63,
+        "kind": "melee",
+        "damage": 149
+      },
+      {
+        "judge": 64,
+        "kind": "melee",
+        "damage": 128
+      },
+      {
+        "judge": 65,
+        "kind": "melee",
+        "damage": 37
+      },
+      {
+        "judge": 66,
+        "kind": "melee",
+        "damage": 32
+      }
+    ]
+  },
+  "notes": "Minecraft Risk of Rain 2 Impact: the game's own model, texture and setupAnim clips (62), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

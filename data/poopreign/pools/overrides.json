@@ -1,0 +1,6 @@
+{
+  "comment": "Read last: change any field of any entry by id (rating, weight, pools, loop window, enabled) without touching the generated vanilla.json. Example entries below are commented out by being disabled no-ops; replace them with real ratings.",
+  "entries": [
+    {"id": "vanilla.nightlord.night_aspect_heolstor", "min_loop": 2, "comment": "example: the final Nightlord only from loop 2"}
+  ]
+}

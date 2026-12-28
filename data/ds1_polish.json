@@ -1,0 +1,551 @@
+{
+  "scope": "POLISH_ONLY",
+  "status": "IN_PROGRESS",
+  "entries": [
+    {
+      "id": "ds1.armored_hollow",
+      "name": "Armored Hollow",
+      "source_chr": "c2540",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PLAYABLE sword/shield variant: visible armor, sword and shield; normal incoming damage104/87, outgoing75-111, natural474->0 sword kill, death2200/2250, reset/despawn. Both 3000->3001->3002 and 3003->3004->3009 observed. Native hit reactions absent with AI active and paused; guard/interrupts/audio/VFX and extra context clips remain incomplete. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.artorias",
+      "name": "Artorias",
+      "source_chr": "c4100",
+      "status": "PARTIAL_GAMEPLAY_VERIFIED",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Gameplay polish check: normal incoming104/87, outgoing108-127, natural dagger kill2370->0 with source2200 death and disappearance verified. F4 reset and F3/F2 despawn/respawn restored2370HP. Reviewed melee AI approaches, turns and combos; buff/charge, interrupts/stagger and VFX/audio remain pending. Full polish is not certified. [2026-10-05 Claude polish, minimal testing] Left debris swing 3012 and abyss charge 3013 (7m magic burst, Gravity blast visual) restored; shooter buff SpEffect5510 not mapped. Rear 3008. Poise stagger 2004-2007 at 520.",
+      "verified": {
+        "incoming_damage": true,
+        "outgoing_damage": true,
+        "natural_death": true,
+        "reset": true,
+        "despawn_respawn": true,
+        "melee_ai_subset": true
+      },
+      "runtime_evidence": [
+        "logs/artorias_polish_runtime.log",
+        "logs/artorias_polish_combat.json",
+        "logs/artorias_face_target.png",
+        "logs/artorias_natural_death.png",
+        "logs/artorias_respawn.png",
+        "logs/artorias_despawn_respawn.png"
+      ],
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.undead_assassin",
+      "name": "Undead Assassin",
+      "source_chr": "c2520",
+      "status": "PARTIAL_GAMEPLAY_VERIFIED",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Runtime textured hood/dagger/shield; outgoing77-118 during isolated grounded combat, incoming104/77, natural181->0 sword kill (noF6), death2200->2250 and reset verified. Action10003 independently plays3003 and returns idle without3004 in controlled09:14:09 test; reviewed normal config restored. Native reaction absent active; paused hit not secured. Later arena fall/unload is separate from swordkill evidence. logs/assassin_runtime.log and assassin_combat.json preserved. Reviewed normal melee subset battle252000: source distance8/5/3/0; Act02 queuedbranches30%3001/10%3004/40%3001+3002/20%3001+single3003. Independent action10003 plays single3003 for commonAct03 and queuedfinal; action3003 is sourceAct09 paired3003->3004. Root spacing preserves initiating action odds; source HumanCommon spacing60%none10%compoundback+side20%back10%backstep approximates compound withback. Act01 3005->701 at80%; remaining20% ordinary spacing omitted. Remaining commonAct08 parry, healing3200 timer/HP, native guarded approaches/backstab/ladder/interrupts/audio/VFX. No full source AI certification. Knife throw3006 restored with original release timing, source flight/damage and native Nightreign visuals. Focused normal-range gameplay19:32:58.857 and19:33:02.241 verified two87-damage projectile hits at roughly7.5m; source5-15m attack limits preserved. Temporary knife-only selection removed and normal source weights restored. Shared per-attack aim gate5deg prevents firing before facing settles. Full character polish remains incomplete. [2026-10-05 Claude polish, minimal testing] Healing 3200 via controller heal (HP<40%, 30s cooldown, +50%). Poise flinch 2000 every hit.",
+      "projectile_runtime_status": "KNIFE_DAMAGE_VERIFIED",
+      "verified": {
+        "knife_projectile_damage": true
+      },
+      "runtime_evidence": [
+        "logs/assassin_projectile_runtime.log",
+        "logs/assassin_knife_normal_range_runtime.log"
+      ],
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.asylum_demon",
+      "name": "Asylum Demon",
+      "source_chr": "c2232",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PLAYABLE: reviewed source ground bands and queued combos; runtime incoming/outgoing damage, natural sword kill, death/reset/despawn. Rear, regional flight, reactions, audio and balance remain incomplete. [2026-10-05 Claude polish, minimal testing] Rear-only 3008 via controller rear selection.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.balder_knight_sword",
+      "name": "Balder Knight (Sword)",
+      "source_chr": "c2560",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Runtime textured armor/sword/shield; outgoing123-147; incoming104/18/48; natural170->0 sword kill (noF6),2200->2250 death, reset/despawn;3000->3001->3002 verified. Native reaction absent active; paused hit not secured. Healing/parry/guard/ladder/interrupts/audio/VFX incomplete. Fresh source build passed; reviewed normal unguarded distance bands and 10/30/60 percent combo lengths. Runtime pending. Healing, parry, guarding, ladder and interrupts incomplete. [2026-10-05 Claude polish, minimal testing] Healing 3200 via controller heal (HP<40%, 30s cooldown, +50%). Poise flinch 2000 every hit.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.bell_gargoyles",
+      "name": "Bell Gargoyles",
+      "source_chr": "c5350",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL: 83 independently verified clips, 81 request mappings cover controller. Runtime menu spawn, model/idle, approach, multiple damaging ground attacks, F9 suppression, commanded death/reset/despawn. Source weights, flight/fire, tail-cut and paired encounter remain unfinished. [2026-10-05 Claude polish, minimal testing] Fire breath 3011/3026 restored (native Dragonfire visuals). Source battle535000 weights replace provisional equal weights; conditional 3004/3014 as rear attacks. Poise stagger 2004-2007 at 280. Smoke run: 24 configs load, breath 3026 and new bands observed in log; breath visual not captured on screenshot.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.black_knight_sword",
+      "name": "Black Knight (Sword)",
+      "source_chr": "c2790",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL sword variant: fresh staged build passed with c2799 armor textures, all controller clips requestable; extra equipment/context clips lack graph slots. Four exact25% combo branches and side-step follow-ups configured with initiating-action spacing. Runtime pending; target guard/edge/native guard/interrupts/audio/VFX/reactions incomplete. Other weapons/Kiln variants not certified. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.butcher",
+      "name": "Butcher",
+      "source_chr": "c2660",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Build c2660-20261005-092633-561466 finished before curated scope switch; preserved existing package, runtime pending; no further out-of-list import work. Reviewed butcher battle266000 normal frontal bands8/4/0;3000 source10%single20%3001,50%3001+3004,20%3001+3006; singles3007/3003/3005 and rangedapproach3002. Source HumanCommon70%none5%compoundback+side5%back5%wait15%step:25%movement, approximatecompoundwithback normalized40%leave60%step; sourcewait/sidecompound pending. Guarding/native damage/parry/projectile interrupts/audio/VFX incomplete. NPC266001 additional variant pending. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.capra_demon",
+      "name": "Capra Demon",
+      "source_chr": "c2240",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Importing from original DSR source; source-driven combat configuration. Runtime validation pending. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.crystal_golem",
+      "name": "Crystal Golem",
+      "source_chr": "c2710",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PLAYABLE:35 converted/requestable clips; visible textured blue Golem, normal incoming104/87 damage and outgoing140-188, natural429->0 sword kill (no F6), death2200, reset/despawn.3000->3001 and3007/3008 observed; short3005 executes. Native hit reactions absent with AI active/paused; source team/compound spacing, interrupts/audio/VFX remain incomplete. [2026-10-05 Claude polish, minimal testing] Crystal burst 3004 chain restored (native Shattering Crystal visuals); source SpEffect5295 dropped. Poise stagger 2010-2013 at 480.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.demon_firesage",
+      "name": "Demon Firesage",
+      "source_chr": "c2231",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Fresh24-clip build c2231-20261005-084433-898601 passed; independently reviewed source bands and combos. Runtime pending after regulation restart; blast bullets/fire effects/interrupts incomplete. Independently reviewed battle223100 bands14/10/6/2/.5/0; differs from Stray Demon close weights. Source80%3000->3001 and90%3002->3003 combos,25%post-spacing with60%side40%backstep. Signed close ranges3005/3007 clamped0 pending capsule checks; blast bullets, fire VFX/audio, interrupts remain incomplete. No full source AI certification. [2026-10-05 Claude polish, minimal testing] Ground blasts 3006/3007 restored (source seeker+8m blast, native Fire Pot blast visuals).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.engorged_zombie",
+      "name": "Engorged Zombie",
+      "source_chr": "c2840",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Build c2840-20261005-092308-123609 finished before curated scope switch; preserved existing package, runtime pending; no further out-of-list import work. Reviewed torch NPC/think/battle284000 only; fist284001 and specialdrop284002 excluded. Normal source bands4.4/2/0, commonAct02 30%single70%3001 andAct09 30%single70%3004 (source double threshold100 after single30). Source HumanCommon postspacing50%none10%compoundback+side15%back15%wait10%step:35%movement approximates compound withback, normalized71%leave29%step; source wait timing and side compound pending. Native guarding/ladder/interrupts and torchfire effects/audio/VFX incomplete. [2026-10-05 Claude polish, minimal testing] Torch flame configured like Gwyn (dummies300/301 on torch head, enchant VFX via TAE event66) \u2014 same visibility blocker, unverified. Poise flinch 2000 every hit.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.golden_crystal_golem",
+      "name": "Golden Crystal Golem",
+      "source_chr": "c2711",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PLAYABLE:35 converted/requestable clips and original shared body textures. Visible amber Golem, incoming104/87, outgoing208-239, natural859->0 sword kill (no F6), death2200, reset/despawn and3000->3001 combo. Native reactions absent with AI active/paused. Rescue NPC behavior, source team/compound spacing/interrupts/audio/VFX incomplete. [2026-10-05 Claude polish, minimal testing] Crystal burst 3004 chain restored (native Shattering Crystal visuals). Poise stagger 2010-2013 at 520.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.gwyn",
+      "name": "Gwyn",
+      "source_chr": "c5370",
+      "status": "IN_PROGRESS",
+      "critical_source_mode": "parryable",
+      "critical_runtime_status": "PAIRED_RIPOSTE_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Critical compatibility build EXPERIMENTAL: native c4350 graph replaces Troll graph for genuine parry states and receiver roles; source-derived attack permissions and independent native riposte row; runtime pending. PARTIAL reviewed sword subset battle537000. Normal source bands15/12/10/7/4/0 relative weights; grabAct02 and guard-onlyAct09 excluded. Act01 source5%single +10/15/15/30/25 queued branches;3008 40%followup3009;3010 90%3011;3012 source5%single +5/30/30/30 queued branches. Source1.8s after-action side move approximated for all sword branches; source3010/3012 single-only extra spacing differs and remains pending. Timer grab/kick3006/3023, parry/stagger states3300/3310, fire VFX/audio, interrupts incomplete.3007/3022 unused initialized ranges excluded after confirming no TAE or executable clip references; original ranges retained. [2026-10-05 Claude polish, minimal testing] Sword flame: blade dummies300-302 added, fire VFX SpEffects built and kept active by TAE event66, but NO visible flame in game (also not via NpcParam resident slots). Blocked pending DLL-side SpEffect application. Kick 3023 has no source clip. Poise stagger 2004-2007 at 400.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ],
+      "stagger_runtime": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 3,
+        "clips": [
+          2004,
+          2005
+        ],
+        "completed_at": [
+          "2026-10-05 22:10:52.682",
+          "2026-10-05 22:11:22.467",
+          "2026-10-05 22:11:25.784"
+        ]
+      }
+    },
+    {
+      "id": "ds1.infested_barbarian_club",
+      "name": "Infested Barbarian (Club)",
+      "source_chr": "c2810",
+      "status": "PENDING",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL club variant:76 converted/requestable clips and c2819 textures; visible textured model/club, locomotion and both source50% combos observed; outgoing164-185 in lab. Incoming damage/natural death pending: automated lock-on repeatedly selected training dummies and arena stakes obstructed positioning. No incoming failure inferred. Source3006 non-damaging action retained. Native reactions/audio/VFX/conditional AI incomplete. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.iron_golem",
+      "name": "Iron Golem",
+      "source_chr": "c2320",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL frontal melee subset: source Act00 70% single/30%3000->3001; Act01 75% single/25%3002->3008; Act02 single3003. Retained source baseline relative weights for these actions only, region multiplier assumed1. Below1.4m uses provisional nearest forward band. No source post-action spacing. Excluded conditional limb spheres/facing, cooldown grabs and stomps, rear signed ranges, startup/ranged3012 projectiles, knockdown3300/3310 and fall states; require further support. Not full source AI. [2026-10-05 Claude polish, minimal testing] Ranged shot 3012 restored (native Great Glintstone Shard visual, source Act10 weight50 at>=12m). Rear 3006/3007/3009/3010. Knockdown 3300 as controller stagger at 600 damage.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.manus",
+      "name": "Manus",
+      "source_chr": "c4500",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Freshbuild c9450-20261005-130746-507515 passed; PARTIAL frontal melee, sourcecombo contexts preserved, runtime pending. Distinctive darkmagic projectiles/VFX and full conditional sourceAI remain required. PARTIAL reviewed normal-front sourceTheAbyss450000: bands16/12/8/5/3/0 with unsupportedmagic, rear and distance-dependent3020 windup removed; remaining source weights retained/renormalized. Dynamic aggressioncounter r9,r10 and timer factor r11 approximated1. Source Act03 has two equal branches:3003->3004->3005->3023 and independentaction13003 physical3004->3005->3004->3005->3019. Source3022->3010 roar retained. OriginalcomplexAct01/Act07 combo probabilities, chainedphasecounter, postspacing, startuproar and darkmagic3012/3013/3014 (TAE2 judges500/510/511/520) pending; these magiccasts excluded. No COMPLETE certification. [2026-10-05 Claude polish, minimal testing] Dark orb 3012 (24 homing), dark bead 3013 (two volleys, dummies50-58) and dark ring 3014 restored with native Darkness / Gravity blast visuals; weights approximate dynamic source. Rear attack 3009 via controller rear selection.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.ornstein",
+      "name": "Ornstein",
+      "source_chr": "c5270",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Freshbuild c5270-20261005-132016-082167 passed. PARTIAL individual sourceGriffith527000 melee: sourcebands12.3/10.8/6.2/2.5/0, lightningcasts3011/3016 excludedandremainingweightsrenormalized.3000 source5single10double45triple40quad;3008 source10single20double70triple;3017 source50single50double; charge3013->3014 retainedbutintermediateApproachTarget/nativechargegoal pending. Originalfriendobserve/Smoughavoidance/duotransformation/nativeinterrupts/postspacing/lightningbullets52700/52701 and VFX pending. Notruntimecertified. [2026-10-05 Claude polish, minimal testing] Lightning spear 3011 and fast bolt 3016 restored (source bullets52700/52701 -> native Lightning Spear visuals, source thunder damage/physics, source Act07/Act10 weights). Controller poise stagger 2004-2007 at 360 damage.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.sentinel",
+      "name": "Sentinel",
+      "source_chr": "c2870",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL lower Sentinel: fresh staged build passed; original NPC287010, distinct think287010/battle287001 and four70% paired attacks reviewed. Royal variant not processed. Runtime appearance/damage/death pending; short3009 spacing and compound movement/interrupts/native reactions/audio/VFX incomplete. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.sif",
+      "name": "Sif",
+      "source_chr": "c5210",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Fresh build passed with isolated target rows; runtime pending. PARTIAL normal frontal subset battle521000: bands13.5/10/5.2/1.5/0;3000 source10%single30%double60%triple;3003->3004 and3009->3010 at70%. Source distant finalbranch uses3009 with3011 approach range, represented independentaction19009 animation3009 range8..12. Selected701 retreat retained. Source normal postspacing30%none10%leave40%backstep20%sidestep approximated70%spacing weights14/57/29, side60/40 approximated50/50. SpEffect5401 limp state/10000offset clips and rear nonspinning3007/3008 excluded; native interrupts/audio/VFX pending. Large radius3.3 means short3006/3009 source spacing needs runtime capsule-distance review; no full source certification. [2026-10-05 Claude polish, minimal testing] Limp state below30% HP via low_hp_variant (offset1000000 clips; no running). Rear 3007/3008.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.smough",
+      "name": "Smough",
+      "source_chr": "c2360",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PARTIAL individual sourceFourKnightC236000: bands12/6.7/3.3/1/0 and3000/3004 source40single60double. Signedrear3003 excluded andnormalcloseweightsrenormalized.3008 signedminclamped0 forreviewednormalclose branch. Experimental distance_offset_m2.15 (sourceSmoughradius1.8+player.35) letsclose ranges usecapsulesurfacegap ratherthanunreachablecenter1m; verifyin-game beforecertification. Sourcefriendavoidance/duopowerup/interrupts/postmovement/nativeVFX pending. No COMPLETE certification. [2026-10-05 Claude polish, minimal testing] Rear 3003 via controller rear selection. Poise stagger 2004-2007 at 440.",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ],
+      "stagger_runtime": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 3,
+        "clips": [
+          2004
+        ],
+        "completed_at": [
+          "2026-10-05 22:07:50.271",
+          "2026-10-05 22:08:20.140",
+          "2026-10-05 22:09:01.074"
+        ]
+      }
+    },
+    {
+      "id": "ds1.stray_demon",
+      "name": "Stray Demon",
+      "source_chr": "c2230",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Reviewed source battle223000 normal bands14/10/6/2.5/.5/0. Act01 3002 has90%queued3003, commonAct02 3000 has20%single80%double3001, no triple. Act04/06 signed-min3005/3007 clamped0 for unsigned lab capsule distance, pending runtime; selectedAct08 retreat701 retained. Source after-spacing75%none15%side10%backstep retained via25%spacing. Event10 move-point/flight states, blasts/bullets/audio/VFX/interrupts remain incomplete. [2026-10-05 Claude polish, minimal testing] Ground blasts 3006/3007 restored (source seeker+8m blast, native Magic Pot blast visuals).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    },
+    {
+      "id": "ds1.taurus_demon",
+      "name": "Taurus Demon",
+      "source_chr": "c2250",
+      "status": "PENDING",
+      "critical_source_mode": "neither",
+      "critical_runtime_status": "PENDING",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "Own DS1 animations, hitboxes, ragdoll and dedicated combat params. DLL table controller replaces native combat goals. Runtime encounter validation pending. F9 resumes combat after animation testing. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ],
+      "stagger_runtime": {
+        "status": "REPEATED_STAGGER_RECOVERY_VERIFIED",
+        "cycles": 2,
+        "clips": [
+          2000
+        ],
+        "completed_at": [
+          "2026-10-05 22:15:02.113",
+          "2026-10-05 22:15:36.565"
+        ]
+      }
+    },
+    {
+      "id": "ds1.undead_soldier",
+      "name": "Undead Soldier",
+      "source_chr": "c2550",
+      "status": "IN_PROGRESS",
+      "critical_source_mode": "both",
+      "critical_runtime_status": "PAIRED_CRITICALS_VERIFIED",
+      "required_verification": [
+        "model/materials/weapons/scale",
+        "outgoing and incoming damage",
+        "AI/aggro/locomotion/attack timing",
+        "stagger and supported native criticals",
+        "natural death/despawn/respawn/reset",
+        "important VFX/audio"
+      ],
+      "limitations": "PLAYABLE spear variant: source ground bands/combo and visible weapon/shield; runtime damage, natural sword kill, death/reset/despawn. Guard, berserk, interrupts, reactions and audio remain incomplete. [2026-10-05 Claude polish, minimal testing] Controller poise stagger enabled (DS1 poise x4 threshold, source reaction clips).",
+      "runtime_evidence": [
+        "logs/soldier_native_keys_runtime.txt",
+        "logs/soldier_native_backstab.png",
+        "logs/soldier_backstab_recovered.png"
+      ],
+      "pending_runtime": [
+        "focused check of 2026-10-05 data restorations"
+      ]
+    }
+  ]
+}

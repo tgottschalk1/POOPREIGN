@@ -1,0 +1,64 @@
+{
+  "id": "ds3.hollow_slave_pick",
+  "display_name": "Worker Hollow (pick)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6334",
+    "npc_param": 66334010,
+    "think_param": 66334010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Worker Hollow (pick)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1200",
+    "npc_param": 120010,
+    "think_param": 120010,
+    "battle_goal": 120000,
+    "goal_name": "GOAL_DwarfishHuman_120000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 120010 ('Hollow Slave - Pick - Cathedral of the Deep'), think 120010 -> goal 120000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 182,
+    "source_hp": 114,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3009": [
+        190
+      ],
+      "3010": [
+        190
+      ],
+      "3014": [
+        240
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 235 clips; AI from GOAL_DwarfishHuman_120000_Battle (13 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

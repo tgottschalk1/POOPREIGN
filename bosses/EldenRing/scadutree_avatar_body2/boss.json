@@ -1,0 +1,64 @@
+{
+  "id": "er.scadutree_avatar.body2",
+  "display_name": "Scadutree Avatar (second body)",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5230",
+  "health_bar_name": "Scadutree Avatar (second body)",
+  "spawn": {
+    "model": "c8950",
+    "npc_param": 1152300296,
+    "think_param": 1152300000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 14.84999942779541
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.scadutree_avatar",
+  "encounter_role": "phase",
+  "source_actor": {
+    "entity_id": 2050480801,
+    "model": "c5230",
+    "npc_param": 52300296,
+    "think_param": 52300000
+  },
+  "source_events": [
+    {
+      "event": 2050482810,
+      "steps": [
+        {
+          "animation": 20010
+        },
+        {
+          "wait": 4.0
+        }
+      ]
+    }
+  ],
+  "successor": {
+    "id": "er.scadutree_avatar.body3",
+    "delay_s": 5.0,
+    "skip_death": true,
+    "source_event": 2050482812,
+    "downed": {
+      "clip": 20004,
+      "window_s": 9.2,
+      "margin": 0.05,
+      "critical_effect": 20011445,
+      "carry_effect": 4403,
+      "carry_hp_rate": 0.3
+    }
+  },
+  "native_ai": true,
+  "open_arena": true
+}

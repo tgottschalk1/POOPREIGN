@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py",
+ "origin": "Valheim",
+ "runner": "native",
+ "key": "mc_vh_draugr_fang",
+ "weapon": {
+  "id": 92930000,
+  "icon": 29203,
+  "trigger": 66990793,
+  "award_event": 9990793,
+  "leaf": 460000242,
+  "model": 9195,
+  "name": "Draugr Fang",
+  "caption": "A bow of bone and sinew. Its arrows build up poison.\nSkill: Mighty Shot. Draw further than the bow should bear and let go.",
+  "tier": 2
+ }
+}

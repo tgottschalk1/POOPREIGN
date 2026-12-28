@@ -1,0 +1,2042 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 20,
+    "base_acceleration": 160,
+    "moving_fraction": 0.443,
+    "speed_median": 10.452,
+    "speed_p90": 20.115,
+    "speed_max": 20.334,
+    "speed_mean_moving": 11.79,
+    "locomotion_speed_mean": 11.475,
+    "locomotion_seconds": 11.64,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 228.771,
+    "turn_rate_max_deg_s": 8468.534,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": 7.43,
+    "lockon_vs_body_horizontal_median": 13.533,
+    "locomotion_clips": [
+     "WormArmature|MouthCycle",
+     "WormArmature|Idle"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "WormArmature|Idle"
+    ],
+    "recorded_seconds": 47.82,
+    "capsule": {
+     "capsuleRadius": 3.76,
+     "capsuleHeight": 8.86,
+     "capsuleCenter": [
+      0,
+      1.85,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.345,
+    "distance_min": 0.0,
+    "height_above_target_median": 1.656
+   },
+   "ai_timeline": [
+    {
+     "t": 0.78,
+     "driver": "FollowTargetOnNodegraphAndChangeStance",
+     "dist": 41.58
+    },
+    {
+     "t": 0.98,
+     "driver": "Blink",
+     "dist": 41.82
+    },
+    {
+     "t": 1.16,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 40.44
+    },
+    {
+     "t": 5.17,
+     "driver": null,
+     "dist": 1.67
+    },
+    {
+     "t": 5.57,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.31
+    },
+    {
+     "t": 5.75,
+     "driver": null,
+     "dist": 2.72
+    },
+    {
+     "t": 10.18,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.16
+    },
+    {
+     "t": 10.38,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.89
+    },
+    {
+     "t": 11.51,
+     "driver": null,
+     "dist": 1.76
+    },
+    {
+     "t": 11.71,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.85
+    },
+    {
+     "t": 12.09,
+     "driver": null,
+     "dist": 2.88
+    },
+    {
+     "t": 17.27,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.6
+    },
+    {
+     "t": 17.47,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.3
+    },
+    {
+     "t": 18.41,
+     "driver": null,
+     "dist": 2.92
+    },
+    {
+     "t": 23.55,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.63
+    },
+    {
+     "t": 23.73,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.02
+    },
+    {
+     "t": 24.71,
+     "driver": null,
+     "dist": 2.73
+    },
+    {
+     "t": 31.11,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.67
+    },
+    {
+     "t": 31.3,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.08
+    },
+    {
+     "t": 32.43,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 7.94
+    },
+    {
+     "t": 32.82,
+     "driver": null,
+     "dist": 1.68
+    },
+    {
+     "t": 37.6,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.74
+    },
+    {
+     "t": 37.78,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 5.86
+    },
+    {
+     "t": 38.91,
+     "driver": null,
+     "dist": 1.76
+    },
+    {
+     "t": 42.63,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.56
+    },
+    {
+     "t": 42.81,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 5.73
+    },
+    {
+     "t": 43.95,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 7.98
+    },
+    {
+     "t": 44.14,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.45
+    },
+    {
+     "t": 44.34,
+     "driver": null,
+     "dist": 1.67
+    }
+   ],
+   "damage_events_to_player": 58
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 20,
+    "base_acceleration": 160,
+    "moving_fraction": 0.96,
+    "speed_median": 14.337,
+    "speed_p90": 20.108,
+    "speed_max": 20.376,
+    "speed_mean_moving": 12.464,
+    "locomotion_speed_mean": 18.713,
+    "locomotion_seconds": 13.08,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 257.984,
+    "turn_rate_max_deg_s": 4519.411,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": 7.43,
+    "lockon_vs_body_horizontal_median": 13.205,
+    "locomotion_clips": [
+     "WormArmature|MouthCycle",
+     "WormArmature|Idle"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "WormArmature|Idle"
+    ],
+    "recorded_seconds": 39.83,
+    "capsule": {
+     "capsuleRadius": 3.76,
+     "capsuleHeight": 8.86,
+     "capsuleCenter": [
+      0,
+      1.85,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 19.02,
+    "distance_min": 0.643,
+    "height_above_target_median": -0.883
+   },
+   "ai_timeline": [
+    {
+     "t": 0.88,
+     "driver": "FollowTargetOnNodegraphAndChangeStance",
+     "dist": 40.19
+    },
+    {
+     "t": 1.06,
+     "driver": "Blink",
+     "dist": 40.19
+    },
+    {
+     "t": 1.24,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 39.03
+    },
+    {
+     "t": 5.32,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 44.82
+    },
+    {
+     "t": 6.65,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 71.04
+    },
+    {
+     "t": 6.85,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 69.65
+    },
+    {
+     "t": 8.01,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 42.7
+    },
+    {
+     "t": 8.19,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 22.27
+    },
+    {
+     "t": 9.3,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 23.62
+    },
+    {
+     "t": 9.5,
+     "driver": null,
+     "dist": 19.96
+    },
+    {
+     "t": 9.68,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 2.11
+    },
+    {
+     "t": 10.67,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 9.31
+    },
+    {
+     "t": 10.87,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 13.32
+    },
+    {
+     "t": 11.65,
+     "driver": "Blink",
+     "dist": 6.93
+    },
+    {
+     "t": 12.05,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 8.11
+    },
+    {
+     "t": 16.75,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 32.81
+    },
+    {
+     "t": 17.91,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 19.49
+    },
+    {
+     "t": 18.48,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 16.62
+    },
+    {
+     "t": 19.64,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 19.57
+    },
+    {
+     "t": 20.01,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 19.64
+    },
+    {
+     "t": 21.13,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 20.6
+    },
+    {
+     "t": 21.72,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 17.32
+    },
+    {
+     "t": 21.9,
+     "driver": "Blink",
+     "dist": 16.18
+    },
+    {
+     "t": 22.1,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 17.06
+    },
+    {
+     "t": 22.84,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 11.88
+    },
+    {
+     "t": 26.25,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 37.67
+    },
+    {
+     "t": 27.36,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 27.86
+    },
+    {
+     "t": 28.15,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 18.68
+    },
+    {
+     "t": 29.48,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 10.05
+    },
+    {
+     "t": 30.09,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 11.86
+    },
+    {
+     "t": 31.25,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 12.96
+    },
+    {
+     "t": 31.43,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 13.99
+    },
+    {
+     "t": 32.01,
+     "driver": "Blink",
+     "dist": 18.83
+    },
+    {
+     "t": 32.21,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 17.98
+    },
+    {
+     "t": 32.6,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 29.91
+    },
+    {
+     "t": 36.8,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 25.98
+    },
+    {
+     "t": 38.11,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 8.24
+    },
+    {
+     "t": 38.3,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 9.07
+    },
+    {
+     "t": 39.09,
+     "driver": null,
+     "dist": 10.4
+    }
+   ],
+   "damage_events_to_player": 14
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 20,
+    "base_acceleration": 160,
+    "moving_fraction": 0.836,
+    "speed_median": 16.719,
+    "speed_p90": 20.067,
+    "speed_max": 20.17,
+    "speed_mean_moving": 14.626,
+    "locomotion_speed_mean": 15.68,
+    "locomotion_seconds": 12.79,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 408.264,
+    "turn_rate_max_deg_s": 11032.943,
+    "model_vs_body_horizontal_max": 0.0,
+    "model_above_foot_median": 7.43,
+    "lockon_vs_body_horizontal_median": 13.759,
+    "locomotion_clips": [
+     "WormArmature|MouthCycle",
+     "WormArmature|Idle"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "WormArmature|Idle"
+    ],
+    "recorded_seconds": 39.83,
+    "capsule": {
+     "capsuleRadius": 3.76,
+     "capsuleHeight": 8.86,
+     "capsuleCenter": [
+      0,
+      1.85,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 7.175,
+    "distance_min": 0.066,
+    "height_above_target_median": 1.838
+   },
+   "ai_timeline": [
+    {
+     "t": 4.07,
+     "driver": "Blink",
+     "dist": 79.29
+    },
+    {
+     "t": 4.27,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 77.79
+    },
+    {
+     "t": 4.47,
+     "driver": "FollowTargetOnNodegraphAndChangeStance",
+     "dist": 75.48
+    },
+    {
+     "t": 8.3,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 8.78
+    },
+    {
+     "t": 8.48,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 7.63
+    },
+    {
+     "t": 8.66,
+     "driver": null,
+     "dist": 4.37
+    },
+    {
+     "t": 9.61,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.12
+    },
+    {
+     "t": 9.81,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 7.18
+    },
+    {
+     "t": 10.19,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 14.18
+    },
+    {
+     "t": 10.97,
+     "driver": null,
+     "dist": 1.78
+    },
+    {
+     "t": 11.15,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.36
+    },
+    {
+     "t": 11.34,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 10.7
+    },
+    {
+     "t": 11.73,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 8.9
+    },
+    {
+     "t": 12.3,
+     "driver": null,
+     "dist": 3.1
+    },
+    {
+     "t": 13.29,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 5.43
+    },
+    {
+     "t": 13.49,
+     "driver": null,
+     "dist": 4.8
+    },
+    {
+     "t": 14.07,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.87
+    },
+    {
+     "t": 14.64,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.96
+    },
+    {
+     "t": 14.82,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 8.34
+    },
+    {
+     "t": 15.96,
+     "driver": null,
+     "dist": 2.76
+    },
+    {
+     "t": 16.56,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.72
+    },
+    {
+     "t": 16.74,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 5.34
+    },
+    {
+     "t": 17.89,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 8.69
+    },
+    {
+     "t": 18.28,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 11.35
+    },
+    {
+     "t": 19.06,
+     "driver": null,
+     "dist": 2.25
+    },
+    {
+     "t": 19.85,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 3.78
+    },
+    {
+     "t": 20.04,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.83
+    },
+    {
+     "t": 20.62,
+     "driver": "Blink",
+     "dist": 20.54
+    },
+    {
+     "t": 20.81,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 20.69
+    },
+    {
+     "t": 21.19,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 21.74
+    },
+    {
+     "t": 23.88,
+     "driver": null,
+     "dist": 2.85
+    },
+    {
+     "t": 24.26,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.8
+    },
+    {
+     "t": 25.04,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 9.63
+    },
+    {
+     "t": 26.19,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 17.25
+    },
+    {
+     "t": 26.57,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 15.62
+    },
+    {
+     "t": 27.7,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 12.07
+    },
+    {
+     "t": 27.9,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.66
+    },
+    {
+     "t": 28.1,
+     "driver": null,
+     "dist": 1.97
+    },
+    {
+     "t": 28.3,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 5.28
+    },
+    {
+     "t": 29.08,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 5.62
+    },
+    {
+     "t": 29.26,
+     "driver": null,
+     "dist": 3.11
+    },
+    {
+     "t": 29.84,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.26
+    },
+    {
+     "t": 30.62,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 6.75
+    },
+    {
+     "t": 30.8,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 5.44
+    },
+    {
+     "t": 31.0,
+     "driver": null,
+     "dist": 3.14
+    },
+    {
+     "t": 31.55,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.33
+    },
+    {
+     "t": 32.13,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 8.14
+    },
+    {
+     "t": 32.51,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 13.69
+    },
+    {
+     "t": 33.46,
+     "driver": null,
+     "dist": 2.34
+    },
+    {
+     "t": 33.84,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.01
+    },
+    {
+     "t": 34.04,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 6.59
+    },
+    {
+     "t": 35.18,
+     "driver": null,
+     "dist": 1.99
+    },
+    {
+     "t": 35.38,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 4.25
+    },
+    {
+     "t": 35.75,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 9.85
+    },
+    {
+     "t": 36.89,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 12.06
+    },
+    {
+     "t": 37.28,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 9.0
+    },
+    {
+     "t": 38.46,
+     "driver": "ChaseAndSteerAtTarget",
+     "dist": 19.02
+    },
+    {
+     "t": 38.84,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 15.88
+    },
+    {
+     "t": 39.4,
+     "driver": null,
+     "dist": 2.94
+    },
+    {
+     "t": 39.6,
+     "driver": "FollowTargetOnNodegraph",
+     "dist": 4.04
+    }
+   ],
+   "damage_events_to_player": 60
+  }
+ },
+ "body": "MagmaWormBody",
+ "master": "MagmaWormMaster",
+ "ai_drivers": [
+  {
+   "name": "FollowTargetOnNodegraphAndChangeStance",
+   "skillSlot": "Special",
+   "minDistance": 0,
+   "maxDistance": 80,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Blink",
+   "skillSlot": "Utility",
+   "minDistance": 20,
+   "maxDistance": 300,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "MoveDirection",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "ChaseAndSteerAtTarget",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 300,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "FollowTargetOnNodegraph",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "MoveDirection",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.05,
+  "aimVectorMaxSpeed": 1440,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Utility",
+   "skill": "Blink",
+   "state": "EntityStates.MagmaWorm.BlinkState",
+   "machine": "Body",
+   "recharge": 10,
+   "maxStock": 1
+  },
+  {
+   "slot": "Special",
+   "skill": "StanceSwitch",
+   "state": "EntityStates.MagmaWorm.SwitchStance",
+   "machine": "Stance",
+   "recharge": 30,
+   "maxStock": 1
+  },
+  {
+   "slot": "Primary",
+   "skill": "SteerAtTarget",
+   "state": "EntityStates.MagmaWorm.SteerAtTarget",
+   "machine": "Weapon",
+   "recharge": 1,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 360,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlMagmaWorm"
+ },
+ "hit_boxes": [
+  {
+   "group": "Body",
+   "boxes": [
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Head/LowerJaw/WormBox",
+     "local": [
+      0,
+      -30.2664,
+      -0.0212
+     ],
+     "scale": [
+      5.5278,
+      4.771,
+      1.9899
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Head/LowerJaw/WormBox",
+     "local": [
+      0,
+      -26.9547,
+      0.9206
+     ],
+     "scale": [
+      3.4353,
+      3.3467,
+      1.4787
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Head/UpperJaw/WormBox",
+     "local": [
+      -0.0001,
+      -33.3536,
+      3.2579
+     ],
+     "scale": [
+      3.547,
+      4.0391,
+      1.9899
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Head/UpperJaw/WormBox",
+     "local": [
+      -0.0001,
+      -29.0594,
+      3.1326
+     ],
+     "scale": [
+      3.6749,
+      6.5996,
+      1.8291
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Head/WormBox",
+     "local": [
+      0,
+      -33.5426,
+      1.02
+     ],
+     "scale": [
+      5.5278,
+      7.0439,
+      6.0159
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck1/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7536,
+      -3.0323
+     ],
+     "scale": [
+      5.9402,
+      5.5176,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck2/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.0391
+     ],
+     "scale": [
+      6.1359,
+      5.7192,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck3/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.0391
+     ],
+     "scale": [
+      6.0285,
+      5.8033,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck4/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.0391
+     ],
+     "scale": [
+      5.8574,
+      5.674,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck5/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.0391
+     ],
+     "scale": [
+      5.715,
+      5.3907,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck6/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      5.4844,
+      5.0626,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck7/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      5.25,
+      4.7813,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck8/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      5.1094,
+      4.4536,
+      6
+     ]
+    },
+    {
+     "name": "WormBox + Particle Emitter",
+     "path": "WormArmature/Neck9/WormBox + Particle Emitter",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      4.875,
+      4.1721,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck10/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      4.5938,
+      3.9846,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck11/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      4.3125,
+      3.797,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck12/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      4.1719,
+      3.75,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck13/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      3.9844,
+      3.75,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck14/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.039
+     ],
+     "scale": [
+      3.75,
+      3.3751,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck15/WormBox",
+     "local": [
+      0,
+      -31.7914,
+      -3.0389
+     ],
+     "scale": [
+      3.6563,
+      3.2812,
+      6
+     ]
+    },
+    {
+     "name": "WormBox",
+     "path": "WormArmature/Neck16/WormBox",
+     "local": [
+      0,
+      -31.792,
+      -5.952
+     ],
+     "scale": [
+      3.3281,
+      3.1405,
+      9.1577
+     ]
+    },
+    {
+     "name": "EyeHurtbox",
+     "path": "WormArmature/Head/UpperJaw/eye.l/EyeHurtbox",
+     "local": [
+      -2.5618,
+      -28.9535,
+      2.9741
+     ],
+     "scale": [
+      2.9798,
+      2.9797,
+      2.9797
+     ]
+    },
+    {
+     "name": "EyeHurtbox",
+     "path": "WormArmature/Head/UpperJaw/eye.r/EyeHurtbox",
+     "local": [
+      2.5616,
+      -28.9535,
+      2.9743
+     ],
+     "scale": [
+      2.9797,
+      2.9797,
+      2.9798
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Head/LowerJaw/WormBox",
+   "bullseye": false,
+   "local": [
+    0,
+    -30.2664,
+    -0.0212
+   ],
+   "scale": [
+    5.5278,
+    4.771,
+    1.9899
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Head/LowerJaw/WormBox",
+   "bullseye": false,
+   "local": [
+    0,
+    -26.9547,
+    0.9206
+   ],
+   "scale": [
+    3.4353,
+    3.3467,
+    1.4787
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "EyeHurtbox",
+   "path": "WormArmature/Head/UpperJaw/eye.l/EyeHurtbox",
+   "bullseye": false,
+   "local": [
+    -2.5618,
+    -28.9535,
+    2.9741
+   ],
+   "scale": [
+    2.9798,
+    2.9797,
+    2.9797
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "EyeHurtbox",
+   "path": "WormArmature/Head/UpperJaw/eye.r/EyeHurtbox",
+   "bullseye": false,
+   "local": [
+    2.5616,
+    -28.9535,
+    2.9743
+   ],
+   "scale": [
+    2.9797,
+    2.9797,
+    2.9798
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Head/UpperJaw/WormBox",
+   "bullseye": false,
+   "local": [
+    -0.0001,
+    -33.3536,
+    3.2579
+   ],
+   "scale": [
+    3.547,
+    4.0391,
+    1.9899
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Head/UpperJaw/WormBox",
+   "bullseye": false,
+   "local": [
+    -0.0001,
+    -29.0594,
+    3.1326
+   ],
+   "scale": [
+    3.6749,
+    6.5996,
+    1.8291
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Head/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -33.5426,
+    1.02
+   ],
+   "scale": [
+    5.5278,
+    7.0439,
+    6.0159
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck1/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7536,
+    -3.0323
+   ],
+   "scale": [
+    5.9402,
+    5.5176,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck2/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.0391
+   ],
+   "scale": [
+    6.1359,
+    5.7192,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck3/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.0391
+   ],
+   "scale": [
+    6.0285,
+    5.8033,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck4/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.0391
+   ],
+   "scale": [
+    5.8574,
+    5.674,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck5/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.0391
+   ],
+   "scale": [
+    5.715,
+    5.3907,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck6/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    5.4844,
+    5.0626,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck7/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    5.25,
+    4.7813,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck8/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    5.1094,
+    4.4536,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox + Particle Emitter",
+   "path": "WormArmature/Neck9/WormBox + Particle Emitter",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    4.875,
+    4.1721,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck10/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    4.5938,
+    3.9846,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck11/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    4.3125,
+    3.797,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck12/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    4.1719,
+    3.75,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck13/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    3.9844,
+    3.75,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck14/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.039
+   ],
+   "scale": [
+    3.75,
+    3.3751,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck15/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.7914,
+    -3.0389
+   ],
+   "scale": [
+    3.6563,
+    3.2812,
+    6
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "WormBox",
+   "path": "WormArmature/Neck16/WormBox",
+   "bullseye": true,
+   "local": [
+    0,
+    -31.792,
+    -5.952
+   ],
+   "scale": [
+    3.3281,
+    3.1405,
+    9.1577
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "WormBox",
+ "worm": {
+  "bones": 17,
+  "head_height_above_ground_min": -42.182,
+  "head_height_above_ground_max": 24.76,
+  "head_speed_median": 45.314,
+  "fields": {
+   "followDelay": 0.6,
+   "jawMecanimDampTime": 1,
+   "jawClosedDistance": 30,
+   "jawOpenDistance": 10,
+   "maxPainDisplacementMagnitude": 2,
+   "painDisplacementRecoverySpeed": 10,
+   "undergroundTestYOffset": -40,
+   "headDistance": 29.162,
+   "totalLength": 73.6592,
+   "keyFramesTotalLength": 31.8462,
+   "spawnDepth": 30,
+   "impactCooldownDuration": 0.1,
+   "enterTriggerCooldownTimer": -0.0333,
+   "exitTriggerCooldownTimer": -0.0333,
+   "meatballCount": 5,
+   "meatballAngle": 30,
+   "meatballDamageCoefficient": 1,
+   "meatballProcCoefficient": 1,
+   "meatballForce": 1000,
+   "blastAttackDamageCoefficient": 3,
+   "blastAttackProcCoefficient": 1,
+   "blastAttackRadius": 13,
+   "blastAttackForce": 1000,
+   "blastAttackBonusVerticalForce": 1000,
+   "speedMultiplier": 20
+  }
+ },
+ "states": {
+  "Body/BlinkState": {
+   "state": "EntityStates.MagmaWorm.BlinkState",
+   "count": 4,
+   "duration_median": 4.103,
+   "events": {
+    "overlap_active:Body": {
+     "first": 0.0,
+     "last": 4.102,
+     "per_run": 46.25
+    },
+    "projectile:MagmaOrbProjectile": {
+     "t_median": 1.99,
+     "per_run": 3.75
+    },
+    "blast:r13": {
+     "t_median": 2.226,
+     "per_run": 1.0
+    },
+    "blast:r7": {
+     "t_median": 1.592,
+     "per_run": 6.25
+    },
+    "damage_to_player": {
+     "t_median": 3.005,
+     "per_run": 1.75
+    },
+    "sound:Play_magmaWorm_idle_VO": {
+     "t_median": 2.616,
+     "per_run": 0.5
+    },
+    "overlap_hit:Body": {
+     "t_median": 3.887,
+     "per_run": 0.25
+    }
+   },
+   "facing_error_entry_median_deg": 5.552,
+   "facing_error_during_p90_deg": 136.004,
+   "aim_error_during_median_deg": 20.622,
+   "fields": {
+    "modelTransform": "mdlMagmaWorm",
+    "duration": 4,
+    "exitDuration": 0.1,
+    "destinationAlertDuration": 0,
+    "blinkDistance": 300,
+    "beginSoundString": "",
+    "endSoundString": "",
+    "blastAttackRadius": 0,
+    "blastAttackDamageCoefficient": 0,
+    "blastAttackForce": 0,
+    "blastAttackProcCoefficient": 0,
+    "animator": "mdlMagmaWorm",
+    "characterModel": "mdlMagmaWorm",
+    "hurtboxGroup": "mdlMagmaWorm",
+    "childLocator": "mdlMagmaWorm",
+    "originalLayer": 8,
+    "attackSpeedStat": 1,
+    "damageStat": 10,
+    "critStat": 0,
+    "moveSpeedStat": 20
+   },
+   "displacement_median": 14.704,
+   "displacement_dir_vs_facing_median_deg": 4.561,
+   "turn_during_median_deg": 58.138,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.049
+  },
+  "Weapon/SteerAtTarget": {
+   "state": "EntityStates.MagmaWorm.SteerAtTarget",
+   "count": 18,
+   "duration_median": 0.233,
+   "events": {
+    "overlap_active:Body": {
+     "first": 0.0,
+     "last": 0.315,
+     "per_run": 2.83
+    },
+    "damage_to_player": {
+     "t_median": 0.099,
+     "per_run": 0.5
+    },
+    "blast:r7": {
+     "t_median": 0.083,
+     "per_run": 0.39
+    },
+    "projectile:MagmaOrbProjectile": {
+     "t_median": 0.133,
+     "per_run": 0.28
+    },
+    "blast:r13": {
+     "t_median": 0.116,
+     "per_run": 0.06
+    },
+    "overlap_hit:Body": {
+     "t_median": 0.083,
+     "per_run": 0.11
+    }
+   },
+   "facing_error_entry_median_deg": 77.046,
+   "facing_error_during_p90_deg": 165.799,
+   "aim_error_during_median_deg": 3.955,
+   "fields": {
+    "wormBodyPositionsDriver": "MagmaWormBody(Clone)",
+    "attackSpeedStat": 1,
+    "damageStat": 10,
+    "critStat": 0,
+    "moveSpeedStat": 20
+   },
+   "displacement_median": 3.859,
+   "displacement_dir_vs_facing_median_deg": 31.544,
+   "turn_during_median_deg": 53.44,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": null
+  },
+  "Stance/SwitchStance": {
+   "state": "EntityStates.MagmaWorm.SwitchStance",
+   "count": 1,
+   "duration_median": 13.965,
+   "events": {
+    "overlap_active:Body": {
+     "first": 0.083,
+     "last": 13.899,
+     "per_run": 157.0
+    },
+    "projectile:MagmaOrbProjectile": {
+     "t_median": 6.312,
+     "per_run": 35.0
+    },
+    "blast:r13": {
+     "t_median": 6.76,
+     "per_run": 4.0
+    },
+    "blast:r7": {
+     "t_median": 6.279,
+     "per_run": 35.0
+    },
+    "damage_to_player": {
+     "t_median": 12.737,
+     "per_run": 13.0
+    }
+   },
+   "facing_error_entry_median_deg": 133.993,
+   "facing_error_during_p90_deg": 154.737,
+   "aim_error_during_median_deg": 12.141,
+   "fields": {
+    "attackSpeedStat": 1,
+    "damageStat": 10,
+    "critStat": 0,
+    "moveSpeedStat": 20
+   },
+   "displacement_median": 41.537,
+   "displacement_dir_vs_facing_median_deg": -134.005,
+   "turn_during_median_deg": 112.889,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": null,
+   "first_hit": 0.334
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "MagmaOrbProjectile": {
+   "count": 70,
+   "speed_median": 13.662,
+   "lifetime_median": 1.527,
+   "ghost": "MagmaOrbGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "TeamFilter",
+    "ProjectileImpactExplosion"
+   ]
+  }
+ },
+ "effects": {},
+ "attached_effects": {}
+}

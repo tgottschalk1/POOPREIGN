@@ -1,0 +1,398 @@
+{
+  "comment": "PARTIAL reviewed sword subset battle537000. Normal source bands15/12/10/7/4/0 relative weights; grabAct02 and guard-onlyAct09 excluded. Act01 source5%single +10/15/15/30/25 queued branches;3008 40%followup3009;3010 90%3011;3012 source5%single +5/30/30/30 queued branches. Source1.8s after-action side move approximated for all sword branches; source3010/3012 single-only extra spacing differs and remains pending. Timer grab/kick3006/3023, own grab throws3300/3310, fire VFX/audio and interrupts incomplete. Native parry1500/riposte2510/lethal2511/recovery2250 integration experimental, runtime pending.3007/3022 unused initialized ranges excluded after confirming no TAE or executable clip references; original ranges retained. Kick 3023 and grab 3006/3300/3310 excluded: 3023 has no source clip in the converted inventory; grab needs paired player throw.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 145,
+  "attacks": {
+    "3000": {
+      "min": 1.5,
+      "max": 3.1,
+      "combo_branches": [
+        {
+          "chance": 10,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 15,
+          "clips": [
+            3001,
+            3002
+          ]
+        },
+        {
+          "chance": 15,
+          "clips": [
+            3001,
+            3004
+          ]
+        },
+        {
+          "chance": 30,
+          "clips": [
+            3001,
+            3002,
+            3003
+          ]
+        },
+        {
+          "chance": 25,
+          "clips": [
+            3001,
+            3004,
+            3005
+          ]
+        }
+      ],
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 7.2,
+      "max": 9.1,
+      "combo": 3009,
+      "combo_chance": 40,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.8
+    },
+    "3010": {
+      "min": 8.0,
+      "max": 9.1,
+      "combo": 3011,
+      "combo_chance": 90,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.733
+    },
+    "3012": {
+      "min": 2.1,
+      "max": 3.9,
+      "combo_branches": [
+        {
+          "chance": 5,
+          "clips": [
+            3013
+          ]
+        },
+        {
+          "chance": 30,
+          "clips": [
+            3013,
+            3016
+          ]
+        },
+        {
+          "chance": 30,
+          "clips": [
+            3013,
+            3014
+          ]
+        },
+        {
+          "chance": 30,
+          "clips": [
+            3015
+          ]
+        }
+      ],
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.867
+    },
+    "3018": {
+      "min": 11.5,
+      "max": 13.7,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.867
+    },
+    "3019": {
+      "min": 14.0,
+      "max": 16.0,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.033
+    },
+    "3001": {
+      "min": 0.2,
+      "max": 3.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 1.0,
+      "max": 3.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 0,
+      "max": 3.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 1.2,
+      "max": 3.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 0,
+      "max": 3.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 0,
+      "max": 3.8,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3011": {
+      "min": 2.3,
+      "max": 4.5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.9
+    },
+    "3013": {
+      "min": 0,
+      "max": 3.5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3014": {
+      "min": 0,
+      "max": 1.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1
+    },
+    "3015": {
+      "min": 1.1,
+      "max": 3.9,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3016": {
+      "min": 0.5,
+      "max": 3.9,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 0.667
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 15,
+      "weights": {
+        "3000": 0,
+        "3008": 0,
+        "3010": 0,
+        "3012": 0,
+        "3018": 30,
+        "3019": 70
+      }
+    },
+    {
+      "min_dist": 12,
+      "weights": {
+        "3000": 0,
+        "3008": 0,
+        "3010": 15,
+        "3012": 0,
+        "3018": 70,
+        "3019": 15
+      }
+    },
+    {
+      "min_dist": 10,
+      "weights": {
+        "3000": 0,
+        "3008": 30,
+        "3010": 40,
+        "3012": 0,
+        "3018": 30,
+        "3019": 0
+      }
+    },
+    {
+      "min_dist": 7,
+      "weights": {
+        "3000": 10,
+        "3008": 30,
+        "3010": 15,
+        "3012": 15,
+        "3018": 30,
+        "3019": 0
+      }
+    },
+    {
+      "min_dist": 4,
+      "weights": {
+        "3000": 28,
+        "3008": 15,
+        "3010": 0,
+        "3012": 37,
+        "3018": 0,
+        "3019": 0
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 30,
+        "3008": 0,
+        "3010": 0,
+        "3012": 30,
+        "3018": 0,
+        "3019": 0
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 100,
+    "3008": 100,
+    "3010": 100,
+    "3012": 100,
+    "3018": 100,
+    "3019": 100,
+    "3001": 0,
+    "3002": 0,
+    "3003": 0,
+    "3004": 0,
+    "3005": 0,
+    "3009": 0,
+    "3011": 0,
+    "3013": 0,
+    "3014": 0,
+    "3015": 0,
+    "3016": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 0,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 100,
+    "strafe_time": 1.8,
+    "leave": 201,
+    "leave_weight": 0,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2030,
+    2031,
+    2032,
+    2040,
+    2050,
+    2051,
+    2052,
+    2053,
+    2080,
+    2081,
+    2082,
+    2083,
+    2100
+  ],
+  "death": 2200,
+  "source_excluded_attacks": [
+    3007,
+    3022
+  ],
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 3.2
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 3.9
+    },
+    "3007": {
+      "min": 7.0,
+      "max": 10.7
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 9.1
+    },
+    "3010": {
+      "min": 8.0,
+      "max": 9.3
+    },
+    "3012": {
+      "min": 0.0,
+      "max": 3.9
+    },
+    "3018": {
+      "min": 11.5,
+      "max": 13.7
+    },
+    "3019": {
+      "min": 14.0,
+      "max": 16.0
+    },
+    "3020": {
+      "min": 0.0,
+      "max": 2.4
+    },
+    "3021": {
+      "min": 0.0,
+      "max": 2.8
+    },
+    "3022": {
+      "min": 7.0,
+      "max": 10.4
+    }
+  },
+  "reposition_from_root": true,
+  "critical_reactions": [
+    1500,
+    2510,
+    2511,
+    2250
+  ],
+  "stagger": {
+    "threshold": 400,
+    "clips": [
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "reset_time": 3.0,
+    "comment": "Controller poise: break after non-lethal damage >= DS1 poise x4 within reset_time; clips are source reactions (front/back/left/right when four)."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

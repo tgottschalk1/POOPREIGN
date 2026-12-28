@@ -1,0 +1,1146 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 15,
+    "moving_fraction": 0.584,
+    "speed_median": 2.82,
+    "speed_p90": 5.31,
+    "speed_max": 6.139,
+    "speed_mean_moving": 2.93,
+    "locomotion_speed_mean": 2.969,
+    "locomotion_seconds": 26.03,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 18.418,
+    "turn_rate_max_deg_s": 26.32,
+    "model_vs_body_horizontal_max": 1.398,
+    "model_above_foot_median": 3.634,
+    "lockon_vs_body_horizontal_median": 0.974,
+    "locomotion_clips": [
+     "VagrantArmature|Idle, Single",
+     "VagrantArmature|Idle Legs, Additive",
+     "VagrantArmature|Idle Hull, Additive",
+     "VagrantArmature|PullUpFeet"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VagrantArmature|Idle, Single"
+    ],
+    "recorded_seconds": 48.15,
+    "collider": {
+     "capsuleRadius": 5.7,
+     "capsuleHeight": 15.05,
+     "capsuleCenter": [
+      0,
+      3,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 5000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.021,
+    "distance_min": 0.585,
+    "height_above_target_median": 5.026
+   },
+   "ai_timeline": [
+    {
+     "t": 0.6,
+     "driver": "Barrage",
+     "dist": 35.34
+    },
+    {
+     "t": 8.7,
+     "driver": "Chase",
+     "dist": 35.34
+    },
+    {
+     "t": 18.12,
+     "driver": "Barrage",
+     "dist": 21.61
+    },
+    {
+     "t": 20.14,
+     "driver": "Chase",
+     "dist": 22.49
+    },
+    {
+     "t": 36.73,
+     "driver": "Barrage",
+     "dist": 13.39
+    },
+    {
+     "t": 38.75,
+     "driver": "Chase",
+     "dist": 15.31
+    }
+   ],
+   "damage_events_to_player": 17
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 15,
+    "moving_fraction": 0.681,
+    "speed_median": 4.876,
+    "speed_p90": 5.956,
+    "speed_max": 6.422,
+    "speed_mean_moving": 4.476,
+    "locomotion_speed_mean": 4.583,
+    "locomotion_seconds": 24.78,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 32.463,
+    "turn_rate_max_deg_s": 38.659,
+    "model_vs_body_horizontal_max": 1.544,
+    "model_above_foot_median": 3.651,
+    "lockon_vs_body_horizontal_median": 0.779,
+    "locomotion_clips": [
+     "VagrantArmature|Idle, Single",
+     "VagrantArmature|Idle Legs, Additive",
+     "VagrantArmature|Idle Hull, Additive",
+     "VagrantArmature|PullUpFeet"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VagrantArmature|Idle, Single"
+    ],
+    "recorded_seconds": 40.13,
+    "collider": {
+     "capsuleRadius": 5.7,
+     "capsuleHeight": 15.05,
+     "capsuleCenter": [
+      0,
+      3,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 5000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 21.678,
+    "distance_min": 0.239,
+    "height_above_target_median": 6.876
+   },
+   "ai_timeline": [
+    {
+     "t": 0.57,
+     "driver": "Barrage",
+     "dist": 35.34
+    },
+    {
+     "t": 8.67,
+     "driver": "Chase",
+     "dist": 20.99
+    },
+    {
+     "t": 18.13,
+     "driver": "Barrage",
+     "dist": 36.91
+    },
+    {
+     "t": 20.14,
+     "driver": "Chase",
+     "dist": 45.71
+    },
+    {
+     "t": 29.02,
+     "driver": "Barrage",
+     "dist": 28.92
+    },
+    {
+     "t": 31.04,
+     "driver": "Chase",
+     "dist": 31.02
+    },
+    {
+     "t": 39.18,
+     "driver": "Barrage",
+     "dist": 28.02
+    }
+   ],
+   "damage_events_to_player": 2
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 6,
+    "base_acceleration": 15,
+    "moving_fraction": 0.677,
+    "speed_median": 4.992,
+    "speed_p90": 5.714,
+    "speed_max": 6.247,
+    "speed_mean_moving": 4.366,
+    "locomotion_speed_mean": 4.591,
+    "locomotion_seconds": 24.45,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 3.016,
+    "turn_rate_max_deg_s": 33.391,
+    "model_vs_body_horizontal_max": 1.226,
+    "model_above_foot_median": 3.656,
+    "lockon_vs_body_horizontal_median": 0.661,
+    "locomotion_clips": [
+     "VagrantArmature|Idle, Single",
+     "VagrantArmature|Idle Legs, Additive",
+     "VagrantArmature|Idle Hull, Additive",
+     "VagrantArmature|PullUpFeet"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 1.0,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VagrantArmature|Idle, Single"
+    ],
+    "recorded_seconds": 40.13,
+    "collider": {
+     "capsuleRadius": 5.7,
+     "capsuleHeight": 15.05,
+     "capsuleCenter": [
+      0,
+      3,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 5000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 28.034,
+    "distance_min": 0.727,
+    "height_above_target_median": 18.256
+   },
+   "ai_timeline": [
+    {
+     "t": 0.53,
+     "driver": "Barrage",
+     "dist": 35.34
+    },
+    {
+     "t": 8.63,
+     "driver": "Chase",
+     "dist": 36.5
+    },
+    {
+     "t": 18.24,
+     "driver": "Barrage",
+     "dist": 38.04
+    },
+    {
+     "t": 20.25,
+     "driver": "Chase",
+     "dist": 38.33
+    },
+    {
+     "t": 28.6,
+     "driver": "Barrage",
+     "dist": 24.0
+    },
+    {
+     "t": 30.62,
+     "driver": "Chase",
+     "dist": 26.89
+    },
+    {
+     "t": 38.73,
+     "driver": "Barrage",
+     "dist": 18.48
+    }
+   ],
+   "damage_events_to_player": 15
+  }
+ },
+ "body": "VagrantBody",
+ "master": "VagrantMaster",
+ "ai_drivers": [
+  {
+   "name": "FireNova",
+   "skillSlot": "Special",
+   "minDistance": 0,
+   "maxDistance": 60,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 0.5,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "TrackingBomb",
+   "skillSlot": "Secondary",
+   "minDistance": 15,
+   "maxDistance": 100,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Barrage",
+   "skillSlot": "Primary",
+   "minDistance": 15,
+   "maxDistance": 100,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Chase",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "JellyBarrage",
+   "state": "EntityStates.VagrantMonster.Weapon.JellyBarrage",
+   "machine": "Weapon",
+   "recharge": 10,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "TrackingBomb",
+   "state": "EntityStates.VagrantMonster.ChargeTrackingBomb",
+   "machine": "Body",
+   "recharge": 12,
+   "maxStock": 1
+  },
+  {
+   "slot": "Special",
+   "skill": "ChargeMegaNova",
+   "state": "EntityStates.VagrantMonster.ChargeMegaNova",
+   "machine": "Body",
+   "recharge": 15,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": null,
+  "driveFromRootRotation": null,
+  "modelAnimator": null
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "HullHurtbox",
+   "path": "VagrantArmature/DetatchedHull/Hull.003/HullHurtbox",
+   "bullseye": true,
+   "local": [
+    0.0767,
+    29.1483,
+    -0.0951
+   ],
+   "scale": [
+    8.5935,
+    7.0227,
+    8.5935
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.001",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001",
+   "bullseye": false,
+   "local": [
+    -2.1058,
+    26.4119,
+    1.1973
+   ],
+   "scale": [
+    4,
+    4.0009,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.005",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005",
+   "bullseye": false,
+   "local": [
+    -2.1056,
+    24.5641,
+    1.1804
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.003",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003",
+   "bullseye": false,
+   "local": [
+    -1.8903,
+    22.7337,
+    1.0463
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4.0001
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.007",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007",
+   "bullseye": false,
+   "local": [
+    -1.3313,
+    21.0025,
+    0.7226
+   ],
+   "scale": [
+    4,
+    4.0005,
+    4.0004
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.002",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007/Tentacle1.002",
+   "bullseye": false,
+   "local": [
+    -0.2715,
+    19.6125,
+    0.1237
+   ],
+   "scale": [
+    4,
+    4.0001,
+    4.0008
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.006",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007/Tentacle1.002/Tentacle1.006",
+   "bullseye": false,
+   "local": [
+    1.2521,
+    19.0024,
+    -0.7247
+   ],
+   "scale": [
+    4,
+    4.0001,
+    4.0008
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.004",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007/Tentacle1.002/Tentacle1.006/Tentacle1.004",
+   "bullseye": false,
+   "local": [
+    2.8124,
+    19.5022,
+    -1.5786
+   ],
+   "scale": [
+    4,
+    4.0005,
+    4.0003
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.008",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007/Tentacle1.002/Tentacle1.006/Tentacle1.004/Tentacle1.008",
+   "bullseye": false,
+   "local": [
+    3.838,
+    20.9409,
+    -2.1195
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle1.008_end",
+   "path": "VagrantArmature/DetatchedHull/Tentacle1.001/Tentacle1.005/Tentacle1.003/Tentacle1.007/Tentacle1.002/Tentacle1.006/Tentacle1.004/Tentacle1.008/Tentacle1.008_end",
+   "bullseye": false,
+   "local": [
+    4.0881,
+    22.7691,
+    -2.2181
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.001",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001",
+   "bullseye": false,
+   "local": [
+    2.2416,
+    26.4125,
+    1.2076
+   ],
+   "scale": [
+    4.0001,
+    4.0009,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.005",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005",
+   "bullseye": false,
+   "local": [
+    2.1882,
+    24.5654,
+    1.1943
+   ],
+   "scale": [
+    4.0001,
+    4.0008,
+    4.0001
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.003",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003",
+   "bullseye": false,
+   "local": [
+    1.8793,
+    22.7512,
+    1.0276
+   ],
+   "scale": [
+    4.0001,
+    4.0007,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.007",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007",
+   "bullseye": false,
+   "local": [
+    1.1824,
+    21.0871,
+    0.6284
+   ],
+   "scale": [
+    4.0001,
+    4.0004,
+    4.0005
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.002",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007/Tentacle2.002",
+   "bullseye": false,
+   "local": [
+    -0.0277,
+    19.8842,
+    -0.0806
+   ],
+   "scale": [
+    4.0001,
+    4.0001,
+    4.0009
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.006",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007/Tentacle2.002/Tentacle2.006",
+   "bullseye": false,
+   "local": [
+    -1.5965,
+    19.602,
+    -1.0147
+   ],
+   "scale": [
+    4.0001,
+    4.0002,
+    4.0007
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.004",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007/Tentacle2.002/Tentacle2.006/Tentacle2.004",
+   "bullseye": false,
+   "local": [
+    -2.9929,
+    20.4628,
+    -1.8647
+   ],
+   "scale": [
+    4.0001,
+    4.0007,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.008",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007/Tentacle2.002/Tentacle2.006/Tentacle2.004/Tentacle2.008",
+   "bullseye": false,
+   "local": [
+    -3.6716,
+    22.1242,
+    -2.3047
+   ],
+   "scale": [
+    4.0001,
+    4.0009,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle2.008_end",
+   "path": "VagrantArmature/DetatchedHull/Tentacle2.001/Tentacle2.005/Tentacle2.003/Tentacle2.007/Tentacle2.002/Tentacle2.006/Tentacle2.004/Tentacle2.008/Tentacle2.008_end",
+   "bullseye": false,
+   "local": [
+    -3.5196,
+    23.9653,
+    -2.2605
+   ],
+   "scale": [
+    4.0001,
+    4.0009,
+    4
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.001",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001",
+   "bullseye": false,
+   "local": [
+    0.0768,
+    26.3985,
+    -2.5625
+   ],
+   "scale": [
+    4,
+    4.0009,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.005",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005",
+   "bullseye": false,
+   "local": [
+    0.0908,
+    24.5507,
+    -2.5473
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.003",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003",
+   "bullseye": false,
+   "local": [
+    0.0999,
+    22.7526,
+    -2.1213
+   ],
+   "scale": [
+    4,
+    4.0006,
+    4.0004
+   ],
+   "shape": "capsule",
+   "r": 0.38,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.007",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007",
+   "bullseye": false,
+   "local": [
+    0.1009,
+    21.2377,
+    -1.0633
+   ],
+   "scale": [
+    4,
+    4.0003,
+    4.0007
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.002",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007/Tentacle3.002",
+   "bullseye": false,
+   "local": [
+    0.0886,
+    20.4542,
+    0.6099
+   ],
+   "scale": [
+    4,
+    4.0002,
+    4.0009
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.006",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007/Tentacle3.002/Tentacle3.006",
+   "bullseye": false,
+   "local": [
+    0.0611,
+    20.7519,
+    2.4331
+   ],
+   "scale": [
+    4,
+    4.0005,
+    4.0005
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.004",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007/Tentacle3.002/Tentacle3.006/Tentacle3.004",
+   "bullseye": false,
+   "local": [
+    0.023,
+    22.017,
+    3.7792
+   ],
+   "scale": [
+    4,
+    4.0008,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.008",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007/Tentacle3.002/Tentacle3.006/Tentacle3.004/Tentacle3.008",
+   "bullseye": false,
+   "local": [
+    -0.0194,
+    23.7673,
+    4.3701
+   ],
+   "scale": [
+    4,
+    4.0009,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Tentacle3.008_end",
+   "path": "VagrantArmature/DetatchedHull/Tentacle3.001/Tentacle3.005/Tentacle3.003/Tentacle3.007/Tentacle3.002/Tentacle3.006/Tentacle3.004/Tentacle3.008/Tentacle3.008_end",
+   "bullseye": false,
+   "local": [
+    -0.0635,
+    25.6144,
+    4.3381
+   ],
+   "scale": [
+    4,
+    4.0009,
+    4.0002
+   ],
+   "shape": "capsule",
+   "r": 0.22,
+   "h": 0.58,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "HullHurtbox",
+ "states": {
+  "Weapon/JellyBarrage": {
+   "state": "EntityStates.VagrantMonster.Weapon.JellyBarrage",
+   "count": 3,
+   "duration_median": 2.024,
+   "events": {
+    "anim:Body,2081823000": {
+     "t_median": 0.0,
+     "per_run": 0.33
+    },
+    "sound:Play_vagrant_idle_VO": {
+     "t_median": 0.0,
+     "per_run": 1.33
+    },
+    "projectile:VagrantCannon": {
+     "t_median": 1.154,
+     "per_run": 6.0
+    },
+    "blast:r8": {
+     "t_median": 1.48,
+     "per_run": 2.67
+    },
+    "damage_to_player": {
+     "t_median": 1.488,
+     "per_run": 2.33
+    }
+   },
+   "facing_error_entry_median_deg": 9.334,
+   "facing_error_during_p90_deg": 16.351,
+   "aim_error_during_median_deg": 1.103,
+   "fields": {
+    "stopwatch": 0,
+    "missileStopwatch": 0,
+    "childLocator": "mdlVagrant",
+    "attackSpeedStat": 1,
+    "damageStat": 6.5,
+    "critStat": 0,
+    "moveSpeedStat": 6
+   },
+   "displacement_median": 0.547,
+   "displacement_dir_vs_facing_median_deg": -97.951,
+   "turn_during_median_deg": 3.77,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "VagrantArmature|Spawn"
+     ],
+     [
+      0.033,
+      "VagrantArmature|Idle, Single"
+     ]
+    ]
+   },
+   "first_hit": 0.318
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "VagrantCannon": {
+   "count": 21,
+   "speed_median": 33.158,
+   "lifetime_median": 1.003,
+   "ghost": "VagrantCannonGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileDamage",
+    "TeamFilter",
+    "ProjectileImpactExplosion",
+    "AkGameObj",
+    "AkEvent",
+    "AkEvent",
+    "AkEvent",
+    "DelayedEvent",
+    "AwakeEvent",
+    "AkTriggerDisable"
+   ]
+  }
+ },
+ "effects": {},
+ "attached_effects": {}
+}

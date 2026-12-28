@@ -1,0 +1,48 @@
+{
+  "id": "valheim.greydwarf_shaman",
+  "display_name": "Greydwarf Shaman",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8603",
+    "npc_param": 68603000,
+    "think_param": 68603000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Greydwarf Shaman",
+  "test_arena": {
+    "spawn_distance_m": 9.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/GreyDwarf/Greydwarf_Shaman.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 270,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 105
+      },
+      {
+        "judge": 11,
+        "kind": "melee",
+        "damage": 98
+      }
+    ]
+  },
+  "notes": "Valheim Greydwarf Shaman: the game's own model, textures and clips (14, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

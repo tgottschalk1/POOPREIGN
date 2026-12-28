@@ -1,0 +1,23 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Iron Golem",
+  "npc_id": 23200000,
+  "think_id": 23200000,
+  "donor_think": 46000000,
+  "behavior_variation": 23200,
+  "atk_base": 2320000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1440,
+  "poise": 0.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "23200": {
+      "id": 92320000,
+      "donor_bullet": 10400100,
+      "attack_id": 92320000,
+      "donor_attack": 4600350
+    }
+  }
+}

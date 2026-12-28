@@ -1,0 +1,101 @@
+{
+  "comment": "Source base HP/poise, before source map scaling. Native-only fields use existing Troll donors. No source bullet/status/effect IDs may be copied directly into Nightreign. Breath/fire bullets: source physics/damage, native visuals (Dragonfire 10700000 streams, Fire Pot blast 10030001 bursts, 10301000 invisible emitters); aerial 45140/45160/45200 not converted (7000-series clips absent).",
+  "name": "Black Dragon Kalameet",
+  "npc_id": 95230000,
+  "think_id": 95230000,
+  "donor_think": 46000000,
+  "behavior_variation": 95230,
+  "atk_base": 9523000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 2000,
+  "poise": 0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "45100": {
+      "id": 95230000,
+      "donor_bullet": 10700000,
+      "attack_id": 95230000,
+      "donor_attack": 4600350
+    },
+    "45101": {
+      "id": 95230100,
+      "donor_bullet": 10700000,
+      "attack_id": 95230100,
+      "donor_attack": 4600350
+    },
+    "45102": {
+      "id": 95230200,
+      "donor_bullet": 10700000,
+      "attack_id": 95230200,
+      "donor_attack": 4600350
+    },
+    "45103": {
+      "id": 95230300,
+      "donor_bullet": 10700000,
+      "attack_id": 95230300,
+      "donor_attack": 4600350
+    },
+    "45110": {
+      "id": 95230400,
+      "donor_bullet": 10700000,
+      "attack_id": 95230400,
+      "donor_attack": 4600350
+    },
+    "45120": {
+      "id": 95230500,
+      "donor_bullet": 10700000,
+      "attack_id": 95230500,
+      "donor_attack": 4600350
+    },
+    "45121": {
+      "id": 95230600,
+      "donor_bullet": 10030001,
+      "attack_id": 95230600,
+      "donor_attack": 4600350
+    },
+    "45130": {
+      "id": 95230700,
+      "donor_bullet": 10700000,
+      "attack_id": 95230700,
+      "donor_attack": 4600350
+    },
+    "45170": {
+      "id": 95230800,
+      "donor_bullet": 10700000,
+      "attack_id": 95230800,
+      "donor_attack": 4600350
+    },
+    "45171": {
+      "id": 95230900,
+      "donor_bullet": 10301000,
+      "attack_id": 95230900,
+      "donor_attack": 4600350
+    },
+    "45172": {
+      "id": 95231000,
+      "donor_bullet": 10030001,
+      "attack_id": 95231000,
+      "donor_attack": 4600350
+    },
+    "45180": {
+      "id": 95231100,
+      "donor_bullet": 10700000,
+      "attack_id": 95231100,
+      "donor_attack": 4600350
+    },
+    "45190": {
+      "id": 95231200,
+      "donor_bullet": 10301000,
+      "attack_id": 95231200,
+      "donor_attack": 4600350
+    },
+    "45191": {
+      "id": 95231300,
+      "donor_bullet": 10030001,
+      "attack_id": 95231300,
+      "donor_attack": 4600350
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ds2.lostsinner",
+  "display_name": "The Lost Sinner",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6403",
+    "npc_param": 66403000,
+    "think_param": 66403000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "The Lost Sinner",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6260",
+    "enemy_param": 626000,
+    "behaviour": 626000,
+    "evidence": "m10_16_00_0 generator 62600000 -> EnemyParam 626000 (hp 3560), logic 626010/626000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "human",
+    "hp": 2750,
+    "source_hp": 3560,
+    "poise": 108,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65111010": [
+        6
+      ]
+    },
+    "limitations": [
+      "source effects: 1 of 1 DS2 effect(s) converted as DLsE billboards / lights",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 12 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65171010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "2 attack(s) are not in the source EzState table and were given weight 1: 90014, 90017",
+      "EzState: a second table for distance 7.5 m sits behind tests [5200] (machine 2147483635 state 9): not read, the unconditional one is used"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 115 clips (clean-room NSA decoder); 10 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

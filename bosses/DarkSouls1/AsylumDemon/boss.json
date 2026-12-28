@@ -1,0 +1,42 @@
+{
+  "id": "ds1.asylum_demon",
+  "display_name": "Asylum Demon",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2232",
+    "npc_param": 22320000,
+    "think_param": 22320000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Asylum Demon",
+  "test_arena": {
+    "spawn_distance_m": 16.0
+  },
+  "source": {
+    "chr": "c2232",
+    "npc_param": 223200,
+    "think_param": 223200,
+    "battle_goal": 223200,
+    "behavior_variation": 22320
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "PLAYABLE: reviewed source ground bands and queued combos; runtime incoming/outgoing damage, natural sword kill, death/reset/despawn. Rear, regional flight, reactions, audio and balance remain incomplete.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "texture_sources": [
+      "c2239"
+    ]
+  },
+  "spawnable": true
+}

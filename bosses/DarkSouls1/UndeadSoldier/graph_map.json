@@ -1,0 +1,213 @@
+{
+  "comment": "Shared DS1 locomotion conventions; only source-present roles retained. All other clips use spare forced request slots. Native c4350 critical states; parry1500 adjusted to 3s window. Receiver alignment and damage are native; runtime pending.",
+  "roles": {
+    "0": {
+      "to": 0,
+      "role": "idle (default)"
+    },
+    "20": {
+      "to": 0,
+      "role": "idle (battle) - DS1 Taurus has one idle"
+    },
+    "2000": {
+      "to": 200,
+      "role": "walk forward (battle)"
+    },
+    "2001": {
+      "to": 201,
+      "role": "walk back"
+    },
+    "2002": {
+      "to": 202,
+      "role": "walk left"
+    },
+    "2003": {
+      "to": 203,
+      "role": "walk right"
+    },
+    "2300": {
+      "to": 200,
+      "role": "walk forward (default)"
+    },
+    "2100": {
+      "to": 500,
+      "role": "run"
+    },
+    "5000": {
+      "to": 602,
+      "role": "turn left 90 (battle)"
+    },
+    "5001": {
+      "to": 603,
+      "role": "turn right 90 (battle)"
+    },
+    "5002": {
+      "to": 604,
+      "role": "turn left 180 (battle)"
+    },
+    "5003": {
+      "to": 605,
+      "role": "turn right 180 (battle)"
+    },
+    "5010": {
+      "to": 602,
+      "role": "turn left 90 (default)"
+    },
+    "5011": {
+      "to": 603,
+      "role": "turn right 90 (default)"
+    },
+    "5012": {
+      "to": 604,
+      "role": "turn left 180 (default)"
+    },
+    "5013": {
+      "to": 605,
+      "role": "turn right 180 (default)"
+    },
+    "6001": {
+      "to": 701,
+      "role": "step back"
+    },
+    "8060": {
+      "to": 2000,
+      "role": "damage extra large"
+    },
+    "8140": {
+      "to": 2000,
+      "role": "damage weak front"
+    },
+    "8141": {
+      "to": 2000,
+      "role": "damage weak back"
+    },
+    "8142": {
+      "to": 2000,
+      "role": "damage weak left"
+    },
+    "8143": {
+      "to": 2000,
+      "role": "damage weak right"
+    },
+    "8700": {
+      "to": 1750,
+      "role": "super armour break (stagger)"
+    },
+    "10000": {
+      "to": 2200,
+      "role": "death"
+    },
+    "10001": {
+      "to": 2250,
+      "role": "death idle (dead pose)"
+    },
+    "3000": {
+      "to": 3000,
+      "role": "attack"
+    },
+    "3001": {
+      "to": 3001,
+      "role": "attack"
+    },
+    "3002": {
+      "to": 3002,
+      "role": "attack"
+    },
+    "3003": {
+      "to": 3003,
+      "role": "attack"
+    },
+    "3004": {
+      "to": 3004,
+      "role": "attack"
+    },
+    "3005": {
+      "to": 3005,
+      "role": "attack"
+    },
+    "3006": {
+      "to": 3006,
+      "role": "attack"
+    },
+    "3007": {
+      "to": 3007,
+      "role": "attack"
+    },
+    "3008": {
+      "to": 3008,
+      "role": "attack"
+    },
+    "3009": {
+      "to": 3009,
+      "role": "attack"
+    },
+    "3010": {
+      "to": 3010,
+      "role": "attack"
+    },
+    "8500": {
+      "to": 1500,
+      "role": "native parry stagger"
+    },
+    "8501": {
+      "to": 1500,
+      "role": "native alternate parry stagger (same 3s receiver window)"
+    },
+    "11000": {
+      "to": 2500,
+      "role": "source backstab receiver"
+    },
+    "11001": {
+      "to": 2501,
+      "role": "source lethal backstab receiver"
+    },
+    "11010": {
+      "to": 2510,
+      "role": "source riposte receiver"
+    },
+    "11011": {
+      "to": 2511,
+      "role": "source lethal riposte receiver"
+    },
+    "11012": {
+      "to": 2250,
+      "role": "source critical corpse"
+    },
+    "8030": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8031": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8032": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8033": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8034": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8035": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8036": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    },
+    "8037": {
+      "to": 2000,
+      "role": "native small-hit state using existing short source damage reaction; directional refinement pending"
+    }
+  },
+  "event_slot_prefix": "Event2",
+  "playback_speeds": {
+    "1500": 0.7999999999999999
+  }
+}

@@ -1,0 +1,298 @@
+{
+  "id": "er.messmer.phase2",
+  "display_name": "Messmer the Impaler (second phase)",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5130",
+  "health_bar_name": "Messmer the Impaler (second phase)",
+  "spawn": {
+    "model": "c8900",
+    "npc_param": 1151301099,
+    "think_param": 1151300000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified.",
+    "Source-event summons run as effect_helpers in Boss Lab encounters only (owner 2026-12-13); the native expedition EMEVD does not spawn them yet."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.messmer",
+  "encounter_role": "phase",
+  "source_actor": {
+    "entity_id": 21010800,
+    "model": "c5130",
+    "npc_param": 51301099,
+    "think_param": 51300000
+  },
+  "source_events": [
+    {
+      "event": 21012810,
+      "steps": [
+        {
+          "animation": 20025
+        }
+      ]
+    }
+  ],
+  "native_ai": true,
+  "effect_helpers": [
+    {
+      "event": 21012820,
+      "effect": 20010650,
+      "id": "er.messmer.base_serpent",
+      "clip": 3000,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "owner_clip": 30010,
+      "returns": [
+        {
+          "effect": 20010660,
+          "clip": 20010
+        },
+        {
+          "effect": 20010661,
+          "clip": 20011
+        },
+        {
+          "effect": 20010662,
+          "clip": 20012
+        },
+        {
+          "effect": 20010663,
+          "clip": 20013
+        },
+        {
+          "effect": 20010664,
+          "clip": 20014
+        }
+      ],
+      "refer_damage": true,
+      "lifetime_s": 12
+    },
+    {
+      "event": 21012820,
+      "effect": 20010651,
+      "id": "er.messmer.base_serpent",
+      "clip": 3001,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "owner_clip": 30010,
+      "returns": [
+        {
+          "effect": 20010660,
+          "clip": 20010
+        },
+        {
+          "effect": 20010661,
+          "clip": 20011
+        },
+        {
+          "effect": 20010662,
+          "clip": 20012
+        },
+        {
+          "effect": 20010663,
+          "clip": 20013
+        },
+        {
+          "effect": 20010664,
+          "clip": 20014
+        }
+      ],
+      "refer_damage": true,
+      "lifetime_s": 12
+    },
+    {
+      "event": 21012820,
+      "effect": 20010652,
+      "id": "er.messmer.base_serpent",
+      "clip": 3002,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "owner_clip": 30010,
+      "returns": [
+        {
+          "effect": 20010660,
+          "clip": 20010
+        },
+        {
+          "effect": 20010661,
+          "clip": 20011
+        },
+        {
+          "effect": 20010662,
+          "clip": 20012
+        },
+        {
+          "effect": 20010663,
+          "clip": 20013
+        },
+        {
+          "effect": 20010664,
+          "clip": 20014
+        }
+      ],
+      "refer_damage": true,
+      "lifetime_s": 12,
+      "at_player": true
+    },
+    {
+      "event": 21012820,
+      "effect": 20010653,
+      "id": "er.messmer.base_serpent",
+      "clip": 3003,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "owner_clip": 30010,
+      "returns": [
+        {
+          "effect": 20010660,
+          "clip": 20010
+        },
+        {
+          "effect": 20010661,
+          "clip": 20011
+        },
+        {
+          "effect": 20010662,
+          "clip": 20012
+        },
+        {
+          "effect": 20010663,
+          "clip": 20013
+        },
+        {
+          "effect": 20010664,
+          "clip": 20014
+        }
+      ],
+      "refer_damage": true,
+      "lifetime_s": 12
+    },
+    {
+      "event": 21012820,
+      "effect": 20010654,
+      "id": "er.messmer.base_serpent",
+      "clip": 3004,
+      "offset_m": [
+        0.0,
+        0.0
+      ],
+      "owner_clip": 30010,
+      "returns": [
+        {
+          "effect": 20010660,
+          "clip": 20010
+        },
+        {
+          "effect": 20010661,
+          "clip": 20011
+        },
+        {
+          "effect": 20010662,
+          "clip": 20012
+        },
+        {
+          "effect": 20010663,
+          "clip": 20013
+        },
+        {
+          "effect": 20010664,
+          "clip": 20014
+        }
+      ],
+      "refer_damage": true,
+      "lifetime_s": 12
+    },
+    {
+      "event": 21012830,
+      "effect": 20010642,
+      "id": "er.messmer.small_serpent",
+      "clip": 3002,
+      "offset_m": [
+        3.0,
+        -3.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    },
+    {
+      "event": 21012830,
+      "effect": 20010643,
+      "id": "er.messmer.small_serpent",
+      "clip": 3003,
+      "offset_m": [
+        3.0,
+        3.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    },
+    {
+      "event": 21012830,
+      "effect": 20010644,
+      "id": "er.messmer.small_serpent",
+      "clip": 3004,
+      "offset_m": [
+        1.0,
+        -4.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    },
+    {
+      "event": 21012830,
+      "effect": 20010645,
+      "id": "er.messmer.small_serpent",
+      "clip": 3005,
+      "offset_m": [
+        1.0,
+        4.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    },
+    {
+      "event": 21012830,
+      "effect": 20010646,
+      "id": "er.messmer.small_serpent",
+      "clip": 3006,
+      "offset_m": [
+        -1.0,
+        -3.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    },
+    {
+      "event": 21012830,
+      "effect": 20010647,
+      "id": "er.messmer.small_serpent",
+      "clip": 3007,
+      "offset_m": [
+        -1.0,
+        3.0
+      ],
+      "vanish_effect": 20010649,
+      "lifetime_s": 15
+    }
+  ],
+  "effect_helpers_source": "m21_01 events (phase-2 flag 21012802): 21012820 x5 - Messmer's TAE adds 20010650-54 (anims 20000/20001/20002/3038/20004) -> the immortal Base Serpent 21010810 (c5140) appears at his dummy 50 and plays 3000-3004 while he holds invisible in 30010 (20010652 warps it to the player, Messmer 30011); 21012825 - the serpent's TAE adds 20010660-64 -> Messmer moves to the serpent's dummy 20 and plays 20010-20014, serpent disabled 1 s later; the serpent forwards its damage to Messmer (ReferDamageToEntity). 21012830 - 20010642-47 (anims 20022/20023) -> a lesser serpent (c5141) at his dummies 42-47 plays 3002-3007; 21012836 removes it on 20010649."
+}

@@ -1,0 +1,361 @@
+[
+ {
+  "site": 3010,
+  "name": "Rhogar incursion",
+  "prefix": "m30_10_00_00/camp4/",
+  "attach": 2108,
+  "x": 11242.0,
+  "y": 79.0,
+  "z": 9144.0,
+  "creatures": [
+   {
+    "id": "lotf.marauder",
+    "slot": "m30_10_00_00/camp4/chief",
+    "x": 11292.0,
+    "y": 113.0,
+    "z": 9119.3
+   },
+   {
+    "id": "lotf.marauder",
+    "slot": "m30_10_00_00/camp4/0",
+    "x": 11250.8,
+    "y": 96.8,
+    "z": 9153.9
+   },
+   {
+    "id": "lotf.axesthrall",
+    "slot": "m30_10_00_00/camp4/1",
+    "x": 11254.7,
+    "y": 96.5,
+    "z": 9124.9
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m30_10_00_00/camp4/2",
+    "x": 11273.9,
+    "y": 104.1,
+    "z": 9140.4
+   },
+   {
+    "id": "lotf.rhogarhound",
+    "slot": "m30_10_00_00/camp4/3",
+    "x": 11275.4,
+    "y": 109.1,
+    "z": 9150.1
+   },
+   {
+    "id": "lotf.axesthrall",
+    "slot": "m30_10_00_00/camp4/4",
+    "x": 11272.7,
+    "y": 109.2,
+    "z": 9144.5
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m30_10_00_00/camp4/5",
+    "x": 11237.0,
+    "y": 96.0,
+    "z": 9144.8
+   },
+   {
+    "id": "lotf.rhogarhound",
+    "slot": "m30_10_00_00/camp4/6",
+    "x": 11230.5,
+    "y": 96.0,
+    "z": 9140.2
+   },
+   {
+    "id": "lotf.axesthrall",
+    "slot": "m30_10_00_00/camp4/7",
+    "x": 11224.3,
+    "y": 87.3,
+    "z": 9145.5
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m30_10_00_00/camp4/8",
+    "x": 11256.9,
+    "y": 97.8,
+    "z": 9143.0
+   },
+   {
+    "id": "lotf.rhogarhound",
+    "slot": "m30_10_00_00/camp4/9",
+    "x": 11276.0,
+    "y": 101.0,
+    "z": 9128.7
+   },
+   {
+    "id": "lotf.axesthrall",
+    "slot": "m30_10_00_00/camp4/10",
+    "x": 11281.6,
+    "y": 113.0,
+    "z": 9126.6
+   }
+  ]
+ },
+ {
+  "site": 3230,
+  "name": "Shuja hunting ground",
+  "prefix": "m32_30_00_00/camp5/",
+  "attach": 2101,
+  "x": 10797.0,
+  "y": 98.0,
+  "z": 9365.0,
+  "creatures": [
+   {
+    "id": "lotf.strider",
+    "slot": "m32_30_00_00/camp5/chief",
+    "x": 10833.0,
+    "y": 113.8,
+    "z": 9368.6
+   },
+   {
+    "id": "lotf.plagueknight",
+    "slot": "m32_30_00_00/camp5/0",
+    "x": 10840.0,
+    "y": 114.0,
+    "z": 9364.7
+   },
+   {
+    "id": "lotf.strider",
+    "slot": "m32_30_00_00/camp5/1",
+    "x": 10825.9,
+    "y": 114.0,
+    "z": 9371.1
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/2",
+    "x": 10773.6,
+    "y": 106.8,
+    "z": 9316.6
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/3",
+    "x": 10762.8,
+    "y": 110.0,
+    "z": 9362.3
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m32_30_00_00/camp5/4",
+    "x": 10762.6,
+    "y": 110.1,
+    "z": 9364.4
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/5",
+    "x": 10796.5,
+    "y": 109.1,
+    "z": 9314.4
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/6",
+    "x": 10794.8,
+    "y": 109.7,
+    "z": 9348.0
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m32_30_00_00/camp5/7",
+    "x": 10806.7,
+    "y": 110.6,
+    "z": 9325.8
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/8",
+    "x": 10761.8,
+    "y": 114.0,
+    "z": 9390.4
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m32_30_00_00/camp5/9",
+    "x": 10764.1,
+    "y": 114.0,
+    "z": 9399.6
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m32_30_00_00/camp5/10",
+    "x": 10836.5,
+    "y": 114.0,
+    "z": 9361.8
+   }
+  ]
+ },
+ {
+  "site": 3420,
+  "name": "Umbral rift",
+  "prefix": "m34_20_00_00/camp5/",
+  "attach": 2106,
+  "x": 11008.0,
+  "y": 176.0,
+  "z": 9907.0,
+  "creatures": [
+   {
+    "id": "lotf.umbralmama",
+    "slot": "m34_20_00_00/camp5/chief",
+    "x": 10978.9,
+    "y": 203.3,
+    "z": 9898.2
+   },
+   {
+    "id": "lotf.umbralassassin",
+    "slot": "m34_20_00_00/camp5/0",
+    "x": 10994.1,
+    "y": 199.9,
+    "z": 9881.5
+   },
+   {
+    "id": "lotf.plagueknight",
+    "slot": "m34_20_00_00/camp5/1",
+    "x": 11042.7,
+    "y": 195.5,
+    "z": 9918.1
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m34_20_00_00/camp5/2",
+    "x": 11031.8,
+    "y": 195.2,
+    "z": 9948.7
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m34_20_00_00/camp5/3",
+    "x": 11018.4,
+    "y": 195.3,
+    "z": 9915.1
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m34_20_00_00/camp5/4",
+    "x": 11017.6,
+    "y": 195.3,
+    "z": 9928.3
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m34_20_00_00/camp5/5",
+    "x": 10976.0,
+    "y": 203.6,
+    "z": 9871.9
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m34_20_00_00/camp5/6",
+    "x": 10973.0,
+    "y": 203.1,
+    "z": 9897.0
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m34_20_00_00/camp5/7",
+    "x": 10993.3,
+    "y": 203.2,
+    "z": 9927.9
+   },
+   {
+    "id": "lotf.charredspirit",
+    "slot": "m34_20_00_00/camp5/8",
+    "x": 11039.6,
+    "y": 187.6,
+    "z": 9891.9
+   },
+   {
+    "id": "lotf.putrid",
+    "slot": "m34_20_00_00/camp5/9",
+    "x": 11057.8,
+    "y": 190.0,
+    "z": 9900.7
+   }
+  ]
+ },
+ {
+  "site": 3830,
+  "name": "Hallowed Sentinels",
+  "prefix": "m38_30_00_00/camp3/",
+  "attach": 2100,
+  "x": 10860.0,
+  "y": 89.0,
+  "z": 9522.0,
+  "creatures": [
+   {
+    "id": "lotf.hallowedbrother",
+    "slot": "m38_30_00_00/camp3/chief",
+    "x": 10855.0,
+    "y": 85.7,
+    "z": 9490.8
+   },
+   {
+    "id": "lotf.radiantwitch",
+    "slot": "m38_30_00_00/camp3/0",
+    "x": 10829.0,
+    "y": 88.6,
+    "z": 9508.6
+   },
+   {
+    "id": "lotf.venatorix",
+    "slot": "m38_30_00_00/camp3/1",
+    "x": 10838.6,
+    "y": 95.6,
+    "z": 9543.9
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/2",
+    "x": 10875.9,
+    "y": 97.6,
+    "z": 9481.8
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/3",
+    "x": 10837.1,
+    "y": 88.6,
+    "z": 9517.3
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/4",
+    "x": 10829.2,
+    "y": 88.6,
+    "z": 9517.6
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/5",
+    "x": 10895.8,
+    "y": 96.2,
+    "z": 9516.1
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/6",
+    "x": 10861.0,
+    "y": 96.0,
+    "z": 9511.7
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/7",
+    "x": 10838.5,
+    "y": 96.7,
+    "z": 9552.5
+   },
+   {
+    "id": "lotf.brotherknight",
+    "slot": "m38_30_00_00/camp3/8",
+    "x": 10857.6,
+    "y": 96.8,
+    "z": 9502.5
+   }
+  ]
+ }
+]

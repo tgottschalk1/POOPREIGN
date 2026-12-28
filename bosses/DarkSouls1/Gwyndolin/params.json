@@ -1,0 +1,54 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Dark Sun Gwyndolin",
+  "npc_id": 95280000,
+  "think_id": 95280000,
+  "behavior_variation": 95280,
+  "atk_base": 9528000,
+  "hp": 958,
+  "poise": 0,
+  "projectiles": {
+    "53200": {
+      "id": 95280000,
+      "donor_bullet": 10301000,
+      "attack_id": 95280000,
+      "donor_attack": 4600350,
+      "aim": true,
+      "homing": 120,
+      "sfx_bullet": 523067,
+      "sfx_hit": 523068
+    },
+    "53210": {
+      "id": 95280100,
+      "donor_bullet": 10301000,
+      "attack_id": 95280100,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 523002,
+      "sfx_hit": 523003
+    },
+    "53211": {
+      "id": 95280200,
+      "donor_bullet": 10301000,
+      "attack_id": 95280200,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 523002,
+      "sfx_hit": 523003
+    },
+    "53220": {
+      "id": 95280300,
+      "donor_bullet": 10301000,
+      "attack_id": 95280300,
+      "donor_attack": 4600350,
+      "aim": true,
+      "sfx_bullet": 526252,
+      "sfx_hit": 526253
+    }
+  }
+}

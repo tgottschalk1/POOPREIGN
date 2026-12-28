@@ -1,0 +1,38 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Artorias",
+  "npc_id": 94100000,
+  "think_id": 94100000,
+  "donor_think": 46000000,
+  "behavior_variation": 94100,
+  "atk_base": 9410000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 1500,
+  "poise": 130.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "41500": {
+      "id": 99410000,
+      "donor_bullet": 10301000,
+      "attack_id": 99410000,
+      "donor_attack": 4600350
+    },
+    "41501": {
+      "id": 99410100,
+      "donor_bullet": 10411000,
+      "attack_id": 99410100,
+      "donor_attack": 4600350
+    },
+    "41510": {
+      "id": 99410200,
+      "donor_bullet": 10307004,
+      "attack_id": 99410200,
+      "donor_attack": 4600350,
+      "drop_effects": [
+        "spEffectIDForShooter"
+      ]
+    }
+  }
+}

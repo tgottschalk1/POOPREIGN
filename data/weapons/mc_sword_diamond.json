@@ -1,0 +1,27 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_sword_diamond",
+ "weapon": {
+  "id": 92760000,
+  "model": 9176,
+  "icon": 29186,
+  "trigger": 66990776,
+  "award_event": 9990776,
+  "leaf": 460000225,
+  "name": "Diamond Sword",
+  "caption": "A blocky sword from another world.\nEvery attack is one quick chop. It needs a short pause to hit at full strength;\nthen it sweeps those beside the target, or lands a critical hit while you fall.",
+  "tier": 2,
+  "chop": {
+   "points": 7,
+   "strength": {
+    "66990820": 0.3,
+    "66990821": 0.45,
+    "66990822": 0.6,
+    "66990823": 0.75,
+    "66990824": 0.88,
+    "66990825": 1.5
+   }
+  }
+ }
+}

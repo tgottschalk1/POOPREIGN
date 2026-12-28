@@ -1,0 +1,57 @@
+{
+  "id": "hd2.rocket_strider",
+  "display_name": "Rocket Strider",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6828",
+    "npc_param": 66828000,
+    "think_param": 66828000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Rocket Strider",
+  "test_arena": {
+    "spawn_distance_m": 26.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/vehicles/cyborg_walker_scout/cyborg_walker_scout",
+    "entity": "content/fac_cyborgs/vehicles/cyborg_walker_scout/cyborg_walker_scout_tier2",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 2000,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 4.5,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton vehicle",
+    "basis": "500 HP Rocket Strider: Scout Strider tier 2: hull gun + turret and rocket pods (500 HP). Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Scout_Strider"
+    ],
+    "research_date": "2026-11-08"
+  },
+  "notes": "HELLDIVERS 2 Rocket Strider: the game's own model, baked LUT material and clips (39); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

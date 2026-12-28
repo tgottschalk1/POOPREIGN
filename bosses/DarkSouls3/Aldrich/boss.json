@@ -1,0 +1,125 @@
+{
+  "id": "ds3.aldrich",
+  "display_name": "Aldrich, Devourer of Gods",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6305",
+    "npc_param": 66305000,
+    "think_param": 66305000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Aldrich, Devourer of Gods",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c5150",
+    "npc_param": 515000,
+    "think_param": 515000,
+    "battle_goal": 515000,
+    "goal_name": "GOAL_Sullivan_515000_Switch",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement c5150_0001 entity 3700800 (NpcParam 515000), boss bar 905150; BGM regions 3704801 / 3704802 (common event, flag 13705815)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 4728,
+    "source_hp": 1525,
+    "area_scaling": {
+      "id": 7092,
+      "hp": 3.1,
+      "atkPhys": 2.16,
+      "atkMag": 2.16,
+      "atkFire": 2.16,
+      "atkThun": 2.16,
+      "atkDark": 2.16
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3000": [
+        740
+      ],
+      "3002": [
+        720
+      ],
+      "3016": [
+        750,
+        753
+      ],
+      "3017": [
+        700
+      ],
+      "3021": [
+        700
+      ],
+      "3022": [
+        700
+      ],
+      "3023": [
+        730
+      ],
+      "3024": [
+        710
+      ],
+      "1003000": [
+        740,
+        760
+      ],
+      "1003002": [
+        710,
+        720
+      ],
+      "1003003": [
+        710
+      ],
+      "1003004": [
+        710
+      ],
+      "1003005": [
+        710
+      ],
+      "1003007": [
+        710
+      ],
+      "1003008": [
+        710
+      ],
+      "1003009": [
+        710
+      ],
+      "1003011": [
+        710
+      ],
+      "1003012": [
+        710
+      ],
+      "1003014": [
+        710
+      ],
+      "1003017": [
+        700,
+        710
+      ],
+      "1003021": [
+        700
+      ],
+      "1003022": [
+        700
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 63 clips; AI from GOAL_Sullivan_515000_Switch (18 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

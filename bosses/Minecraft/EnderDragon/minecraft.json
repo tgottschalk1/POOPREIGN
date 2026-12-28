@@ -1,0 +1,163 @@
+{
+ "comment": "Minecraft 26.3: EnderDragon + phases - HoldingPattern (circle nodes around the fountain; at each node: landing approach 1 in crystals + 3, strafe 1 in (player distance^2 / 512 + 2) or 1 in crystals + 2), StrafePlayer (dive at the player, fireball within 64 blocks once aimed within 10 deg), LandingApproach / Landing, SittingScanning (player within 20: roar after 25 ticks, else take off after 100 - charging a player within 150), SittingAttacking (roar 40 ticks), SittingFlaming (breath cloud radius 5 for 200 ticks, back to scanning, take off after 4), Takeoff, ChargingPlayer; aiStep collisions (head 10, wings knock back + 5 while not sitting), DragonFireball (AreaEffectCloud radius 3 -> 7 over 600 ticks, Harming II), crystals heal 1 every 10 ticks, the 200-tick death rise. Scaled to the arena: the circle (60 blocks in Minecraft) is `hold_radius`, the flight heights fly_high / fly_low; the body's capsule is `capsule_width` (it flies through blocks in Minecraft).; owner 2026-10-18: flies at sword height (3 m / 1.2 m)",
+ "mob": "ender_dragon",
+ "clips": {
+  "FlyHigh": 3000,
+  "FlyLow": 3001,
+  "Dive": 3002,
+  "Climb": 3003,
+  "Land": 3004,
+  "Perch": 3005,
+  "Roar": 3008,
+  "Takeoff": 3009,
+  "Death": 3006,
+  "Hurt": 3007,
+  "FlyHighHurt": 3040,
+  "FlyLowHurt": 3041,
+  "PerchHurt": 3042
+ },
+ "speeds": {
+  "FlyHigh": 9.0,
+  "FlyLow": 9.0,
+  "Dive": 9.0,
+  "Climb": 9.0,
+  "Takeoff": 4.5,
+  "FlyHighHurt": 9.0,
+  "FlyLowHurt": 9.0
+ },
+ "health": 200,
+ "width": 16.0,
+ "height": 8.0,
+ "capsule_width": 3.0,
+ "capsule_height": 4.0,
+ "eye_height": 6.0,
+ "follow_range": 150,
+ "movement_speed": 0.45,
+ "hold_radius": 12.0,
+ "hold_nodes": 12,
+ "fly_high": 3.0,
+ "fly_low": 1.2,
+ "turn_deg_s": 80,
+ "strafe_range": 64,
+ "scan_range": 20,
+ "charge_range": 150,
+ "breath_radius": 5.0,
+ "breath_ticks": 200,
+ "roar_ticks": 40,
+ "scan_ticks": 100,
+ "flames_before_takeoff": 2,
+ "fireball_cloud_radius": 3.0,
+ "fireball_cloud_ticks": 600,
+ "head_reach": 3.0,
+ "wing_reach": 6.0,
+ "damage": 0,
+ "crystals": 4,
+ "summon_ring": 14.0,
+ "sit_takeoff_damage": 0.25,
+ "breath_min_ticks": 60,
+ "summons": {
+  "crystal": "minecraft.end_crystal"
+ },
+ "impacts": {
+  "dragon_breath_strong": "StrikeDragonBreathStrong",
+  "dragon_breath": "StrikeDragonBreath",
+  "dragon_head": "StrikeDragonHead",
+  "dragon_wing": "StrikeDragonWing"
+ },
+ "sounds": {
+  "ambient": {
+   "event": "entity.ender_dragon.ambient",
+   "files": [
+    "mob_enderdragon_growl1.wav",
+    "mob_enderdragon_growl2.wav",
+    "mob_enderdragon_growl3.wav",
+    "mob_enderdragon_growl4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.ender_dragon.hurt",
+   "files": [
+    "mob_enderdragon_hit1.wav",
+    "mob_enderdragon_hit2.wav",
+    "mob_enderdragon_hit3.wav",
+    "mob_enderdragon_hit4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.ender_dragon.death",
+   "files": [
+    "mob_enderdragon_end.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "flap": {
+   "event": "entity.ender_dragon.flap",
+   "files": [
+    "mob_enderdragon_wings1.wav",
+    "mob_enderdragon_wings2.wav",
+    "mob_enderdragon_wings3.wav",
+    "mob_enderdragon_wings4.wav",
+    "mob_enderdragon_wings5.wav",
+    "mob_enderdragon_wings6.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "growl": {
+   "event": "entity.ender_dragon.growl",
+   "files": [
+    "mob_enderdragon_growl1.wav",
+    "mob_enderdragon_growl2.wav",
+    "mob_enderdragon_growl3.wav",
+    "mob_enderdragon_growl4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "shoot": {
+   "event": "entity.ender_dragon.shoot",
+   "files": [
+    "mob_ghast_fireball4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "explode": {
+   "event": "entity.generic.explode",
+   "files": [
+    "random_explode1.wav",
+    "random_explode2.wav",
+    "random_explode3.wav",
+    "random_explode4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

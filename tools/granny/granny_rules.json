@@ -1,0 +1,30 @@
+{
+ "source": "Granny (DVloper, Unity IL2CPP) via Cpp2IL ISIL + level3 scene values; GRANNY_IMPORT_PROGRESS.md",
+ "difficulty": "Normal (PlayerPrefs DiffData 0)",
+ "speeds": {
+  "patrol_mps": 1.69,
+  "patrol_anim": 1.15,
+  "chase_mps": 2.792,
+  "chase_anim": 1.9,
+  "comment": "Granny units x world_scale. EnemyAIGranny.Start: walkAnimSpeed = speed x 0.5; Normal chase 3.8 / anim 1.9 (Easy 2.5, Hard 5, Extreme 8.5 units/s); level3 walkSpeed 2.3"
+ },
+ "follow_after_lost_s": 8.0,
+ "attack_distance_m": 2.571,
+ "stopping_distance_m": 1.469,
+ "turn_speed": 10.0,
+ "owner": {
+  "hp": 46134,
+  "comment": "Owner 2026-10-31: killable, one Consort Radahn phase of HP; her hit does a LOT of damage but is not an instant kill; a killing hit plays Granny's jumpscare with the POV camera"
+ },
+ "jumpscare": {
+  "camera_turn_speed": 6.0,
+  "fov_target_deg": 30.0,
+  "fov_rate_deg_s": 100.0,
+  "waits_s": [
+   0.2,
+   0.75
+  ]
+ },
+ "world_scale": 0.7347,
+ "world_scale_comment": "Granny's level3 player CharacterController is 2.45 units tall: her world is scaled so it maps to a 1.8 m player (Granny herself is 4.6 units = 1.88 x the player). Distances and speeds below are in Nightreign metres."
+}

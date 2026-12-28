@@ -1,0 +1,43 @@
+{
+  "id": "valheim.bonemass",
+  "display_name": "Bonemass",
+  "source_game": "Valheim",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8614",
+    "npc_param": 68614000,
+    "think_param": 68614000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Bonemass",
+  "test_arena": {
+    "spawn_distance_m": 18.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Bonemass/Bonemass.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 17500,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 630
+      }
+    ]
+  },
+  "notes": "Valheim Bonemass: the game's own model, textures and clips (10, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

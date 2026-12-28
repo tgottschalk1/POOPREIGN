@@ -1,0 +1,37 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Read-only Nightreign archive tool built on Smithbox 2.2.6's own libraries (tools/smithbox, not committed). -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>CS8600;CS8602;CS8604</NoWarn>
+    <SmithboxDir>$(MSBuildThisFileDirectory)..\smithbox\</SmithboxDir>
+  </PropertyGroup>
+  <!-- Krafs.Publicizer (build-time only): exposes HKLib's internal reflector types so NrHavok.cs can register a
+       reflector for Nightreign's changed CustomManualSelectorGenerator -->
+  <ItemGroup>
+    <!-- NOTE (clean-checkout bootstrap, docs/DS2_CLEAN_CHECKOUT_RECOVERY.md): code reached through HKLib uses
+         `dynamic`, which needs Microsoft.CSharp.dll at run time. The portable .NET SDK zip (used when the machine has
+         no system-wide SDK) ships a shared framework WITHOUT it, so a framework-dependent build throws
+         FileNotFoundException inside nr-anims / nr-ragdoll / hk-* on every clip. Referencing the package does not
+         help, because NuGet prunes it as framework-provided (NU1510). Publish self-contained instead:
+             dotnet publish -c Release -r win-x64 (self contained) -o bin/out
+         which bundles the complete runtime and needs no DOTNET_ROOT. -->
+    <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="all" />
+    <Publicize Include="Havok.HKLib.Reflection" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="$(SmithboxDir)Andre*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Havok*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)DotNext*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)CommunityToolkit.HighPerformance.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)BouncyCastle.Cryptography.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)Microsoft.Extensions.Logging*.dll" Private="true" />
+    <Reference Include="$(SmithboxDir)ZstdSharp.dll" Private="true" Condition="Exists('$(SmithboxDir)ZstdSharp.dll')" />
+    <None Include="$(SmithboxDir)oo2core_*.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <!-- HKLib loads its Havok 2018 type registry from Res\ next to the executable -->
+    <None Include="$(SmithboxDir)Res\HavokTypeRegistry20180100.xml" CopyToOutputDirectory="PreserveNewest" Link="Res\HavokTypeRegistry20180100.xml" />
+  </ItemGroup>
+</Project>

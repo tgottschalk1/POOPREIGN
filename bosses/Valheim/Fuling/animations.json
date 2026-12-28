@@ -1,0 +1,116 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Run With Sword",
+   "duration": 0.8,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Dwarf Walk",
+   "duration": 1.1666666666666667,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Idle",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Jump",
+   "duration": 1.1,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Treading Water",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Swimming",
+   "duration": 4.533333333333333,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Sword And Shield Slash",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3007,
+   "name": "Valheim stagger2",
+   "duration": 0.9333333333333333,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3008,
+   "name": "Valheim SpearThrow",
+   "duration": 1.4,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3009,
+   "name": "Valheim Drunk Idle",
+   "duration": 7.4,
+   "loop": true,
+   "request": 20016
+  },
+  {
+   "id": 3010,
+   "name": "Valheim Dwarf Idle",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3011,
+   "name": "Valheim Idle2",
+   "duration": 3.2666666666666666,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3012,
+   "name": "Valheim Sad Idle",
+   "duration": 2.8,
+   "loop": true,
+   "request": 20019
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Loco Walk",
+   "duration": 0.6333333333333333,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Loco Run",
+   "duration": 0.5666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3015,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

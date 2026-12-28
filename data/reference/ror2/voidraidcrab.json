@@ -1,0 +1,958 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 45,
+    "base_acceleration": 20,
+    "moving_fraction": 0.521,
+    "speed_median": 5.6,
+    "speed_p90": 11.354,
+    "speed_max": 14.034,
+    "speed_mean_moving": 5.9,
+    "locomotion_speed_mean": 4.363,
+    "locomotion_seconds": 4.17,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 6.305,
+    "turn_rate_max_deg_s": 28.924,
+    "model_vs_body_horizontal_max": 4.949,
+    "model_above_foot_median": -14.237,
+    "lockon_vs_body_horizontal_median": 7.99,
+    "locomotion_clips": [
+     "VoidRaidCrab|Yaw",
+     "VoidRaidCrab|Idle, Single",
+     "VoidRaidCrab|Pitch",
+     "VoidRaidCrab|Idle, AdditiveLoop1",
+     "VoidRaidCrab|FireEyeBlast1",
+     "VoidRaidCrab|FireEyeBlast2"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 0.5,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VoidRaidCrab|Idle, Single"
+    ],
+    "recorded_seconds": 48.16,
+    "collider": {
+     "sphereRadius": 6,
+     "sphereCenter": [
+      0,
+      -4,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 10000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 60.019,
+    "distance_min": 47.276,
+    "height_above_target_median": 8.155
+   },
+   "ai_timeline": [
+    {
+     "t": 0.57,
+     "driver": "Back Up",
+     "dist": 60.05
+    },
+    {
+     "t": 2.6,
+     "driver": "EyeMissiles",
+     "dist": 60.05
+    },
+    {
+     "t": 3.62,
+     "driver": "Strafe",
+     "dist": 60.05
+    },
+    {
+     "t": 5.64,
+     "driver": "Back Up",
+     "dist": 60.05
+    },
+    {
+     "t": 7.66,
+     "driver": "EyeMissiles",
+     "dist": 60.05
+    },
+    {
+     "t": 8.68,
+     "driver": "Strafe",
+     "dist": 60.05
+    },
+    {
+     "t": 10.71,
+     "driver": "Back Up",
+     "dist": 60.25
+    },
+    {
+     "t": 12.73,
+     "driver": "EyeMissiles",
+     "dist": 59.87
+    },
+    {
+     "t": 13.75,
+     "driver": "Strafe",
+     "dist": 54.17
+    },
+    {
+     "t": 15.77,
+     "driver": "Back Up",
+     "dist": 51.51
+    },
+    {
+     "t": 17.8,
+     "driver": "EyeMissiles",
+     "dist": 51.83
+    },
+    {
+     "t": 18.82,
+     "driver": "Strafe",
+     "dist": 48.88
+    },
+    {
+     "t": 20.85,
+     "driver": "Back Up",
+     "dist": 52.27
+    },
+    {
+     "t": 22.87,
+     "driver": "EyeMissiles",
+     "dist": 53.37
+    },
+    {
+     "t": 23.89,
+     "driver": "Strafe",
+     "dist": 55.37
+    },
+    {
+     "t": 25.91,
+     "driver": "Back Up",
+     "dist": 64.05
+    },
+    {
+     "t": 27.94,
+     "driver": "EyeMissiles",
+     "dist": 66.18
+    },
+    {
+     "t": 28.96,
+     "driver": "Strafe",
+     "dist": 61.5
+    },
+    {
+     "t": 30.97,
+     "driver": "Back Up",
+     "dist": 61.02
+    },
+    {
+     "t": 33.0,
+     "driver": "EyeMissiles",
+     "dist": 61.91
+    },
+    {
+     "t": 34.02,
+     "driver": "Strafe",
+     "dist": 58.16
+    },
+    {
+     "t": 36.04,
+     "driver": "Back Up",
+     "dist": 58.89
+    },
+    {
+     "t": 38.08,
+     "driver": "Strafe",
+     "dist": 60.63
+    },
+    {
+     "t": 40.1,
+     "driver": "Back Up",
+     "dist": 64.52
+    },
+    {
+     "t": 42.11,
+     "driver": "EyeMissiles",
+     "dist": 64.79
+    },
+    {
+     "t": 43.13,
+     "driver": "Strafe",
+     "dist": 59.79
+    },
+    {
+     "t": 45.17,
+     "driver": "Back Up",
+     "dist": 61.29
+    },
+    {
+     "t": 47.18,
+     "driver": "Strafe",
+     "dist": 61.85
+    }
+   ],
+   "damage_events_to_player": 67
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 45,
+    "base_acceleration": 20,
+    "moving_fraction": 0.593,
+    "speed_median": 4.842,
+    "speed_p90": 9.355,
+    "speed_max": 12.581,
+    "speed_mean_moving": 4.915,
+    "locomotion_speed_mean": 3.55,
+    "locomotion_seconds": 8.88,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 25.588,
+    "turn_rate_max_deg_s": 219.664,
+    "model_vs_body_horizontal_max": 12.983,
+    "model_above_foot_median": -14.572,
+    "lockon_vs_body_horizontal_median": 7.075,
+    "locomotion_clips": [
+     "VoidRaidCrab|Yaw",
+     "VoidRaidCrab|Pitch",
+     "VoidRaidCrab|Idle, AdditiveLoop1",
+     "VoidRaidCrab|Idle, Single",
+     "VoidRaidCrab|FireEyeBlast2",
+     "VoidRaidCrab|FireEyeblastWindup"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 0.5,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VoidRaidCrab|Idle, Single"
+    ],
+    "recorded_seconds": 40.13,
+    "collider": {
+     "sphereRadius": 6,
+     "sphereCenter": [
+      0,
+      -4,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 10000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 37.235,
+    "distance_min": 5.511,
+    "height_above_target_median": 2.644
+   },
+   "ai_timeline": [
+    {
+     "t": 0.54,
+     "driver": "Back Up",
+     "dist": 59.87
+    },
+    {
+     "t": 2.56,
+     "driver": "EyeMissiles",
+     "dist": 59.87
+    },
+    {
+     "t": 3.58,
+     "driver": "Strafe",
+     "dist": 59.33
+    },
+    {
+     "t": 5.6,
+     "driver": "Back Up",
+     "dist": 20.43
+    },
+    {
+     "t": 7.62,
+     "driver": "EyeMissiles",
+     "dist": 34.09
+    },
+    {
+     "t": 8.64,
+     "driver": "Strafe",
+     "dist": 39.66
+    },
+    {
+     "t": 10.66,
+     "driver": "Back Up",
+     "dist": 44.11
+    },
+    {
+     "t": 12.69,
+     "driver": "Strafe",
+     "dist": 46.4
+    },
+    {
+     "t": 14.71,
+     "driver": "Back Up",
+     "dist": 47.31
+    },
+    {
+     "t": 16.73,
+     "driver": "EyeMissiles",
+     "dist": 43.83
+    },
+    {
+     "t": 17.76,
+     "driver": "Strafe",
+     "dist": 37.19
+    },
+    {
+     "t": 19.79,
+     "driver": "Back Up",
+     "dist": 33.8
+    },
+    {
+     "t": 21.81,
+     "driver": "EyeMissiles",
+     "dist": 23.63
+    },
+    {
+     "t": 22.83,
+     "driver": "Strafe",
+     "dist": 13.55
+    },
+    {
+     "t": 24.85,
+     "driver": "Back Up",
+     "dist": 22.13
+    },
+    {
+     "t": 26.88,
+     "driver": "EyeMissiles",
+     "dist": 32.55
+    },
+    {
+     "t": 27.89,
+     "driver": "Strafe",
+     "dist": 35.56
+    },
+    {
+     "t": 29.91,
+     "driver": "Back Up",
+     "dist": 51.94
+    },
+    {
+     "t": 31.94,
+     "driver": "EyeMissiles",
+     "dist": 54.01
+    },
+    {
+     "t": 32.96,
+     "driver": "Strafe",
+     "dist": 55.23
+    },
+    {
+     "t": 34.99,
+     "driver": "Back Up",
+     "dist": 55.88
+    },
+    {
+     "t": 37.0,
+     "driver": "EyeMissiles",
+     "dist": 41.11
+    },
+    {
+     "t": 38.02,
+     "driver": "Strafe",
+     "dist": 30.18
+    },
+    {
+     "t": 40.04,
+     "driver": "Back Up",
+     "dist": 24.83
+    }
+   ],
+   "damage_events_to_player": 59
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 45,
+    "base_acceleration": 20,
+    "moving_fraction": 0.501,
+    "speed_median": 5.156,
+    "speed_p90": 9.424,
+    "speed_max": 12.599,
+    "speed_mean_moving": 5.303,
+    "locomotion_speed_mean": 4.268,
+    "locomotion_seconds": 4.16,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 4.253,
+    "turn_rate_max_deg_s": 49.316,
+    "model_vs_body_horizontal_max": 6.327,
+    "model_above_foot_median": -14.427,
+    "lockon_vs_body_horizontal_median": 7.475,
+    "locomotion_clips": [
+     "VoidRaidCrab|Yaw",
+     "VoidRaidCrab|Pitch",
+     "VoidRaidCrab|Idle, AdditiveLoop1",
+     "VoidRaidCrab|Idle, Single",
+     "VoidRaidCrab|FireEyeBlast1",
+     "VoidRaidCrab|FireEyeblastWindup"
+    ],
+    "walkSpeed_param_median": null,
+    "base_layer_speed_median": 0.5,
+    "is_flying": true,
+    "motor": "Rigidbody",
+    "idle_clips": [
+     "VoidRaidCrab|Idle, Single"
+    ],
+    "recorded_seconds": 40.13,
+    "collider": {
+     "sphereRadius": 6,
+     "sphereCenter": [
+      0,
+      -4,
+      0
+     ]
+    },
+    "rigidbody": {
+     "mass": 10000,
+     "drag": 1,
+     "useGravity": false
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 79.44,
+    "distance_min": 49.78,
+    "height_above_target_median": 7.942
+   },
+   "ai_timeline": [
+    {
+     "t": 0.9,
+     "driver": "Back Up",
+     "dist": 59.73
+    },
+    {
+     "t": 2.93,
+     "driver": "EyeMissiles",
+     "dist": 59.73
+    },
+    {
+     "t": 3.95,
+     "driver": "Strafe",
+     "dist": 55.61
+    },
+    {
+     "t": 5.97,
+     "driver": "Back Up",
+     "dist": 59.22
+    },
+    {
+     "t": 7.99,
+     "driver": "EyeMissiles",
+     "dist": 81.65
+    },
+    {
+     "t": 9.01,
+     "driver": "Strafe",
+     "dist": 94.41
+    },
+    {
+     "t": 11.04,
+     "driver": "EyeMissiles",
+     "dist": 100.85
+    },
+    {
+     "t": 12.06,
+     "driver": "Strafe",
+     "dist": 94.51
+    },
+    {
+     "t": 14.08,
+     "driver": "Back Up",
+     "dist": 95.81
+    },
+    {
+     "t": 16.11,
+     "driver": "EyeMissiles",
+     "dist": 88.65
+    },
+    {
+     "t": 17.12,
+     "driver": "Strafe",
+     "dist": 77.39
+    },
+    {
+     "t": 19.16,
+     "driver": "Back Up",
+     "dist": 63.25
+    },
+    {
+     "t": 21.18,
+     "driver": "EyeMissiles",
+     "dist": 58.47
+    },
+    {
+     "t": 22.19,
+     "driver": "Strafe",
+     "dist": 68.62
+    },
+    {
+     "t": 24.23,
+     "driver": "Back Up",
+     "dist": 86.63
+    },
+    {
+     "t": 26.24,
+     "driver": "EyeMissiles",
+     "dist": 100.85
+    },
+    {
+     "t": 27.26,
+     "driver": "Strafe",
+     "dist": 98.22
+    },
+    {
+     "t": 29.28,
+     "driver": "Back Up",
+     "dist": 98.48
+    },
+    {
+     "t": 31.31,
+     "driver": "EyeMissiles",
+     "dist": 89.39
+    },
+    {
+     "t": 32.33,
+     "driver": "Strafe",
+     "dist": 75.79
+    },
+    {
+     "t": 34.35,
+     "driver": "Back Up",
+     "dist": 59.99
+    },
+    {
+     "t": 36.38,
+     "driver": "Strafe",
+     "dist": 56.95
+    },
+    {
+     "t": 38.41,
+     "driver": "Back Up",
+     "dist": 76.51
+    }
+   ],
+   "damage_events_to_player": 37
+  }
+ },
+ "body": "MiniVoidRaidCrabBodyPhase1",
+ "master": "MiniVoidRaidCrabMasterPhase1",
+ "ai_drivers": [
+  {
+   "name": "Ult",
+   "skillSlot": "Special",
+   "minDistance": 0,
+   "maxDistance": 500,
+   "movementType": "Stop",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Back Up",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": 100,
+   "movementType": "Stop",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": true,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "SpinBeam",
+   "skillSlot": "Utility",
+   "minDistance": 0,
+   "maxDistance": 200,
+   "movementType": "Stop",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "MultiBeam",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 400,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 0.5,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "EyeMissiles",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 400,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Strafe",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": 200,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 0.5,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "Chase",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 2,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 60,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "Missiles",
+   "state": "EntityStates.VoidRaidCrab.Weapon.ChargeMissiles",
+   "machine": "Weapon",
+   "recharge": 10,
+   "maxStock": 2
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Multi Beam",
+   "state": "EntityStates.VoidRaidCrab.Weapon.ChargeMultiBeam",
+   "machine": "Weapon",
+   "recharge": 10,
+   "maxStock": 1
+  },
+  {
+   "slot": "Utility",
+   "skill": "Spin Laser",
+   "state": "EntityStates.VoidRaidCrab.SpinBeamEnter",
+   "machine": "Body",
+   "recharge": 40,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": null,
+  "driveFromRootRotation": null,
+  "modelAnimator": null
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "EyeHurtbox",
+   "path": "VoidRaidCrabArmature/ROOT/HeadBase/eyeballRoot/EyeHurtbox",
+   "bullseye": true,
+   "local": [
+    0.3036,
+    -60.7953,
+    6.8549
+   ],
+   "scale": [
+    9.5072,
+    9.5072,
+    9.5072
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "BrainHurtbox",
+   "path": "VoidRaidCrabArmature/ROOT/HeadBase/BrainHurtbox",
+   "bullseye": true,
+   "local": [
+    0.3171,
+    -59.3323,
+    -3.4699
+   ],
+   "scale": [
+    14.6516,
+    14.6515,
+    14.6515
+   ],
+   "shape": "sphere",
+   "r": 0.5,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "EyeHurtbox",
+ "states": {
+  "Weapon/ChargeMissiles": {
+   "state": "EntityStates.VoidRaidCrab.Weapon.ChargeMissiles",
+   "count": 4,
+   "duration_median": 2.023,
+   "events": {
+    "anim:Gesture,ChargeEyeBlast,Eyeblast.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_voidRaid_m1_chargeup": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:EyeProjectileCenter": {
+     "t_median": 0.016,
+     "per_run": 1.0
+    },
+    "attach:VoidRaidCrabChargeEyeMissiles(Clone)": {
+     "t_median": 0.016,
+     "per_run": 6.0
+    },
+    "anim:Gesture,FireEyeBlast,Eyeblast.playbackRate": {
+     "t_median": 2.023,
+     "per_run": 1.0
+    },
+    "fx:VoidRaidCrabMuzzleflashEyeMissiles": {
+     "t_median": 2.023,
+     "per_run": 1.0
+    },
+    "projectile:VoidRaidCrabMissileProjectile": {
+     "t_median": 2.023,
+     "per_run": 6.0
+    },
+    "sound:Play_voidRaid_idle_VO": {
+     "t_median": 0.202,
+     "per_run": 0.25
+    }
+   },
+   "facing_error_entry_median_deg": 0.469,
+   "facing_error_during_p90_deg": 4.61,
+   "aim_error_during_median_deg": 0.34,
+   "fields": {
+    "baseDuration": 2,
+    "chargeEffectPrefab": "VoidRaidCrabChargeEyeMissiles",
+    "muzzleName": "EyeProjectileCenter",
+    "enterSoundString": "Play_voidRaid_m1_chargeup",
+    "animationLayerName": "Gesture",
+    "animationStateName": "ChargeEyeBlast",
+    "animationPlaybackRateParam": "Eyeblast.playbackRate",
+    "duration": 2,
+    "chargeEffectInstance": "VoidRaidCrabChargeEyeMissiles(Clone)",
+    "attackSpeedStat": 1,
+    "damageStat": 15,
+    "critStat": 0,
+    "moveSpeedStat": 45
+   },
+   "displacement_median": 11.49,
+   "displacement_dir_vs_facing_median_deg": -24.961,
+   "turn_during_median_deg": 6.887,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture",
+    "clips": [
+     [
+      0.0,
+      "VoidRaidCrab|FireEyeBlast1"
+     ],
+     [
+      0.017,
+      "VoidRaidCrab|FireEyeblastWindup"
+     ]
+    ]
+   },
+   "first_hit": 2.023
+  },
+  "Weapon/FireMissiles": {
+   "state": "EntityStates.VoidRaidCrab.Weapon.FireMissiles",
+   "count": 3,
+   "duration_median": 5.017,
+   "events": {
+    "anim:Gesture,FireEyeBlast,Eyeblast.playbackRate": {
+     "t_median": 0.987,
+     "per_run": 5.0
+    },
+    "fx:VoidRaidCrabMuzzleflashEyeMissiles": {
+     "t_median": 0.987,
+     "per_run": 5.0
+    },
+    "projectile:VoidRaidCrabMissileProjectile": {
+     "t_median": 0.987,
+     "per_run": 30.0
+    },
+    "sound:Play_voidRaid_idle_VO": {
+     "t_median": 3.457,
+     "per_run": 1.33
+    },
+    "damage_to_player": {
+     "t_median": 1.606,
+     "per_run": 18.0
+    }
+   },
+   "facing_error_entry_median_deg": 1.855,
+   "facing_error_during_p90_deg": 3.684,
+   "aim_error_during_median_deg": 0.387,
+   "fields": {
+    "baseInitialDelay": 0,
+    "baseDelayBetweenWaves": 0.5,
+    "baseEndDelay": 3,
+    "numWaves": 5,
+    "numMissilesPerWave": 6,
+    "muzzleName": "EyeProjectileCenter",
+    "muzzleFlashPrefab": "VoidRaidCrabMuzzleflashEyeMissiles",
+    "projectilePrefab": "VoidRaidCrabMissileProjectile",
+    "damageCoefficient": 0.3,
+    "force": 100,
+    "minSpreadDegrees": 0,
+    "rangeSpreadDegrees": 20,
+    "fireWaveSoundString": "",
+    "animationLayerName": "Gesture",
+    "animationStateName": "FireEyeBlast",
+    "animationPlaybackRateParam": "Eyeblast.playbackRate",
+    "delayBetweenWaves": 0.5,
+    "duration": 5,
+    "numWavesFired": 0,
+    "timeUntilNextWave": 0,
+    "muzzleTransform": "EyeProjectileCenter",
+    "attackSpeedStat": 1,
+    "damageStat": 15,
+    "critStat": 0,
+    "moveSpeedStat": 45
+   },
+   "displacement_median": 8.913,
+   "displacement_dir_vs_facing_median_deg": 72.741,
+   "turn_during_median_deg": 5.037,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture",
+    "clips": [
+     [
+      0.0,
+      "VoidRaidCrab|FireEyeblastWindup"
+     ],
+     [
+      0.017,
+      "VoidRaidCrab|FireEyeBlast1"
+     ],
+     [
+      0.502,
+      "VoidRaidCrab|FireEyeBlast2"
+     ],
+     [
+      1.003,
+      "VoidRaidCrab|FireEyeBlast1"
+     ]
+    ]
+   },
+   "first_hit": 0.0
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "VoidRaidCrabMissileProjectile": {
+   "count": 90,
+   "speed_median": 68.85,
+   "lifetime_median": 1.147,
+   "ghost": "VoidRaidCrabMissileGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileTargetComponent",
+    "ProjectileSimple",
+    "ProjectileSingleTargetImpact",
+    "ProjectileNetworkTransform",
+    "TeamFilter",
+    "ProjectileDamage",
+    "ProjectileDirectionalTargetFinder",
+    "ProjectileSteerTowardTarget",
+    "AkBank",
+    "AkGameObj"
+   ]
+  }
+ },
+ "effects": {
+  "VoidRaidCrabHugeLanding": 3,
+  "VoidRaidCrabMuzzleflashEyeMissiles": 48
+ },
+ "attached_effects": {
+  "EyeProjectileCenter": 10,
+  "VoidRaidCrabChargeEyeMissiles(Clone)": 60
+ }
+}

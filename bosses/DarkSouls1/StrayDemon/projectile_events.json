@@ -1,0 +1,13 @@
+{
+  "comment": "Native template c4600 animation3000 judge101 (body dummy, zero offset). Ground blasts 3006 (homing seeker -> 8m blast) and 3007 (body 8m blast) use native Magic Pot blast visuals.",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3006": [
+      160
+    ],
+    "3007": [
+      170
+    ]
+  }
+}

@@ -1,0 +1,96 @@
+{
+ "comment": "Minecraft 26.3: Zombie.createAttributes / EntityType (McLab entity), MeleeAttackGoal + ZombieAttackGoal bytecode; measured in McRefLab (data/reference/minecraft/zombie.json): 2.33 b/s, first hit at 1.29 m, 20-tick interval, knockback 0.4 b/t",
+ "mob": "zombie",
+ "clips": {
+  "Idle": 3000,
+  "IdleAggressive": 3001,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "IdleAggressiveHurt": 3041,
+  "WalkHurt": 3042,
+  "ChaseHurt": 3043
+ },
+ "speeds": {
+  "Walk": 2.332,
+  "Chase": 2.332,
+  "AttackMoving": 2.332,
+  "WalkHurt": 2.332,
+  "ChaseHurt": 2.332
+ },
+ "health": 20,
+ "damage": 3,
+ "armor": 2,
+ "width": 0.6,
+ "height": 1.95,
+ "eye_height": 1.74,
+ "follow_range": 35,
+ "movement_speed": 0.23,
+ "speed_bt": 0.1166,
+ "attack_reach": 0.8283,
+ "reach_m": 1.43,
+ "attack_interval_ticks": 20,
+ "swing_ticks": 6,
+ "target_interval": 10,
+ "look_at_player_range": 8,
+ "stroll_interval": 120,
+ "knockback_m": 0.9,
+ "turn_deg_s": 360,
+ "sounds": {
+  "ambient": {
+   "event": "entity.zombie.ambient",
+   "files": [
+    "mob_zombie_say1.wav",
+    "mob_zombie_say2.wav",
+    "mob_zombie_say3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.zombie.hurt",
+   "files": [
+    "mob_zombie_hurt1.wav",
+    "mob_zombie_hurt2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.zombie.death",
+   "files": [
+    "mob_zombie_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "step": {
+   "event": "entity.zombie.step",
+   "files": [
+    "mob_zombie_step1.wav",
+    "mob_zombie_step2.wav",
+    "mob_zombie_step3.wav",
+    "mob_zombie_step4.wav",
+    "mob_zombie_step5.wav"
+   ],
+   "volume": 0.15,
+   "pitch": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Walk",
+   "duration": 2.466666666666667,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Idle",
+   "duration": 3.3,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Attack Left Hand",
+   "duration": 2.5,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Puke",
+   "duration": 5.833333333333333,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Throw_blob",
+   "duration": 4.166666666666667,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Attack Right Hand",
+   "duration": 2.5,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Wake Up",
+   "duration": 4.166666666666667,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3007,
+   "name": "Valheim Loco Walk",
+   "duration": 3.7333333333333334,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3008,
+   "name": "Valheim Loco Run",
+   "duration": 1.8666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3009,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

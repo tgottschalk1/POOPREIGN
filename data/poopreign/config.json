@@ -1,0 +1,119 @@
+{
+  "comment": "POOPREIGN gamemode settings (docs/POOPREIGN.md). Pools: data/poopreign/pools/*.json; scaling: curves.json.",
+  "enabled": true,
+  "run": {
+    "seed": "random",
+    "comment": "seed: \"random\" (a new run seed each run) or a number (repeatable runs: the same seed gives the same loops)"
+  },
+  "map": {
+    "pattern_policy": "vanilla",
+    "comment": "Map layout is chosen apart from every encounter: \"vanilla\" leaves the game's own pattern pick; encounter content is rewritten for whichever pattern it picks. A fixed pattern / custom POIs plug in here later."
+  },
+  "nightlord": {
+    "custom_pool": {
+      "enabled": true,
+      "pool": "custom_nightlord",
+      "selection_policy": "custom_only",
+      "allow_vanilla_fallback": false,
+      "designs": "data/poopreign/custom_nightlords.json",
+      "workbook": "docs/Nightreign_Custom_Nightlords.xlsx",
+      "comment": "Owner requested activation in normal offline runs. Completed eligible custom fights compile into the native final arena; no vanilla fallback. Incomplete/experimental source imports remain held.",
+      "max_active_actors": 256,
+      "max_reserved_actors": 1024,
+      "health_bar_policy": {
+        "mode": "shared_per_round",
+        "reveal": "on_activation",
+        "show_future": false,
+        "show_phase_count": false,
+        "suppress_individual": true
+      }
+    },
+    "secret": true,
+    "hidden_unlock_flag": 999999000,
+    "anonymous_text_id": 0,
+    "anonymous_icon_id": 41812,
+    "anonymous_large_icon_id": 0,
+    "anonymous_background_id": 40427,
+    "comment": "Only the planned Nightlord's expedition stays selectable. secret: its menu row shows no name / portrait / weakness (text id, icons and background replaced; 41812 / 40427 = the Deep of Night's). hidden_unlock_flag: an event flag that is never set, given to every other row (0 = leave them; the value that hides rows must be confirmed in game)"
+  },
+  "multiplayer": {
+    "decision_policy": "host",
+    "comment": "Continue / Conclude after the Nightlord: \"host\" = the host's choice applies to the whole group (deterministic). The plan is computed by the host's DLL; every player needs the same POOPREIGN data."
+  },
+  "selection": {
+    "avoid_same_night_boss": true,
+    "repeat_penalty": 0.25,
+    "duplicate_penalty": 0.15,
+    "comment": "repeat_penalty: weight x for last loop's pick of the same pool; duplicate_penalty: weight x for a field boss / group already placed this loop",
+    "allow_vanilla": false,
+    "forced_night1": "",
+    "forced_night2": "",
+    "allow_mixed_encounters": false
+  },
+  "encounters": {
+    "world_aggro_range_m": 12,
+    "comment": "World acquisition cap in metres; native template eye distance and source follow/view range can shorten it. Short sight delay, front cone and height gate; hits retaliate. Arena fights retain arena aggression.",
+    "imported_probability": 1.0,
+    "field_imported_probability": 1.0,
+    "max_active_poi": 4,
+    "poi_cluster_radius_m": 38
+  },
+  "performance": {
+    "max_dll_actors": 24,
+    "max_roaming_groups": 6,
+    "max_extra_field_bosses": 6,
+    "max_poi_extra_groups": 2,
+    "comment": "Hard budgets the curves never pass; past them, later loops get harder only through harder picks"
+  },
+  "dev": {
+    "fast_days": {
+      "enabled": false,
+      "firstCircleStart": [
+        10,
+        30
+      ],
+      "firstCircleEnd": [
+        11,
+        30
+      ],
+      "secondCircleStart": [
+        12,
+        30
+      ]
+    },
+    "comment": "Deprecated fast_days circle schedule remains off; use time.day_speed or Expedition Time Controls."
+  },
+  "leveling": {
+    "vanilla_max": 15,
+    "max_level": 999,
+    "attribute_cap": 127,
+    "attack_scaling": true,
+    "attack_per_level": null,
+    "stat_scale": 1.0,
+    "comment": "Uncapped levels (docs/LEVELING.md). max_level: the engine's level cap (PlayerCommonParam row 0, 0x6E; vanilla 15), installed by tools/poopreign/gen_levels.py + the regulation rebuild. Rune costs are the game's own formula (CalcCorrectGraph row 200: (0.6 (L-1) - 0.05) (L+80)^2), which already continues past 15 at the vanilla rate. Stats continue each hero's own level 12 -> 15 slope x stat_scale up to the table limit 127 (HeroStatusParam keyframes). attack_scaling: past 15 a per-level attack-power SpEffect (99992000 + level) keeps total damage on the vanilla linear gain, attack_per_level (null = derived from vanilla levels 1 -> 15, ~0.034 of the level-15 attack per level). attribute_cap: the DLL raises the engine's effective-attribute clamp (vanilla 99) so HP / FP / stamina / weapon scaling keep growing to 127 (99 = vanilla)."
+  },
+  "time": {
+    "day_speed": 1,
+    "comment": "Normal/2/5/10 changes the native world and play-area clocks only. Skip to Night traverses native thresholds; it does not set boss death flags."
+  },
+  "universal": {
+    "custom_night_bosses": {
+      "enabled": false,
+      "include": [],
+      "comment": "Owner-designed Night bosses from the workbook's Night Bosses sheet (data/poopreign/pools/encounters.json, built by tools/poopreign/build_encounters.py). include: workbook ids such as \"night.ornstein\", or \"*\" for every IMPLEMENTED row. Each allowed design is one weight-1 entry in its Night pool only. Kept off and empty until the updated workbook arrives (docs/UNIVERSAL_RANDOMIZER.md)."
+    }
+  },
+  "poi_bosses": {
+    "group.greydwarf_camp": [
+      "field.eikthyr",
+      "field.the_elder"
+    ],
+    "group.beetle_nest": [
+      "field.beetle_queen"
+    ],
+    "group.stone_formation": [
+      "field.stone_titan"
+    ]
+  },
+  "poi_bosses_comment": "Only used when a native boss occupies the same site and the workbook group has no explicit miniboss/leader. All other groups retain their authored leaders."
+}

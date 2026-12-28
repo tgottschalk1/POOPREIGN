@@ -1,0 +1,8 @@
+{
+  "comment": "Giant enemies get no ordinary backstab (user rule). The earlier humanoid backstab receiver (throwType1 copy of 11435000) is disabled; criticals come only from the Troll's native stance-break throw types 25/24, both routed to the gameplay-verified Ogre receiver family 11050/11051 (source deathblow poses). The engine accepts these only during the stance-break protocol window (SpEffect 36), which tools/convert/ogre_stance_critical.py injects into the original posture-break clip 100008300.",
+  "rows": [
+    {"param": "ThrowParam", "id": 11502000, "amend_existing": true, "set": {"DefChrId": 5029, "Dist": 0}},
+    {"param": "ThrowParam", "id": 14502000, "copy_from": 14460000, "name": "Chained Ogre stance-break critical", "set": {"DefChrId": 5020, "defAnimId": 11050}},
+    {"param": "ThrowParam", "id": 17502000, "copy_from": 17460000, "name": "Chained Ogre stance-break critical (alt)", "set": {"DefChrId": 5020, "defAnimId": 11050}}
+  ]
+}

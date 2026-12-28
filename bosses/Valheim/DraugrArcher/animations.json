@@ -1,0 +1,116 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Standing Melee Attack Horizontal",
+   "duration": 1.6,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3001,
+   "name": "Valheim Idle",
+   "duration": 1.9333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Valheim Sad Walk",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 3003,
+   "name": "Valheim Standing Run Forward",
+   "duration": 0.7333333333333333,
+   "loop": true,
+   "request": 20011
+  },
+  {
+   "id": 3004,
+   "name": "Valheim Treading Water",
+   "duration": 3.0,
+   "loop": true,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Swimming",
+   "duration": 4.533333333333333,
+   "loop": true,
+   "request": 20013
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Wakeup",
+   "duration": 3.8333333333333335,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3007,
+   "name": "Valheim Bow Aim Recoil",
+   "duration": 0.6,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3008,
+   "name": "Valheim Bow Aim Idle 01",
+   "duration": 3.7666666666666666,
+   "loop": true,
+   "request": 20016
+  },
+  {
+   "id": 3009,
+   "name": "Valheim stagger2",
+   "duration": 1.4666666666666666,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3010,
+   "name": "Valheim Sleeping",
+   "duration": 0.3333333333333333,
+   "loop": true,
+   "request": 20017
+  },
+  {
+   "id": 3011,
+   "name": "Valheim Laying Sleeping",
+   "duration": 1.7,
+   "loop": true,
+   "request": 20018
+  },
+  {
+   "id": 3012,
+   "name": "Valheim Loco Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3013,
+   "name": "Valheim Loco Run",
+   "duration": 0.5,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3014,
+   "name": "Valheim Bow Aim Idle 01 + Bow Aim Recoil",
+   "duration": 1.5,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3015,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

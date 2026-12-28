@@ -1,0 +1,7 @@
+{
+  "comment": "Native NPC enchant points 300/301 placed on the torch head: source right-weapon dummies 20 and 10 (bone 40).",
+  "copies": {
+    "300": 20,
+    "301": 10
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ds1.undead_soldier",
+  "display_name": "Undead Soldier",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2550",
+    "npc_param": 25500000,
+    "think_param": 25500000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Undead Soldier",
+  "test_arena": {
+    "spawn_distance_m": 4.0
+  },
+  "source": {
+    "chr": "c2550",
+    "npc_param": 255000,
+    "think_param": 255000,
+    "battle_goal": 255000,
+    "behavior_variation": 25500
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "PLAYABLE spear variant: source ground bands/combo and visible weapon/shield; runtime damage, natural sword kill, death/reset/despawn. Guard, berserk, interrupts, reactions and audio remain incomplete. Native parry, paired riposte with lethal reaction, and nonlethal backstab with recovery verified in gameplay.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "behavior_donor": "c4350",
+    "native_states": "native_states.json"
+  },
+  "spawnable": true
+}

@@ -1,0 +1,67 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Valheim Idle",
+   "duration": 3.3333333333333335,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Valheim walk",
+   "duration": 2.5,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 3002,
+   "name": "Valheim New Jump",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3003,
+   "name": "Valheim fart",
+   "duration": 1.3333333333333333,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3004,
+   "name": "Valheim attack",
+   "duration": 1.1666666666666667,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3005,
+   "name": "Valheim Wakeup",
+   "duration": 2.933333333333333,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3006,
+   "name": "Valheim Loco Walk",
+   "duration": 0.5,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3007,
+   "name": "Valheim Loco Run",
+   "duration": 0.26666666666666666,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3008,
+   "name": "Valheim Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

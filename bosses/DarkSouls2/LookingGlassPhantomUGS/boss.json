@@ -1,0 +1,52 @@
+{
+  "id": "ds2.lookingglassphantomugs",
+  "display_name": "Looking Glass Phantom (ultra greatsword)",
+  "source_game": "Dark Souls II",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6419",
+    "npc_param": 66419000,
+    "think_param": 66419000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Looking Glass Phantom (ultra greatsword)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c7300",
+    "enemy_param": 730000,
+    "behaviour": 730000,
+    "evidence": "EnemyParam 730000 (hp 1090): phantoms the Looking Glass Knight summons from his mirror (m20_21 generator 73000000)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "human",
+    "hp": 613,
+    "source_hp": 1090,
+    "poise": 64,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": [
+      "source effects: this character's clips and bullets name no DS2 effect",
+      "EzState AI weights read from the character's own battle loop: 2 distance band(s), 2 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "8 attack(s) are not in the source EzState table and were given weight 1: 90002, 90005, 90006, 90007, 90008, 90009, 90011, 90012",
+      "EzState: band 8.0-999.0 m: 4 roll range(s) repeat one above them in machine 2147483605 state 4 and never fire",
+      "EzState: band 8.0-999.0 m: 1 roll range(s) are a second table behind tests [5050]: not read, the first table is used",
+      "EzState: band 0.0-4.0 m: 4 roll range(s) repeat one above them in machine 2147483605 state 4 and never fire",
+      "EzState: band 0.0-4.0 m: 1 roll range(s) are a second table behind tests [5050]: not read, the first table is used",
+      "EzState: unresolved game-state tests gating some branches: [7004, 7006] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 185 clips (clean-room NSA decoder); 10 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending.",
+  "owner_fixes": [
+    "2026-12-13 display name was swapped ('Looking Glass Phantom (halberd)'); model c6419 is DS2 c7300 ultra greatsword"
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "id": "ds1.undead_assassin",
+  "source_chr": "c2520",
+  "source_mode": "both",
+  "source_parry_windows": [
+    {
+      "animation": 3000,
+      "windows": [
+        [
+          0.53333336,
+          0.56666666
+        ]
+      ],
+      "associated_judges": [
+        100
+      ]
+    },
+    {
+      "animation": 3001,
+      "windows": [
+        [
+          0.46666667,
+          0.5
+        ]
+      ],
+      "associated_judges": [
+        110
+      ]
+    },
+    {
+      "animation": 3002,
+      "windows": [
+        [
+          0.43333334,
+          0.46666667
+        ]
+      ],
+      "associated_judges": [
+        120
+      ]
+    },
+    {
+      "animation": 3003,
+      "windows": [
+        [
+          0.8333333,
+          0.8666667
+        ]
+      ],
+      "associated_judges": [
+        130
+      ]
+    },
+    {
+      "animation": 3004,
+      "windows": [
+        [
+          0.7,
+          0.73333335
+        ]
+      ],
+      "associated_judges": [
+        140
+      ]
+    },
+    {
+      "animation": 3005,
+      "windows": [
+        [
+          0.6,
+          0.6333333
+        ]
+      ],
+      "associated_judges": [
+        150
+      ]
+    }
+  ],
+  "source_receiver_throws": [
+    {
+      "id": 12520,
+      "AtkChrId": 0,
+      "DefChrId": 2520,
+      "Dist": 1.5,
+      "DiffAngMin": 0.0,
+      "DiffAngMax": 60.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 90.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3400,
+      "defAnimId": 2500,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 230,
+      "defSorbDmyId": 0,
+      "throwType": 0,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 22520,
+      "AtkChrId": 0,
+      "DefChrId": 2520,
+      "Dist": 1.5,
+      "DiffAngMin": 90.0,
+      "DiffAngMax": 180.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 60.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3201,
+      "defAnimId": 2510,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 231,
+      "defSorbDmyId": 0,
+      "throwType": 8,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 112520,
+      "AtkChrId": 0,
+      "DefChrId": 2520,
+      "Dist": 1.5,
+      "DiffAngMin": 0.0,
+      "DiffAngMax": 60.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 90.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3402,
+      "defAnimId": 2500,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 230,
+      "defSorbDmyId": 0,
+      "throwType": 11,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    },
+    {
+      "id": 122520,
+      "AtkChrId": 0,
+      "DefChrId": 2520,
+      "Dist": 1.5,
+      "DiffAngMin": 90.0,
+      "DiffAngMax": 180.0,
+      "upperYRange": 0.5,
+      "lowerYRange": 0.6499999761581421,
+      "diffAngMyToDef": 60.0,
+      "throwTypeId": 0,
+      "atkAnimId": 3203,
+      "defAnimId": 2510,
+      "escHp": 0,
+      "selfEscCycleTime": 0,
+      "sphereCastRadiusRateTop": 80,
+      "sphereCastRadiusRateLow": 80,
+      "PadType": 1,
+      "AtkEnableState": 1,
+      "atkSorbDmyId": 231,
+      "defSorbDmyId": 0,
+      "throwType": 12,
+      "selfEscCycleCnt": 0,
+      "dmyHasChrDirType": 0,
+      "isTurnAtker": 1,
+      "isSkipWepCate": 0,
+      "isSkipSphereCast": 0,
+      "pad0": 0
+    }
+  ],
+  "runtime_status": "PAIRED_CRITICALS_VERIFIED",
+  "limitations": "Native critical gameplay observations recorded below. Other weapon families and detailed visual alignment remain to audit; whole-character polish is not certified.",
+  "runtime_verified": true,
+  "configured_enabled": true,
+  "critical_build_status": "BUILT",
+  "critical_build_workspace": "extracted\\build\\c2520-20261005-085132-310999",
+  "riposte_verified": true,
+  "parry_reaction_verified": true,
+  "backstab_verified": true,
+  "runtime_observations": {
+    "parry": {
+      "damage": 181,
+      "natural_idle_recovery": false,
+      "lethal_reaction": true,
+      "corpse_reaction": true,
+      "evidence": "logs/assassin_native_parry.json"
+    },
+    "backstab": {
+      "damage": 181,
+      "natural_idle_recovery": false,
+      "lethal_reaction": true,
+      "corpse_reaction": true,
+      "evidence": "logs/assassin_native_backstab.json"
+    }
+  },
+  "runtime_evidence": [
+    "logs/assassin_native_parry.json",
+    "logs/assassin_native_backstab.json"
+  ]
+}

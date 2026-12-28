@@ -1,0 +1,752 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 5,
+    "base_acceleration": 20,
+    "moving_fraction": 0.344,
+    "speed_median": 4.804,
+    "speed_p90": 5.003,
+    "speed_max": 5.006,
+    "speed_mean_moving": 4.057,
+    "locomotion_speed_mean": 4.196,
+    "locomotion_seconds": 15.47,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 69.654,
+    "turn_rate_max_deg_s": 124.283,
+    "model_vs_body_horizontal_max": 0.107,
+    "model_above_foot_median": -0.135,
+    "lockon_vs_body_horizontal_median": 3.12,
+    "locomotion_clips": [
+     "TitanArmature|Idle, AdditiveLoop",
+     "TitanArmature|AimPitch",
+     "TitanArmature|AimYaw",
+     "TitanArmature|Crouch",
+     "TitanArmature|WalkForward",
+     "TitanArmature|WalkRight"
+    ],
+    "walkSpeed_param_median": 5.0,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "TitanArmature|RetractFist",
+     "TitanArmature|Spawn"
+    ],
+    "recorded_seconds": 47.97,
+    "capsule": {
+     "capsuleRadius": 2.53,
+     "capsuleHeight": 9.45,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 2.638,
+    "distance_min": 0.014,
+    "height_above_target_median": 5.443
+   },
+   "ai_timeline": [
+    {
+     "t": 0.5,
+     "driver": "",
+     "dist": 40.46
+    }
+   ],
+   "damage_events_to_player": 4
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 5,
+    "base_acceleration": 20,
+    "moving_fraction": 0.32,
+    "speed_median": 4.997,
+    "speed_p90": 5.003,
+    "speed_max": 5.007,
+    "speed_mean_moving": 4.643,
+    "locomotion_speed_mean": 4.833,
+    "locomotion_seconds": 11.86,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 53.78,
+    "turn_rate_max_deg_s": 124.677,
+    "model_vs_body_horizontal_max": 0.136,
+    "model_above_foot_median": -0.135,
+    "lockon_vs_body_horizontal_median": 0.437,
+    "locomotion_clips": [
+     "TitanArmature|Idle, AdditiveLoop",
+     "TitanArmature|AimPitch",
+     "TitanArmature|AimYaw",
+     "TitanArmature|Crouch",
+     "TitanArmature|WalkForward",
+     "TitanArmature|WalkLeft"
+    ],
+    "walkSpeed_param_median": 5.0,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "TitanArmature|RetractFist",
+     "TitanArmature|Spawn"
+    ],
+    "recorded_seconds": 39.98,
+    "capsule": {
+     "capsuleRadius": 2.53,
+     "capsuleHeight": 9.45,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 17.526,
+    "distance_min": 2.329,
+    "height_above_target_median": 3.688
+   },
+   "ai_timeline": [
+    {
+     "t": 0.52,
+     "driver": "",
+     "dist": 40.45
+    }
+   ],
+   "damage_events_to_player": 2
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 5,
+    "base_acceleration": 20,
+    "moving_fraction": 0.313,
+    "speed_median": 5.0,
+    "speed_p90": 5.003,
+    "speed_max": 5.007,
+    "speed_mean_moving": 4.616,
+    "locomotion_speed_mean": 4.795,
+    "locomotion_seconds": 11.62,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 35.771,
+    "turn_rate_max_deg_s": 108.145,
+    "model_vs_body_horizontal_max": 0.139,
+    "model_above_foot_median": -0.135,
+    "lockon_vs_body_horizontal_median": 3.382,
+    "locomotion_clips": [
+     "TitanArmature|Idle, AdditiveLoop",
+     "TitanArmature|AimPitch",
+     "TitanArmature|AimYaw",
+     "TitanArmature|Crouch",
+     "TitanArmature|WalkForward",
+     "TitanArmature|WalkRight"
+    ],
+    "walkSpeed_param_median": 5.0,
+    "base_layer_speed_median": 1.0,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "TitanArmature|RetractFist",
+     "TitanArmature|Spawn"
+    ],
+    "recorded_seconds": 39.99,
+    "capsule": {
+     "capsuleRadius": 2.53,
+     "capsuleHeight": 9.45,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 31.424,
+    "distance_min": 4.333,
+    "height_above_target_median": 3.983
+   },
+   "ai_timeline": [
+    {
+     "t": 0.75,
+     "driver": "",
+     "dist": 40.45
+    }
+   ],
+   "damage_events_to_player": 2
+  }
+ },
+ "body": "TitanBody",
+ "master": "TitanMaster",
+ "ai_drivers": [
+  {
+   "name": "",
+   "skillSlot": "Special",
+   "minDistance": 20,
+   "maxDistance": 80,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "RechargeRocks",
+   "skillSlot": "Utility",
+   "minDistance": 0,
+   "maxDistance": 90,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 200,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtCurrentEnemy",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Utility",
+   "skill": "RechargeRocks",
+   "state": "EntityStates.TitanMonster.RechargeRocks",
+   "machine": "Body",
+   "recharge": 40,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Fist",
+   "state": "EntityStates.TitanMonster.FireFist",
+   "machine": "Body",
+   "recharge": 10,
+   "maxStock": 1
+  },
+  {
+   "slot": "Special",
+   "skill": "Laser",
+   "state": "EntityStates.TitanMonster.ChargeMegaLaser",
+   "machine": "Weapon",
+   "recharge": 20,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 90,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlTitan"
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/hip/thigh.l/calf.l/HurtBox",
+   "bullseye": false,
+   "local": [
+    -1.0447,
+    -10.8356,
+    1.8276
+   ],
+   "scale": [
+    1.9446,
+    2.5086,
+    1.7961
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/hip/thigh.l/HurtBox",
+   "bullseye": false,
+   "local": [
+    1.3167,
+    -10.5312,
+    3.1306
+   ],
+   "scale": [
+    1.9446,
+    3.8817,
+    1.7961
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/hip/thigh.r/calf.r/HurtBox",
+   "bullseye": false,
+   "local": [
+    3.3283,
+    -11.4146,
+    -0.8157
+   ],
+   "scale": [
+    2.3082,
+    2.9836,
+    1.7961
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (1)",
+   "path": "TitanArmature/ROOT/base/hip/thigh.r/HurtBox (1)",
+   "bullseye": false,
+   "local": [
+    4.0908,
+    -12.3017,
+    -0.2413
+   ],
+   "scale": [
+    1.9446,
+    3.8817,
+    1.7961
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (1)",
+   "path": "TitanArmature/ROOT/base/stomach/chest/Head/HurtBox (1)",
+   "bullseye": false,
+   "local": [
+    8.5927,
+    -14.4362,
+    4.5186
+   ],
+   "scale": [
+    4.2899,
+    1.8332,
+    2.0411
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (3)",
+   "path": "TitanArmature/ROOT/base/stomach/chest/upper_arm.l/lower_arm.l/HurtBox (3)",
+   "bullseye": false,
+   "local": [
+    4.0675,
+    -20.5699,
+    8.3213
+   ],
+   "scale": [
+    6.9544,
+    2.2489,
+    2.9911
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (2)",
+   "path": "TitanArmature/ROOT/base/stomach/chest/upper_arm.l/HurtBox (2)",
+   "bullseye": false,
+   "local": [
+    6.6874,
+    -14.0346,
+    7.7023
+   ],
+   "scale": [
+    8.6837,
+    2.2489,
+    2.9911
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/stomach/chest/upper_arm.r/lower_arm.r/HurtBox",
+   "bullseye": false,
+   "local": [
+    9.7467,
+    -21.18,
+    -0.6552
+   ],
+   "scale": [
+    2.709,
+    5.2103,
+    2.3602
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (3)",
+   "path": "TitanArmature/ROOT/base/stomach/chest/upper_arm.r/HurtBox (3)",
+   "bullseye": false,
+   "local": [
+    9.6109,
+    -15.7126,
+    0.1107
+   ],
+   "scale": [
+    6.9544,
+    2.2489,
+    2.9911
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/stomach/chest/HurtBox",
+   "bullseye": false,
+   "local": [
+    10.6179,
+    -11.6337,
+    5.4181
+   ],
+   "scale": [
+    2.4344,
+    2.7461,
+    2.0411
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/stomach/chest/HurtBox",
+   "bullseye": true,
+   "local": [
+    7.6755,
+    -10.0104,
+    4.1001
+   ],
+   "scale": [
+    4.1489,
+    4.7056,
+    3.4141
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox (1)",
+   "path": "TitanArmature/ROOT/base/stomach/HurtBox (1)",
+   "bullseye": false,
+   "local": [
+    6.1191,
+    -9.5049,
+    3.5149
+   ],
+   "scale": [
+    1.9149,
+    2.7758,
+    2.0485
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "HurtBox",
+   "path": "TitanArmature/ROOT/base/HurtBox",
+   "bullseye": false,
+   "local": [
+    4.0574,
+    -9.7232,
+    2.3003
+   ],
+   "scale": [
+    2.093,
+    4.7427,
+    2.5532
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "HurtBox",
+ "states": {
+  "Body/FireFist": {
+   "state": "EntityStates.TitanMonster.FireFist",
+   "count": 4,
+   "duration_median": 6.249,
+   "events": {
+    "anim:Body,PrepFist,PrepFist.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "sound:Play_titanboss_m2_charge": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "attach:GolemClapCharge_000": {
+     "t_median": 0.017,
+     "per_run": 0.25
+    },
+    "projectile:TitanPreFistProjectile": {
+     "t_median": 0.483,
+     "per_run": 1.0
+    },
+    "anim:Body,700785000": {
+     "t_median": 2.0,
+     "per_run": 1.0
+    },
+    "blast:r7": {
+     "t_median": 2.0,
+     "per_run": 1.0
+    },
+    "anim:Body,ExitFist,ExitFist.playbackRate": {
+     "t_median": 3.216,
+     "per_run": 1.0
+    },
+    "sound:Play_titanboss_idle": {
+     "t_median": 3.668,
+     "per_run": 1.25
+    },
+    "damage_to_player": {
+     "t_median": 2.0,
+     "per_run": 0.75
+    }
+   },
+   "facing_error_entry_median_deg": 11.568,
+   "facing_error_during_p90_deg": 148.594,
+   "aim_error_during_median_deg": 0.004,
+   "fields": {
+    "chargeEffectPrefab": "GolemClapCharge",
+    "fistEffectPrefab": "TitanFistEffect",
+    "fireEffectPrefab": "ExplosionGolemClap",
+    "fistProjectilePrefab": "TitanPreFistProjectile",
+    "aimAnimator": "mdlTitan",
+    "chargeEffect": "GolemClapCharge_000",
+    "fistTransform": "RightFist",
+    "stopwatch": 0,
+    "_emh_chargeEffect": "GolemClapCharge_000",
+    "subState": "Prep",
+    "attackSpeedStat": 1,
+    "damageStat": 40,
+    "critStat": 0,
+    "moveSpeedStat": 5
+   },
+   "displacement_median": 0.48,
+   "displacement_dir_vs_facing_median_deg": 1.726,
+   "turn_during_median_deg": 57.712,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "TitanArmature|Spawn"
+     ],
+     [
+      0.133,
+      "TitanArmature|PrepFist"
+     ],
+     [
+      2.016,
+      "TitanArmature|FireFist"
+     ],
+     [
+      3.516,
+      "TitanArmature|RetractFist"
+     ]
+    ]
+   },
+   "first_hit": 0.483
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "TitanPreFistProjectile": {
+   "count": 4,
+   "speed_median": 0.0,
+   "lifetime_median": 1.5,
+   "ghost": "TitanPreFistGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileDamage",
+    "TeamFilter",
+    "ProjectileImpactExplosion",
+    "AkGameObj",
+    "AkEvent"
+   ]
+  }
+ },
+ "effects": {},
+ "attached_effects": {
+  "GolemClapCharge_000": 1,
+  "GolemClapCharge_001": 1,
+  "GolemClapCharge_002": 1
+ }
+}

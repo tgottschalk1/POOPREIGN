@@ -1,0 +1,116 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Kinoko227000 lines36-41,67-75: 30% single,60% double,10% triple punch. Source postaction 70% no action/10% leave/20% wait is deferred; no invented side-stepping. Post-action times 0 -> 3 s placeholder (check the source SidewayMove/LeaveTarget).",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 0.2,
+      "max": 2.5,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 10,
+          "clips": [
+            3001,
+            10000
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.5,
+      "max": 2.5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "10000": {
+      "min": 0.2,
+      "max": 2.5,
+      "combo_require_range": false,
+      "animation": 3000,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 1.0,
+      "max": 3.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8,
+      "weights": {
+        "3000": 70,
+        "3002": 30
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 60,
+        "3002": 40
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "10000": 0,
+    "3002": 0
+  },
+  "reposition": {
+    "step_back": 201,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 3.0,
+    "leave_time": 3.0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2004,
+    2005,
+    2006,
+    2007
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 2.5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 3.2
+    }
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

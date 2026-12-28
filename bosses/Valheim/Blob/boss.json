@@ -1,0 +1,43 @@
+{
+  "id": "valheim.blob",
+  "display_name": "Blob",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8616",
+    "npc_param": 68616000,
+    "think_param": 68616000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Blob",
+  "test_arena": {
+    "spawn_distance_m": 8.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Blob/Blob.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 175,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 270
+      }
+    ]
+  },
+  "notes": "Valheim Blob: the game's own model, textures and clips (9, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

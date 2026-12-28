@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/viking/stage.py",
+ "origin": "Valheim",
+ "runner": "native",
+ "key": "mc_vh_stagbreaker",
+ "weapon": {
+  "id": 92900000,
+  "icon": 29200,
+  "trigger": 66990790,
+  "award_event": 9990790,
+  "leaf": 460000239,
+  "model": 9191,
+  "name": "Stagbreaker",
+  "caption": "A heavy log of a hammer, bound with antlers.\nEvery blow is one slow slam that hits all around the point of impact.\nSkill: Ground Slam. Leap up and bring the whole weight down on everything around you.",
+  "tier": 0
+ }
+}

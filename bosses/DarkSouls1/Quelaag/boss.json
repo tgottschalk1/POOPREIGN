@@ -1,0 +1,55 @@
+{
+  "id": "ds1.quelaag",
+  "display_name": "Chaos Witch Quelaag",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9525",
+    "npc_param": 95250000,
+    "think_param": 95250000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Chaos Witch Quelaag",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5280",
+    "npc_param": 528000,
+    "think_param": 528000,
+    "battle_goal": 528000,
+    "behavior_variation": 52800
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9525-20261116-102912-403279",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Quelaag: original model/rig/clips and FMOD cues, source battle528000 selection (sword combo 3000-3002, lava spits 3003-3005 with lava pools, fire spray 3006, leg stabs, eruption 3010, leap 3012, 3013), source projectile physics/damage with native magma/fire visuals. Lava status (burn) and the Chaos Witch's arena-specific behaviour are not implemented; original FXR1 visuals missing.",
+  "import": {
+    "lossless_skin_indices": true,
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 6.5,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Blighttown / Quelaag's Domain; first Bell of Awakening boss, mid early game",
+    "basis": "Primary DSR map m14_00_00_00 and source NPC528000 / goal528000 in extracted/ds1_expansion/source/c5280. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true
+}

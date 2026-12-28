@@ -1,0 +1,29 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Ornstein",
+  "npc_id": 52700000,
+  "think_id": 52700000,
+  "donor_think": 46000000,
+  "behavior_variation": 52700,
+  "atk_base": 5270000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 782,
+  "poise": 90.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "52700": {
+      "id": 95270000,
+      "donor_bullet": 10690050,
+      "attack_id": 95270000,
+      "donor_attack": 4600350
+    },
+    "52701": {
+      "id": 95270100,
+      "donor_bullet": 10690000,
+      "attack_id": 95270100,
+      "donor_attack": 4600350
+    }
+  }
+}

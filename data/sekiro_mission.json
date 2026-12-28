@@ -1,0 +1,419 @@
+{
+  "status": "ACTIVE",
+  "authorized_characters": [
+    "sekiro.chained_ogre",
+    "sekiro.gyoubu",
+    "sekiro.genichiro",
+    "sekiro.guardian_ape",
+    "sekiro.headless_ape_duo",
+    "sekiro.corrupted_monk",
+    "sekiro.owl_father",
+    "sekiro.demon_of_hatred",
+    "sekiro.isshin_sword_saint",
+    "sekiro.blazing_bull",
+    "sekiro.shichimen_warrior",
+    "sekiro.long_arm_centipede_giraffe",
+    "sekiro.mist_noble",
+    "sekiro.ashina_sword_soldier",
+    "sekiro.ashina_gunner",
+    "sekiro.taro_bell",
+    "sekiro.taro_hammer",
+    "sekiro.senpou_rat"
+  ],
+  "ds1_status": "FROZEN_BY_USER",
+  "current_task": "All 18 roster entries implemented and installed (IMPLEMENTED_PENDING_USER_TEST); next: user gameplay pass and tuning. See SEKIRO_ROSTER_PROGRESS.md",
+  "character": {
+    "id": "sekiro.chained_ogre",
+    "model": "c5020",
+    "status": "IMPLEMENTED_PENDING_USER_TEST",
+    "gameplay_verified": [
+      "original model/textures/skeleton render",
+      "original idle 0",
+      "original attack animation 3000",
+      "released group100 idle/movement and repeated attack selection",
+      "source punch99 and dropkick136 actual player damage",
+      "reset/despawn/respawn",
+      "original audio72 samples loaded (not listening-certified)",
+      "first source paired grab100004100/player70980, actual185damage, recovery and resumed AI (logs/ogre_pair_owner_capable.json)",
+      "second paired grab100004110/player70990, repeated185damage/recovery: logs/ogre_pair_second_signed_angle.json",
+      "real solo expedition lethal second grab70990\u219270991\u219270992, HP220to35to0, original ownerkill100004111 and playerrespawn: logs/ogre_pair_solo_lethal.json",
+      "Repeated original8300 posture recovery and resumed combat, including same actor twice",
+      "Natural real-weapon Ogre death100010000 to dead100010001 in sparring08:53:54 (native playerdeath protected)",
+      "First-family lethal HP35to0 and ownerkill100004101 followed by playerrespawn220 at12:24; receiver death timeline needs repeat after probe layer fallback correction",
+      "Corrected probe confirms first lethal grab70980 to70981 to70982, HP220 to35 to0, owner100004101, respawn220 and normal player0 with original cloth/physics: logs/ogre_cloth_solo_firstgrab510_lethal.json"
+    ],
+    "converted_clips": 157,
+    "requestable_clips": 39,
+    "package_report": "extracted/sekiro/build/grabs-c5020-20261006-083301/build_report.json",
+    "remaining": [
+      "Grab interruption/release adaptation and combined second-family regression",
+      "stagger/recovery and complete repeated fights",
+      "natural death and collision fidelity",
+      "source physics/cloth lifecycle and simulation fidelity",
+      "audio unresolved loops/dynamic events and listening verification",
+      "source VFX",
+      "advanced material fidelity",
+      "multiplayer verification"
+    ],
+    "limitations": [
+      "Full repeated fights and original-physics death/grab regression tests pending",
+      "Navigation around obstacles and advanced material fidelity pending",
+      "Original cloth reconstructed on native types; native binding adaptations and full lifecycle regression pending"
+    ],
+    "vfx": {
+      "status": "INSTALLED_PENDING_GAMEPLAY",
+      "stage": "extracted/sekiro/build/vfx-c5020-20261006-121012",
+      "backup": "backups/sekiro_vfx/20261006-121100",
+      "effects": 12,
+      "textures": 27,
+      "events": 99,
+      "limitations": [
+        "FX sounds not routed",
+        "16 non-released events unmapped",
+        "Floor event112 pending"
+      ],
+      "runtime_evidence": [
+        "logs/me3_ogre_vfx_error.txt: original bundle loaded",
+        "logs/ogre_vfx_death.png: source death effect particles at2.93seconds",
+        "logs/bosslab.log12:15: full AI playerdamage/posture/death/reset remain stable"
+      ]
+    },
+    "physics": {
+      "status": "DAMAGE_TESTED_LIFECYCLE_PENDING",
+      "stage": "extracted/sekiro/build/physics-c5020-20261006-123652",
+      "capsules": 20,
+      "joints": 19,
+      "source_mappers": 2,
+      "limitations": [
+        "Native joint/motion settings adaptation"
+      ],
+      "source_effective_masses_preserved": true,
+      "evidence": "logs/ogre_source_mass_damage.json",
+      "evidence_first_lethal_grab": "logs/ogre_cloth_solo_firstgrab510_lethal.json"
+    },
+    "backstab": {
+      "status": "DISABLED_GIANT_RULE",
+      "stage": "extracted/sekiro/build/backstab-c5020-20261006-132418",
+      "source_receiver": 15020001,
+      "native_receiver": 11502000,
+      "source_poses": [
+        100012000,
+        100012001
+      ],
+      "observed_receiver_animations": [
+        11050,
+        11051
+      ],
+      "evidence": [
+        "logs/ogre_backstab_real1.json",
+        "logs/ogre_cloth_backstab_ai_full.json",
+        "logs/ogre_backstab_alias_nonlethal.json"
+      ],
+      "damage": 301,
+      "limitations": [
+        "Actual runtime TAE aliases11050/11051 corrected after initial lethal attempt",
+        "Lethal receiver11051 still pending repeat"
+      ],
+      "damage_observed": [
+        301,
+        316
+      ]
+    },
+    "cloth": {
+      "status": "RENDER_ATTACK_DESPAWN_RESPAWN_TESTED_FIDELITY_PENDING",
+      "stage": "extracted/sekiro/build/cloth-c5020-20261006-130650",
+      "systems": [
+        "hair",
+        "kimono",
+        "chain",
+        "rope"
+      ],
+      "source_objects_verified": 23668,
+      "source_values_verified": 144710,
+      "evidence": [
+        "logs/ogre_cloth_first_spawn.png",
+        "logs/ogre_cloth_attack1.png",
+        "logs/ogre_cloth_training.png"
+      ],
+      "limitations": [
+        "Native rendered-buffer layout and static constraint IDs adapted",
+        "Simulation fidelity and lethal lifecycle regression remain pending"
+      ]
+    },
+    "stance_critical": {
+      "status": "INSTALLED_PENDING_GAMEPLAY",
+      "rows": [
+        14502000,
+        17502000
+      ],
+      "receiver": [
+        11050,
+        11051
+      ],
+      "protocol": "Troll 8700 events on 100008300 (time scale 0.559)",
+      "tool": "tools/convert/ogre_stance_critical.py",
+      "amendment": "bosses/Sekiro/ChainedOgre/regulation_amendments.json"
+    }
+  },
+  "source_combat_audit": {
+    "npc_rows": 12,
+    "think_rows": 7,
+    "attack_rows": 20,
+    "behavior_rows": 28,
+    "timed_bindings": 41,
+    "missing_references": 0,
+    "battle_goal": 502000,
+    "ai_archive": "/script/m11_00_00_00.luabnd.dcx",
+    "lua_version": "5.0",
+    "report": "extracted/sekiro/c5020/combat/audit.json"
+  },
+  "assignment": "Complete Chained Ogre first, then all explicitly requested Sekiro entries",
+  "gate_1": {
+    "status": "IMPLEMENTATION_COMPLETE_PENDING_USER_TEST",
+    "character": "sekiro.chained_ogre",
+    "required": [
+      "original assets and correct scale",
+      "original animations and locomotion",
+      "attacks/hitboxes/damage",
+      "distinctive paired grabs",
+      "targeting/pursuit/attack selection",
+      "stagger/reaction/recovery",
+      "death/despawn/respawn",
+      "sounds",
+      "VFX",
+      "collision",
+      "multiple complete fights",
+      "multiplayer compatibility where applicable"
+    ],
+    "evidence": [
+      "logs/ogre_pair_owner_capable.json: both original motions, HP860to675, normal recovery/resumed targeting",
+      "logs/ogre_pair_solo_lethal.json: actual lethal throw/death/deadpose/respawn; sparring1HP issue isolated to test context"
+    ]
+  },
+  "gate_2": {
+    "status": "IMPLEMENTED_PENDING_USER_TEST",
+    "roster": [
+      "Gyoubu Masataka Oniwa",
+      "Genichiro Ashina",
+      "Guardian Ape (complete two phases)",
+      "Headless Ape Duo (two enemies)",
+      "Corrupted Monk",
+      "Owl (Father)",
+      "Demon of Hatred",
+      "Isshin, the Sword Saint",
+      "Blazing Bull",
+      "Shichimen Warrior",
+      "Long-arm Centipede Giraffe",
+      "Mist Noble",
+      "Basic Ashina sword soldier",
+      "Basic Ashina gunner",
+      "Taro Troop (Bell)",
+      "Taro Troop (Hammer/Mallet)",
+      "Senpou Temple Rat assassin"
+    ],
+    "implemented": [
+      "sekiro.gyoubu",
+      "sekiro.genichiro",
+      "sekiro.guardian_ape",
+      "sekiro.headless_ape",
+      "sekiro.corrupted_monk",
+      "sekiro.owl_father",
+      "sekiro.demon_of_hatred",
+      "sekiro.isshin_sword_saint",
+      "sekiro.blazing_bull",
+      "sekiro.shichimen_warrior",
+      "sekiro.long_arm_centipede_giraffe",
+      "sekiro.mist_noble",
+      "sekiro.ashina_sword_soldier",
+      "sekiro.ashina_gunner",
+      "sekiro.taro_bell",
+      "sekiro.taro_hammer",
+      "sekiro.senpou_rat"
+    ],
+    "checklist": [
+      {
+        "character": "Gyoubu Masataka Oniwa",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.gyoubu"
+      },
+      {
+        "character": "Genichiro Ashina",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.genichiro"
+      },
+      {
+        "character": "Guardian Ape (complete two phases)",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.guardian_ape"
+      },
+      {
+        "character": "Headless Ape Duo (two enemies)",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.headless_ape"
+      },
+      {
+        "character": "Corrupted Monk",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.corrupted_monk"
+      },
+      {
+        "character": "Owl (Father)",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.owl_father"
+      },
+      {
+        "character": "Demon of Hatred",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.demon_of_hatred"
+      },
+      {
+        "character": "Isshin, the Sword Saint",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.isshin_sword_saint"
+      },
+      {
+        "character": "Blazing Bull",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.blazing_bull"
+      },
+      {
+        "character": "Shichimen Warrior",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.shichimen_warrior"
+      },
+      {
+        "character": "Long-arm Centipede Giraffe",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.long_arm_centipede_giraffe"
+      },
+      {
+        "character": "Mist Noble",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.mist_noble"
+      },
+      {
+        "character": "Basic Ashina sword soldier",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.ashina_sword_soldier"
+      },
+      {
+        "character": "Basic Ashina gunner",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.ashina_gunner"
+      },
+      {
+        "character": "Taro Troop (Bell)",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.taro_bell"
+      },
+      {
+        "character": "Taro Troop (Hammer/Mallet)",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.taro_hammer"
+      },
+      {
+        "character": "Senpou Temple Rat assassin",
+        "status": "IMPLEMENTED_PENDING_USER_TEST",
+        "id": "sekiro.senpou_rat"
+      }
+    ]
+  },
+  "scope": "FINAL_18_ONLY_OGRE_FIRST",
+  "checklist": [
+    {
+      "character": "Chained Ogre",
+      "status": "IMPLEMENTED_PENDING_USER_TEST"
+    },
+    {
+      "character": "Gyoubu Masataka Oniwa",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.gyoubu"
+    },
+    {
+      "character": "Genichiro Ashina",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.genichiro"
+    },
+    {
+      "character": "Guardian Ape (complete two phases)",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.guardian_ape"
+    },
+    {
+      "character": "Headless Ape Duo (two enemies)",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.headless_ape"
+    },
+    {
+      "character": "Corrupted Monk",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.corrupted_monk"
+    },
+    {
+      "character": "Owl (Father)",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.owl_father"
+    },
+    {
+      "character": "Demon of Hatred",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.demon_of_hatred"
+    },
+    {
+      "character": "Isshin, the Sword Saint",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.isshin_sword_saint"
+    },
+    {
+      "character": "Blazing Bull",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.blazing_bull"
+    },
+    {
+      "character": "Shichimen Warrior",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.shichimen_warrior"
+    },
+    {
+      "character": "Long-arm Centipede Giraffe",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.long_arm_centipede_giraffe"
+    },
+    {
+      "character": "Mist Noble",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.mist_noble"
+    },
+    {
+      "character": "Basic Ashina sword soldier",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.ashina_sword_soldier"
+    },
+    {
+      "character": "Basic Ashina gunner",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.ashina_gunner"
+    },
+    {
+      "character": "Taro Troop (Bell)",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.taro_bell"
+    },
+    {
+      "character": "Taro Troop (Hammer/Mallet)",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.taro_hammer"
+    },
+    {
+      "character": "Senpou Temple Rat assassin",
+      "status": "IMPLEMENTED_PENDING_USER_TEST",
+      "id": "sekiro.senpou_rat"
+    }
+  ],
+  "pipeline": {
+    "roster": "data/sekiro_roster.json",
+    "build": "tools/convert/build_sekiro_roster.py",
+    "progress": "SEKIRO_ROSTER_PROGRESS.md",
+    "melty": "docs/MELTY_RESEARCH.md"
+  }
+}

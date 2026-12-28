@@ -1,0 +1,47 @@
+{
+  "id": "ds1.golden_crystal_golem",
+  "display_name": "Golden Crystal Golem",
+  "source_game": "Dark Souls Remastered",
+  "status": "playable",
+  "spawn": {
+    "model": "c2711",
+    "npc_param": 27110000,
+    "think_param": 27110000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Golden Crystal Golem",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2711",
+    "npc_param": 271100,
+    "think_param": 271100,
+    "battle_goal": 271100,
+    "behavior_variation": 27110,
+    "variant": "amber NPC271100, think271100, battle271100"
+  },
+  "pipeline": {
+    "status": "PLAYABLE"
+  },
+  "notes": "PLAYABLE:35 converted/requestable clips and original shared body textures. Visible amber Golem, incoming104/87, outgoing208-239, natural859->0 sword kill (no F6), death2200, reset/despawn and3000->3001 combo. Native reactions absent with AI active/paused. Rescue NPC behavior, source team/compound spacing/interrupts/audio/VFX incomplete.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json",
+    "texture_sources": [
+      {
+        "tpf": "parts/Common_Body.tpf"
+      }
+    ]
+  },
+  "spawnable": true
+}

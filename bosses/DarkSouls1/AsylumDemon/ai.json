@@ -1,0 +1,237 @@
+{
+  "comment": "DSR 223200 original Activate distance bands 11.5/7/4.2/1.5/0 mapped through acts 1=3007,2=3002,3=3006,5=3000,7=3001,11=3003. Acts2/5/11: 10% single; 90% follow-up. Act2 80% three-hit is approximated by 89% conditional 3011->3012. Rear-only Act4=3008 and map-region/observe/flight states remain unsupported; rear weight excluded and remaining close band renormalized. Source ranges are unchanged; center vs source spacing still needs validation. Source queued combos continue after knockback without a second distance gate. Rear attacks 3008 restored via controller rear selection.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 7.4,
+      "max": 9.6,
+      "combo": 3010,
+      "combo_chance": 90,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 7.0,
+      "max": 8.0,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 5.0,
+      "max": 6.6,
+      "combo": 3011,
+      "combo_chance": 90,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.167
+    },
+    "3003": {
+      "min": 5.6,
+      "max": 6.4,
+      "combo": 3013,
+      "combo_chance": 90,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 1.7,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 1.0,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 0.4,
+      "max": 1.5,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 10.5,
+      "max": 11.9,
+      "aim_tolerance_deg": 5
+    },
+    "3014": {
+      "min": 7.1,
+      "max": 8.0,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 3.6,
+      "max": 9.6,
+      "aim_tolerance_deg": 5,
+      "track_until": 2.567
+    },
+    "3011": {
+      "min": 3.2,
+      "max": 6.6,
+      "combo": 3012,
+      "combo_chance": 89,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.033
+    },
+    "3013": {
+      "min": 3.2,
+      "max": 6.4,
+      "aim_tolerance_deg": 5
+    },
+    "3012": {
+      "min": 3.2,
+      "max": 6.6,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.7
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 3.0,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 11.5,
+      "weights": {
+        "3007": 70,
+        "3002": 5,
+        "3000": 10,
+        "3001": 10,
+        "3003": 5
+      }
+    },
+    {
+      "min_dist": 7,
+      "weights": {
+        "3002": 15,
+        "3000": 35,
+        "3001": 35,
+        "3003": 15
+      }
+    },
+    {
+      "min_dist": 4.2,
+      "weights": {
+        "3002": 45,
+        "3006": 10,
+        "3003": 45
+      }
+    },
+    {
+      "min_dist": 1.5,
+      "weights": {
+        "3002": 20,
+        "3006": 50,
+        "3000": 5,
+        "3001": 5,
+        "3003": 20
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3006": 45,
+        "3003": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 100,
+    "3001": 100,
+    "3002": 100,
+    "3003": 100,
+    "3004": 100,
+    "3005": 100,
+    "3006": 100,
+    "3007": 100,
+    "3014": 100,
+    "3010": 100,
+    "3011": 100,
+    "3013": 100,
+    "3012": 100,
+    "3008": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "death": 2200,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 7.4,
+      "max": 9.6
+    },
+    "3001": {
+      "min": 7.0,
+      "max": 8.0
+    },
+    "3002": {
+      "min": 5.0,
+      "max": 6.6
+    },
+    "3003": {
+      "min": 4.2,
+      "max": 6.4
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 1.7
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 1.0
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 1.5
+    },
+    "3007": {
+      "min": 10.5,
+      "max": 11.9
+    },
+    "3008": {
+      "min": -3.0,
+      "max": 0.0
+    },
+    "3014": {
+      "min": 6.0,
+      "max": 8.0
+    }
+  },
+  "rear_attacks": {
+    "weights": {
+      "3008": 10
+    },
+    "max_dist": 4.0,
+    "chance": 60,
+    "comment": "Source rear attacks (signed/rear ranges); equal weights approximate source rear-only acts. Chosen instead of turning when target is behind (>120deg) and within max_dist."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

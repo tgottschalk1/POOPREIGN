@@ -1,0 +1,55 @@
+{
+  "id": "er.putrescent_knight",
+  "display_name": "Putrescent Knight",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5020",
+  "health_bar_name": "Putrescent Knight",
+  "spawn": {
+    "model": "c8860",
+    "npc_param": 1150200087,
+    "think_param": 1150200000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.putrescent_knight",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 22000800,
+    "model": "c5020",
+    "npc_param": 50200087,
+    "think_param": 50200000
+  },
+  "source_events": [
+    {
+      "event": 22002810,
+      "steps": [
+        {
+          "wait": 1.5
+        },
+        {
+          "animation": 20010
+        },
+        {
+          "wait": 2.5999999046325684
+        },
+        {
+          "add": 20010097
+        }
+      ]
+    }
+  ],
+  "native_ai": true
+}

@@ -1,0 +1,57 @@
+{
+  "id": "ds1.gravelord_nito",
+  "display_name": "Gravelord Nito",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9522",
+    "npc_param": 95220000,
+    "think_param": 95220000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Gravelord Nito",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5220",
+    "npc_param": 522000,
+    "think_param": 522000,
+    "battle_goal": 522000,
+    "behavior_variation": 52200
+  },
+  "pipeline": {
+    "status": "PARTIAL_BASIC_COMBAT_VERIFIED",
+    "model_skin_error_m": 0,
+    "source_bones": 173,
+    "audio_events": 109,
+    "audio_samples": 18,
+    "live_receipt": "extracted/poopreign/nito_basic_live_check.json",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Nito: original model/173-bone rig/animations, six original physical attack actions and original FMOD cues. Ground-sword spell3006, explosion3007, source skeleton encounter and original FXR1 are not implemented; this is not a complete Nito fight and is excluded from native expedition selection. Basic source movement/attack animations, real player damage, death animation and respawn verified in an agent-owned offline session. Original dark FXR1 shroud is missing; this remains an incomplete experimental import.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawn_difficulty": {
+    "rating": 8.5,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Tomb of the Giants; post-Lordvessel Lord Soul boss",
+    "basis": "Primary local DSR map m13_01_00_00 and source NPC522000 / goal522000 in extracted/ds1_expansion/source/c5220. Project source-progression estimate; source spell/encounter adapters still pending.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true
+}

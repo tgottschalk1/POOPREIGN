@@ -1,0 +1,84 @@
+{
+  "comment": "DS1 (DARK SOULS REMASTERED) TAE event -> meaning -> Nightreign TAE event, for tools/NrTool nr-tae. Field layouts from Smithbox's TAE templates (Assets/TAE/TAE.Template.DS1.xml / .NR.xml): every mapped NR event starts with the DS1 fields and appends new ones; nr-tae copies the DS1 bytes and takes the appended bytes (and the event group) from the most common values in a real Nightreign TAE. 'todo' entries are deliberately NOT converted: their parameters point at DS1 data (params, effects, sounds) that does not exist in Nightreign yet. Nothing is invented.",
+  "events": {
+    "0": {
+      "to": 0,
+      "meaning": "jump table: state flags and AI cancel windows",
+      "jump_table_ids": {
+        "7": "Disable Turning",
+        "8": "Invincible",
+        "12": "Death State",
+        "19": "Disable Map / Object Collision",
+        "23": "AI Continuation Attack Flag",
+        "24": "Poise (NR: Super Armor)",
+        "27": "Ignore Gravity",
+        "39": "Disable Character Ragdoll Collision (incl. hurtboxes)",
+        "41": "Vulnerable",
+        "51": "Disable Fall Animation",
+        "67": "Invincible excluding Throw Attacks",
+        "69": "Throw Death Animation Transition",
+        "78": "AI Movement Anim Cancel",
+        "79": "AI Dodge Anim Cancel",
+        "86": "AI Attack Anim Cancel",
+        "5": "Parry Window (source timings preserved; DS1/NR template meanings cross-checked)"
+      },
+      "jump_table_note": "only these ids were checked to mean the same in both templates; any other id is dropped and reported"
+    },
+    "16": {
+      "to": 16,
+      "meaning": "blend (transition into this animation)"
+    },
+    "193": {
+      "to": 193,
+      "meaning": "opacity keyframe (DS1 corpse fade / hidden poses)"
+    },
+    "224": {
+      "to": 224,
+      "meaning": "turn speed"
+    },
+    "1": {
+      "to": 1,
+      "meaning": "attack hitbox: Behavior Judge id -> BehaviorParam 2<variation><judge> -> AtkParam_Npc (the boss's own rows from ds1_params_spec.py; same judge ids as DS1)"
+    },
+    "5": {
+      "todo": "M5",
+      "meaning": "common behaviour (BehaviorParam judge id, not ported)"
+    },
+    "66": {
+      "todo": "M5",
+      "meaning": "SpEffect (DS1 SpEffect ids 31/35 mean something else in NR)"
+    },
+    "96": {
+      "todo": "VFX",
+      "meaning": "one-shot FFX (DS1 FFX ids, DS1 effect format)"
+    },
+    "109": {
+      "todo": "VFX",
+      "meaning": "FFX"
+    },
+    "110": {
+      "todo": "VFX",
+      "meaning": "FFX"
+    },
+    "112": {
+      "todo": "VFX",
+      "meaning": "floor-material FFX (footstep dust)"
+    },
+    "128": {
+      "todo": "audio",
+      "meaning": "sound (DS1 FMOD ids; NR uses Wwise events)"
+    },
+    "129": {
+      "todo": "audio",
+      "meaning": "sound (DS1 FMOD ids; NR uses Wwise events)"
+    },
+    "144": {
+      "todo": "polish",
+      "meaning": "camera rumble (rumble ids not cross-checked)"
+    },
+    "231": {
+      "todo": "M5",
+      "meaning": "EzState request (DS1 ESD)"
+    }
+  }
+}

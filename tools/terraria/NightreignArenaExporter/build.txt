@@ -1,0 +1,5 @@
+displayName = Nightreign Arena Exporter
+author = Nightreign Boss Mashup
+version = 0.1.0
+side = Client
+buildIgnore = bin/*, obj/*, *.csproj

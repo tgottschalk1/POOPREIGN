@@ -1,0 +1,255 @@
+{
+  "id": "hollow_knight.absolute_radiance",
+  "name": "Absolute Radiance",
+  "source_game": "Hollow Knight",
+  "source_scene": "GG_Radiance.unity",
+  "scenery_model": "c8423",
+  "scenery_npc_param": 68423000,
+  "scenery_think_param": 68423000,
+  "half_width": 9.216000000000001,
+  "source_world_scale": 0.45,
+  "native_center_x": 151.7,
+  "platform_offset_x": 120.0,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 509.31,
+  "return_floor_height": 9.31,
+  "jump_scale": 2.6,
+  "spawn_x": 0.549,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 24.388802487536307,
+    "height": 3.8339999999999996,
+    "follow_horizontal": false,
+    "follow_limit": 0,
+    "follow_vertical": true,
+    "vertical_follow_limit": 68.60190521478653
+  },
+  "keyboard_left": 65,
+  "keyboard_right": 68,
+  "keyboard_forward": 87,
+  "keyboard_back": 83,
+  "keyboard_aim_left": 74,
+  "keyboard_aim_right": 76,
+  "notes": "Arena scenery is baked from the named refight scene. A separate arena host and native sky collision bound the 2D play plane. The source dream entrance begins on the opening floor, below the ascent platforms.",
+  "boss_key": "absolute_radiance",
+  "source_floor_y": 20.0,
+  "source_center_x": 58.9,
+  "platforms": [
+    {
+      "source_center_x": 67.2146987915039,
+      "source_top_y": 26.94971650838852,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 60.40469741821289,
+      "source_top_y": 33.2597159743309,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 42.29059600830078,
+      "source_top_y": 35.258670926094055,
+      "source_width": 2.5836055278778076,
+      "source_depth": 2.5330004692077637,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 51.63530349731445,
+      "source_top_y": 36.16971582174301,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 67.77059173583984,
+      "source_top_y": 37.71867108345032,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 47.460594177246094,
+      "source_top_y": 42.27867245674133,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 72.76940155029297,
+      "source_top_y": 43.71867108345032,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 59.67469787597656,
+      "source_top_y": 44.529716432094574,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 63.41469955444336,
+      "source_top_y": 50.359714448451996,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 58.19059371948242,
+      "source_top_y": 56.77867245674133,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 64.24059295654297,
+      "source_top_y": 62.728668332099915,
+      "source_width": 2.5836055278778076,
+      "source_depth": 2.5330004692077637,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 65.68940734863281,
+      "source_top_y": 69.4086697101593,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 59.034698486328125,
+      "source_top_y": 75.82971566915512,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 56.320594787597656,
+      "source_top_y": 83.3086701631546,
+      "source_width": 2.5836055278778076,
+      "source_depth": 2.5330004692077637,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 60.00059509277344,
+      "source_top_y": 87.82866787910461,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 63.24469757080078,
+      "source_top_y": 93.55971902608871,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 58.19059371948242,
+      "source_top_y": 100.02867245674133,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 64.24059295654297,
+      "source_top_y": 105.96866619586945,
+      "source_width": 2.5836055278778076,
+      "source_depth": 2.5330004692077637,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 65.68940734863281,
+      "source_top_y": 112.62867093086243,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 59.034698486328125,
+      "source_top_y": 119.05971902608871,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 56.320594787597656,
+      "source_top_y": 127.00866711139679,
+      "source_width": 2.5836055278778076,
+      "source_depth": 2.5330004692077637,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 60.00059509277344,
+      "source_top_y": 131.988671541214,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 63.24469757080078,
+      "source_top_y": 137.78971475362778,
+      "source_width": 4.272401809692383,
+      "source_depth": 0.9833678007125854,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 62.91059494018555,
+      "source_top_y": 145.09867215156555,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 58.04059600830078,
+      "source_top_y": 152.44867825508118,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    },
+    {
+      "source_center_x": 67.78059387207031,
+      "source_top_y": 152.44867825508118,
+      "source_width": 2.5836055278778076,
+      "source_depth": 0.9386849403381348,
+      "source_object": "Colliders"
+    }
+  ],
+  "native_center_z": 26.8,
+  "source_visual_scale": 0.45,
+  "visual_bounds": [
+    -9.216,
+    -1.35,
+    9.216,
+    72.378
+  ],
+  "source_hazards": [
+    {
+      "name": "Spike Collider",
+      "bounds": [
+        8.532195369854408,
+        -12.175347052146765,
+        117.20783271860904,
+        10.800035476000714
+      ],
+      "damage": 1,
+      "hazard_type": 2,
+      "active": true
+    }
+  ],
+  "disable_sky_floor": true,
+  "pit_floor_height": 503.31,
+  "dynamic_surfaces": [
+    {
+      "collision_id": "084305",
+      "effect": 66990227,
+      "source_center_x": 60.5,
+      "source_top_y": 20.0,
+      "source_width": 25.0
+    }
+  ]
+}

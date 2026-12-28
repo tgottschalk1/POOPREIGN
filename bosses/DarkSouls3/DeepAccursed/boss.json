@@ -1,0 +1,92 @@
+{
+  "id": "ds3.deep_accursed",
+  "display_name": "Deep Accursed",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6318",
+    "npc_param": 66318000,
+    "think_param": 66318000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Deep Accursed",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c3110",
+    "npc_param": 311000,
+    "think_param": 311000,
+    "battle_goal": 311000,
+    "goal_name": "GOAL_SyokunoKumo_311000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m36_00_00_00 placement(s) of NpcParam 311000 ('Deep Acursed'), think 311000 -> goal 311000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 2200,
+    "source_hp": 500,
+    "area_scaling": {
+      "id": 7135,
+      "hp": 4.4,
+      "atkPhys": 2.308,
+      "atkMag": 2.308,
+      "atkFire": 2.308,
+      "atkThun": 2.308,
+      "atkDark": 2.308
+    },
+    "statuses": {
+      "3110010": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      },
+      "3110020": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      },
+      "3110030": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      },
+      "3110060": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      },
+      "3110080": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      },
+      "3110090": {
+        "ds3": 23005,
+        "native": 23005,
+        "curseAttackPower": 60
+      }
+    },
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3009": [
+        700
+      ],
+      "3012": [
+        710
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 49 clips; AI from GOAL_SyokunoKumo_311000_Battle (14 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

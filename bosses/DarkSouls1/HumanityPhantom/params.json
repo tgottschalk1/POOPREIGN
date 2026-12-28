@@ -1,0 +1,25 @@
+{
+  "donor_think": 46000000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "damage_scale": 1.0,
+  "comment": "Independent imported rows; source base HP/poise.",
+  "name": "Humanity Phantom",
+  "npc_id": 95370000,
+  "think_id": 95370000,
+  "behavior_variation": 95370,
+  "atk_base": 9537000,
+  "hp": 280,
+  "poise": 0,
+  "projectiles": {
+    "41700": {
+      "id": 95370000,
+      "donor_bullet": 10301000,
+      "attack_id": 95370000,
+      "donor_attack": 4600350,
+      "sfx_bullet": -1,
+      "sfx_hit": 523243
+    }
+  }
+}

@@ -1,0 +1,1451 @@
+{
+ "comment": "MHW Switch Axe in Nightreign (docs/MHW_WEAPONS.md), compiled by tools/weapons/mhw_weapon_moveset.py from MHW's wp08_action.fsm + reference-lab exploration + motion timelines. Runner: DLL GraphTick.",
+ "runner": "graph",
+ "wp": 8,
+ "anim_base": 780000,
+ "bank_offset": {
+  "wp08": 1000
+ },
+ "motions": {
+  "idle_drawn": {
+   "bank": "wp08",
+   "motion": 1,
+   "frames": 205,
+   "loop": true
+  },
+  "draw": {
+   "bank": "wp08",
+   "motion": 2,
+   "frames": 75
+  },
+  "sheathe": {
+   "bank": "wp08",
+   "motion": 3,
+   "frames": 99
+  },
+  "walk_drawn": {
+   "bank": "wp08",
+   "motion": 4,
+   "frames": 51,
+   "loop": true
+  },
+  "dodge": {
+   "bank": "wp08",
+   "motion": 11,
+   "frames": 69,
+   "loop": false
+  },
+  "m104": {
+   "bank": "wp08",
+   "motion": 104,
+   "frames": 143,
+   "free_s": 1.5,
+   "groups": [
+    [
+     44
+    ]
+   ]
+  },
+  "m103": {
+   "bank": "wp08",
+   "motion": 103,
+   "frames": 161,
+   "free_s": 1.667,
+   "groups": [
+    [
+     46
+    ]
+   ]
+  },
+  "m172": {
+   "bank": "wp08",
+   "motion": 172,
+   "frames": 47
+  },
+  "m120": {
+   "bank": "wp08",
+   "motion": 120,
+   "frames": 125,
+   "free_s": 1.583,
+   "groups": [
+    [
+     49
+    ]
+   ]
+  },
+  "m156": {
+   "bank": "wp08",
+   "motion": 156,
+   "frames": 206,
+   "free_s": 1.867,
+   "groups": [
+    [
+     62
+    ]
+   ]
+  },
+  "m188": {
+   "bank": "wp08",
+   "motion": 188,
+   "frames": 69
+  },
+  "m181": {
+   "bank": "wp08",
+   "motion": 181,
+   "frames": 122,
+   "groups": [
+    [
+     63
+    ]
+   ]
+  },
+  "m173": {
+   "bank": "wp08",
+   "motion": 173,
+   "frames": 47
+  },
+  "m182": {
+   "bank": "wp08",
+   "motion": 182,
+   "frames": 47
+  },
+  "m118": {
+   "bank": "wp08",
+   "motion": 118,
+   "frames": 81,
+   "free_s": 1.083,
+   "groups": [
+    [
+     47
+    ],
+    [
+     77
+    ]
+   ]
+  },
+  "m148": {
+   "bank": "wp08",
+   "motion": 148,
+   "frames": 23
+  },
+  "m144": {
+   "bank": "wp08",
+   "motion": 144,
+   "frames": 147,
+   "groups": [
+    [
+     48
+    ],
+    [
+     58
+    ],
+    [
+     59
+    ]
+   ]
+  },
+  "m135": {
+   "bank": "wp08",
+   "motion": 135,
+   "frames": 36
+  },
+  "m101": {
+   "bank": "wp08",
+   "motion": 101,
+   "frames": 177,
+   "free_s": 2.0,
+   "groups": [
+    [
+     43
+    ]
+   ]
+  },
+  "m170": {
+   "bank": "wp08",
+   "motion": 170,
+   "frames": 47
+  },
+  "m105": {
+   "bank": "wp08",
+   "motion": 105,
+   "frames": 37
+  },
+  "m102": {
+   "bank": "wp08",
+   "motion": 102,
+   "frames": 133,
+   "free_s": 1.417,
+   "groups": [
+    [
+     45
+    ]
+   ]
+  },
+  "m171": {
+   "bank": "wp08",
+   "motion": 171,
+   "frames": 47
+  },
+  "m187": {
+   "bank": "wp08",
+   "motion": 187,
+   "frames": 73
+  },
+  "m122": {
+   "bank": "wp08",
+   "motion": 122,
+   "frames": 189,
+   "free_s": 1.7,
+   "groups": [
+    [
+     53
+    ]
+   ]
+  },
+  "m260": {
+   "bank": "wp08",
+   "motion": 260,
+   "frames": 143,
+   "free_s": 1.6,
+   "groups": [
+    [
+     50
+    ]
+   ]
+  },
+  "m262": {
+   "bank": "wp08",
+   "motion": 262,
+   "frames": 41
+  },
+  "m261": {
+   "bank": "wp08",
+   "motion": 261,
+   "frames": 34
+  },
+  "m146": {
+   "bank": "wp08",
+   "motion": 146,
+   "frames": 168,
+   "free_s": 2.083,
+   "groups": [
+    [
+     52
+    ],
+    [
+     57
+    ]
+   ]
+  },
+  "m124": {
+   "bank": "wp08",
+   "motion": 124,
+   "frames": 19
+  },
+  "m155": {
+   "bank": "wp08",
+   "motion": 155,
+   "frames": 37
+  },
+  "m178": {
+   "bank": "wp08",
+   "motion": 178,
+   "frames": 232,
+   "free_s": 3.0,
+   "groups": [
+    [
+     65
+    ],
+    [
+     76
+    ]
+   ]
+  },
+  "m179": {
+   "bank": "wp08",
+   "motion": 179,
+   "frames": 39
+  },
+  "m126": {
+   "bank": "wp08",
+   "motion": 126,
+   "frames": 38
+  },
+  "m190": {
+   "bank": "wp08",
+   "motion": 190,
+   "frames": 45
+  },
+  "m270": {
+   "bank": "wp08",
+   "motion": 270,
+   "frames": 103,
+   "free_s": 1.6,
+   "groups": [
+    [
+     51
+    ]
+   ]
+  },
+  "m273": {
+   "bank": "wp08",
+   "motion": 273,
+   "frames": 51
+  },
+  "m271": {
+   "bank": "wp08",
+   "motion": 271,
+   "frames": 44
+  },
+  "m272": {
+   "bank": "wp08",
+   "motion": 272,
+   "frames": 61,
+   "groups": [
+    [
+     69
+    ]
+   ]
+  },
+  "m137": {
+   "bank": "wp08",
+   "motion": 137,
+   "frames": 47
+  },
+  "m117": {
+   "bank": "wp08",
+   "motion": 117,
+   "frames": 25
+  },
+  "m111": {
+   "bank": "wp08",
+   "motion": 111,
+   "frames": 41
+  }
+ },
+ "attacks": {
+  "m104": [
+   [
+    29.0,
+    42.0
+   ]
+  ],
+  "m103": [
+   [
+    30.0,
+    46.0
+   ]
+  ],
+  "m120": [
+   [
+    39.0,
+    51.0
+   ]
+  ],
+  "m156": [
+   [
+    61.0,
+    76.0
+   ]
+  ],
+  "m181": [
+   [
+    30.0,
+    60.0
+   ]
+  ],
+  "m118": [
+   [
+    10.0,
+    20.0
+   ],
+   [
+    45.0,
+    58.0
+   ]
+  ],
+  "m144": [
+   [
+    11.0,
+    30.0
+   ],
+   [
+    58.0,
+    76.0
+   ],
+   [
+    77.0,
+    96.0
+   ]
+  ],
+  "m101": [
+   [
+    58.0,
+    73.0
+   ]
+  ],
+  "m102": [
+   [
+    40.0,
+    53.0
+   ]
+  ],
+  "m122": [
+   [
+    75.0,
+    87.0
+   ]
+  ],
+  "m260": [
+   [
+    41.0,
+    53.0
+   ]
+  ],
+  "m146": [
+   [
+    43.0,
+    55.0
+   ],
+   [
+    70.0,
+    83.0
+   ]
+  ],
+  "m178": [
+   [
+    70.0,
+    80.0
+   ],
+   [
+    102.0,
+    117.0
+   ]
+  ],
+  "m270": [
+   [
+    21.0,
+    32.0
+   ]
+  ],
+  "m272": [
+   [
+    24.0,
+    32.0
+   ]
+  ]
+ },
+ "graph": {
+  "start": "n0",
+  "nodes": {
+   "n0": {
+    "role": "idle_drawn",
+    "name": "待機",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "Y@S",
+      "at": 0.05,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 0.05,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.05,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.05,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 0.05,
+      "to": "n49",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     }
+    ]
+   },
+   "n7": {
+    "role": "m104",
+    "name": "斧突き",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 0.917,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.917,
+      "to": "n51",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 0.917,
+      "to": "n61",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.917,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.917,
+      "to": "n1",
+      "estimated": true
+     }
+    ],
+    "action": 69,
+    "auto": "n0",
+    "attack": true
+   },
+   "n3": {
+    "role": "m103",
+    "name": "斧斬り上げ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 0.983,
+      "to": "n50",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 0.983,
+      "to": "n61",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 0.983,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.983,
+      "to": "n11",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.983,
+      "to": "n20",
+      "estimated": true
+     }
+    ],
+    "action": 71,
+    "auto": "n0",
+    "attack": true
+   },
+   "n50": {
+    "role": "m172",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n13": {
+    "role": "m120",
+    "name": "剣斬りおろし",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@B",
+      "at": 1.067,
+      "to": "n62",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 1.067,
+      "to": "n39",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.067,
+      "to": "n17",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.067,
+      "to": "n52",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.067,
+      "to": "n79",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     }
+    ],
+    "auto": "n0",
+    "attack": true
+   },
+   "n62": {
+    "role": "m156",
+    "name": "剣バクステ斧斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 1.483,
+      "to": "n3",
+      "estimated": true,
+      "flags": [
+       "フェイズ1"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.483,
+      "to": "n85",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 1.483,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "フェイズ1"
+      ]
+     },
+     {
+      "in": "B@S",
+      "at": 1.483,
+      "to": "n7",
+      "estimated": true,
+      "flags": [
+       "フェイズ1"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 1.483,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始",
+       "フェイズ1"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.483,
+      "to": "n84",
+      "estimated": true
+     }
+    ],
+    "action": 114,
+    "auto": "n0",
+    "attack": true
+   },
+   "n85": {
+    "role": "m188",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n61": {
+    "role": "m181",
+    "name": "斧下がり斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 1.217,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 1.217,
+      "to": "n51",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@S",
+      "at": 1.217,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.217,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.217,
+      "to": "n1",
+      "estimated": true
+     }
+    ],
+    "action": 74,
+    "auto": "n0",
+    "attack": true
+   },
+   "n51": {
+    "role": "m173",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n60": {
+    "role": "m182",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n5"
+   },
+   "n5": {
+    "role": "m118",
+    "name": "斧ループ斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 1.183,
+      "to": "n10",
+      "estimated": true,
+      "flags": [
+       "斧ループ攻撃から斧変形攻撃"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 1.183,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "アクション終了"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.183,
+      "to": "n65",
+      "estimated": true,
+      "flags": [
+       "斧ループ攻撃からフィニッシュ攻撃(攻撃力アップ中じゃない)"
+      ]
+     }
+    ],
+    "action": 75,
+    "auto": "n0",
+    "attack": true
+   },
+   "n10": {
+    "role": "m148",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n6"
+   },
+   "n6": {
+    "role": "m144",
+    "name": "斧ループフィニッシュ",
+    "mhw": "",
+    "edges": [],
+    "action": 77,
+    "auto": "n13",
+    "attack": true
+   },
+   "n65": {
+    "role": "m135",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n1"
+   },
+   "n1": {
+    "role": "m101",
+    "name": "斧斬りおろし",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 1.433,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 1.433,
+      "to": "n48",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 1.433,
+      "to": "n61",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 1.433,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.433,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.433,
+      "to": "n64",
+      "estimated": true
+     }
+    ],
+    "action": 70,
+    "auto": "n0",
+    "attack": true
+   },
+   "n48": {
+    "role": "m170",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n64": {
+    "role": "m105",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n4": {
+    "role": "m102",
+    "name": "斧斬り払い",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 1.1,
+      "to": "n49",
+      "estimated": true,
+      "flags": [
+       "剣リロード不要"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 1.1,
+      "to": "n61",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 1.1,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.1,
+      "to": "n60",
+      "estimated": true,
+      "flags": [
+       "斧ループ斬り開始"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.1,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 1.1,
+      "to": "n3",
+      "estimated": true
+     }
+    ],
+    "auto": "n0",
+    "attack": true
+   },
+   "n49": {
+    "role": "m171",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n84": {
+    "role": "m187",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n39": {
+    "role": "m122",
+    "name": "剣解放突き",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B",
+      "at": 1.667,
+      "to": "n17",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     }
+    ],
+    "action": 118,
+    "auto": "n0",
+    "attack": true
+   },
+   "n17": {
+    "role": "m260",
+    "name": "剣斬り上げ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 1.1,
+      "to": "n39",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 1.1,
+      "to": "n62",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 1.1,
+      "to": "n53",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.1,
+      "to": "n80",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.1,
+      "to": "n86",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     }
+    ],
+    "action": 108,
+    "auto": "n0",
+    "attack": true
+   },
+   "n53": {
+    "role": "m262",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n80": {
+    "role": "m261",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n16"
+   },
+   "n16": {
+    "role": "m146",
+    "name": "剣２連斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 1.6,
+      "to": "n68",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.6,
+      "to": "n21",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 1.6,
+      "to": "n62",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 1.6,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.6,
+      "to": "n77",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     }
+    ],
+    "action": 111,
+    "auto": "n0",
+    "attack": true
+   },
+   "n68": {
+    "role": "m124",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n39"
+   },
+   "n21": {
+    "role": "m155",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n77": {
+    "role": "m178",
+    "name": "剣昇龍２連斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 2.167,
+      "to": "n78",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 2.167,
+      "to": "n22",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 2.167,
+      "to": "n62",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 2.167,
+      "to": "n52",
+      "estimated": true
+     }
+    ],
+    "action": 113,
+    "auto": "n0",
+    "attack": true
+   },
+   "n78": {
+    "role": "m179",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n39"
+   },
+   "n22": {
+    "role": "m126",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n17"
+   },
+   "n52": {
+    "role": "m190",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n86": {
+    "role": "m270",
+    "name": "剣右斬り上げ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "YB",
+      "at": 0.75,
+      "to": "n39",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 0.75,
+      "to": "n62",
+      "estimated": true
+     },
+     {
+      "in": "RT",
+      "at": 0.75,
+      "to": "n88",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.75,
+      "to": "n87",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 0.75,
+      "to": "n89",
+      "estimated": true,
+      "flags": [
+       "剣可能"
+      ]
+     }
+    ],
+    "action": 109,
+    "auto": "n0",
+    "attack": true
+   },
+   "n88": {
+    "role": "m273",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n87": {
+    "role": "m271",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n13"
+   },
+   "n89": {
+    "role": "m272",
+    "name": "剣つなぎスラ",
+    "mhw": "",
+    "edges": [],
+    "action": 112,
+    "auto": "n16",
+    "attack": true
+   },
+   "n79": {
+    "role": "m137",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n16"
+   },
+   "n11": {
+    "role": "m117",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n5"
+   },
+   "n20": {
+    "role": "m111",
+    "name": "繋ぎ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n1"
+   }
+  }
+ },
+ "blend_s": {
+  "comment": "Owner 2026-11-29: 'it needs to feel more fluid like MHW'. Every MHW clip starts with a TAE Blend event (type 16, as every native attack has: 0-0.2 s) so a new action blends out of the previous pose instead of cutting; MHW interpolates its motions the same way. Seconds by role class (weapon_mhw.blend_of).",
+  "default": 0.15,
+  "loop": 0.25,
+  "release": 0.08,
+  "dodge": 0.1,
+  "draw": 0.2,
+  "donor_anim": 29020
+ },
+ "hold_pad_s": {
+  "comment": "none yet"
+ },
+ "hide_windows": {
+  "comment": "Owner rule 2026-11-28: the sword is never shown on the player's back. [start, end] fractions of a clip during which the right-hand weapon is hidden (TAE 710 'Hide Equipped Weapon' right hand, copied from NR a00 anim 50000): MHW's draw (wp00 2) while the hand reaches for the hilt (it grabs ~0.3 in, hand-vs-chest track of the source motion). Sheathed motions are not used in MHW mode. Flask (owner 2026-11-29): MHW's sheathe (wp00 3) before drinking hides the sword from half-way (it reaches the back), so it is never shown on the back.",
+  "draw": [
+   0,
+   0.3
+  ],
+  "sheathe": [
+   0.5,
+   1.0
+  ]
+ },
+ "native_inputs": {
+  "comment": "Nightreign inputs the MHW Event states still accept: weapon switching (owner: switching away makes the sword vanish and the next weapon's equip animation play). TAE jump tables 87 'Common Key Input' + 32 'Generic Anim Cancel' (87 alone did not let the switch through) (copied from NR a00 anim 60492, its 6th type-0 event) over the whole clip; MHW actions keep their own inputs (DLL).",
+  "roles": [
+   "idle_drawn",
+   "walk_drawn"
+  ],
+  "donor_anim": 60492,
+  "donor_nth": 5,
+  "jump_tables": [
+   87,
+   32
+  ]
+ },
+ "switch_away": {
+  "comment": "Owner: switching weapons away makes the sword vanish (no animation) and the next weapon's own equip animation play. The game cannot switch from inside an Event state (hks ExecWeaponChange runs in native idle), so the DLL catches Shift + wheel up, writes the active right slot (the model swaps at once) and plays the next weapon's equip clip: Nightreign's own WeaponChangeEnd clips a000_0290xx (by carry position; the native selector needs script variables, so each clip gets its own Event state + TAE copy of the native entry). Carry position by ELDEN RING weapon class (id / 1e6; imported weapons use their source id).",
+  "anims": {
+   "back": [
+    700920,
+    29020
+   ],
+   "waist": [
+    700921,
+    29021
+   ],
+   "shoulder": [
+    700922,
+    29022
+   ],
+   "spear": [
+    700923,
+    29023
+   ]
+  },
+  "carry": {
+   "waist": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    13,
+    20,
+    21,
+    22,
+    24,
+    30,
+    31,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "back": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    23,
+    32,
+    40,
+    41,
+    42,
+    66,
+    67,
+    68,
+    69
+   ],
+   "spear": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "shoulder": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "default": "waist"
+ },
+ "weapon": {
+  "id": 92080000,
+  "name": "Proto Iron Axe I",
+  "class": "Switch Axe",
+  "model": 9108,
+  "template": 14000000,
+  "caption": "A switch axe from MONSTER HUNTER: WORLD (Proto Iron Axe I, attack 280).\nPlays with MHW's own moveset, motion values and controls.",
+  "icon": {
+   "id": 29108,
+   "source": "ui/common/tex/cmn_item00_ID.tex",
+   "cell": [
+    15,
+    8
+   ],
+   "cell_size": 64,
+   "fill": 0.9,
+   "tint": [
+    255,
+    255,
+    255
+   ]
+  },
+  "absorp": {
+   "id": 9108,
+   "copy_from": "template"
+  },
+  "variation": 9208,
+  "atk_base": 9208000,
+  "donor_behavior": 100300000,
+  "donor_atk": 300000,
+  "hit_radius": 0.5,
+  "native_correction": 10,
+  "trigger": 66990588,
+  "award_event": 9990588,
+  "motion_values": {
+   "m104": [
+    19.0
+   ],
+   "m103": [
+    31.0
+   ],
+   "m120": [
+    29.0
+   ],
+   "m156": [
+    45.0
+   ],
+   "m181": [
+    34.0
+   ],
+   "m118": [
+    21.0,
+    23.0
+   ],
+   "m144": [
+    20.0,
+    70.0,
+    35.0
+   ],
+   "m101": [
+    45.0
+   ],
+   "m102": [
+    23.0
+   ],
+   "m122": [
+    10.0
+   ],
+   "m260": [
+    21.0
+   ],
+   "m146": [
+    22.0,
+    26.0
+   ],
+   "m178": [
+    24.0,
+    35.0
+   ],
+   "m270": [
+    18.0
+   ],
+   "m272": [
+    15.0
+   ]
+  }
+ }
+}

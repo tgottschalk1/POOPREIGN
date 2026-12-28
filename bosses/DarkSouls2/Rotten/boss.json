@@ -1,0 +1,74 @@
+{
+  "id": "ds2.rotten",
+  "display_name": "The Rotten",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6407",
+    "npc_param": 66407000,
+    "think_param": 66407000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "The Rotten",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3260",
+    "enemy_param": 326000,
+    "behaviour": 326000,
+    "evidence": "m10_25_00_0 generator 32600000 -> EnemyParam 326000 (hp 7080), logic 326010/326000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 4219,
+    "source_hp": 7080,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65001050": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "65131010": [
+        16,
+        18,
+        19
+      ],
+      "65171010": [
+        25
+      ],
+      "65221010": [
+        29,
+        30,
+        31,
+        32
+      ],
+      "65231010": [
+        33
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 8 of 9 DS2 effect(s) converted as DLsE billboards / lights (7 native effects); 1 source effect(s) unavailable",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 9 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65151010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "2 attack(s) are not in the source EzState table and were given weight 1: 90001, 90006",
+      "EzState: unresolved game-state tests gating some branches: [5074, 5091, 5093, 5900] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 114 clips (clean-room NSA decoder); 11 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

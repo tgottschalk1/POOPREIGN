@@ -1,0 +1,28 @@
+{
+  "id": "er.messmer.base_serpent",
+  "display_name": "Base Serpent (Messmer's serpent form)",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "enemy",
+  "origin": "existing",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "lab_hidden": true,
+  "health_bar_name": "",
+  "encounter_role": "summon",
+  "universal_exclude_reason": "source-event summon of er.messmer.phase2 (effect_helpers); never placed on its own",
+  "spawn": {
+    "model": "c8920",
+    "npc_param": 1151400099,
+    "think_param": 1151400000,
+    "chara_init_param": -1
+  },
+  "native_ai": true,
+  "native_assets": false,
+  "notes": "Messmer's phase-2 Base Serpent (source events 21012820 x5 / 21012825): Messmer goes invisible (30010) while the immortal serpent attacks from his dummy 50 with clips 3000-3004 and forwards its damage to him, then he reappears at the serpent (20010-20014). Private ER rows c8920 / 1151400099 / think 1151400000, already installed by the ER package (data/poopreign/installed_rows.json). origin 'existing' keeps these private rows out of the scaling pass for now (the staged regulation's matchup file is unchanged); their hits use the installed ER AtkParam values. Spawned only by er.messmer.phase2's effect_helpers (owner 2026-12-13: 'the big cool snakes never appear').",
+  "source_actor": {
+    "entity_id": 21010810,
+    "model": "c5140",
+    "npc_param": 51400099,
+    "think_param": 51400000
+  }
+}

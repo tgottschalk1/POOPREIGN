@@ -1,0 +1,10 @@
+{
+ "comment": "MHW damage x factor = Nightreign damage (Radobaan quest HP -> Magma Wyrm HP); tools/mhw/mhw_hp_scaling.py",
+ "factor": 1.83209,
+ "anchor": {
+  "npc": 49100120,
+  "hp": 6485.6,
+  "monster": "radobaan",
+  "quest_hp": 3540
+ }
+}

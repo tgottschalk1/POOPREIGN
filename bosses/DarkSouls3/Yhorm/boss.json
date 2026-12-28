@@ -1,0 +1,54 @@
+{
+  "id": "ds3.yhorm",
+  "display_name": "Yhorm the Giant",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6306",
+    "npc_param": 66306000,
+    "think_param": 66306000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Yhorm the Giant",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c5260",
+    "npc_param": 526000,
+    "think_param": 526000,
+    "battle_goal": 526000,
+    "goal_name": "GOAL_Halleck526000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m39_00_00_00 placement entity 3900800 (NpcParam 526000, base HP 10370 x2.683 area scaling: balanced in DS3 around the Storm Ruler, see hp_scale), boss bar 905260; hp_scale 0.5 = the importer's Storm Ruler substitute: DS3 balances his 27822 HP around the Storm Ruler (several times a normal weapon's damage), which Nightreign has no item for."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 13911,
+    "source_hp": 10370,
+    "area_scaling": {
+      "id": 7090,
+      "hp": 2.683,
+      "atkPhys": 1.953,
+      "atkMag": 1.953,
+      "atkFire": 1.953,
+      "atkThun": 1.953,
+      "atkDark": 1.953
+    },
+    "statuses": {},
+    "poise": 525,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 86 clips; AI from GOAL_Halleck526000_Battle (26 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

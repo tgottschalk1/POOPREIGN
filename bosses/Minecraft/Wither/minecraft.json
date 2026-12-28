@@ -1,0 +1,143 @@
+{
+ "comment": "Minecraft 26.3: WitherBoss (invulnerable 220 ticks after it is built: heals, grows, then explode(power 7) and the spawn sound; aiStep: rises to its target's y + 5 while not powered, flies toward it while more than 3 blocks away; customServerAiStep: heals 1 a second, side heads fire at their targets every 40 + random 20 ticks (within 30 blocks), idle heads random blue skulls; powered (armour) at half health), registerGoals (0 WitherDoNothing, 2 RangedAttackGoal(1.0, 40, 20) = the main head every 40 ticks, 5 random flying, 6 LookAtPlayer(8), 7 RandomLookAround; targets HurtBy, NearestAttackableTarget(living, not undead)), WitherSkull (AbstractHurtingProjectile: +0.1 a tick along its flight, inertia 0.95 / 0.73 dangerous; 8 damage on Normal, explode(1)); measured (data/reference/minecraft/wither.json): flies 7.1 b/s (max 9.4), 8-damage skull hits every 12-25 ticks; owner 2026-10-18: flyers at Nightreign bat height so swords reach them - hover 1.5 m (0.5 m powered) instead of 5 blocks",
+ "mob": "wither",
+ "clips": {
+  "Spawn": 3000,
+  "Explode0": 3010,
+  "Explode1": 3011,
+  "Explode2": 3012,
+  "Explode3": 3013,
+  "Explode4": 3014,
+  "Rise": 3001,
+  "Hover": 3002,
+  "Fly": 3003,
+  "HoverLow": 3004,
+  "FlyLow": 3005,
+  "Descend": 3008,
+  "Death": 3006,
+  "DeathLow": 3009,
+  "Hurt": 3007,
+  "HoverHurt": 3040,
+  "FlyHurt": 3041,
+  "HoverLowHurt": 3042,
+  "FlyLowHurt": 3043
+ },
+ "speeds": {
+  "Fly": 7.2,
+  "FlyLow": 7.2,
+  "FlyHurt": 7.2,
+  "FlyLowHurt": 7.2
+ },
+ "health": 300,
+ "width": 0.9,
+ "height": 3.5,
+ "eye_height": 2.975,
+ "follow_range": 40,
+ "movement_speed": 0.6,
+ "invulnerable_ticks": 220,
+ "hover_high": 1.5,
+ "hover_low": 0.5,
+ "approach_m": 3.0,
+ "skull_accel": 0.1,
+ "skull_inertia": 0.95,
+ "blue_inertia": 0.73,
+ "main_interval": 40,
+ "side_interval": 40,
+ "side_random": 20,
+ "side_range": 30,
+ "turn_deg_s": 360,
+ "explode_tiers": [
+  2.0,
+  5.0,
+  8.0,
+  11.0,
+  14.0
+ ],
+ "damage": 0,
+ "ranged_mode_ticks": 160,
+ "melee_mode_ticks": 140,
+ "melee_first_ticks": 30,
+ "melee_interval": 50,
+ "melee_reach_m": 3.0,
+ "melee_approach_m": 1.6,
+ "impacts": {
+  "wither_skull": "StrikeWitherSkull"
+ },
+ "sounds": {
+  "ambient": {
+   "event": "entity.wither.ambient",
+   "files": [
+    "mob_wither_idle1.wav",
+    "mob_wither_idle2.wav",
+    "mob_wither_idle3.wav",
+    "mob_wither_idle4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.wither.hurt",
+   "files": [
+    "mob_wither_hurt1.wav",
+    "mob_wither_hurt2.wav",
+    "mob_wither_hurt3.wav",
+    "mob_wither_hurt4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.wither.death",
+   "files": [
+    "mob_wither_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "shoot": {
+   "event": "entity.wither.shoot",
+   "files": [
+    "mob_wither_shoot.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "spawn": {
+   "event": "entity.wither.spawn",
+   "files": [
+    "mob_wither_spawn.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "explode": {
+   "event": "entity.generic.explode",
+   "files": [
+    "random_explode1.wav",
+    "random_explode2.wav",
+    "random_explode3.wav",
+    "random_explode4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

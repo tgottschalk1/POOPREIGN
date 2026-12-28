@@ -1,0 +1,15 @@
+{
+  "comment": "POOPREIGN supports Limveld only. MapPatternSet is copied at boot, so suppress Great Hollow in the installed regulation as well as at runtime. Base bosses already have ordinary weight 0 here, but chaosMatchWeight 1800 still permits Great Hollow. Keep both weights zero for every base/DLC Nightlord.",
+  "rows": [
+    {"param":"MapPatternSet","id":1004,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1014,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1024,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1034,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1044,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1054,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1064,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1074,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1084,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}},
+    {"param":"MapPatternSet","id":1094,"amend_existing":true,"set":{"weight":0,"chaosMatchWeight":0}}
+  ]
+}

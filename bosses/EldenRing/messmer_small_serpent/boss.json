@@ -1,0 +1,22 @@
+{
+  "id": "er.messmer.small_serpent",
+  "display_name": "Messmer's lesser serpent",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "enemy",
+  "origin": "existing",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "lab_hidden": true,
+  "health_bar_name": "",
+  "encounter_role": "summon",
+  "universal_exclude_reason": "source-event summon of er.messmer.phase2 (effect_helpers); never placed on its own",
+  "spawn": {
+    "model": "c8921",
+    "npc_param": 1151410099,
+    "think_param": 1151410000,
+    "chara_init_param": -1
+  },
+  "native_ai": true,
+  "native_assets": false,
+  "notes": "Messmer's phase-2 lesser serpents (source event 21012830: effects 20010642-47 spawn one at his dummies 42-47 with clips 3002-3007; 21012836 removes them on 20010649). Private ER rows c8921 / 1151410099 / think 1151410000, already installed by the ER package. origin 'existing' keeps these private rows out of the scaling pass for now (the staged regulation's matchup file is unchanged); their hits use the installed ER AtkParam values. Spawned only by er.messmer.phase2's effect_helpers (owner 2026-12-13: 'the big cool snakes never appear')."
+}

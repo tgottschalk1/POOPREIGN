@@ -1,0 +1,152 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Hakaoh522000 original melee weights retained without rescaling; magic3006 (ESD700/710) and explosion3007 excluded until supported. Thus probabilities are conditional on the available melee subset.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 45.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 0,
+      "max": 100.0,
+      "combo_require_range": false
+    },
+    "3001": {
+      "min": 0,
+      "max": 5.0,
+      "combo_require_range": false
+    },
+    "3002": {
+      "min": 0,
+      "max": 7.0,
+      "combo_require_range": false
+    },
+    "3003": {
+      "min": 0,
+      "max": 7.0,
+      "combo_require_range": false
+    },
+    "3004": {
+      "min": 0,
+      "max": 9.3,
+      "combo_require_range": false
+    },
+    "3005": {
+      "min": 0,
+      "max": 5.0,
+      "combo_require_range": false
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 10,
+      "weights": {
+        "3000": 10,
+        "3001": 5,
+        "3002": 20,
+        "3003": 20,
+        "3004": 5,
+        "3005": 5
+      }
+    },
+    {
+      "min_dist": 6,
+      "weights": {
+        "3000": 10,
+        "3001": 5,
+        "3002": 5,
+        "3003": 20,
+        "3004": 20,
+        "3005": 20
+      }
+    },
+    {
+      "min_dist": 3.5,
+      "weights": {
+        "3000": 10,
+        "3001": 25,
+        "3002": 25,
+        "3003": 10,
+        "3004": 10,
+        "3005": 10
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3001": 20,
+        "3002": 20,
+        "3003": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3002": 0,
+    "3003": 0,
+    "3004": 0,
+    "3005": 0
+  },
+  "reposition": {
+    "step_back": 201,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 0,
+    "leave_time": 0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 100.0,
+      "max": 100.0
+    },
+    "3001": {
+      "min": 100.0,
+      "max": 5.0
+    },
+    "3002": {
+      "min": 2.0,
+      "max": 7.0
+    },
+    "3003": {
+      "min": 4.0,
+      "max": 7.0
+    },
+    "3004": {
+      "min": 3.0,
+      "max": 9.3
+    },
+    "3005": {
+      "min": 4.0,
+      "max": 5.0
+    },
+    "3006": {
+      "min": -4.0,
+      "max": 20.0
+    },
+    "3007": {
+      "min": -4.0,
+      "max": 3.0
+    }
+  }
+}

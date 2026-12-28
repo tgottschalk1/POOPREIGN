@@ -1,0 +1,27 @@
+{
+  "status": "KNIFE_DAMAGE_VERIFIED",
+  "source_animation": 3006,
+  "source_judge": 160,
+  "source_bullet": 25200,
+  "native_visual_donor": 10170000,
+  "source_range_m": [
+    5,
+    15
+  ],
+  "release_window_s": [
+    0.93333334,
+    0.96666664
+  ],
+  "normal_range_damage": [
+    87,
+    87
+  ],
+  "approximate_test_distance_m": 7.5,
+  "aim_tolerance_deg": 5,
+  "selection_override_restored": true,
+  "evidence": [
+    "logs/assassin_knife_normal_range_runtime.log",
+    "logs/assassin_knife_normal_range_0.png"
+  ],
+  "remaining": "Audio, ordinary reactions, defensive/healing behavior and wider terrain/moving-target checks remain pending. No full polish certification."
+}

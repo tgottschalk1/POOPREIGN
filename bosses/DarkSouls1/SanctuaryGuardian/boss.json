@@ -1,0 +1,54 @@
+{
+  "id": "ds1.sanctuary_guardian",
+  "display_name": "Sanctuary Guardian",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9526",
+    "npc_param": 95260000,
+    "think_param": 95260000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Sanctuary Guardian",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c3471",
+    "npc_param": 347100,
+    "think_param": 347100,
+    "battle_goal": 347100,
+    "behavior_variation": 34710
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9526-20261116-103812-769967",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Sanctuary Guardian: original model/rig/clips and FMOD cues, source melee subset plus poison breath 3006 and tail lightning 3007/3008, 3020/3021, 3022 with source bullet physics/damage and native lightning / mist visuals. Poison status, aerial decisions, tail cut and original FXR1 visuals are not implemented.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawn_difficulty": {
+    "rating": 6.5,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Sanctuary Garden (Artorias of the Abyss DLC); first DLC boss, guards the entrance to Oolacile",
+    "basis": "Primary DSR DLC map m12_01_00_00 and source NPC347100 / think347100 in extracted/ds1_expansion/source/c3471. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": true
+}

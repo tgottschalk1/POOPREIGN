@@ -1,0 +1,41 @@
+{
+  "id": "ds1.manus",
+  "display_name": "Manus",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c9450",
+    "npc_param": 94500000,
+    "think_param": 94500000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Manus",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c4500",
+    "npc_param": 450000,
+    "think_param": 450000,
+    "battle_goal": 450000,
+    "behavior_variation": 45000
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Freshbuild c9450-20261005-130746-507515 passed; PARTIAL frontal melee, sourcecombo contexts preserved, runtime pending. Distinctive darkmagic projectiles/VFX and full conditional sourceAI remain required. PARTIAL reviewed normal-front sourceTheAbyss450000: bands16/12/8/5/3/0 with unsupportedmagic, rear and distance-dependent3020 windup removed; remaining source weights retained/renormalized. Dynamic aggressioncounter r9,r10 and timer factor r11 approximated1. Source Act03 has two equal branches:3003->3004->3005->3023 and independentaction13003 physical3004->3005->3004->3005->3019. Source3022->3010 roar retained. OriginalcomplexAct01/Act07 combo probabilities, chainedphasecounter, postspacing, startuproar and darkmagic3012/3013/3014 (TAE2 judges500/510/511/520) pending; these magiccasts excluded. No COMPLETE certification.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true
+}

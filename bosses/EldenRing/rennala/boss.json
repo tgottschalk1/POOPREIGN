@@ -1,0 +1,99 @@
+{
+  "id": "er.rennala",
+  "display_name": "Rennala, Queen of the Full Moon (combat phase)",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c2031",
+  "health_bar_name": "Rennala, Queen of the Full Moon (combat phase)",
+  "spawn": {
+    "model": "c8701",
+    "npc_param": 1120310024,
+    "think_param": 1120310000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified.",
+    "Source-event summons run as effect_helpers in Boss Lab encounters only (owner 2026-12-13); the native expedition EMEVD does not spawn them yet."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.rennala",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 14000800,
+    "model": "c2031",
+    "npc_param": 20310024,
+    "think_param": 20310000
+  },
+  "source_events": [
+    {
+      "event": 14002811,
+      "steps": [
+        {
+          "animation": 20005
+        }
+      ]
+    }
+  ],
+  "native_ai": true,
+  "effect_helpers": [
+    {
+      "event": 14003922,
+      "effect": 14580,
+      "id": "er.rennala.summon.bloodhound_knight",
+      "clip": 20010,
+      "offset_m": [
+        3.0,
+        2.0
+      ],
+      "vanish_effect": 14573,
+      "lifetime_s": 90
+    },
+    {
+      "event": 14003962,
+      "effect": 14585,
+      "id": "er.rennala.summon.troll",
+      "clip": 20026,
+      "offset_m": [
+        5.0,
+        -2.5
+      ],
+      "vanish_effect": 14573,
+      "lifetime_s": 90
+    },
+    {
+      "event": 14003972,
+      "effect": 14575,
+      "id": "er.rennala.summon.glintstone_dragon",
+      "clip": 20026,
+      "offset_m": [
+        7.0,
+        0.0
+      ],
+      "vanish_effect": 14573,
+      "lifetime_s": 90
+    },
+    {
+      "event": 14003937,
+      "effect": 14595,
+      "id": "er.rennala.summon.wolf",
+      "count": 4,
+      "clip": 20015,
+      "offset_m": [
+        3.0,
+        0.0
+      ],
+      "vanish_effect": 14573,
+      "lifetime_s": 90
+    }
+  ],
+  "effect_helpers_source": "m14_00 events: Rennala's TAE adds 14575 (anim 3030) / 14580 (3031) / 14585 (3032) / 14595 (3033); the map event then enables the waiting MSB summon (c4500 14000846 at dummy 65 clip 20026, c4290 14000840 at dummy 230 clip 20010, c4600 14000845 at dummy 243 clip 20026, four c4070 14000841-844 at dummies 71-74 clip 20015) and 14003926 disables a summon once it has 14573 without 14574. Our import has no MSB, so the Lab spawns NR's own retained summon rows (40708000 / 42909000 / 45008000 / 46008000, each with 14570/14593) beside her; dummy positions approximated by offset_m. lifetime_s is a safety net only."
+}

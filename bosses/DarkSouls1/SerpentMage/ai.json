@@ -1,0 +1,169 @@
+{
+  "comment": "Source-derived table (2026-11-16 roster import). Weights provisional (source Activate not decoded for this enemy).",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 0.0,
+      "max": 2.1,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 2.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 2.2,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 2.8,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 0.2,
+      "max": 3.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 0.4,
+      "max": 3.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 5.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 5.0,
+      "max": 25.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0.4,
+      "max": 1.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8,
+      "weights": {
+        "3007": 70,
+        "3006": 10
+      }
+    },
+    {
+      "min_dist": 3,
+      "weights": {
+        "3006": 35,
+        "3007": 25,
+        "3004": 20,
+        "3002": 20
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 20,
+        "3001": 20,
+        "3003": 20,
+        "3005": 20,
+        "3008": 10,
+        "3006": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 30,
+    "3001": 30,
+    "3002": 30,
+    "3003": 30,
+    "3004": 30,
+    "3005": 30,
+    "3006": 30,
+    "3007": 30,
+    "3008": 30
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1510,
+    1520,
+    1521,
+    1610,
+    1620,
+    1621,
+    1750,
+    1751,
+    1760,
+    1770,
+    1771,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2030,
+    2031,
+    2032,
+    2040,
+    2050,
+    2051,
+    2052,
+    2053,
+    2080,
+    2081,
+    2082,
+    2083,
+    2100
+  ],
+  "death": 2200,
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

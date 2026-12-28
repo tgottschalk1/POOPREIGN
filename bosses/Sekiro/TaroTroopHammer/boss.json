@@ -1,0 +1,55 @@
+{
+  "id": "sekiro.taro_hammer",
+  "display_name": "Taro Troop (Mallet)",
+  "source_game": "Sekiro",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1180",
+    "npc_param": 61180000,
+    "think_param": 61180000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Taro Troop (Mallet)",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c1180",
+    "npc_param": 11800000,
+    "think_param": 11800000,
+    "battle_goal": 118000,
+    "behavior_variation": 11800,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry+backstab",
+    "hp": 765,
+    "source_hp": 1913,
+    "poise": 240,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3008": [
+        980
+      ],
+      "3020": [
+        980
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/341 clips; AI from source goal 118000 (12 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    964
+  ]
+}

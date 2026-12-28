@@ -1,0 +1,3221 @@
+{
+ "edit": [
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 97,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 137,
+   "set": {
+    "smallBaseMapId": 3010,
+    "mapIndex": 2,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 150,
+   "set": {
+    "smallBaseMapId": 3030,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 182,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 195,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 196,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 243,
+   "set": {
+    "smallBaseMapId": 3210
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 246,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 336,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 421,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 436,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 515,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 528,
+   "set": {
+    "smallBaseMapId": 5003,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 608,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 658,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 659,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 670,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 764,
+   "set": {
+    "smallBaseMapId": 3210,
+    "mapIndex": 2,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 769,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 812,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 813,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 860,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 905,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 909,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 942,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 950,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 953,
+   "set": {
+    "smallBaseMapId": 3820,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1000,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1001,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 6
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1043,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1049,
+   "set": {
+    "smallBaseMapId": 5003,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1098,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1130,
+   "set": {
+    "mapIndex": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 1175,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2095,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2101,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2153,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2185,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2199,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2254,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2255,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2342,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2355,
+   "set": {
+    "smallBaseMapId": 3440,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2394,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2406,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2442,
+   "set": {
+    "mapIndex": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2448,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2495,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2549,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2590,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2636,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2728,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2732,
+   "set": {
+    "smallBaseMapId": 5004,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2743,
+   "set": {
+    "smallBaseMapId": 3030,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2775,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2791,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2839,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2872,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2884,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2889,
+   "set": {
+    "smallBaseMapId": 3230,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2940,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 2990,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 3816,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 3863,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 3959,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 3966,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4006,
+   "set": {
+    "smallBaseMapId": 5006,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4018,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4050,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4067,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4156,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4167,
+   "set": {
+    "smallBaseMapId": 5011,
+    "mapIndex": 1,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4169,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4257,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4269,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4271,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4316,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4351,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4361,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4366,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4405,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4455,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4460,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4502,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4506,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4561,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4596,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4648,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4660,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4661,
+   "set": {
+    "smallBaseMapId": 3400,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4707,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4711,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4755,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 4756,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5606,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5639,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5650,
+   "set": {
+    "smallBaseMapId": 3040,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5694,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5711,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5764,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5799,
+   "set": {
+    "smallBaseMapId": 3400,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5808,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5858,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5894,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5905,
+   "set": {
+    "smallBaseMapId": 3010
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5938,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5955,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 5999,
+   "set": {
+    "smallBaseMapId": 5010,
+    "mapIndex": 1,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6035,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6043,
+   "set": {
+    "smallBaseMapId": 3410,
+    "mapIndex": 1,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6081,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6092,
+   "set": {
+    "smallBaseMapId": 3810,
+    "mapIndex": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6125,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6177,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6188,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6190,
+   "set": {
+    "smallBaseMapId": 5010,
+    "mapIndex": 1,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6236,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6271,
+   "set": {
+    "mapIndex": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6282,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6317,
+   "set": {
+    "smallBaseMapId": 3220,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6327,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6423,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6426,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6477,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6563,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6576,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6620,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 6624,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7511,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7517,
+   "set": {
+    "smallBaseMapId": 3000,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7560,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7604,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7615,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7650,
+   "set": {
+    "smallBaseMapId": 3440,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7697,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7743,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7744,
+   "set": {
+    "smallBaseMapId": 3400,
+    "mapIndex": 3,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7754,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7755,
+   "set": {
+    "smallBaseMapId": 3800,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7808,
+   "set": {
+    "smallBaseMapId": 3440,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7840,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7851,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7855,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7941,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7957,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 7997,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8051,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8081,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8092,
+   "set": {
+    "smallBaseMapId": 3800,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8127,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8130,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8143,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8192,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8241,
+   "set": {
+    "smallBaseMapId": 3430,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8247,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8296,
+   "set": {
+    "smallBaseMapId": 3040,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8331,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8380,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8381,
+   "set": {
+    "mapIndex": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8388,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8394,
+   "set": {
+    "smallBaseMapId": 5005,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8438,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 8473,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9260,
+   "set": {
+    "smallBaseMapId": 3230,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9295,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9348,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9362,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9365,
+   "set": {
+    "smallBaseMapId": 5010,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9414,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9452,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9465,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9549,
+   "set": {
+    "smallBaseMapId": 3440,
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9560,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9563,
+   "set": {
+    "smallBaseMapId": 3400
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9697,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9709,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9745,
+   "set": {
+    "smallBaseMapId": 5010
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9751,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9757,
+   "set": {
+    "smallBaseMapId": 3820,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9804,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9806,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9849,
+   "set": {
+    "smallBaseMapId": 3440
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9885,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9892,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9942,
+   "set": {
+    "smallBaseMapId": 3400,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9943,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9987,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 9995,
+   "set": {
+    "smallBaseMapId": 5000,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10042,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10098,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10134,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10151,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10182,
+   "set": {
+    "smallBaseMapId": 5010,
+    "mapIndex": 2,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10194,
+   "set": {
+    "smallBaseMapId": 5011,
+    "mapIndex": 1,
+    "variationId": 6
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10231,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10242,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 10243,
+   "set": {
+    "smallBaseMapId": 3230,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11168,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11169,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11181,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11228,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11233,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11278,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11311,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11356,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11358,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11412,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11422,
+   "set": {
+    "smallBaseMapId": 3400,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11428,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11470,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11508,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11513,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11553,
+   "set": {
+    "smallBaseMapId": 3000,
+    "mapIndex": 1,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11563,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11566,
+   "set": {
+    "smallBaseMapId": 3000,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11616,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11663,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11759,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11803,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11805,
+   "set": {
+    "smallBaseMapId": 5004,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11812,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11867,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11922,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11956,
+   "set": {
+    "smallBaseMapId": 3440,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 11964,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12010,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12022,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12056,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12067,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12901,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12906,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12950,
+   "set": {
+    "smallBaseMapId": 3440,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12953,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12994,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 12998,
+   "set": {
+    "smallBaseMapId": 3400
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13038,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13078,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13087,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13140,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13195,
+   "set": {
+    "smallBaseMapId": 3450,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13196,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13240,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13286,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13299,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13342,
+   "set": {
+    "mapIndex": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13352,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13353,
+   "set": {
+    "smallBaseMapId": 3410
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13397,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13447,
+   "set": {
+    "smallBaseMapId": 3200,
+    "mapIndex": 2,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13483,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13494,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13495,
+   "set": {
+    "smallBaseMapId": 3410,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13553,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13607,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13648,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13655,
+   "set": {
+    "smallBaseMapId": 3000,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13707,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13711,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13761,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13854,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13864,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 13867,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100008,
+   "set": {
+    "smallBaseMapId": 5011,
+    "mapIndex": 1,
+    "variationId": 6
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100009,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100060,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100112,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100118,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100166,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100171,
+   "set": {
+    "smallBaseMapId": 5003,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100219,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100472,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100577,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100588,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100634,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100646,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100649,
+   "set": {
+    "smallBaseMapId": 3400
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100693,
+   "set": {
+    "smallBaseMapId": 3010,
+    "mapIndex": 2,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100695,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100729,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100952,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100955,
+   "set": {
+    "smallBaseMapId": 3830
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 100961,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101009,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101058,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101112,
+   "set": {
+    "smallBaseMapId": 3830
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101150,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101162,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101170,
+   "set": {
+    "smallBaseMapId": 3000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101210,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101441,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101475,
+   "set": {
+    "smallBaseMapId": 3410
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101488,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101492,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101532,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101580,
+   "set": {
+    "smallBaseMapId": 5010
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101581,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101584,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101638,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101643,
+   "set": {
+    "smallBaseMapId": 5011,
+    "mapIndex": 1,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101895,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101945,
+   "set": {
+    "smallBaseMapId": 3010,
+    "variationId": 4,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101959,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 101961,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102005,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102041,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102052,
+   "set": {
+    "smallBaseMapId": 5000,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102086,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102135,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102355,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102408,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102411,
+   "set": {
+    "smallBaseMapId": 3800,
+    "variationId": 0,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102458,
+   "set": {
+    "smallBaseMapId": 5011,
+    "variationId": 6
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102461,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102505,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102556,
+   "set": {
+    "smallBaseMapId": 5011,
+    "mapIndex": 1,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102590,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102817,
+   "set": {
+    "smallBaseMapId": 3210,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102822,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102863,
+   "set": {
+    "smallBaseMapId": 3210,
+    "mapIndex": 2,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102869,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102921,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102971,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 102973,
+   "set": {
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103018,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103321,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103328,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103382,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103383,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 4
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103423,
+   "set": {
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103436,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103439,
+   "set": {
+    "smallBaseMapId": 3430,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103480,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103487,
+   "set": {
+    "smallBaseMapId": 5005,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103744,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103745,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103791,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103856,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103942,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103951,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103955,
+   "set": {
+    "smallBaseMapId": 5002,
+    "variationId": 0,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 103996,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104001,
+   "set": {
+    "smallBaseMapId": 3800,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104054,
+   "set": {
+    "smallBaseMapId": 3400,
+    "mapIndex": 1,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104055,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104108,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104113,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104156,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104158,
+   "set": {
+    "smallBaseMapId": 3200,
+    "mapIndex": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104212,
+   "set": {
+    "smallBaseMapId": 3000,
+    "variationId": 3,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104256,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104275,
+   "set": {
+    "smallBaseMapId": 5001,
+    "variationId": 1,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104306,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104319,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104371,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104417,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104469,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104572,
+   "set": {
+    "smallBaseMapId": 3420
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104590,
+   "set": {
+    "smallBaseMapId": 3210,
+    "mapIndex": 2,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104623,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104670,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104684,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104686,
+   "set": {
+    "smallBaseMapId": 3450,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104735,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 104739,
+   "set": {
+    "smallBaseMapId": 3800,
+    "mapIndex": 1,
+    "variationId": 2,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106503,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106565,
+   "set": {
+    "smallBaseMapId": 5010
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106566,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106610,
+   "set": {
+    "smallBaseMapId": 3000,
+    "mapIndex": 1,
+    "variationId": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106645,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106653,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106739,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106749,
+   "set": {
+    "smallBaseMapId": 3410,
+    "variationId": 1
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106753,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106792,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106799,
+   "set": {
+    "smallBaseMapId": 5003,
+    "variationId": 0,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106850,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106857,
+   "set": {
+    "smallBaseMapId": 5004,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106899,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106902,
+   "set": {
+    "smallBaseMapId": 5010,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 106950,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107011,
+   "set": {
+    "smallBaseMapId": 3010,
+    "variationId": 4,
+    "modifier": 14000
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107047,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5,
+    "modifier": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107063,
+   "set": {
+    "smallBaseMapId": 5010,
+    "mapIndex": 2,
+    "variationId": 2
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107065,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107106,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107113,
+   "set": {
+    "mapIndex": 0
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107164,
+   "set": {
+    "smallBaseMapId": 3200,
+    "variationId": 3
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107165,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107213,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107267,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107272,
+   "set": {
+    "smallBaseMapId": 5010
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107324,
+   "set": {
+    "smallBaseMapId": 5011
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107325,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107378,
+   "set": {
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107426,
+   "set": {
+    "smallBaseMapId": 3420,
+    "mapIndex": 0,
+    "variationId": 5
+   }
+  },
+  {
+   "param": "LotResultSmallBaseAndSpot",
+   "id": 107466,
+   "set": {
+    "smallBaseMapId": 3420,
+    "variationId": 5
+   }
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+{
+  "id": "ds3.oceiros",
+  "display_name": "Oceiros, the Consumed King",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6302",
+    "npc_param": 66302000,
+    "think_param": 66302000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Oceiros, the Consumed King",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c2090",
+    "npc_param": 209000,
+    "think_param": 209000,
+    "battle_goal": 209000,
+    "goal_name": "GOAL_DragonAngel_209000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_00_00_00 placement entity 3000830 (NpcParam 209000; the Consumed King's Garden is in High Wall's map), boss bar 902090; BGM regions 3002835 / 3002836 (common event 20001836); m30 event 13005835 waits for the roar's TAE event 10. (The m36_00 placement is a test map with no music bank.)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 8088,
+    "source_hp": 2196,
+    "area_scaling": {
+      "id": 7093,
+      "hp": 3.683,
+      "atkPhys": 2.261,
+      "atkMag": 2.261,
+      "atkFire": 2.261,
+      "atkThun": 2.261,
+      "atkDark": 2.261
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "1500": [
+        730
+      ],
+      "3010": [
+        742,
+        743
+      ],
+      "1003008": [
+        730
+      ],
+      "1003010": [
+        700
+      ],
+      "1003011": [
+        710,
+        713
+      ],
+      "1003012": [
+        720
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 92 clips; AI from GOAL_DragonAngel_209000_Battle (14 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

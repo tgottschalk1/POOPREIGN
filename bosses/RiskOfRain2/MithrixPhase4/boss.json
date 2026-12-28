@@ -1,0 +1,65 @@
+{
+  "id": "ror2.brotherhurt",
+  "display_name": "Mithrix, King of Nothing (Phase 4)",
+  "source_game": "Risk of Rain 2",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c8321",
+    "npc_param": 68321000,
+    "think_param": 68321000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Mithrix, King of Nothing (Phase 4)",
+  "test_arena": {
+    "spawn_distance_m": 9.3
+  },
+  "source": {
+    "body": "BrotherHurtBody",
+    "master": "BrotherHurtMaster",
+    "bundles": [
+      "brother"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "riposte",
+    "hp": 6510,
+    "poise": 250,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "blast",
+        "damage": 230
+      },
+      {
+        "judge": 102,
+        "kind": "projectile",
+        "damage": 154,
+        "projectile": "BrotherSunderWave",
+        "speed": 16.0,
+        "blast": null
+      },
+      {
+        "judge": 103,
+        "kind": "projectile",
+        "damage": 23,
+        "projectile": "LunarShardProjectile",
+        "speed": 32.0,
+        "blast": 2.0
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/76 clips; RoR2 BaseAI port over 3 skill drivers and 2 skills; RoR2 effects drawn by the Boss Lab; height 4.8 m. Gameplay testing by user pending.",
+  "intro": [
+    3006
+  ]
+}

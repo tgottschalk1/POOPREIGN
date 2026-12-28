@@ -1,0 +1,222 @@
+{
+  "comment": "PARTIAL individual sourceFourKnightC236000: bands12/6.7/3.3/1/0 and3000/3004 source40single60double. Signedrear3003 excluded andnormalcloseweightsrenormalized.3008 signedminclamped0 forreviewednormalclose branch. Experimental distance_offset_m2.15 (sourceSmoughradius1.8+player.35) letsclose ranges usecapsulesurfacegap ratherthanunreachablecenter1m; verifyin-game beforecertification. Sourcefriendavoidance/duopowerup/interrupts/postmovement/nativeVFX pending. No COMPLETE certification. Rear attacks 3003 restored via controller rear selection.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120,
+  "attacks": {
+    "3000": {
+      "min": 1.8,
+      "max": 4.8,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3001
+          ]
+        }
+      ],
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.5,
+      "max": 0.862,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 2.0,
+      "max": 4.0,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3005
+          ]
+        }
+      ],
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 5.3,
+      "max": 6.7,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 12.0,
+      "max": 16.75,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 7.45,
+      "max": 10.2,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0,
+      "max": 4.8,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 2.25,
+      "max": 4,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0,
+      "max": 1.55,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 12,
+      "weights": {
+        "3006": 25,
+        "3000": 15,
+        "3007": 50,
+        "3004": 10
+      }
+    },
+    {
+      "min_dist": 6.7,
+      "weights": {
+        "3006": 60,
+        "3000": 10,
+        "3009": 20,
+        "3004": 10
+      }
+    },
+    {
+      "min_dist": 3.3,
+      "weights": {
+        "3006": 20,
+        "3000": 20,
+        "3009": 40,
+        "3004": 20
+      }
+    },
+    {
+      "min_dist": 1,
+      "weights": {
+        "3008": 25,
+        "3002": 37
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3008": 50,
+        "3002": 25
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3002": 0,
+    "3004": 0,
+    "3006": 0,
+    "3007": 0,
+    "3009": 0,
+    "3001": 0,
+    "3005": 0,
+    "3008": 0,
+    "3003": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1610,
+    1620,
+    1750,
+    2004,
+    2005,
+    2006,
+    2007
+  ],
+  "death": 2200,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 1.8,
+      "max": 4.8
+    },
+    "3002": {
+      "min": 0.5,
+      "max": 1.0
+    },
+    "3003": {
+      "min": -1.1,
+      "max": 1.3
+    },
+    "3004": {
+      "min": 2.0,
+      "max": 4.0
+    },
+    "3006": {
+      "min": 5.3,
+      "max": 6.7
+    },
+    "3007": {
+      "min": 12.0,
+      "max": 18.0
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 0.0
+    },
+    "3009": {
+      "min": 3.2,
+      "max": 10.2
+    }
+  },
+  "distance_offset_m": 2.15,
+  "stagger": {
+    "threshold": 440,
+    "clips": [
+      2004,
+      2005,
+      2006,
+      2007
+    ],
+    "reset_time": 3.0,
+    "comment": "Controller poise: break after non-lethal damage >= DS1 poise x4 within reset_time; clips are source reactions (front/back/left/right when four)."
+  },
+  "rear_attacks": {
+    "weights": {
+      "3003": 10
+    },
+    "max_dist": 5.2,
+    "chance": 60,
+    "comment": "Source rear attacks (signed/rear ranges); equal weights approximate source rear-only acts. Chosen instead of turning when target is behind (>120deg) and within max_dist."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

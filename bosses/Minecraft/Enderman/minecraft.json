@@ -1,0 +1,122 @@
+{
+ "comment": "Minecraft 26.3: Enderman.registerGoals (1 FreezeWhenLookedAt, 2 MeleeAttack(1.0), 7 stroll, 8 look; targets 1 LookForPlayer (stare 0.025 / distance, aggro after adjustedTickDelay(5), teleport away when stared at inside 4 blocks, teleportTowards beyond 16 every 30), 2 HurtByTarget), setTarget (+0.15 speed, creepy), teleport (+-32 x/z, +-32 y) / teleportTowards (16 toward, +-4), hurtServer (projectiles teleport; melee does not), anger toward a player does not time out; measured (data/reference/minecraft/enderman.json): angry chase 8.24-8.92 b/s (= 2.204 x 0.45^2 b/t), 7 damage, 20-tick hits, swing 8",
+ "mob": "enderman",
+ "clips": {
+  "Idle": 3000,
+  "IdleCreepy": 3001,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "IdleCreepyHurt": 3041,
+  "WalkHurt": 3042,
+  "ChaseHurt": 3043
+ },
+ "speeds": {
+  "Walk": 3.968,
+  "Chase": 8.92,
+  "AttackMoving": 8.92,
+  "WalkHurt": 3.968,
+  "ChaseHurt": 8.92
+ },
+ "health": 40,
+ "damage": 7,
+ "width": 0.6,
+ "height": 2.9,
+ "eye_height": 2.55,
+ "follow_range": 64,
+ "movement_speed": 0.3,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 20,
+ "swing_ticks": 8,
+ "look_at_player_range": 8,
+ "stroll_interval": 120,
+ "stare_threshold": 0.025,
+ "teleport_range": 32,
+ "teleport_arena_m": 20,
+ "turn_deg_s": 360,
+ "lock_radius_m": 0.45,
+ "lock_radius_per_m": 0.01,
+ "sounds": {
+  "ambient": {
+   "event": "entity.enderman.ambient",
+   "files": [
+    "mob_endermen_idle1.wav",
+    "mob_endermen_idle2.wav",
+    "mob_endermen_idle3.wav",
+    "mob_endermen_idle4.wav",
+    "mob_endermen_idle5.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "scream": {
+   "event": "entity.enderman.scream",
+   "files": [
+    "mob_endermen_scream1.wav",
+    "mob_endermen_scream2.wav",
+    "mob_endermen_scream3.wav",
+    "mob_endermen_scream4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "stare": {
+   "event": "entity.enderman.stare",
+   "files": [
+    "mob_endermen_stare.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.enderman.hurt",
+   "files": [
+    "mob_endermen_hit1.wav",
+    "mob_endermen_hit2.wav",
+    "mob_endermen_hit3.wav",
+    "mob_endermen_hit4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.enderman.death",
+   "files": [
+    "mob_endermen_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "teleport": {
+   "event": "entity.enderman.teleport",
+   "files": [
+    "mob_endermen_portal.wav",
+    "mob_endermen_portal2.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "comment": "Written by tools/nightwatch/data/make_weapons.py; contract docs/GUNS_V2.md. damage = HP of one pellet (rockets: of the blast) at level 15 without upgrades; multiply by level_curve[level-1] and upgrade_factor[upgrade] (upgrade = item id - weapon.id). Angles in degrees, half cone; metres; seconds; homing degrees per second.",
+ "runner": "nightwatch",
+ "key": "ar_tollkeeper",
+ "zoom": 1,
+ "homing": 0,
+ "one_handed": false,
+ "aim_speed": 0.6,
+ "spread_prone": 1.84,
+ "gravity": 0,
+ "charge": null,
+ "blast": 0,
+ "push_back": 0,
+ "name": "Tollkeeper",
+ "role": "automatic shotgun",
+ "plain": "automatic shotgun, 12 shells",
+ "tier": 3,
+ "action": "auto",
+ "automatic": true,
+ "clip": 12,
+ "rate": 3.5,
+ "pellets": 8,
+ "pierce": 1,
+ "spread_hip": 6.5,
+ "spread_aim": 4.6,
+ "recoil": 1.9,
+ "recoil_side": 0.6,
+ "recoil_pattern": [
+  [
+   0,
+   1
+  ],
+  [
+   0.2,
+   1
+  ],
+  [
+   -0.3,
+   1
+  ],
+  [
+   0.5,
+   0.9
+  ],
+  [
+   0.7,
+   0.8
+  ],
+  [
+   0.4,
+   0.8
+  ],
+  [
+   -0.5,
+   0.8
+  ],
+  [
+   -0.8,
+   0.7
+  ],
+  [
+   -0.4,
+   0.8
+  ],
+  [
+   0.3,
+   0.8
+  ]
+ ],
+ "recoil_max": 10,
+ "recoil_return": 10,
+ "speed": 190,
+ "range": 28,
+ "falloff": {
+  "start": 8,
+  "end": 22,
+  "min": 0.25
+ },
+ "reload": {
+  "style": "magazine",
+  "loaded": 2.0,
+  "free": 2.8
+ },
+ "radius": 0.12,
+ "damage": 17.76,
+ "level_curve": [
+  0.494,
+  0.6699,
+  0.7038,
+  0.7378,
+  0.7676,
+  0.7955,
+  0.8217,
+  0.8461,
+  0.8705,
+  0.895,
+  0.9194,
+  0.9439,
+  0.9632,
+  0.9826,
+  1.0
+ ],
+ "upgrade_factor": [
+  1.0
+ ],
+ "native": {
+  "comment": "values of the native bullet (stage_rows.py): posture = percent of the weapon's own poise damage, hit_level = strength of the hit reaction, damage = its token attack in percent; dll_share = part of `damage` the DLL writes, so that both together give the full number",
+  "damage": 2,
+  "dll_share": 0.95,
+  "posture": 13,
+  "hit_level": 2
+ },
+ "clips": {
+  "idle": 860010,
+  "aim": 860020,
+  "walk_f": 860030,
+  "walk_b": 860040,
+  "walk_l": 860050,
+  "walk_r": 860060,
+  "fire_auto": 860070,
+  "fire_heavy": 860080,
+  "reload_mag": 860090,
+  "reload_shell_in": 860100,
+  "reload_shell_one": 860110,
+  "reload_shell_out": 860120,
+  "charge_loop": 860130,
+  "dive_f": 860140,
+  "dive_b": 860150,
+  "dive_l": 860160,
+  "dive_r": 860170,
+  "prone_idle": 860180,
+  "prone_fire": 860190,
+  "prone_crawl": 860200,
+  "prone_roll_l": 860210,
+  "prone_roll_r": 860220,
+  "prone_up": 860230,
+  "throw_beacon": 860240,
+  "fire_charged": 860250,
+  "prone_fire_charged": 860260,
+  "fire_pump": 860270,
+  "fire_bolt": 860280,
+  "fire_revolver": 860290,
+  "prone_bolt": 860300,
+  "prone_pump": 860310,
+  "prone_reload": 860320,
+  "reload_belt": 860330,
+  "reload_break": 860340,
+  "reload_revolver": 860350
+ },
+ "sounds": {
+  "shot": "ar_tollkeeper_shot",
+  "hit": "ar_tollkeeper_hit",
+  "reload": "ar_tollkeeper_reload",
+  "empty": "ar_tollkeeper_empty"
+ },
+ "fx": {
+  "tracer": "ar_tollkeeper_tracer",
+  "hit": "ar_tollkeeper_hit"
+ },
+ "bullet": {
+  "shot": 9272100
+ },
+ "weapon": {
+  "weapon": 93020000,
+  "model": 9232,
+  "sort": 93020000,
+  "variation": 9272,
+  "absorp": 9232,
+  "icon": 29212,
+  "trigger": 66990902,
+  "award_event": 9990812,
+  "attack_base": 9272000,
+  "custom": 93020000,
+  "lot": 93020000,
+  "leaf": 460000251,
+  "id": 93020000,
+  "name": "Tollkeeper",
+  "caption": "An automatic shotgun fed from a deep magazine.\nHolds its roar for as long as the trigger is held.\n\nEverything that crosses the bridge pays. Most of it pays at once.",
+  "tier": 3
+ }
+}

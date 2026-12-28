@@ -1,0 +1,705 @@
+{
+ "_generated_by": "tools/convert/ds1_anim_list.py",
+ "animations": [
+  {
+   "id": 0,
+   "name": "animation 0 (purpose unconfirmed)",
+   "duration": 3.333,
+   "loop": false,
+   "source": "DSR a00_0000.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20000
+  },
+  {
+   "id": 200,
+   "name": "animation 200 (purpose unconfirmed)",
+   "duration": 1.367,
+   "loop": false,
+   "source": "DSR a00_0200.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20001
+  },
+  {
+   "id": 201,
+   "name": "animation 201 (purpose unconfirmed)",
+   "duration": 1.3,
+   "loop": false,
+   "source": "DSR a00_0201.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20002
+  },
+  {
+   "id": 202,
+   "name": "animation 202 (purpose unconfirmed)",
+   "duration": 1.4,
+   "loop": false,
+   "source": "DSR a00_0202.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20003
+  },
+  {
+   "id": 203,
+   "name": "animation 203 (purpose unconfirmed)",
+   "duration": 1.333,
+   "loop": false,
+   "source": "DSR a00_0203.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20005
+  },
+  {
+   "id": 500,
+   "name": "animation 500 (purpose unconfirmed)",
+   "duration": 0.6,
+   "loop": false,
+   "source": "DSR a00_0500.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20006
+  },
+  {
+   "id": 602,
+   "name": "animation 602 (purpose unconfirmed)",
+   "duration": 1.5,
+   "loop": false,
+   "source": "DSR a00_0602.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20010
+  },
+  {
+   "id": 603,
+   "name": "animation 603 (purpose unconfirmed)",
+   "duration": 1.333,
+   "loop": false,
+   "source": "DSR a00_0603.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20025
+  },
+  {
+   "id": 604,
+   "name": "animation 604 (purpose unconfirmed)",
+   "duration": 2.0,
+   "loop": false,
+   "source": "DSR a00_0604.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20026
+  },
+  {
+   "id": 605,
+   "name": "animation 605 (purpose unconfirmed)",
+   "duration": 2.0,
+   "loop": false,
+   "source": "DSR a00_0605.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20027
+  },
+  {
+   "id": 701,
+   "name": "animation 701 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_0701.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20040
+  },
+  {
+   "id": 702,
+   "name": "animation 702 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_0702.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3018
+  },
+  {
+   "id": 703,
+   "name": "animation 703 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_0703.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3019
+  },
+  {
+   "id": 1500,
+   "name": "animation 1500 (purpose unconfirmed)",
+   "duration": 1.0,
+   "loop": false,
+   "source": "DSR a00_1500.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3020
+  },
+  {
+   "id": 1750,
+   "name": "animation 1750 (purpose unconfirmed)",
+   "duration": 1.0,
+   "loop": false,
+   "source": "DSR a00_1750.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3021
+  },
+  {
+   "id": 2000,
+   "name": "animation 2000 (purpose unconfirmed)",
+   "duration": 0.667,
+   "loop": false,
+   "source": "DSR a00_2000.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3022
+  },
+  {
+   "id": 2001,
+   "name": "animation 2001 (purpose unconfirmed)",
+   "duration": 0.667,
+   "loop": false,
+   "source": "DSR a00_2001.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3023
+  },
+  {
+   "id": 2002,
+   "name": "animation 2002 (purpose unconfirmed)",
+   "duration": 0.667,
+   "loop": false,
+   "source": "DSR a00_2002.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3024
+  },
+  {
+   "id": 2004,
+   "name": "animation 2004 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_2004.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3025
+  },
+  {
+   "id": 2005,
+   "name": "animation 2005 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_2005.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3026
+  },
+  {
+   "id": 2006,
+   "name": "animation 2006 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_2006.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3027
+  },
+  {
+   "id": 2007,
+   "name": "animation 2007 (purpose unconfirmed)",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_2007.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3028
+  },
+  {
+   "id": 2010,
+   "name": "animation 2010 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2010.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3029
+  },
+  {
+   "id": 2011,
+   "name": "animation 2011 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2011.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3030
+  },
+  {
+   "id": 2012,
+   "name": "animation 2012 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2012.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3031
+  },
+  {
+   "id": 2013,
+   "name": "animation 2013 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2013.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3032
+  },
+  {
+   "id": 2014,
+   "name": "animation 2014 (purpose unconfirmed)",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_2014.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3033
+  },
+  {
+   "id": 2020,
+   "name": "animation 2020 (purpose unconfirmed)",
+   "duration": 4.0,
+   "loop": false,
+   "source": "DSR a00_2020.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3034
+  },
+  {
+   "id": 2030,
+   "name": "animation 2030 (purpose unconfirmed)",
+   "duration": 0.333,
+   "loop": false,
+   "source": "DSR a00_2030.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3035
+  },
+  {
+   "id": 2031,
+   "name": "animation 2031 (purpose unconfirmed)",
+   "duration": 0.333,
+   "loop": false,
+   "source": "DSR a00_2031.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3036
+  },
+  {
+   "id": 2032,
+   "name": "animation 2032 (purpose unconfirmed)",
+   "duration": 0.333,
+   "loop": false,
+   "source": "DSR a00_2032.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3037
+  },
+  {
+   "id": 2040,
+   "name": "animation 2040 (purpose unconfirmed)",
+   "duration": 3.167,
+   "loop": false,
+   "source": "DSR a00_2040.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3038
+  },
+  {
+   "id": 2050,
+   "name": "animation 2050 (purpose unconfirmed)",
+   "duration": 1.833,
+   "loop": false,
+   "source": "DSR a00_2050.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3100
+  },
+  {
+   "id": 2051,
+   "name": "animation 2051 (purpose unconfirmed)",
+   "duration": 1.833,
+   "loop": false,
+   "source": "DSR a00_2051.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3101
+  },
+  {
+   "id": 2052,
+   "name": "animation 2052 (purpose unconfirmed)",
+   "duration": 1.833,
+   "loop": false,
+   "source": "DSR a00_2052.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3102
+  },
+  {
+   "id": 2053,
+   "name": "animation 2053 (purpose unconfirmed)",
+   "duration": 1.833,
+   "loop": false,
+   "source": "DSR a00_2053.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3103
+  },
+  {
+   "id": 2080,
+   "name": "animation 2080 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2080.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 3104
+  },
+  {
+   "id": 2081,
+   "name": "animation 2081 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2081.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2082,
+   "name": "animation 2082 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2082.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2083,
+   "name": "animation 2083 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_2083.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2100,
+   "name": "animation 2100 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.6,
+   "loop": false,
+   "source": "DSR a00_2100.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2200,
+   "name": "animation 2200 (purpose unconfirmed)",
+   "duration": 11.667,
+   "loop": false,
+   "source": "DSR a00_2200.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": 20041
+  },
+  {
+   "id": 2250,
+   "name": "animation 2250 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 0.033,
+   "loop": false,
+   "source": "DSR a00_2250.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2510,
+   "name": "animation 2510 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 6.5,
+   "loop": false,
+   "source": "DSR a00_2510.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 2511,
+   "name": "animation 2511 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 8.0,
+   "loop": false,
+   "source": "DSR a00_2511.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3000,
+   "name": "attack 3000 (purpose unconfirmed)",
+   "duration": 2.167,
+   "loop": false,
+   "source": "DSR a00_3000.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3000
+  },
+  {
+   "id": 3001,
+   "name": "attack 3001 (purpose unconfirmed)",
+   "duration": 2.167,
+   "loop": false,
+   "source": "DSR a00_3001.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3001
+  },
+  {
+   "id": 3002,
+   "name": "attack 3002 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_3002.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3002
+  },
+  {
+   "id": 3003,
+   "name": "attack 3003 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_3003.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3003
+  },
+  {
+   "id": 3004,
+   "name": "attack 3004 (purpose unconfirmed)",
+   "duration": 2.5,
+   "loop": false,
+   "source": "DSR a00_3004.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3004
+  },
+  {
+   "id": 3005,
+   "name": "attack 3005 (purpose unconfirmed)",
+   "duration": 2.5,
+   "loop": false,
+   "source": "DSR a00_3005.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3005
+  },
+  {
+   "id": 3006,
+   "name": "attack 3006 (purpose unconfirmed)",
+   "duration": 3.333,
+   "loop": false,
+   "source": "DSR a00_3006.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3006
+  },
+  {
+   "id": 3008,
+   "name": "attack 3008 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_3008.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3008
+  },
+  {
+   "id": 3009,
+   "name": "attack 3009 (purpose unconfirmed)",
+   "duration": 2.333,
+   "loop": false,
+   "source": "DSR a00_3009.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3009
+  },
+  {
+   "id": 3010,
+   "name": "attack 3010 (purpose unconfirmed)",
+   "duration": 2.167,
+   "loop": false,
+   "source": "DSR a00_3010.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3010
+  },
+  {
+   "id": 3011,
+   "name": "attack 3011 (purpose unconfirmed)",
+   "duration": 2.833,
+   "loop": false,
+   "source": "DSR a00_3011.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3011
+  },
+  {
+   "id": 3012,
+   "name": "attack 3012 (purpose unconfirmed)",
+   "duration": 2.5,
+   "loop": false,
+   "source": "DSR a00_3012.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3012
+  },
+  {
+   "id": 3013,
+   "name": "attack 3013 (purpose unconfirmed)",
+   "duration": 2.5,
+   "loop": false,
+   "source": "DSR a00_3013.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3013
+  },
+  {
+   "id": 3014,
+   "name": "attack 3014 (purpose unconfirmed)",
+   "duration": 2.667,
+   "loop": false,
+   "source": "DSR a00_3014.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3007
+  },
+  {
+   "id": 3015,
+   "name": "attack 3015 (purpose unconfirmed)",
+   "duration": 2.167,
+   "loop": false,
+   "source": "DSR a00_3015.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3014
+  },
+  {
+   "id": 3016,
+   "name": "attack 3016 (purpose unconfirmed)",
+   "duration": 2.667,
+   "loop": false,
+   "source": "DSR a00_3016.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3015
+  },
+  {
+   "id": 3017,
+   "name": "attack 3017 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 4.333,
+   "loop": false,
+   "source": "DSR a00_3017.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3018,
+   "name": "attack 3018 (purpose unconfirmed)",
+   "duration": 3.167,
+   "loop": false,
+   "source": "DSR a00_3018.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3016
+  },
+  {
+   "id": 3019,
+   "name": "attack 3019 (purpose unconfirmed)",
+   "duration": 3.333,
+   "loop": false,
+   "source": "DSR a00_3019.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": 3017
+  },
+  {
+   "id": 3020,
+   "name": "attack 3020 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.8,
+   "loop": false,
+   "source": "DSR a00_3020.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3021,
+   "name": "attack 3021 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 2.833,
+   "loop": false,
+   "source": "DSR a00_3021.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3300,
+   "name": "attack 3300 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 8.667,
+   "loop": false,
+   "source": "DSR a00_3300.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3310,
+   "name": "attack 3310 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 8.667,
+   "loop": false,
+   "source": "DSR a00_3310.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 3500,
+   "name": "attack 3500 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 1.667,
+   "loop": false,
+   "source": "DSR a00_3500.hkx",
+   "category": "attack",
+   "converted": true,
+   "request": -1
+  },
+  {
+   "id": 10000000,
+   "name": "animation 10000000 (purpose unconfirmed) [NO REQUEST SLOT]",
+   "duration": 0.0,
+   "loop": false,
+   "source": "DSR a10_0000.hkx",
+   "category": "animation",
+   "converted": true,
+   "request": -1
+  }
+ ]
+}

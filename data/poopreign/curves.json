@@ -1,0 +1,426 @@
+{
+ "comment": "POOPREIGN loop scaling: each curve is independent. points = [loop, value], linear between points; after = clamp | linear | soft (keeps the last slope, levels off toward max). '<curve>.<pool>' overrides the shared curve for one pool (night1, night2, field_boss, poi, roaming, nightlord). Selection weight = weight x (floor + (1 - floor) x exp(-|rating - target| / spread)) (kernel_laplace 1; 0 = Gaussian). Illustrative starting values - tune freely; ratings above 10 are allowed.",
+ "curves": {
+  "target_difficulty": {
+   "points": [
+    [
+     1,
+     2.5
+    ],
+    [
+     3,
+     4.5
+    ],
+    [
+     6,
+     7.0
+    ],
+    [
+     10,
+     8.5
+    ]
+   ],
+   "after": "soft",
+   "max": 10
+  },
+  "difficulty_spread": {
+   "points": [
+    [
+     1,
+     1.5
+    ],
+    [
+     6,
+     2.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "easy_floor": {
+   "points": [
+    [
+     1,
+     0.05
+    ],
+    [
+     10,
+     0.03
+    ]
+   ],
+   "after": "clamp"
+  },
+  "enemy_quantity": {
+   "points": [
+    [
+     1,
+     1.0
+    ],
+    [
+     5,
+     1.6
+    ],
+    [
+     10,
+     2.2
+    ]
+   ],
+   "after": "soft",
+   "max": 3.0
+  },
+  "poi_extra_groups": {
+   "points": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     1
+    ],
+    [
+     6,
+     2
+    ]
+   ],
+   "after": "clamp"
+  },
+  "roaming_interval_s": {
+   "points": [
+    [
+     1,
+     300
+    ],
+    [
+     5,
+     150
+    ],
+    [
+     10,
+     90
+    ]
+   ],
+   "after": "clamp",
+   "min": 60
+  },
+  "roaming_max_active": {
+   "points": [
+    [
+     1,
+     1
+    ],
+    [
+     4,
+     3
+    ],
+    [
+     10,
+     6
+    ]
+   ],
+   "after": "clamp"
+  },
+  "field_boss_extra": {
+   "points": [
+    [
+     1,
+     0
+    ],
+    [
+     3,
+     1
+    ],
+    [
+     6,
+     3
+    ],
+    [
+     10,
+     6
+    ]
+   ],
+   "after": "clamp"
+  },
+  "elite_chance": {
+   "points": [
+    [
+     1,
+     0.0
+    ],
+    [
+     2,
+     0.03
+    ],
+    [
+     6,
+     0.12
+    ],
+    [
+     12,
+     0.25
+    ]
+   ],
+   "after": "soft",
+   "max": 0.35
+  },
+  "stat_scale": {
+   "points": [
+    [
+     1,
+     1.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "kernel_laplace": {
+   "points": [
+    [
+     1,
+     1
+    ]
+   ],
+   "after": "clamp"
+  },
+  "target_difficulty.night1": {
+   "points": [
+    [
+     1,
+     6.0
+    ],
+    [
+     2,
+     6.6
+    ],
+    [
+     3,
+     7.2
+    ],
+    [
+     5,
+     8.0
+    ],
+    [
+     8,
+     8.5
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_spread.night1": {
+   "points": [
+    [
+     1,
+     0.9
+    ],
+    [
+     5,
+     1.1
+    ]
+   ],
+   "after": "clamp"
+  },
+  "easy_floor.night1": {
+   "points": [
+    [
+     1,
+     0.002
+    ]
+   ],
+   "after": "clamp"
+  },
+  "target_difficulty.night2": {
+   "points": [
+    [
+     1,
+     9.4
+    ],
+    [
+     2,
+     10.0
+    ],
+    [
+     3,
+     10.6
+    ],
+    [
+     5,
+     11.3
+    ],
+    [
+     8,
+     12.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_spread.night2": {
+   "points": [
+    [
+     1,
+     0.6
+    ],
+    [
+     5,
+     0.8
+    ]
+   ],
+   "after": "clamp"
+  },
+  "easy_floor.night2": {
+   "points": [
+    [
+     1,
+     0.002
+    ]
+   ],
+   "after": "clamp"
+  },
+  "target_difficulty.field_boss": {
+   "points": [
+    [
+     1,
+     2.5
+    ],
+    [
+     3,
+     3.5
+    ],
+    [
+     6,
+     4.5
+    ],
+    [
+     10,
+     5.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_spread.field_boss": {
+   "points": [
+    [
+     1,
+     1.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "target_difficulty.poi": {
+   "points": [
+    [
+     1,
+     3.0
+    ],
+    [
+     3,
+     4.5
+    ],
+    [
+     6,
+     6.5
+    ],
+    [
+     10,
+     8.5
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_spread.poi": {
+   "points": [
+    [
+     1,
+     1.4
+    ]
+   ],
+   "after": "clamp"
+  },
+  "target_difficulty.roaming": {
+   "points": [
+    [
+     1,
+     3.0
+    ],
+    [
+     3,
+     4.5
+    ],
+    [
+     6,
+     6.0
+    ],
+    [
+     10,
+     7.0
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_spread.roaming": {
+   "points": [
+    [
+     1,
+     1.4
+    ]
+   ],
+   "after": "clamp"
+  },
+  "poi_encounter_chance": {
+   "points": [
+    [
+     1,
+     0.35
+    ],
+    [
+     3,
+     0.5
+    ],
+    [
+     6,
+     0.7
+    ],
+    [
+     10,
+     0.85
+    ]
+   ],
+   "after": "clamp",
+   "max": 1
+  },
+  "day_difficulty_step": {
+   "points": [
+    [
+     1,
+     2
+    ]
+   ],
+   "after": "clamp"
+  },
+  "difficulty_strength": {
+   "points": [
+    [
+     1,
+     1
+    ]
+   ],
+   "after": "clamp"
+  },
+  "minimum_difficulty_weight": {
+   "points": [
+    [
+     1,
+     0.0001
+    ]
+   ],
+   "after": "clamp"
+  },
+  "maximum_difficulty_weight": {
+   "points": [
+    [
+     1,
+     1
+    ]
+   ],
+   "after": "clamp"
+  }
+ }
+}

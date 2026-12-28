@@ -1,0 +1,22 @@
+{
+  "status": "PARTIAL_BASIC_COMBAT_VERIFIED",
+  "source_model": "c5220",
+  "source_npc": 522000,
+  "source_clip_count": 31,
+  "runtime_animations_generated": true,
+  "implemented_content": "Source model/173-bone rig and original animations, converted physical damage windows, six source physical attack actions, original FMOD audio, movement/death/respawn.",
+  "limitations": [
+    "Ground-sword spell3006 (ESD700/710) is not adapted.",
+    "Explosion3007 / bullet52201 is not adapted.",
+    "Original FXR1 dark shroud and attack effects are missing.",
+    "Original skeleton encounter and source scaling/status/part-damage behavior are incomplete.",
+    "No verified source music entry; no substitute music.",
+    "Manual experimental tests only; not eligible for native expedition selection."
+  ],
+  "excluded_attacks": [
+    "3006",
+    "3007"
+  ],
+  "source_evidence": "extracted/ds1_expansion/source/c5220",
+  "source_policy": "522000_battle.txt"
+}

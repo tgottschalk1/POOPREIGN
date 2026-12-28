@@ -1,0 +1,70 @@
+{
+  "id": "ds3.corvian_knight_rapier",
+  "display_name": "Corvian Knight (rapier)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6348",
+    "npc_param": 66348000,
+    "think_param": 66348000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Corvian Knight (rapier)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6070",
+    "npc_param": 607000,
+    "think_param": 607002,
+    "battle_goal": 607000,
+    "goal_name": "GOAL_CrowKnight_Rapier_607000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m45_00_00_00 placement(s) of NpcParam 607000 ('Corvian Knight - Rapier - Ariandel'), think 607002 -> goal 607000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 2300,
+    "source_hp": 515,
+    "area_scaling": {
+      "id": 7150,
+      "hp": 4.466,
+      "atkPhys": 2.367,
+      "atkMag": 2.367,
+      "atkFire": 2.367,
+      "atkThun": 2.367,
+      "atkDark": 2.367
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3012": [
+        700
+      ],
+      "3013": [
+        710
+      ],
+      "3016": [
+        730
+      ],
+      "3017": [
+        740
+      ],
+      "3018": [
+        750
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 152 clips; AI from GOAL_CrowKnight_Rapier_607000_Battle (16 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

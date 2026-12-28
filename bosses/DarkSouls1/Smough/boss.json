@@ -1,0 +1,49 @@
+{
+  "id": "ds1.smough",
+  "display_name": "Smough",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c2360",
+    "npc_param": 23600000,
+    "think_param": 23600000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Smough",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c2360",
+    "npc_param": 236000,
+    "think_param": 236000,
+    "battle_goal": 236000,
+    "behavior_variation": 23600
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Freshbuild c2360-20261005-133051-529330 passed before roster freeze. PARTIAL individual sourceFourKnightC236000: bands12/6.7/3.3/1/0 and3000/3004 source40single60double. Signedrear3003 excluded andnormalcloseweightsrenormalized.3008 signedminclamped0 forreviewednormalclose branch. Experimental distance_offset_m2.15 (sourceSmoughradius1.8+player.35) letsclose ranges usecapsulesurfacegap ratherthanunreachablecenter1m; verifyin-game beforecertification. Sourcefriendavoidance/duopowerup/interrupts/postmovement/nativeVFX pending. No COMPLETE certification.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawnable": true,
+  "duo": {
+    "partner": "ds1.ornstein",
+    "offset_m": [
+      5.0,
+      0.0
+    ],
+    "speffect": 99990800,
+    "label": "duo (Ornstein & Smough)"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "roles": {
+    "0": {"to": 0, "role": "original Sekiro idle preview"},
+    "20": {"to": 0, "role": "original Sekiro idle preview"}
+  },
+  "request_priority": [0, 700, 710, 3000, 3001, 3002, 3003, 3004, 3005, 3006, 3007, 3008, 3009, 3010],
+  "comment": "Noncombat preview only; no transferred combat/state events. Available original clips are exposed through Boss Lab animation test slots. Original Sekiro behavior investigation is separate."
+}

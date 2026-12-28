@@ -1,0 +1,263 @@
+{
+  "comment": "Source battle528000 (CragSpider): weight registers r12..r23 = Act00 (3000->3001->3002 combo) .. Act11 (3012); >=12.5 m Act00 5 / Act01 spit 20 / Act10 3013 5 / Act11 3012 40; >=5 35/20/25; >=2 35/20/10; >=1.5 two random branches (25/5/Act05 10/Act08 eruption 35/Act09 step 15 | 10/60/35); <1.5 eruption 60 / step 40. Side spits 3004/3005 and spray 3006 come from observe-region conditions (approximated as small weights). Step Act09 -> post-attack back step.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 0,
+      "max": 3.0,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 35,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 45,
+          "clips": [
+            3001,
+            3002
+          ]
+        }
+      ],
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 4.0,
+      "max": 5.0,
+      "track_until": 1.7,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 4.0,
+      "max": 5.0,
+      "track_until": 2.1,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 4.0,
+      "max": 5.0,
+      "track_until": 1.7,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 2.0,
+      "max": 6.5,
+      "track_until": 2.7,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 0.0,
+      "max": 6.0,
+      "track_until": 3.2,
+      "aim_tolerance_deg": 5
+    },
+    "3012": {
+      "min": 10.0,
+      "max": 16.0,
+      "track_until": 2.2,
+      "aim_tolerance_deg": 5
+    },
+    "3013": {
+      "min": 2.5,
+      "max": 4.5,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0,
+      "max": 9999,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 2.5,
+      "max": 10.7,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 12.5,
+      "weights": {
+        "3000": 5,
+        "3003": 20,
+        "3004": 10,
+        "3005": 10,
+        "3013": 5,
+        "3012": 40
+      }
+    },
+    {
+      "min_dist": 5,
+      "weights": {
+        "3000": 35,
+        "3003": 20,
+        "3004": 5,
+        "3005": 5,
+        "3013": 25,
+        "3006": 10
+      }
+    },
+    {
+      "min_dist": 2,
+      "weights": {
+        "3000": 35,
+        "3003": 20,
+        "3013": 10,
+        "3006": 15
+      }
+    },
+    {
+      "min_dist": 1.5,
+      "weights": {
+        "3000": 12,
+        "3003": 7,
+        "3007": 5,
+        "3010": 47
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3010": 60,
+        "3007": 10,
+        "3008": 5,
+        "3009": 5
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 30,
+    "3003": 30,
+    "3004": 30,
+    "3005": 30,
+    "3006": 30,
+    "3007": 30,
+    "3008": 30,
+    "3009": 30,
+    "3010": 30,
+    "3012": 30,
+    "3013": 30,
+    "3001": 30,
+    "3002": 30
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 40,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 45,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013
+  ],
+  "death": 2200,
+  "stagger": {
+    "threshold": 480,
+    "clips": [
+      2000
+    ],
+    "reset_time": 3.0,
+    "comment": "Controller poise: break after non-lethal damage >= DS1 poise x4 within reset_time; clips are source reactions (front/back/left/right when four)."
+  },
+  "disabled_map_actions": {
+    "3008": "DS1 ledge jump: root Y -7.9 m; falls through flat Nightreign arenas. Disabled after owner Demon Ruins test.",
+    "3009": "Paired DS1 elevation/turn jump; requires source arena elevation and remains excluded."
+  },
+  "source_attack_ranges": {
+    "3000": {
+      "min": 1.5,
+      "max": 1.5
+    },
+    "3003": {
+      "min": 4.0,
+      "max": 5.0
+    },
+    "3004": {
+      "min": 4.0,
+      "max": 5.0
+    },
+    "3005": {
+      "min": 4.0,
+      "max": 5.0
+    },
+    "3006": {
+      "min": 2.0,
+      "max": 6.5
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 2.0
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 2.0
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 2.0
+    },
+    "3010": {
+      "min": 0.0,
+      "max": 6.0
+    },
+    "3012": {
+      "min": 10.0,
+      "max": 16.0
+    },
+    "3013": {
+      "min": 2.5,
+      "max": 4.5
+    }
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

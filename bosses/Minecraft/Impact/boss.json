@@ -1,0 +1,529 @@
+{
+  "id": "minecraft.impact",
+  "display_name": "Minecraft Impact",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "HELPER",
+  "spawnable": false,
+  "spawn": {
+    "model": "c8519",
+    "npc_param": 68519000,
+    "think_param": 68519000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Minecraft Impact",
+  "test_arena": {
+    "spawn_distance_m": 8.0
+  },
+  "source": {
+    "entity": "(Boss Lab helper)",
+    "layer": "minecraft:zombie#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 1000000,
+    "poise": 60,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 11,
+        "kind": "melee",
+        "damage": 200
+      },
+      {
+        "judge": 12,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 13,
+        "kind": "melee",
+        "damage": 400
+      },
+      {
+        "judge": 14,
+        "kind": "melee",
+        "damage": 600
+      },
+      {
+        "judge": 15,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 16,
+        "kind": "melee",
+        "damage": 500
+      },
+      {
+        "judge": 17,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 18,
+        "kind": "melee",
+        "damage": 350
+      },
+      {
+        "judge": 19,
+        "kind": "melee",
+        "damage": 70
+      },
+      {
+        "judge": 20,
+        "kind": "melee",
+        "damage": 288
+      },
+      {
+        "judge": 21,
+        "kind": "melee",
+        "damage": 1150
+      },
+      {
+        "judge": 22,
+        "kind": "melee",
+        "damage": 245
+      },
+      {
+        "judge": 23,
+        "kind": "melee",
+        "damage": 78
+      },
+      {
+        "judge": 24,
+        "kind": "melee",
+        "damage": 1
+      },
+      {
+        "judge": 25,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 26,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 27,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 28,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 29,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 30,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 31,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 32,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 33,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 34,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 35,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 36,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 37,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 38,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 39,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 40,
+        "kind": "melee",
+        "damage": 200
+      },
+      {
+        "judge": 41,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 42,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 43,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 44,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 45,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 46,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 47,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 48,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 49,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 50,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 51,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 52,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 53,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 54,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 55,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 56,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 57,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 58,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 59,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 60,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 61,
+        "kind": "melee",
+        "damage": 650
+      },
+      {
+        "judge": 62,
+        "kind": "melee",
+        "damage": 358
+      },
+      {
+        "judge": 63,
+        "kind": "melee",
+        "damage": 162
+      },
+      {
+        "judge": 64,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 65,
+        "kind": "melee",
+        "damage": 650
+      },
+      {
+        "judge": 66,
+        "kind": "melee",
+        "damage": 358
+      },
+      {
+        "judge": 67,
+        "kind": "melee",
+        "damage": 162
+      },
+      {
+        "judge": 68,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 69,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 70,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 71,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 72,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 73,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 74,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 75,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 76,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 77,
+        "kind": "melee",
+        "damage": 2500
+      },
+      {
+        "judge": 78,
+        "kind": "melee",
+        "damage": 1375
+      },
+      {
+        "judge": 79,
+        "kind": "melee",
+        "damage": 625
+      },
+      {
+        "judge": 80,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 81,
+        "kind": "melee",
+        "damage": 2500
+      },
+      {
+        "judge": 82,
+        "kind": "melee",
+        "damage": 1375
+      },
+      {
+        "judge": 83,
+        "kind": "melee",
+        "damage": 625
+      },
+      {
+        "judge": 84,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 85,
+        "kind": "melee",
+        "damage": 1500
+      },
+      {
+        "judge": 86,
+        "kind": "melee",
+        "damage": 825
+      },
+      {
+        "judge": 87,
+        "kind": "melee",
+        "damage": 375
+      },
+      {
+        "judge": 88,
+        "kind": "melee",
+        "damage": 150
+      },
+      {
+        "judge": 89,
+        "kind": "melee",
+        "damage": 60
+      },
+      {
+        "judge": 90,
+        "kind": "melee",
+        "damage": 225
+      },
+      {
+        "judge": 91,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 92,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 93,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 94,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 95,
+        "kind": "melee",
+        "damage": 50
+      },
+      {
+        "judge": 96,
+        "kind": "melee",
+        "damage": 1000
+      },
+      {
+        "judge": 97,
+        "kind": "melee",
+        "damage": 550
+      },
+      {
+        "judge": 98,
+        "kind": "melee",
+        "damage": 250
+      },
+      {
+        "judge": 99,
+        "kind": "melee",
+        "damage": 100
+      },
+      {
+        "judge": 100,
+        "kind": "melee",
+        "damage": 7500
+      },
+      {
+        "judge": 101,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 102,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 103,
+        "kind": "melee",
+        "damage": 400
+      },
+      {
+        "judge": 104,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 105,
+        "kind": "melee",
+        "damage": 175
+      },
+      {
+        "judge": 106,
+        "kind": "melee",
+        "damage": 300
+      },
+      {
+        "judge": 107,
+        "kind": "melee",
+        "damage": 400
+      }
+    ]
+  },
+  "notes": "Minecraft Minecraft Impact: the game's own model, texture and setupAnim clips (103), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

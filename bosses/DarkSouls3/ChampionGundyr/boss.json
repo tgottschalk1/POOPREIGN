@@ -1,0 +1,61 @@
+{
+  "id": "ds3.champion_gundyr",
+  "display_name": "Champion Gundyr",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6300",
+    "npc_param": 66300010,
+    "think_param": 66300010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Champion Gundyr",
+  "test_arena": {
+    "spawn_distance_m": 9
+  },
+  "source": {
+    "chr": "c5110",
+    "npc_param": 511100,
+    "think_param": 511100,
+    "battle_goal": 511000,
+    "goal_name": "GOAL_Gunda_511000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m40_00_00_00 placement (Untended Graves; NpcParam 511100 'Champion Gundyr', area scaling SpEffect 7130 x3.416 HP)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 4957,
+    "source_hp": 1451,
+    "area_scaling": {
+      "id": 7130,
+      "hp": 3.416,
+      "atkPhys": 2.236,
+      "atkMag": 2.236,
+      "atkFire": 2.236,
+      "atkThun": 2.236,
+      "atkDark": 2.236
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3002": [
+        500
+      ],
+      "3008": [
+        500
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 126 clips; AI from GOAL_Gunda_511000_Battle (23 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

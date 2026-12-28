@@ -1,0 +1,8 @@
+{
+  "comment": "Reviewed c4350 animation3024 judge301 body-dummy native suffix; DS1 animation3006 releases judge160 from hand dummy11 at0.93333334s.",
+  "template_animation": 3024,
+  "template_judge": 301,
+  "animations": {
+    "3006": [160]
+  }
+}

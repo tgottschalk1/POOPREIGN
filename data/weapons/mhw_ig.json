@@ -1,0 +1,715 @@
+{
+ "comment": "MHW Insect Glaive in Nightreign (docs/MHW_WEAPONS.md), compiled by tools/weapons/mhw_weapon_moveset.py from MHW's wp10_action.fsm + reference-lab exploration + motion timelines. Runner: DLL GraphTick.",
+ "runner": "graph",
+ "wp": 10,
+ "anim_base": 800000,
+ "bank_offset": {
+  "wp10": 1000
+ },
+ "motions": {
+  "idle_drawn": {
+   "bank": "wp10",
+   "motion": 1,
+   "frames": 221,
+   "loop": true
+  },
+  "draw": {
+   "bank": "wp10",
+   "motion": 2,
+   "frames": 67
+  },
+  "sheathe": {
+   "bank": "wp10",
+   "motion": 3,
+   "frames": 63
+  },
+  "walk_drawn": {
+   "bank": "wp10",
+   "motion": 4,
+   "frames": 49,
+   "loop": true
+  },
+  "dodge": {
+   "bank": "wp10",
+   "motion": 11,
+   "frames": 75,
+   "loop": false
+  },
+  "m102": {
+   "bank": "wp10",
+   "motion": 102,
+   "frames": 109,
+   "groups": [
+    [
+     22
+    ]
+   ]
+  },
+  "m117": {
+   "bank": "wp10",
+   "motion": 117,
+   "frames": 151,
+   "groups": [
+    [
+     20
+    ]
+   ]
+  },
+  "m110": {
+   "bank": "wp10",
+   "motion": 110,
+   "frames": 57,
+   "groups": [
+    [
+     21
+    ]
+   ]
+  },
+  "m101": {
+   "bank": "wp10",
+   "motion": 101,
+   "frames": 85,
+   "groups": [
+    [
+     1
+    ]
+   ]
+  },
+  "m114": {
+   "bank": "wp10",
+   "motion": 114,
+   "frames": 109,
+   "groups": [
+    [
+     24
+    ]
+   ]
+  },
+  "m103": {
+   "bank": "wp10",
+   "motion": 103,
+   "frames": 109,
+   "groups": [
+    [
+     25
+    ],
+    [
+     39
+    ]
+   ]
+  },
+  "m118": {
+   "bank": "wp10",
+   "motion": 118,
+   "frames": 159,
+   "groups": [
+    [
+     19
+    ],
+    [
+     40
+    ]
+   ]
+  },
+  "m144": {
+   "bank": "wp10",
+   "motion": 144,
+   "frames": 17
+  },
+  "m115": {
+   "bank": "wp10",
+   "motion": 115,
+   "frames": 133,
+   "groups": [
+    [
+     23
+    ]
+   ]
+  },
+  "m140": {
+   "bank": "wp10",
+   "motion": 140,
+   "frames": 35
+  },
+  "m143": {
+   "bank": "wp10",
+   "motion": 143,
+   "frames": 35
+  },
+  "m145": {
+   "bank": "wp10",
+   "motion": 145,
+   "frames": 11
+  }
+ },
+ "attacks": {
+  "m102": [
+   [
+    41.0,
+    57.0
+   ]
+  ],
+  "m117": [
+   [
+    32.0,
+    46.0
+   ]
+  ],
+  "m110": [
+   [
+    10.0,
+    21.0
+   ]
+  ],
+  "m101": [
+   [
+    16.0,
+    34.0
+   ]
+  ],
+  "m114": [
+   [
+    19.0,
+    54.0
+   ]
+  ],
+  "m103": [
+   [
+    14.0,
+    25.0
+   ],
+   [
+    37.0,
+    50.0
+   ]
+  ],
+  "m118": [
+   [
+    20.0,
+    28.0
+   ],
+   [
+    48.0,
+    60.0
+   ]
+  ],
+  "m115": [
+   [
+    28.0,
+    45.0
+   ]
+  ]
+ },
+ "graph": {
+  "start": "n0",
+  "nodes": {
+   "n0": {
+    "role": "idle_drawn",
+    "name": "待機２",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B@S",
+      "at": 0.05,
+      "to": "n8",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.05,
+      "to": "n2",
+      "estimated": true,
+      "flags": [
+       "NoAim",
+       "レバーニュートラル"
+      ]
+     },
+     {
+      "in": "Y@S",
+      "at": 0.05,
+      "to": "n1",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 0.05,
+      "to": "n6",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ]
+   },
+   "n8": {
+    "role": "m102",
+    "name": "飛び込み叩きつけ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B",
+      "at": 1.167,
+      "to": "n4",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.167,
+      "to": "n19",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 65,
+    "auto": "n0",
+    "attack": true
+   },
+   "n4": {
+    "role": "m117",
+    "name": "強フィニッシュ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.983,
+      "to": "n1",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 72,
+    "auto": "n0",
+    "attack": true
+   },
+   "n1": {
+    "role": "m110",
+    "name": "突き",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B@F",
+      "at": 0.567,
+      "to": "n8",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.567,
+      "to": "n3",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B@B",
+      "at": 0.567,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 0.567,
+      "to": "n6",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 67,
+    "auto": "n0",
+    "attack": true
+   },
+   "n3": {
+    "role": "m101",
+    "name": "けさ斬り",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B@B",
+      "at": 0.783,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B@F",
+      "at": 0.783,
+      "to": "n8",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 0.783,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 0.783,
+      "to": "n6",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 68,
+    "auto": "n0",
+    "attack": true
+   },
+   "n9": {
+    "role": "m114",
+    "name": "斬り下がり",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 1.117,
+      "to": "n2",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 1.117,
+      "to": "n4",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 66,
+    "auto": "n0",
+    "attack": true
+   },
+   "n2": {
+    "role": "m103",
+    "name": "アッパー",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B@B",
+      "at": 1.05,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 1.05,
+      "to": "n4",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "Y",
+      "at": 1.05,
+      "to": "n3",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 71,
+    "auto": "n0",
+    "attack": true
+   },
+   "n5": {
+    "role": "m118",
+    "name": "通常フィニッシュ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "B@B",
+      "at": 1.217,
+      "to": "n9",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 1.217,
+      "to": "n24",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 69,
+    "auto": "n0",
+    "attack": true
+   },
+   "n24": {
+    "role": "m144",
+    "name": "通常フィニッシュto強化フィニッシュ",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n6": {
+    "role": "m115",
+    "name": "強攻撃",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "Y",
+      "at": 0.967,
+      "to": "n18",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     },
+     {
+      "in": "B",
+      "at": 0.967,
+      "to": "n25",
+      "estimated": true,
+      "flags": [
+       "NoAim"
+      ]
+     }
+    ],
+    "action": 70,
+    "auto": "n0",
+    "attack": true
+   },
+   "n18": {
+    "role": "m140",
+    "name": "強攻撃toアッパー",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2"
+   },
+   "n25": {
+    "role": "m143",
+    "name": "s0000",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n19": {
+    "role": "m145",
+    "name": "飛び込みtoアッパー",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2"
+   }
+  }
+ },
+ "blend_s": {
+  "comment": "Owner 2026-11-29: 'it needs to feel more fluid like MHW'. Every MHW clip starts with a TAE Blend event (type 16, as every native attack has: 0-0.2 s) so a new action blends out of the previous pose instead of cutting; MHW interpolates its motions the same way. Seconds by role class (weapon_mhw.blend_of).",
+  "default": 0.15,
+  "loop": 0.25,
+  "release": 0.08,
+  "dodge": 0.1,
+  "draw": 0.2,
+  "donor_anim": 29020
+ },
+ "hold_pad_s": {
+  "comment": "none yet"
+ },
+ "hide_windows": {
+  "comment": "Owner rule 2026-11-28: the sword is never shown on the player's back. [start, end] fractions of a clip during which the right-hand weapon is hidden (TAE 710 'Hide Equipped Weapon' right hand, copied from NR a00 anim 50000): MHW's draw (wp00 2) while the hand reaches for the hilt (it grabs ~0.3 in, hand-vs-chest track of the source motion). Sheathed motions are not used in MHW mode. Flask (owner 2026-11-29): MHW's sheathe (wp00 3) before drinking hides the sword from half-way (it reaches the back), so it is never shown on the back.",
+  "draw": [
+   0,
+   0.3
+  ],
+  "sheathe": [
+   0.5,
+   1.0
+  ]
+ },
+ "native_inputs": {
+  "comment": "Nightreign inputs the MHW Event states still accept: weapon switching (owner: switching away makes the sword vanish and the next weapon's equip animation play). TAE jump tables 87 'Common Key Input' + 32 'Generic Anim Cancel' (87 alone did not let the switch through) (copied from NR a00 anim 60492, its 6th type-0 event) over the whole clip; MHW actions keep their own inputs (DLL).",
+  "roles": [
+   "idle_drawn",
+   "walk_drawn"
+  ],
+  "donor_anim": 60492,
+  "donor_nth": 5,
+  "jump_tables": [
+   87,
+   32
+  ]
+ },
+ "switch_away": {
+  "comment": "Owner: switching weapons away makes the sword vanish (no animation) and the next weapon's own equip animation play. The game cannot switch from inside an Event state (hks ExecWeaponChange runs in native idle), so the DLL catches Shift + wheel up, writes the active right slot (the model swaps at once) and plays the next weapon's equip clip: Nightreign's own WeaponChangeEnd clips a000_0290xx (by carry position; the native selector needs script variables, so each clip gets its own Event state + TAE copy of the native entry). Carry position by ELDEN RING weapon class (id / 1e6; imported weapons use their source id).",
+  "anims": {
+   "back": [
+    700920,
+    29020
+   ],
+   "waist": [
+    700921,
+    29021
+   ],
+   "shoulder": [
+    700922,
+    29022
+   ],
+   "spear": [
+    700923,
+    29023
+   ]
+  },
+  "carry": {
+   "waist": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    13,
+    20,
+    21,
+    22,
+    24,
+    30,
+    31,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "back": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    23,
+    32,
+    40,
+    41,
+    42,
+    66,
+    67,
+    68,
+    69
+   ],
+   "spear": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "shoulder": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "default": "waist"
+ },
+ "weapon": {
+  "id": 92100000,
+  "name": "Iron Blade I",
+  "class": "Insect Glaive",
+  "model": 9110,
+  "template": 16000000,
+  "caption": "A insect glaive from MONSTER HUNTER: WORLD (Iron Blade I, attack 248).\nPlays with MHW's own moveset, motion values and controls.",
+  "icon": {
+   "id": 29110,
+   "source": "ui/common/tex/cmn_item00_ID.tex",
+   "cell": [
+    15,
+    10
+   ],
+   "cell_size": 64,
+   "fill": 0.9,
+   "tint": [
+    255,
+    255,
+    255
+   ]
+  },
+  "absorp": {
+   "id": 9110,
+   "copy_from": "template"
+  },
+  "variation": 9210,
+  "atk_base": 9210000,
+  "donor_behavior": 100300000,
+  "donor_atk": 300000,
+  "hit_radius": 0.4,
+  "native_correction": 10,
+  "trigger": 66990590,
+  "award_event": 9990590,
+  "motion_values": {
+   "m102": [
+    26.0
+   ],
+   "m117": [
+    30.0
+   ],
+   "m110": [
+    10.0
+   ],
+   "m101": [
+    18.0
+   ],
+   "m114": [
+    17.0
+   ],
+   "m103": [
+    16.0,
+    14.0
+   ],
+   "m118": [
+    18.0,
+    24.0
+   ],
+   "m115": [
+    22.0
+   ]
+  }
+ }
+}

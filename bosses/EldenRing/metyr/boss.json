@@ -1,0 +1,37 @@
+{
+  "id": "er.metyr",
+  "display_name": "Metyr, Mother of Fingers",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5200",
+  "health_bar_name": "Metyr, Mother of Fingers",
+  "spawn": {
+    "model": "c8930",
+    "npc_param": 1152000097,
+    "think_param": 1152000000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 15.0
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.metyr",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 25000800,
+    "model": "c5200",
+    "npc_param": 52000097,
+    "think_param": 52000000
+  },
+  "native_ai": true,
+  "open_arena": true
+}

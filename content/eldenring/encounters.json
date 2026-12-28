@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "purpose": "Original encounter extraction recipes; these are not playable Boss Lab registrations.",
+  "encounters": [
+    {"id":"er.malenia","name":"Malenia, Blade of Miquella / Goddess of Rot","category":"Elden Ring — Base Game","models":["c2120"],"maps":["m15_00_00_00"]},
+    {"id":"er.maliketh","name":"Beast Clergyman / Maliketh, the Black Blade","category":"Elden Ring — Base Game","models":["c2110"],"maps":["m13_00_00_00"]},
+    {"id":"er.starscourge_radahn","name":"Starscourge Radahn","category":"Elden Ring — Base Game","models":["c4730"],"maps":[]},
+    {"id":"er.morgott","name":"Morgott, the Omen King","category":"Elden Ring — Base Game","models":["c2130"],"maps":["m11_00_00_00"]},
+    {"id":"er.godfrey","name":"Godfrey, First Elden Lord / Hoarah Loux","category":"Elden Ring — Base Game","models":["c4720","c4721"],"maps":["m11_05_00_00"]},
+    {"id":"er.radagon","name":"Radagon of the Golden Order / Elden Beast","category":"Elden Ring — Base Game","models":["c2190","c2200"],"maps":["m19_00_00_00"]},
+    {"id":"er.rennala","name":"Rennala, Queen of the Full Moon","category":"Elden Ring — Base Game","models":["c2030","c2031"],"maps":["m14_00_00_00"]},
+    {"id":"er.rykard","name":"God-Devouring Serpent / Rykard, Lord of Blasphemy","category":"Elden Ring — Base Game","models":["c4710"],"maps":["m16_00_00_00"]},
+    {"id":"er.fire_giant","name":"Fire Giant","category":"Elden Ring — Base Game","models":["c4760"],"maps":[]},
+    {"id":"er.placidusax","name":"Dragonlord Placidusax","category":"Elden Ring — Base Game","models":["c4520"],"maps":["m13_00_00_00"]},
+    {"id":"er.fortissax","name":"Lichdragon Fortissax","category":"Elden Ring — Base Game","models":["c4511"],"resource_models":["c4510"],"maps":["m12_03_00_00"]},
+    {"id":"er.consort_radahn","name":"Promised Consort Radahn","category":"Elden Ring — Shadow of the Erdtree","models":["c5220"],"maps":["m20_01_00_00"]},
+    {"id":"er.messmer","name":"Messmer the Impaler / Base Serpent Messmer","category":"Elden Ring — Shadow of the Erdtree","models":["c5130","c5131","c5132","c5140","c5141"],"maps":["m21_01_00_00"]},
+    {"id":"er.rellana","name":"Rellana, Twin Moon Knight","category":"Elden Ring — Shadow of the Erdtree","models":["c5300"],"maps":[]},
+    {"id":"er.bayle","name":"Bayle the Dread","category":"Elden Ring — Shadow of the Erdtree","models":["c5120"],"maps":[]},
+    {"id":"er.midra","name":"Midra, Lord of Frenzied Flame","category":"Elden Ring — Shadow of the Erdtree","models":["c5050","c5051"],"maps":["m28_00_00_00"]},
+    {"id":"er.metyr","name":"Metyr, Mother of Fingers","category":"Elden Ring — Shadow of the Erdtree","models":["c5200"],"maps":["m25_00_00_00"]},
+    {"id":"er.romina","name":"Romina, Saint of the Bud","category":"Elden Ring — Shadow of the Erdtree","models":["c5030"],"maps":[]},
+    {"id":"er.putrescent_knight","name":"Putrescent Knight","category":"Elden Ring — Shadow of the Erdtree","models":["c5020"],"maps":["m22_00_00_00"]},
+    {"id":"er.scadutree_avatar","name":"Scadutree Avatar","category":"Elden Ring — Shadow of the Erdtree","models":["c5230"],"maps":[]},
+    {"id":"er.gaius","name":"Commander Gaius","category":"Elden Ring — Shadow of the Erdtree","models":["c5000"],"maps":[]}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "_comment": "Overrides for src/game/layout.hpp (hex strings or ints). Reloaded in game with F12.",
+  "_why_init_chara_init": "NR creator dump 2026-10-04: -1 sits at init+0xC8 (creator+0x178), ER has chara_init at init+0xCC; writing -1 at +0x178 is a no-op, at +0x17C it could hit another field",
+  "init_chara_init": "0xC8",
+  "wcm_player": "0x174E8",
+  "_why_wcm_player": "Verified controlled-player slot; PlayerIns RTTI also matches sparring NPCs. Never select the first RTTI scan hit during loading.",
+  "chr_npc_param": "0x68",
+  "_why_chr_npc_param": "Verified 2026-10-19: ChrIns+0x68 held a known NpcParam id for 98/98 characters of a Roundtable census and every expedition character (ER: 0x60, which reads pointer halves in NR)."
+}

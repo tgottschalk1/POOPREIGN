@@ -1,0 +1,112 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. ThreeHaori332000 close flame hitboxes only (source Act03). Fireballs3000/3001/3006/3007 require original FXR conversion; summon3004 and teleport3008 require encounter signal adapter. This is explicitly an incomplete source subset, not an implemented Pinwheel fight.",
+  "walk": 200,
+  "run": 200,
+  "run_distance": 9999,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120.0,
+  "death": 2200,
+  "attacks": {
+    "3003": {
+      "min": 0,
+      "max": 6.5,
+      "combo_require_range": false
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 0,
+      "weights": {
+        "3003": 100
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3003": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 0,
+    "leave_time": 0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2000,
+    2001,
+    2002,
+    2004,
+    2005,
+    2006,
+    2007,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2020,
+    2030,
+    2031,
+    2032,
+    2040,
+    2050,
+    2051,
+    2052,
+    2053,
+    2080,
+    2081,
+    2082,
+    2083
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 50.0
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 50.0
+    },
+    "3003": {
+      "min": 0.0,
+      "max": 6.5
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 99.0
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 8.0
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 10.0
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 99.0
+    }
+  }
+}

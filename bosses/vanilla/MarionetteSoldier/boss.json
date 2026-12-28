@@ -1,0 +1,10 @@
+{
+  // The Sparring Grounds' own dummy: its model is used in Roundtable Hold, so it is the safest first spawn.
+  "id": "vanilla.marionette_soldier",
+  "display_name": "Marionette Soldier (Sparring Dummy)",
+  "source_game": "ELDEN RING NIGHTREIGN (vanilla)",
+  "status": "playable",
+  "spawn": { "model": "c3850", "npc_param": 38502100, "think_param": 38502100, "chara_init_param": -1 },
+  "health_bar_name": "Marionette Soldier",
+  "test_arena": { "spawn_distance_m": 8.0 }
+}

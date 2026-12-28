@@ -1,0 +1,63 @@
+{
+  "id": "ds3.sulyvahns_beast",
+  "display_name": "Sulyvahn's Beast",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6319",
+    "npc_param": 66319000,
+    "think_param": 66319000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Sulyvahn's Beast",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c2250",
+    "npc_param": 225000,
+    "think_param": 225000,
+    "battle_goal": 225000,
+    "goal_name": "GOAL_Thindarosu225000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement(s) of NpcParam 225000 ('Sulyvahn's Beast - Pontiff's Right Eye'), think 225000 -> goal 225000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 2297,
+    "source_hp": 878,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [
+      {
+        "judge": 180,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {
+      "3021": [
+        700
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 59 clips; AI from GOAL_Thindarosu225000_Battle (18 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

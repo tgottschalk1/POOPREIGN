@@ -1,0 +1,84 @@
+{
+  "id": "ds2.ludzallen",
+  "display_name": "Lud, the King's Pet",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6414",
+    "npc_param": 66414000,
+    "think_param": 66414000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lud, the King's Pet",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6790",
+    "enemy_param": 679000,
+    "behaviour": 679000,
+    "evidence": "m50_37_00_0 generator 67900100 -> EnemyParam 679000 (hp 5070), logic 679010/679000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 2748,
+    "source_hp": 5070,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65101040": [
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "65201010": [
+        49
+      ],
+      "65211010": [
+        50,
+        51
+      ],
+      "65221010": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "65231010": [
+        57
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no usable critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash: no converted clip, or a clip with no record in its own timeact), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 10 of 10 DS2 effect(s) converted as DLsE billboards / lights; not converted: model particle, point sprite, tracer",
+      "EzState AI weights read from the character's own battle loop: 7 distance band(s), 13 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "65161010: DS2 grab (paired clip not converted): plays as a plain attack",
+      "7 attack(s) are not in the source EzState table and were given weight 1: 90005, 90006, 90007, 90008, 90009, 90010, 90014",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002, 7003] (machine 2147483642 state 21): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [7002, 7003] (machine 2147483642 state 22): not read, the unconditional one is used",
+      "EzState: a second table for distance 5.0 m sits behind tests [7002, 7003] (machine 2147483642 state 29): not read, the unconditional one is used",
+      "EzState: a second table for distance 5.0 m sits behind tests [7002, 7003] (machine 2147483642 state 30): not read, the unconditional one is used"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 76 clips (clean-room NSA decoder); 15 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending.",
+  "companions": [
+    {
+      "id": "ds2.zallen",
+      "offset_m": [
+        3.5,
+        0.0
+      ]
+    }
+  ]
+}

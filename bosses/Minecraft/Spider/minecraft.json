@@ -1,0 +1,96 @@
+{
+ "comment": "Minecraft 26.3: Spider.registerGoals (3 LeapAtTargetGoal 0.4, 4 SpiderAttackGoal = MeleeAttackGoal(1.0), 5 stroll 0.8, 6 look; targets HurtBy, SpiderTargetGoal = nearest player while dark), Spider.createAttributes; measured (data/reference/minecraft/spider.json): chase 2.50 b/s, 2 damage, 30-tick hits, swing 8",
+ "mob": "spider",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Leap": 3008,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "WalkHurt": 3041,
+  "ChaseHurt": 3042
+ },
+ "speeds": {
+  "Walk": 2.0,
+  "Chase": 2.504,
+  "AttackMoving": 2.504,
+  "Leap": 5.5438,
+  "WalkHurt": 2.0,
+  "ChaseHurt": 2.504
+ },
+ "health": 16,
+ "damage": 2,
+ "width": 1.4,
+ "height": 0.9,
+ "eye_height": 0.65,
+ "follow_range": 16,
+ "movement_speed": 0.3,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 20,
+ "swing_ticks": 8,
+ "look_at_player_range": 8,
+ "stroll_interval": 120,
+ "leap_min_sq": 4,
+ "leap_max_sq": 16,
+ "turn_deg_s": 360,
+ "leap_ticks": 11,
+ "sounds": {
+  "ambient": {
+   "event": "entity.spider.ambient",
+   "files": [
+    "mob_spider_say1.wav",
+    "mob_spider_say2.wav",
+    "mob_spider_say3.wav",
+    "mob_spider_say4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.spider.hurt",
+   "files": [
+    "mob_spider_say1.wav",
+    "mob_spider_say2.wav",
+    "mob_spider_say3.wav",
+    "mob_spider_say4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.spider.death",
+   "files": [
+    "mob_spider_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "step": {
+   "event": "entity.spider.step",
+   "files": [
+    "mob_spider_step1.wav",
+    "mob_spider_step2.wav",
+    "mob_spider_step3.wav",
+    "mob_spider_step4.wav"
+   ],
+   "volume": 0.15,
+   "pitch": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ds3.soul_of_cinder",
+  "display_name": "Soul of Cinder",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6315",
+    "npc_param": 66315000,
+    "think_param": 66315000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Soul of Cinder",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c5280",
+    "npc_param": 528000,
+    "think_param": 528000,
+    "battle_goal": 528000,
+    "goal_name": "GOAL_LastBoss_LargeSword_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m41_00_00_00 placement entity 4100800 (NpcParam 528000), switch goal 528000 (GOAL_LastBoss_Switch: 5408 Gwyn / 5407 Magician / 5405 CurvedBlade / 5404 PiercingSword / else LargeSword); style changes are acts of each style goal that play 20001-20004. Phase 2: m41 event 14105811 keeps him immortal; at HP <= 5 % it forces 20010 then 20005 (adds 5408) and sets 14105802 (BGM region 4104801)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 6557,
+    "source_hp": 1452,
+    "area_scaling": {
+      "id": 7140,
+      "hp": 4.516,
+      "atkPhys": 2.282,
+      "atkMag": 2.282,
+      "atkFire": 2.282,
+      "atkThun": 2.282,
+      "atkDark": 2.282
+    },
+    "statuses": {},
+    "poise": 255,
+    "skipped_judges": [
+      {
+        "judge": 145,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {
+      "1003007": [
+        190
+      ],
+      "2003020": [
+        240
+      ],
+      "2003021": [
+        245
+      ],
+      "2003023": [
+        255,
+        256,
+        257
+      ],
+      "4003000": [
+        300
+      ],
+      "4003001": [
+        310
+      ],
+      "4003009": [
+        340
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 126 clips; AI from GOAL_LastBoss_LargeSword_Battle (17 heads, 4 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.soul_of_cinder_phase2",
+    "delay_s": 0.3,
+    "skip_death": true,
+    "at_hp_ratio": 0.05,
+    "carry_hp": false,
+    "animation": 20005
+  }
+}

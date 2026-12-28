@@ -1,0 +1,284 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 2.3666666666666667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft Chase",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3004,
+   "name": "Minecraft Attack",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3005,
+   "name": "Minecraft AttackMoving",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3040,
+   "name": "Minecraft IdleHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3041,
+   "name": "Minecraft WalkHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3042,
+   "name": "Minecraft ChaseHurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3100,
+   "name": "Minecraft IdleCrack1",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3101,
+   "name": "Minecraft WalkCrack1",
+   "duration": 2.3666666666666667,
+   "loop": true,
+   "request": 20015
+  },
+  {
+   "id": 3102,
+   "name": "Minecraft ChaseCrack1",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20016
+  },
+  {
+   "id": 3103,
+   "name": "Minecraft AttackCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3104,
+   "name": "Minecraft AttackMovingCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3105,
+   "name": "Minecraft DeathCrack1",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3106,
+   "name": "Minecraft HurtCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3107,
+   "name": "Minecraft IdleHurtCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3108,
+   "name": "Minecraft WalkHurtCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3109,
+   "name": "Minecraft ChaseHurtCrack1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3110,
+   "name": "Minecraft IdleCrack2",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20024
+  },
+  {
+   "id": 3111,
+   "name": "Minecraft WalkCrack2",
+   "duration": 2.3666666666666667,
+   "loop": true,
+   "request": 20025
+  },
+  {
+   "id": 3112,
+   "name": "Minecraft ChaseCrack2",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20026
+  },
+  {
+   "id": 3113,
+   "name": "Minecraft AttackCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3114,
+   "name": "Minecraft AttackMovingCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3115,
+   "name": "Minecraft DeathCrack2",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3116,
+   "name": "Minecraft HurtCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3117,
+   "name": "Minecraft IdleHurtCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3118,
+   "name": "Minecraft WalkHurtCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3119,
+   "name": "Minecraft ChaseHurtCrack2",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3120,
+   "name": "Minecraft IdleCrack3",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20034
+  },
+  {
+   "id": 3121,
+   "name": "Minecraft WalkCrack3",
+   "duration": 2.3666666666666667,
+   "loop": true,
+   "request": 20035
+  },
+  {
+   "id": 3122,
+   "name": "Minecraft ChaseCrack3",
+   "duration": 0.8666666666666667,
+   "loop": true,
+   "request": 20036
+  },
+  {
+   "id": 3123,
+   "name": "Minecraft AttackCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3124,
+   "name": "Minecraft AttackMovingCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3125,
+   "name": "Minecraft DeathCrack3",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3126,
+   "name": "Minecraft HurtCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3127,
+   "name": "Minecraft IdleHurtCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3128,
+   "name": "Minecraft WalkHurtCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3129,
+   "name": "Minecraft ChaseHurtCrack3",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20043
+  }
+ ]
+}

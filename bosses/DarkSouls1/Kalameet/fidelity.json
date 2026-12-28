@@ -1,0 +1,30 @@
+{
+  "status": "UNBUILT_UNTESTED_NOT_REGISTERED",
+  "source_model": "c4510",
+  "source_npc": 451001,
+  "source_clip_count": 43,
+  "runtime_animations_generated": false,
+  "implemented_content": "Source-derived supported combat subset in ai.json; original model/TAE/combat references in boss.json/params.json.",
+  "limitations": [
+    "No converted model, textures, skeleton, ragdoll or runtime animation request map generated in this task.",
+    "No original FMOD samples installed.",
+    "DS1 FXR v1 is unsupported by the existing Sekiro/NR FXR adapter; original effects remain unavailable.",
+    "No new character is registered or spawnable; catalog merge deferred to avoid concurrent edits.",
+    "Generic donor graph limits, source NPC scaling/status immunity/part damage need dedicated adaptation."
+  ],
+  "excluded_attacks": [
+    "3000",
+    "3001",
+    "3002",
+    "3007",
+    "3008",
+    "3012",
+    "3013",
+    "3017",
+    "3018",
+    "3020",
+    "3022"
+  ],
+  "source_evidence": "extracted/ds1_expansion/source/c4510",
+  "source_policy": "451000_battle.txt"
+}

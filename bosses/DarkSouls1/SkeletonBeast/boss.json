@@ -1,0 +1,53 @@
+{
+  "id": "ds1.skeleton_beast",
+  "display_name": "Skeleton Beast",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c9531",
+    "npc_param": 95310000,
+    "think_param": 95310000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Skeleton Beast",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c2950",
+    "npc_param": 295000,
+    "think_param": 295000,
+    "battle_goal": 295000,
+    "behavior_variation": 29500
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9531-20261116-111043-276849",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Skeleton Beast: original model/rig/clips and FMOD cues with the staged source attack table (see ai.json comment / fidelity.json for the missing mechanics). Built 2026-11-16, not yet tested in game.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawn_difficulty": {
+    "rating": 5.5,
+    "role": "enemy",
+    "weight": 1,
+    "source_progression": "Tomb of the Giants / Painted World; large skeletal hound",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source (SkeletonBeast). Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "enemy",
+  "origin": "import",
+  "open_arena": false
+}

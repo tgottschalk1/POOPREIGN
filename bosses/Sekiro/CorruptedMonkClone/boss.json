@@ -1,0 +1,76 @@
+{
+  "id": "sekiro.corrupted_monk_clone",
+  "display_name": "Corrupted Monk (Shadow)",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c5001",
+    "npc_param": 65001000,
+    "think_param": 65001000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Corrupted Monk (Shadow)",
+  "test_arena": {
+    "spawn_distance_m": 8
+  },
+  "source": {
+    "chr": "c5000",
+    "npc_param": 50000000,
+    "think_param": 50000000,
+    "battle_goal": 500000,
+    "behavior_variation": 50000,
+    "anim_group": 100
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 3832,
+    "source_hp": 2555,
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "100003005": [
+        980
+      ],
+      "100003007": [
+        980
+      ],
+      "100003039": [
+        981
+      ],
+      "100003040": [
+        400,
+        401,
+        402,
+        980
+      ],
+      "100003061": [
+        980
+      ],
+      "100003067": [
+        980
+      ],
+      "100003069": [
+        980
+      ]
+    }
+  },
+  "notes": "2026-12-14 sekiro2: phase-2 shadow clone (source: separately spawned illusion of the second-life Monk). Copies the leader attacks 0.8 s later (mirror_leader, DS3 Pontiff phantom pattern), invulnerable, joins 2 s after phase 2 starts. Shares the phase-2 NpcParam.",
+  "audio_states": [
+    964
+  ],
+  "encounter_role": "support",
+  "mirror_leader": {
+    "delay_s": 0.8
+  },
+  "invulnerable": true
+}

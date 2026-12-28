@@ -1,0 +1,170 @@
+{
+ "comment": "Original DS2 c0001 victim motions rebound onto the native player rig.",
+ "models": {
+  "c6020": [
+   {
+    "source_row": 160200410,
+    "slot": 4100,
+    "owner": 65141020,
+    "family": 78000,
+    "def": "a80_14_6020_CatchDamage_untit_3a6ead34.nsa",
+    "pair": {
+     "Dist": 8.7,
+     "DiffAngMin": -180,
+     "DiffAngMax": 180,
+     "upperYRange": 2,
+     "lowerYRange": 2,
+     "diffAngMyToDef": 180,
+     "isTurnAtker": 1,
+     "atkSorbDmyId": 9,
+     "defSorbDmyId": 0
+    }
+   }
+  ],
+  "c3180": [
+   {
+    "source_row": 131800310,
+    "slot": 4100,
+    "owner": 65131020,
+    "family": 78010,
+    "def": "a80_13_3180_CatchDamage_untit_b6fe7da5.nsa",
+    "pair": {
+     "Dist": 2.5,
+     "DiffAngMin": -180,
+     "DiffAngMax": 180,
+     "upperYRange": 2,
+     "lowerYRange": 2,
+     "diffAngMyToDef": 180,
+     "isTurnAtker": 1,
+     "atkSorbDmyId": 9,
+     "defSorbDmyId": 0
+    }
+   }
+  ],
+  "c3000": [
+   {
+    "source_row": 130000310,
+    "slot": 4100,
+    "owner": 65131020,
+    "family": 78020,
+    "def": "a80_13_3000_CatchDamage_untit_807ae229.nsa",
+    "pair": {
+     "Dist": 2,
+     "DiffAngMin": -180,
+     "DiffAngMax": 180,
+     "upperYRange": 2,
+     "lowerYRange": 2,
+     "diffAngMyToDef": 180,
+     "isTurnAtker": 1,
+     "atkSorbDmyId": 9,
+     "defSorbDmyId": 0
+    }
+   }
+  ],
+  "c5000": [
+   {
+    "source_row": 150000110,
+    "slot": 4100,
+    "owner": 65051020,
+    "family": 78030,
+    "def": "a80_05_5000_CatchDamage_untit_26d44b2d.nsa",
+    "pair": {
+     "Dist": 2,
+     "DiffAngMin": -180,
+     "DiffAngMax": 180,
+     "upperYRange": 2,
+     "lowerYRange": 2,
+     "diffAngMyToDef": 180,
+     "isTurnAtker": 1,
+     "atkSorbDmyId": 9,
+     "defSorbDmyId": 0
+    }
+   }
+  ]
+ },
+ "work": "C:\\GameMashups\\NightreignBossMashup\\extracted\\ds2\\build\\player-grabs-20261102-111704",
+ "prerequisites": {
+  "player_rig": "extracted\\ds2\\native_player\\skeleton.json",
+  "player_base": {
+   "c0000.anibnd.dcx": "extracted\\ds2\\player_base\\c0000.anibnd.dcx",
+   "c0000.behbnd.dcx": "extracted\\ds2\\player_base\\c0000.behbnd.dcx",
+   "c0000_a00_hi.anibnd.dcx": "extracted\\ds2\\player_base\\c0000_a00_hi.anibnd.dcx"
+  },
+  "extracted_from_game_archive": [
+   "c0000.anibnd.dcx",
+   "c0000.behbnd.dcx",
+   "c0000_a00_hi.anibnd.dcx"
+  ]
+ },
+ "verified": {
+  "families": [
+   78000,
+   78010,
+   78020,
+   78030
+  ],
+  "slots": [
+   78000,
+   78001,
+   78002,
+   78003,
+   78004,
+   78010,
+   78011,
+   78012,
+   78013,
+   78014,
+   78020,
+   78021,
+   78022,
+   78023,
+   78024,
+   78030,
+   78031,
+   78032,
+   78033,
+   78034
+  ],
+  "bank_entries": {
+   "before": 1195,
+   "after": 1207,
+   "receiver_clips": 12
+  },
+  "tae_animations": {
+   "before": 1553,
+   "after": 1573
+  },
+  "graph": {
+   "added": [
+    78000,
+    78001,
+    78002,
+    78003,
+    78004,
+    78010,
+    78011,
+    78012,
+    78013,
+    78014,
+    78020,
+    78021,
+    78022,
+    78023,
+    78024,
+    78030,
+    78031,
+    78032,
+    78033,
+    78034
+   ],
+   "preserved_existing_slots": 3969,
+   "status": "STAGED_NOT_INSTALLED"
+  }
+ },
+ "installed": [
+  "c0000.anibnd.dcx",
+  "c0000.behbnd.dcx",
+  "c0000_a00_hi.anibnd.dcx"
+ ],
+ "backup": null
+}

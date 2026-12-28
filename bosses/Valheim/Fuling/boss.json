@@ -1,0 +1,43 @@
+{
+  "id": "valheim.fuling",
+  "display_name": "Fuling",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8611",
+    "npc_param": 68611000,
+    "think_param": 68611000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Fuling",
+  "test_arena": {
+    "spawn_distance_m": 9.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Goblin/Goblin.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 438,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 382
+      }
+    ]
+  },
+  "notes": "Valheim Fuling: the game's own model, textures and clips (16, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}

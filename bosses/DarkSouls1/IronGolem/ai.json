@@ -1,0 +1,202 @@
+{
+  "comment": "PARTIAL frontal melee subset: source Act00 70% single/30%3000->3001; Act01 75% single/25%3002->3008; Act02 single3003. Retained source baseline relative weights for these actions only, region multiplier assumed1. Below1.4m uses provisional nearest forward band. No source post-action spacing. Excluded conditional limb spheres/facing, cooldown grabs and stomps, rear signed ranges, startup/ranged3012 projectiles, knockdown3300/3310 and fall states; require further support. Not full source AI. Ranged shot 3012 restored with source Act10 weight50 at>=12m. Rear attacks 3006/3007/3009/3010 restored via controller rear selection. Knockdown 3300 restored via controller stagger (600 damage within 6s).",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 3.1,
+      "max": 3.8,
+      "combo": 3001,
+      "combo_chance": 30,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 3.4,
+      "max": 4.2,
+      "combo": 3008,
+      "combo_chance": 25,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 2.3,
+      "max": 3.1,
+      "aim_tolerance_deg": 5,
+      "track_until": 2.033
+    },
+    "3001": {
+      "min": 2.6,
+      "max": 3.8,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.067
+    },
+    "3008": {
+      "min": 6.8,
+      "max": 7.9,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3012": {
+      "min": 12.0,
+      "max": 30.0,
+      "aim_tolerance_deg": 5,
+      "ranged": true
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 3.8,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 2.0,
+      "aim_tolerance_deg": 5,
+      "track_until": 1.733
+    },
+    "3010": {
+      "min": 0.2,
+      "max": 1.6,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 12,
+      "weights": {
+        "3000": 5,
+        "3002": 10,
+        "3003": 5,
+        "3012": 50
+      }
+    },
+    {
+      "min_dist": 6,
+      "weights": {
+        "3000": 30,
+        "3002": 45,
+        "3003": 15
+      }
+    },
+    {
+      "min_dist": 3,
+      "weights": {
+        "3000": 20,
+        "3002": 35,
+        "3003": 10
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 5,
+        "3002": 10,
+        "3003": 10
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3002": 0,
+    "3003": 0,
+    "3001": 0,
+    "3008": 0,
+    "3012": 0,
+    "3006": 0,
+    "3007": 0,
+    "3009": 0,
+    "3010": 0
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750,
+    3300
+  ],
+  "death": 2200,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 1.4,
+      "max": 3.8
+    },
+    "3002": {
+      "min": 1.1,
+      "max": 4.2
+    },
+    "3003": {
+      "min": 1.0,
+      "max": 3.1
+    },
+    "3006": {
+      "min": -1.5,
+      "max": 3.8
+    },
+    "3007": {
+      "min": -1.5,
+      "max": 0.4
+    },
+    "3009": {
+      "min": -1.5,
+      "max": -0.5
+    },
+    "3010": {
+      "min": -1.5,
+      "max": 0.0
+    },
+    "3012": {
+      "min": 12.0,
+      "max": 30.0
+    }
+  },
+  "rear_attacks": {
+    "weights": {
+      "3006": 10,
+      "3007": 10,
+      "3009": 10,
+      "3010": 10
+    },
+    "max_dist": 4.8,
+    "chance": 60,
+    "comment": "Source rear attacks (signed/rear ranges); equal weights approximate source rear-only acts. Chosen instead of turning when target is behind (>120deg) and within max_dist."
+  },
+  "stagger": {
+    "threshold": 600,
+    "clips": [
+      3300
+    ],
+    "reset_time": 6.0,
+    "comment": "Source limb-break knockdown 3300 approximated as controller poise break after 600 accumulated damage (source per-limb dummy spheres not modelled)."
+  },
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

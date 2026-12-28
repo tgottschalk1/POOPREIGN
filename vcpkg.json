@@ -1,0 +1,18 @@
+{
+  "$schema": "https://raw.githubusercontent.com/microsoft/vcpkg-tool/main/docs/vcpkg.schema.json",
+  "name": "nightreign-boss-lab",
+  "version": "0.1.0",
+  "description": "Nightreign Boss Lab - offline boss import framework for ELDEN RING NIGHTREIGN (native DLL)",
+  "dependencies": [
+    "minhook",
+    {
+      "name": "imgui",
+      "features": [
+        "dx12-binding",
+        "win32-binding"
+      ]
+    },
+    "nlohmann-json"
+  ],
+  "builtin-baseline": "3aea538b2bb21a586502c67b00eb474fdd2e3098"
+}

@@ -1,0 +1,52 @@
+{
+ "comment": "DS1 Pinwheel clones (owner 2026-12-08 'doesn't summon clones'): DSR NpcParam 332001 '3-person coat (clone)' = Pinwheel with 1 HP, same behaviour variation 33200 and think 332000. Fields copied from the c9524 spec's NpcParam 95240000 (rebuild of c9524 => refresh this copy).",
+ "rows": [
+  {
+   "param": "NpcParam",
+   "id": 95240010,
+   "copy_from": 46000000,
+   "name": "[DS1] Pinwheel clone (NpcParam 332001, 1 HP)",
+   "set": {
+    "behaviorVariationId": 95240,
+    "hp": 1,
+    "superArmorDurability": 100,
+    "saRecoveryRate": 0.29,
+    "isNoDamageMotion": 0,
+    "isSkipWeakDamageAnim": 0,
+    "toughness": 0,
+    "parryDefence": 0,
+    "turnVellocity": 120.0,
+    "hitRadius": 0.6000000238418579,
+    "hitHeight": 2.0,
+    "chrHitRadius": 0.6000000238418579,
+    "chrHitHeight": 2.0,
+    "def_phys": 84,
+    "def_mag": 71,
+    "def_fire": 67,
+    "def_thunder": 55,
+    "modelDispMask0": 0,
+    "modelDispMask1": 0,
+    "modelDispMask2": 0,
+    "modelDispMask3": 0,
+    "modelDispMask4": 0,
+    "modelDispMask5": 0,
+    "modelDispMask6": 0,
+    "modelDispMask7": 0,
+    "modelDispMask8": 0,
+    "modelDispMask9": 0,
+    "modelDispMask10": 0,
+    "modelDispMask11": 0,
+    "modelDispMask12": 0,
+    "modelDispMask13": 0,
+    "modelDispMask14": 0,
+    "modelDispMask15": 0,
+    "dbgBehaviorR1": 3000,
+    "dbgBehaviorL1": 3001,
+    "dbgBehaviorR2": 3002,
+    "dbgBehaviorL2": 3003,
+    "dbgBehaviorRL": 3004,
+    "dbgBehaviorRR": 3005
+   }
+  }
+ ]
+}

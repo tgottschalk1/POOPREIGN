@@ -1,0 +1,1054 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 6.6,
+    "base_acceleration": 40,
+    "moving_fraction": 0.461,
+    "speed_median": 4.989,
+    "speed_p90": 10.812,
+    "speed_max": 12.35,
+    "speed_mean_moving": 5.376,
+    "locomotion_speed_mean": 6.896,
+    "locomotion_seconds": 2.92,
+    "root_motion_frames": 618,
+    "root_motion_step_median": 0.082,
+    "turn_rate_p90_deg_s": 44.706,
+    "turn_rate_max_deg_s": 278.583,
+    "model_vs_body_horizontal_max": 0.262,
+    "model_above_foot_median": 1.22,
+    "lockon_vs_body_horizontal_median": 0.065,
+    "locomotion_clips": [
+     "GolemArmature|lookHorizontal",
+     "GolemArmature|lookVertical",
+     "GolemArmature|Idle, Additive",
+     "GolemArmature|RunForwardRM",
+     "GolemArmature|FireLaser",
+     "GolemArmature|RunLeftRM"
+    ],
+    "walkSpeed_param_median": 0.0,
+    "base_layer_speed_median": 0.984,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "GolemArmature|Idle, Single",
+     "GolemArmature|RunForwardRM",
+     "GolemArmature|Smack"
+    ],
+    "recorded_seconds": 22.06,
+    "capsule": {
+     "capsuleRadius": 1.63,
+     "capsuleHeight": 7.5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 5.635,
+    "distance_min": 2.704,
+    "height_above_target_median": 2.772
+   },
+   "ai_timeline": [
+    {
+     "t": 0.5,
+     "driver": "",
+     "dist": 30.19
+    }
+   ],
+   "damage_events_to_player": 5
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 6.6,
+    "base_acceleration": 40,
+    "moving_fraction": 0.671,
+    "speed_median": 3.659,
+    "speed_p90": 10.237,
+    "speed_max": 11.938,
+    "speed_mean_moving": 4.775,
+    "locomotion_speed_mean": 5.944,
+    "locomotion_seconds": 4.91,
+    "root_motion_frames": 746,
+    "root_motion_step_median": 0.062,
+    "turn_rate_p90_deg_s": 58.441,
+    "turn_rate_max_deg_s": 180.785,
+    "model_vs_body_horizontal_max": 0.286,
+    "model_above_foot_median": 1.22,
+    "lockon_vs_body_horizontal_median": 0.094,
+    "locomotion_clips": [
+     "GolemArmature|lookHorizontal",
+     "GolemArmature|lookVertical",
+     "GolemArmature|Idle, Additive",
+     "GolemArmature|RunForwardRM",
+     "GolemArmature|FireLaser",
+     "GolemArmature|RunRightRM"
+    ],
+    "walkSpeed_param_median": 0.0,
+    "base_layer_speed_median": 0.984,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "GolemArmature|RunForwardRM"
+    ],
+    "recorded_seconds": 18.05,
+    "capsule": {
+     "capsuleRadius": 1.63,
+     "capsuleHeight": 7.5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 17.229,
+    "distance_min": 2.131,
+    "height_above_target_median": 3.459
+   },
+   "ai_timeline": [
+    {
+     "t": 0.47,
+     "driver": "",
+     "dist": 30.2
+    }
+   ],
+   "damage_events_to_player": 1
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 6.6,
+    "base_acceleration": 40,
+    "moving_fraction": 0.599,
+    "speed_median": 5.601,
+    "speed_p90": 10.734,
+    "speed_max": 11.677,
+    "speed_mean_moving": 5.688,
+    "locomotion_speed_mean": 6.607,
+    "locomotion_seconds": 2.29,
+    "root_motion_frames": 652,
+    "root_motion_step_median": 0.093,
+    "turn_rate_p90_deg_s": 12.051,
+    "turn_rate_max_deg_s": 53.343,
+    "model_vs_body_horizontal_max": 0.377,
+    "model_above_foot_median": 1.22,
+    "lockon_vs_body_horizontal_median": 0.094,
+    "locomotion_clips": [
+     "GolemArmature|lookHorizontal",
+     "GolemArmature|lookVertical",
+     "GolemArmature|Idle, Additive",
+     "GolemArmature|RunForwardRM",
+     "GolemArmature|FireLaser",
+     "GolemArmature|RunLeftRM"
+    ],
+    "walkSpeed_param_median": 0.0,
+    "base_layer_speed_median": 0.984,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 18.06,
+    "capsule": {
+     "capsuleRadius": 1.63,
+     "capsuleHeight": 7.5,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 16.26,
+    "distance_min": 2.078,
+    "height_above_target_median": 2.772
+   },
+   "ai_timeline": [
+    {
+     "t": 0.62,
+     "driver": "",
+     "dist": 30.2
+    }
+   ],
+   "damage_events_to_player": 3
+  }
+ },
+ "body": "GolemBody",
+ "master": "GolemMaster",
+ "ai_drivers": [
+  {
+   "name": "",
+   "skillSlot": "Primary",
+   "minDistance": 0,
+   "maxDistance": 6,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "",
+   "skillSlot": "Secondary",
+   "minDistance": 10,
+   "maxDistance": 45,
+   "movementType": "Stop",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": false,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.1,
+  "aimVectorMaxSpeed": 60,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "Clap",
+   "state": "EntityStates.GolemMonster.ClapState",
+   "machine": "Body",
+   "recharge": 1,
+   "maxStock": 1
+  },
+  {
+   "slot": "Secondary",
+   "skill": "Laser",
+   "state": "EntityStates.GolemMonster.ChargeLaser",
+   "machine": "Weapon",
+   "recharge": 5,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 180,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlGolem"
+ },
+ "hit_boxes": [
+  {
+   "group": "Clap",
+   "boxes": [
+    {
+     "name": "Hitbox",
+     "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.r/upper_arm.r.001/upper_arm.r.002/Hitbox",
+     "local": [
+      1.1594,
+      -0.1032,
+      -2.1922
+     ],
+     "scale": [
+      4.2633,
+      4.2633,
+      4.2632
+     ]
+    },
+    {
+     "name": "Hitbox",
+     "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.l/upper_arm.l.001/upper_arm.l.002/lower_arm.l/Hitbox",
+     "local": [
+      -1.1759,
+      -0.3638,
+      1.9713
+     ],
+     "scale": [
+      4.2633,
+      4.2633,
+      4.2633
+     ]
+    }
+   ]
+  }
+ ],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox (2)",
+   "path": "GolemArmature/ROOT/base/pelvis/thigh.l/calf.l/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -0.4471,
+    -3.1594,
+    1.2129
+   ],
+   "scale": [
+    0.9719,
+    1.7058,
+    0.5799
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "GolemArmature/ROOT/base/pelvis/thigh.l/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -0.3148,
+    -1.5078,
+    0.9997
+   ],
+   "scale": [
+    0.9049,
+    1.9024,
+    0.6962
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "GolemArmature/ROOT/base/pelvis/thigh.r/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    0.6646,
+    -1.5505,
+    -0.749
+   ],
+   "scale": [
+    1.1545,
+    1.9024,
+    0.6962
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "GolemArmature/ROOT/base/pelvis/thigh.r/calf.r/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    0.7601,
+    -3.1981,
+    -0.9922
+   ],
+   "scale": [
+    0.9719,
+    1.7058,
+    0.5799
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/pelvis/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.0599,
+    -0.5676,
+    0.0414
+   ],
+   "scale": [
+    2.7737,
+    0.9532,
+    0.9532
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/stomach/chest/head/Hurtbox",
+   "bullseye": false,
+   "local": [
+    0.0057,
+    2.6228,
+    0.0111
+   ],
+   "scale": [
+    2.7951,
+    1.2921,
+    0.8453
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/stomach/chest/head/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0139,
+    1.7289,
+    0
+   ],
+   "scale": [
+    1.0125,
+    0.468,
+    0.3062
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.l/upper_arm.l.001/upper_arm.l.002/lower_arm.l/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -1.0593,
+    -1.8803,
+    2.2345
+   ],
+   "scale": [
+    1.1344,
+    2.9739,
+    1.1344
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.l/upper_arm.l.001/upper_arm.l.002/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -1.0775,
+    0.1426,
+    2.2075
+   ],
+   "scale": [
+    1.1391,
+    1.1391,
+    1.1391
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.l/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.9659,
+    1.3629,
+    1.8528
+   ],
+   "scale": [
+    1.3576,
+    1.3886,
+    1.2395
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (3)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.r/upper_arm.r.001/upper_arm.r.002/lower_arm.r/Hurtbox (3)",
+   "bullseye": false,
+   "local": [
+    1.3243,
+    -1.9585,
+    -2.0423
+   ],
+   "scale": [
+    1.1955,
+    3.7712,
+    1.1955
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.r/upper_arm.r.001/upper_arm.r.002/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    1.3704,
+    0.2327,
+    -2.0738
+   ],
+   "scale": [
+    1.124,
+    1.548,
+    1.124
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.r/upper_arm.r.001/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    0.9357,
+    0.8742,
+    -1.8219
+   ],
+   "scale": [
+    1.1317,
+    1.5986,
+    1.1317
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "GolemArmature/ROOT/base/stomach/chest/upper_arm.r/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    0.9104,
+    1.3455,
+    -1.4728
+   ],
+   "scale": [
+    1.0762,
+    0.3783,
+    1.0762
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/stomach/chest/Hurtbox",
+   "bullseye": true,
+   "local": [
+    -0.0476,
+    1.0311,
+    -0.0189
+   ],
+   "scale": [
+    3.1999,
+    1.5,
+    1.5
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "GolemArmature/ROOT/base/stomach/Hurtbox",
+   "bullseye": false,
+   "local": [
+    -0.0653,
+    0.0002,
+    -0.0289
+   ],
+   "scale": [
+    1.1097,
+    0.5202,
+    0.5202
+   ],
+   "shape": "box",
+   "size": [
+    1,
+    1,
+    1
+   ],
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox",
+ "states": {
+  "Weapon/ChargeLaser": {
+   "state": "EntityStates.GolemMonster.ChargeLaser",
+   "count": 2,
+   "duration_median": 3.027,
+   "events": {
+    "sound:Play_golem_laser_charge": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "attach:ChargeGolem_000": {
+     "t_median": 0.016,
+     "per_run": 0.5
+    },
+    "attach:Particles": {
+     "t_median": 0.016,
+     "per_run": 2.0
+    },
+    "attach:MuzzleLaser": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "sound:Play_golem_step": {
+     "t_median": 0.744,
+     "per_run": 3.0
+    },
+    "sound:Play_golem_idle": {
+     "t_median": 1.254,
+     "per_run": 0.5
+    },
+    "sound:Play_golem_laser_fire": {
+     "t_median": 3.027,
+     "per_run": 1.0
+    },
+    "anim:3,1229256000,-1819131000": {
+     "t_median": 3.027,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashGolem": {
+     "t_median": 3.027,
+     "per_run": 1.0
+    },
+    "damage_to_player": {
+     "t_median": 3.026,
+     "per_run": 1.5
+    },
+    "blast:r4": {
+     "t_median": 3.027,
+     "per_run": 1.0
+    },
+    "sound:Play_golem_clap": {
+     "t_median": 1.104,
+     "per_run": 1.0
+    },
+    "anim:Body,Clap,Clap.playbackRate": {
+     "t_median": 1.104,
+     "per_run": 0.5
+    },
+    "blast:r5.5": {
+     "t_median": 1.673,
+     "per_run": 0.5
+    }
+   },
+   "facing_error_entry_median_deg": 0.013,
+   "facing_error_during_p90_deg": 24.509,
+   "aim_error_during_median_deg": 0.242,
+   "fields": {
+    "duration": 3,
+    "chargePlayID": 9979,
+    "chargeEffect": "ChargeGolem_000",
+    "laserEffect": "LaserGolem(Clone)",
+    "laserLineComponent": "LaserGolem(Clone)",
+    "flashTimer": 0,
+    "_efh_Charge": "ChargeGolem_000",
+    "attackSpeedStat": 1,
+    "damageStat": 20,
+    "critStat": 0,
+    "moveSpeedStat": 6.6
+   },
+   "displacement_median": 2.048,
+   "displacement_dir_vs_facing_median_deg": -86.143,
+   "turn_during_median_deg": 69.467,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "GolemArmature|RunLeftRM"
+     ],
+     [
+      0.268,
+      "GolemArmature|RunToIdleRight"
+     ],
+     [
+      0.536,
+      "GolemArmature|RunLeftRM"
+     ],
+     [
+      0.703,
+      "GolemArmature|RunForwardRM"
+     ],
+     [
+      1.221,
+      "GolemArmature|Smack"
+     ]
+    ]
+   },
+   "first_hit": 3.026
+  },
+  "Weapon/FireLaser": {
+   "state": "EntityStates.GolemMonster.FireLaser",
+   "count": 2,
+   "duration_median": 2.023,
+   "events": {
+    "sound:Play_golem_laser_fire": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "anim:3,1229256000,-1819131000": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:MuzzleflashGolem": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "damage_to_player": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "blast:r4": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "fx:TracerGolem": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "fx:ExplosionGolem": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "sound:Play_golem_step": {
+     "t_median": 0.685,
+     "per_run": 2.0
+    },
+    "sound:Play_golem_idle": {
+     "t_median": 0.854,
+     "per_run": 0.5
+    },
+    "sound:Play_golem_clap": {
+     "t_median": 1.549,
+     "per_run": 1.0
+    },
+    "anim:Body,Clap,Clap.playbackRate": {
+     "t_median": 1.549,
+     "per_run": 0.5
+    }
+   },
+   "facing_error_entry_median_deg": 8.312,
+   "facing_error_during_p90_deg": 8.579,
+   "aim_error_during_median_deg": 0.032,
+   "fields": {
+    "duration": 2,
+    "attackSpeedStat": 1,
+    "damageStat": 20,
+    "critStat": 0,
+    "moveSpeedStat": 6.6
+   },
+   "displacement_median": 6.06,
+   "displacement_dir_vs_facing_median_deg": 7.688,
+   "turn_during_median_deg": 6.866,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "GolemArmature|Smack"
+     ],
+     [
+      0.217,
+      "GolemArmature|Idle, Single"
+     ],
+     [
+      0.418,
+      "GolemArmature|RunLeftRM"
+     ],
+     [
+      0.468,
+      "GolemArmature|RunBackwardRM"
+     ],
+     [
+      0.803,
+      "GolemArmature|RunRightRM"
+     ],
+     [
+      1.004,
+      "GolemArmature|RunForwardRM"
+     ],
+     [
+      1.666,
+      "GolemArmature|Smack"
+     ]
+    ]
+   },
+   "first_hit": 0.0
+  },
+  "Body/ClapState": {
+   "state": "EntityStates.GolemMonster.ClapState",
+   "count": 3,
+   "duration_median": 2.024,
+   "events": {
+    "sound:Play_golem_clap": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:Body,Clap,Clap.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:GolemClapCharge_000": {
+     "t_median": 0.017,
+     "per_run": 0.33
+    },
+    "attach:GolemClapCharge_001": {
+     "t_median": 0.017,
+     "per_run": 0.33
+    },
+    "damage_to_player": {
+     "t_median": 0.569,
+     "per_run": 1.0
+    },
+    "blast:r5.5": {
+     "t_median": 0.569,
+     "per_run": 1.0
+    },
+    "sound:Play_golem_laser_fire": {
+     "t_median": 1.924,
+     "per_run": 0.33
+    },
+    "anim:3,1229256000,-1819131000": {
+     "t_median": 1.924,
+     "per_run": 0.33
+    },
+    "fx:MuzzleflashGolem": {
+     "t_median": 1.924,
+     "per_run": 0.33
+    },
+    "blast:r4": {
+     "t_median": 1.924,
+     "per_run": 0.33
+    },
+    "fx:TracerGolem": {
+     "t_median": 1.941,
+     "per_run": 0.33
+    },
+    "fx:ExplosionGolem": {
+     "t_median": 1.941,
+     "per_run": 0.33
+    }
+   },
+   "facing_error_entry_median_deg": 2.976,
+   "facing_error_during_p90_deg": 174.988,
+   "aim_error_during_median_deg": 5.55,
+   "fields": {
+    "modelAnimator": "mdlGolem",
+    "modelTransform": "mdlGolem",
+    "leftHandChargeEffect": "GolemClapCharge_000",
+    "rightHandChargeEffect": "GolemClapCharge_001",
+    "_emh_leftHandChargeEffect": "GolemClapCharge_000",
+    "_emh_rightHandChargeEffect": "GolemClapCharge_001",
+    "attackSpeedStat": 1,
+    "damageStat": 20,
+    "critStat": 0,
+    "moveSpeedStat": 6.6
+   },
+   "displacement_median": 0.056,
+   "displacement_dir_vs_facing_median_deg": null,
+   "turn_during_median_deg": 3.608,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Body",
+    "clips": [
+     [
+      0.0,
+      "GolemArmature|RunForwardRM"
+     ],
+     [
+      0.117,
+      "GolemArmature|Smack"
+     ]
+    ]
+   },
+   "first_hit": 0.569
+  }
+ },
+ "lines": {
+  "LaserGolem(Clone)": {
+   "samples": 360,
+   "length_median": 17.258,
+   "width_min": 0.0,
+   "width_max": 0.02,
+   "color": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "material": "matGolemLaserIndicator"
+  }
+ },
+ "projectiles": {},
+ "effects": {
+  "MuzzleflashGolem": 6,
+  "TracerGolem": 6,
+  "ExplosionGolem": 6
+ },
+ "attached_effects": {
+  "ChargeGolem_000": 1,
+  "Particles": 12,
+  "MuzzleLaser": 6,
+  "GolemClapCharge_000": 1,
+  "GolemClapCharge_001": 1,
+  "ChargeGolem_001": 1,
+  "GolemClapCharge_002": 1,
+  "GolemClapCharge_003": 1,
+  "ChargeGolem_002": 1,
+  "GolemClapCharge_004": 1,
+  "GolemClapCharge_005": 1
+ }
+}

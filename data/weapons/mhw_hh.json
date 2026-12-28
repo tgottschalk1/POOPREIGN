@@ -1,0 +1,1456 @@
+{
+ "comment": "MHW Hunting Horn in Nightreign (docs/MHW_WEAPONS.md), compiled by tools/weapons/mhw_weapon_moveset.py from MHW's wp05_action.fsm + reference-lab exploration + motion timelines. Runner: DLL GraphTick.",
+ "runner": "graph",
+ "wp": 5,
+ "anim_base": 750000,
+ "bank_offset": {
+  "wp05": 1000
+ },
+ "motions": {
+  "idle_drawn": {
+   "bank": "wp05",
+   "motion": 1,
+   "frames": 164,
+   "loop": true
+  },
+  "draw": {
+   "bank": "wp05",
+   "motion": 2,
+   "frames": 87
+  },
+  "sheathe": {
+   "bank": "wp05",
+   "motion": 3,
+   "frames": 79
+  },
+  "walk_drawn": {
+   "bank": "wp05",
+   "motion": 4,
+   "frames": 57,
+   "loop": true
+  },
+  "dodge": {
+   "bank": "wp05",
+   "motion": 11,
+   "frames": 96,
+   "loop": false
+  },
+  "m191": {
+   "bank": "wp05",
+   "motion": 191,
+   "frames": 95
+  },
+  "m190": {
+   "bank": "wp05",
+   "motion": 190,
+   "frames": 121,
+   "free_s": 1.583,
+   "groups": [
+    [
+     72
+    ]
+   ]
+  },
+  "m108": {
+   "bank": "wp05",
+   "motion": 108,
+   "frames": 119,
+   "free_s": 1.5,
+   "groups": [
+    [
+     73
+    ]
+   ]
+  },
+  "m103": {
+   "bank": "wp05",
+   "motion": 103,
+   "frames": 223,
+   "groups": [
+    [
+     43
+    ],
+    [
+     44
+    ]
+   ]
+  },
+  "m114": {
+   "bank": "wp05",
+   "motion": 114,
+   "frames": 23
+  },
+  "m183": {
+   "bank": "wp05",
+   "motion": 183,
+   "frames": 54
+  },
+  "m180": {
+   "bank": "wp05",
+   "motion": 180,
+   "frames": 220,
+   "free_s": 2.667,
+   "groups": [
+    [
+     69
+    ]
+   ]
+  },
+  "m163": {
+   "bank": "wp05",
+   "motion": 163,
+   "frames": 59
+  },
+  "m160": {
+   "bank": "wp05",
+   "motion": 160,
+   "frames": 216,
+   "free_s": 2.5,
+   "groups": [
+    [
+     71
+    ]
+   ]
+  },
+  "m173": {
+   "bank": "wp05",
+   "motion": 173,
+   "frames": 80
+  },
+  "m170": {
+   "bank": "wp05",
+   "motion": 170,
+   "frames": 210,
+   "free_s": 2.917,
+   "groups": [
+    [
+     70
+    ]
+   ]
+  },
+  "m207": {
+   "bank": "wp05",
+   "motion": 207,
+   "frames": 55
+  },
+  "m133": {
+   "bank": "wp05",
+   "motion": 133,
+   "frames": 25
+  },
+  "m104": {
+   "bank": "wp05",
+   "motion": 104,
+   "frames": 77,
+   "free_s": 1.267,
+   "groups": [
+    [
+     42
+    ]
+   ]
+  },
+  "m106": {
+   "bank": "wp05",
+   "motion": 106,
+   "frames": 137,
+   "free_s": 1.333,
+   "groups": [
+    [
+     41
+    ]
+   ]
+  },
+  "m176": {
+   "bank": "wp05",
+   "motion": 176,
+   "frames": 88
+  },
+  "m166": {
+   "bank": "wp05",
+   "motion": 166,
+   "frames": 88
+  },
+  "m186": {
+   "bank": "wp05",
+   "motion": 186,
+   "frames": 74
+  },
+  "m105": {
+   "bank": "wp05",
+   "motion": 105,
+   "frames": 157,
+   "free_s": 1.667,
+   "groups": [
+    [
+     40
+    ]
+   ]
+  },
+  "m113": {
+   "bank": "wp05",
+   "motion": 113,
+   "frames": 53
+  },
+  "m165": {
+   "bank": "wp05",
+   "motion": 165,
+   "frames": 63
+  },
+  "m175": {
+   "bank": "wp05",
+   "motion": 175,
+   "frames": 62
+  },
+  "m185": {
+   "bank": "wp05",
+   "motion": 185,
+   "frames": 48
+  },
+  "m136": {
+   "bank": "wp05",
+   "motion": 136,
+   "frames": 47
+  },
+  "m102": {
+   "bank": "wp05",
+   "motion": 102,
+   "frames": 115,
+   "groups": [
+    [
+     39
+    ]
+   ]
+  },
+  "m145": {
+   "bank": "wp05",
+   "motion": 145,
+   "frames": 61,
+   "free_s": 0.933,
+   "groups": [
+    [
+     45
+    ]
+   ]
+  },
+  "m146": {
+   "bank": "wp05",
+   "motion": 146,
+   "frames": 85,
+   "groups": [
+    [
+     46
+    ]
+   ]
+  },
+  "m101": {
+   "bank": "wp05",
+   "motion": 101,
+   "frames": 105,
+   "groups": [
+    [
+     38
+    ]
+   ]
+  },
+  "m135": {
+   "bank": "wp05",
+   "motion": 135,
+   "frames": 31
+  },
+  "m134": {
+   "bank": "wp05",
+   "motion": 134,
+   "frames": 37
+  },
+  "m132": {
+   "bank": "wp05",
+   "motion": 132,
+   "frames": 55
+  },
+  "m131": {
+   "bank": "wp05",
+   "motion": 131,
+   "frames": 37
+  }
+ },
+ "attacks": {
+  "m190": [
+   [
+    26.0,
+    38.0
+   ]
+  ],
+  "m108": [
+   [
+    40.0,
+    61.0
+   ]
+  ],
+  "m103": [
+   [
+    24.0,
+    39.0
+   ],
+   [
+    85.0,
+    93.0
+   ]
+  ],
+  "m180": [
+   [
+    38.0,
+    63.0
+   ]
+  ],
+  "m160": [
+   [
+    45.0,
+    62.0
+   ]
+  ],
+  "m170": [
+   [
+    49.0,
+    66.0
+   ]
+  ],
+  "m104": [
+   [
+    15.0,
+    22.0
+   ]
+  ],
+  "m106": [
+   [
+    25.0,
+    60.0
+   ]
+  ],
+  "m105": [
+   [
+    50.0,
+    62.0
+   ]
+  ],
+  "m102": [
+   [
+    51.0,
+    66.0
+   ]
+  ],
+  "m145": [
+   [
+    18.0,
+    33.0
+   ]
+  ],
+  "m146": [
+   [
+    8.0,
+    25.0
+   ]
+  ],
+  "m101": [
+   [
+    29.0,
+    47.0
+   ]
+  ]
+ },
+ "graph": {
+  "start": "n0",
+  "nodes": {
+   "n0": {
+    "role": "idle_drawn",
+    "name": "待機２",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@F",
+      "at": 0.05,
+      "to": "n96",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 0.05,
+      "to": "n30",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 0.05,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 0.05,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 0.05,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 0.05,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.05,
+      "to": "n1",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.05,
+      "to": "n2",
+      "estimated": true
+     }
+    ]
+   },
+   "n96": {
+    "role": "m191",
+    "name": "191",
+    "mhw": "",
+    "edges": [],
+    "auto": "n69"
+   },
+   "n69": {
+    "role": "m190",
+    "name": "演奏開始（前）",
+    "mhw": "",
+    "edges": [],
+    "action": 81,
+    "auto": "n0",
+    "attack": true
+   },
+   "n30": {
+    "role": "m108",
+    "name": "横演奏開始",
+    "mhw": "",
+    "edges": [],
+    "action": 77,
+    "auto": "n0",
+    "attack": true
+   },
+   "n6": {
+    "role": "m103",
+    "name": "叩きつけ",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@F",
+      "at": 1.767,
+      "to": "n78",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 1.767,
+      "to": "n93",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 1.767,
+      "to": "n87",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "RT@L",
+      "at": 1.767,
+      "to": "n90",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.767,
+      "to": "n101",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 1.767,
+      "to": "n20",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "YB",
+      "at": 1.767,
+      "to": "n22",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 1.767,
+      "to": "n21",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 1.767,
+      "to": "n103",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.767,
+      "to": "n19",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.767,
+      "to": "n18",
+      "estimated": true
+     }
+    ],
+    "action": 72,
+    "auto": "n0",
+    "attack": true
+   },
+   "n78": {
+    "role": "m114",
+    "name": "114",
+    "mhw": "",
+    "edges": [],
+    "auto": "n69"
+   },
+   "n93": {
+    "role": "m183",
+    "name": "183",
+    "mhw": "",
+    "edges": [],
+    "auto": "n61"
+   },
+   "n61": {
+    "role": "m180",
+    "name": "演奏開始（後）",
+    "mhw": "",
+    "edges": [],
+    "action": 82,
+    "auto": "n0",
+    "attack": true
+   },
+   "n87": {
+    "role": "m163",
+    "name": "163",
+    "mhw": "",
+    "edges": [],
+    "auto": "n63"
+   },
+   "n63": {
+    "role": "m160",
+    "name": "演奏開始（右）",
+    "mhw": "",
+    "edges": [],
+    "action": 84,
+    "auto": "n0",
+    "attack": true
+   },
+   "n90": {
+    "role": "m173",
+    "name": "173",
+    "mhw": "",
+    "edges": [],
+    "auto": "n62"
+   },
+   "n62": {
+    "role": "m170",
+    "name": "演奏開始（左）",
+    "mhw": "",
+    "edges": [],
+    "action": 83,
+    "auto": "n0",
+    "attack": true
+   },
+   "n101": {
+    "role": "m207",
+    "name": "207",
+    "mhw": "",
+    "edges": [],
+    "auto": "n30"
+   },
+   "n20": {
+    "role": "m133",
+    "name": "133",
+    "mhw": "",
+    "edges": [],
+    "auto": "n5"
+   },
+   "n5": {
+    "role": "m104",
+    "name": "柄攻撃",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@F",
+      "at": 0.583,
+      "to": "n96",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 0.583,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 0.583,
+      "to": "n63",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "RT@L",
+      "at": 0.583,
+      "to": "n62",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 0.583,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 0.583,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 0.583,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 0.583,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.583,
+      "to": "n1",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.583,
+      "to": "n2",
+      "estimated": true
+     }
+    ],
+    "action": 71,
+    "auto": "n0",
+    "attack": true
+   },
+   "n4": {
+    "role": "m106",
+    "name": "後方攻撃",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@L",
+      "at": 1.217,
+      "to": "n92",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 1.217,
+      "to": "n89",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 1.217,
+      "to": "n95",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 1.217,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 1.217,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 1.217,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 1.217,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 1.217,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.217,
+      "to": "n1",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.217,
+      "to": "n2",
+      "estimated": true
+     }
+    ],
+    "action": 70,
+    "auto": "n0",
+    "attack": true
+   },
+   "n92": {
+    "role": "m176",
+    "name": "176",
+    "mhw": "",
+    "edges": [],
+    "auto": "n62"
+   },
+   "n89": {
+    "role": "m166",
+    "name": "166",
+    "mhw": "",
+    "edges": [],
+    "auto": "n63"
+   },
+   "n95": {
+    "role": "m186",
+    "name": "186",
+    "mhw": "",
+    "edges": [],
+    "auto": "n61"
+   },
+   "n7": {
+    "role": "m105",
+    "name": "前方攻撃（移動抜刀）",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT",
+      "at": 1.25,
+      "to": "n99",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "RT@F",
+      "at": 1.25,
+      "to": "n69",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 1.25,
+      "to": "n88",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "RT@L",
+      "at": 1.25,
+      "to": "n91",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 1.25,
+      "to": "n94",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 1.25,
+      "to": "n20",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 1.25,
+      "to": "n23",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 1.25,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.25,
+      "to": "n36",
+      "estimated": true
+     },
+     {
+      "in": "B@S",
+      "at": 1.25,
+      "to": "n103",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.25,
+      "to": "n49",
+      "estimated": true
+     }
+    ],
+    "auto": "n0",
+    "attack": true
+   },
+   "n99": {
+    "role": "m113",
+    "name": "113",
+    "mhw": "",
+    "edges": [],
+    "auto": "n30"
+   },
+   "n88": {
+    "role": "m165",
+    "name": "165",
+    "mhw": "",
+    "edges": [],
+    "auto": "n63"
+   },
+   "n91": {
+    "role": "m175",
+    "name": "175",
+    "mhw": "",
+    "edges": [],
+    "auto": "n62"
+   },
+   "n94": {
+    "role": "m185",
+    "name": "185",
+    "mhw": "",
+    "edges": [],
+    "auto": "n61"
+   },
+   "n23": {
+    "role": "m136",
+    "name": "136",
+    "mhw": "",
+    "edges": [],
+    "auto": "n6"
+   },
+   "n36": {
+    "role": "m136",
+    "name": "136",
+    "mhw": "",
+    "edges": [],
+    "auto": "n1"
+   },
+   "n1": {
+    "role": "m102",
+    "name": "左ぶん",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@B",
+      "at": 1.317,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 1.317,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 1.317,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "RT@L",
+      "at": 1.317,
+      "to": "n62",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 1.317,
+      "to": "n63",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "YB",
+      "at": 1.317,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "RT@F",
+      "at": 1.317,
+      "to": "n96",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.317,
+      "to": "n30",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "B@S",
+      "at": 1.317,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.317,
+      "to": "n2",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.317,
+      "to": "n7",
+      "estimated": true
+     }
+    ],
+    "action": 67,
+    "auto": "n0",
+    "attack": true
+   },
+   "n3": {
+    "role": "m145",
+    "name": "連音攻撃",
+    "mhw": "",
+    "edges": [],
+    "action": 69,
+    "auto": "n3_second",
+    "attack": true
+   },
+   "n3_second": {
+    "role": "m146",
+    "name": "連音攻撃",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@F",
+      "at": 0.633,
+      "to": "n96",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT@B",
+      "at": 0.633,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 0.633,
+      "to": "n63",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "RT@L",
+      "at": 0.633,
+      "to": "n62",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 0.633,
+      "to": "n30",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 0.633,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 0.633,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 0.633,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 0.633,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 0.633,
+      "to": "n2",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 0.633,
+      "to": "n1",
+      "estimated": true
+     }
+    ],
+    "action": 69,
+    "auto": "n0",
+    "attack": true
+   },
+   "n2": {
+    "role": "m101",
+    "name": "右ぶん",
+    "mhw": "",
+    "edges": [
+     {
+      "in": "RT@B",
+      "at": 1.0,
+      "to": "n61",
+      "estimated": true,
+      "flags": [
+       "演奏開始（後ろ）"
+      ]
+     },
+     {
+      "in": "RT@F",
+      "at": 1.0,
+      "to": "n96",
+      "estimated": true,
+      "flags": [
+       "演奏開始（前）"
+      ]
+     },
+     {
+      "in": "RT@L",
+      "at": 1.0,
+      "to": "n62",
+      "estimated": true,
+      "flags": [
+       "演奏開始（左）"
+      ]
+     },
+     {
+      "in": "RT@R",
+      "at": 1.0,
+      "to": "n63",
+      "estimated": true,
+      "flags": [
+       "演奏開始（右）"
+      ]
+     },
+     {
+      "in": "Y@B",
+      "at": 1.0,
+      "to": "n5",
+      "estimated": true,
+      "flags": [
+       "柄攻撃"
+      ]
+     },
+     {
+      "in": "RT",
+      "at": 1.0,
+      "to": "n30",
+      "estimated": true,
+      "flags": [
+       "演奏開始（通常）"
+      ]
+     },
+     {
+      "in": "YB@S",
+      "at": 1.0,
+      "to": "n6",
+      "estimated": true
+     },
+     {
+      "in": "YB",
+      "at": 1.0,
+      "to": "n4",
+      "estimated": true
+     },
+     {
+      "in": "Y@S",
+      "at": 1.0,
+      "to": "n7",
+      "estimated": true
+     },
+     {
+      "in": "B",
+      "at": 1.0,
+      "to": "n3",
+      "estimated": true
+     },
+     {
+      "in": "Y",
+      "at": 1.0,
+      "to": "n1",
+      "estimated": true
+     }
+    ],
+    "action": 68,
+    "auto": "n0",
+    "attack": true
+   },
+   "n103": {
+    "role": "m136",
+    "name": "136",
+    "mhw": "",
+    "edges": [],
+    "auto": "n3"
+   },
+   "n49": {
+    "role": "m136",
+    "name": "136",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2"
+   },
+   "n22": {
+    "role": "m135",
+    "name": "135",
+    "mhw": "",
+    "edges": [],
+    "auto": "n4"
+   },
+   "n21": {
+    "role": "m134",
+    "name": "134",
+    "mhw": "",
+    "edges": [],
+    "auto": "n7"
+   },
+   "n19": {
+    "role": "m132",
+    "name": "132",
+    "mhw": "",
+    "edges": [],
+    "auto": "n1"
+   },
+   "n18": {
+    "role": "m131",
+    "name": "131",
+    "mhw": "",
+    "edges": [],
+    "auto": "n2"
+   }
+  }
+ },
+ "blend_s": {
+  "comment": "Owner 2026-11-29: 'it needs to feel more fluid like MHW'. Every MHW clip starts with a TAE Blend event (type 16, as every native attack has: 0-0.2 s) so a new action blends out of the previous pose instead of cutting; MHW interpolates its motions the same way. Seconds by role class (weapon_mhw.blend_of).",
+  "default": 0.15,
+  "loop": 0.25,
+  "release": 0.08,
+  "dodge": 0.1,
+  "draw": 0.2,
+  "donor_anim": 29020
+ },
+ "hold_pad_s": {
+  "comment": "none yet"
+ },
+ "hide_windows": {
+  "comment": "Owner rule 2026-11-28: the sword is never shown on the player's back. [start, end] fractions of a clip during which the right-hand weapon is hidden (TAE 710 'Hide Equipped Weapon' right hand, copied from NR a00 anim 50000): MHW's draw (wp00 2) while the hand reaches for the hilt (it grabs ~0.3 in, hand-vs-chest track of the source motion). Sheathed motions are not used in MHW mode. Flask (owner 2026-11-29): MHW's sheathe (wp00 3) before drinking hides the sword from half-way (it reaches the back), so it is never shown on the back.",
+  "draw": [
+   0,
+   0.3
+  ],
+  "sheathe": [
+   0.5,
+   1.0
+  ]
+ },
+ "native_inputs": {
+  "comment": "Nightreign inputs the MHW Event states still accept: weapon switching (owner: switching away makes the sword vanish and the next weapon's equip animation play). TAE jump tables 87 'Common Key Input' + 32 'Generic Anim Cancel' (87 alone did not let the switch through) (copied from NR a00 anim 60492, its 6th type-0 event) over the whole clip; MHW actions keep their own inputs (DLL).",
+  "roles": [
+   "idle_drawn",
+   "walk_drawn"
+  ],
+  "donor_anim": 60492,
+  "donor_nth": 5,
+  "jump_tables": [
+   87,
+   32
+  ]
+ },
+ "switch_away": {
+  "comment": "Owner: switching weapons away makes the sword vanish (no animation) and the next weapon's own equip animation play. The game cannot switch from inside an Event state (hks ExecWeaponChange runs in native idle), so the DLL catches Shift + wheel up, writes the active right slot (the model swaps at once) and plays the next weapon's equip clip: Nightreign's own WeaponChangeEnd clips a000_0290xx (by carry position; the native selector needs script variables, so each clip gets its own Event state + TAE copy of the native entry). Carry position by ELDEN RING weapon class (id / 1e6; imported weapons use their source id).",
+  "anims": {
+   "back": [
+    700920,
+    29020
+   ],
+   "waist": [
+    700921,
+    29021
+   ],
+   "shoulder": [
+    700922,
+    29022
+   ],
+   "spear": [
+    700923,
+    29023
+   ]
+  },
+  "carry": {
+   "waist": [
+    1,
+    2,
+    5,
+    7,
+    9,
+    13,
+    20,
+    21,
+    22,
+    24,
+    30,
+    31,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65
+   ],
+   "back": [
+    3,
+    4,
+    6,
+    8,
+    10,
+    11,
+    12,
+    14,
+    15,
+    23,
+    32,
+    40,
+    41,
+    42,
+    66,
+    67,
+    68,
+    69
+   ],
+   "spear": [
+    16,
+    17,
+    18,
+    19
+   ],
+   "shoulder": [
+    33,
+    34,
+    43,
+    44
+   ]
+  },
+  "default": "waist"
+ },
+ "weapon": {
+  "id": 92050000,
+  "name": "Metal Bagpipe I",
+  "class": "Hunting Horn",
+  "model": 9105,
+  "template": 12000000,
+  "caption": "A hunting horn from MONSTER HUNTER: WORLD (Metal Bagpipe I, attack 336).\nPlays with MHW's own moveset, motion values and controls.",
+  "icon": {
+   "id": 29105,
+   "source": "ui/common/tex/cmn_item00_ID.tex",
+   "cell": [
+    15,
+    7
+   ],
+   "cell_size": 64,
+   "fill": 0.9,
+   "tint": [
+    255,
+    255,
+    255
+   ]
+  },
+  "absorp": {
+   "id": 9105,
+   "copy_from": "template"
+  },
+  "variation": 9205,
+  "atk_base": 9205000,
+  "donor_behavior": 100300000,
+  "donor_atk": 300000,
+  "hit_radius": 0.55,
+  "native_correction": 10,
+  "trigger": 66990585,
+  "award_event": 9990585,
+  "motion_values": {
+   "m190": [
+    29.0
+   ],
+   "m108": [
+    29.0
+   ],
+   "m103": [
+    14.0,
+    39.0
+   ],
+   "m180": [
+    29.0
+   ],
+   "m160": [
+    29.0
+   ],
+   "m170": [
+    29.0
+   ],
+   "m104": [
+    10.0
+   ],
+   "m106": [
+    37.0
+   ],
+   "m105": [
+    28.0
+   ],
+   "m102": [
+    22.0
+   ],
+   "m145": [
+    15.0
+   ],
+   "m146": [
+    22.0
+   ],
+   "m101": [
+    27.0
+   ]
+  }
+ }
+}

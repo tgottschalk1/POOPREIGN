@@ -1,0 +1,182 @@
+{
+  "id": "ds3.sister_friede",
+  "display_name": "Sister Friede",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6316",
+    "npc_param": 66316000,
+    "think_param": 66316000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Sister Friede",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c6020",
+    "npc_param": 602000,
+    "think_param": 602000,
+    "battle_goal": 602000,
+    "goal_name": "GOAL_BossDaughter_602000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m45_00_00_00 placement entity 4500801 (NpcParam 602000 'First Stage'), boss bar 906020; invisibility = TAE 193 opacity. m45 event 14505811: when she dies, cutscene 45000010 -> Father Ariandel (4500802) + Friede (4500800, NpcParam 602001) whose damage is referred to Ariandel (ReferDamageToEntity)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 4863,
+    "source_hp": 1089,
+    "area_scaling": {
+      "id": 7150,
+      "hp": 4.466,
+      "atkPhys": 2.367,
+      "atkMag": 2.367,
+      "atkFire": 2.367,
+      "atkThun": 2.367,
+      "atkDark": 2.367
+    },
+    "statuses": {
+      "6020000": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020010": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020020": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020030": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020040": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020050": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020060": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020070": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020080": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020090": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020130": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020132": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020151": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020161": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020170": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020172": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020200": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020220": {
+        "ds3": 24002,
+        "native": 24002,
+        "freezeAttackPower": 30
+      },
+      "6020490": {
+        "ds3": 24001,
+        "native": 24001,
+        "freezeAttackPower": 20
+      },
+      "6020491": {
+        "ds3": 24001,
+        "native": 24001,
+        "freezeAttackPower": 20
+      },
+      "6020990": {
+        "ds3": 24004,
+        "native": 24004,
+        "freezeAttackPower": 50
+      }
+    },
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3015": [
+        153,
+        155
+      ],
+      "3021": [
+        210,
+        211
+      ],
+      "3032": [
+        133
+      ],
+      "3033": [
+        145
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 222 clips; AI from GOAL_BossDaughter_602000_Battle (55 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.father_ariandel",
+    "delay_s": 4.0,
+    "skip_death": false,
+    "at_hp_ratio": 0.0,
+    "carry_hp": false
+  }
+}

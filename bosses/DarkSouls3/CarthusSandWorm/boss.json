@@ -1,0 +1,64 @@
+{
+  "id": "ds3.carthus_sand_worm",
+  "display_name": "Carthus Sand Worm",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6321",
+    "npc_param": 66321000,
+    "think_param": 66321000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Carthus Sand Worm",
+  "test_arena": {
+    "spawn_distance_m": 14
+  },
+  "source": {
+    "chr": "c2200",
+    "npc_param": 220000,
+    "think_param": 220000,
+    "battle_goal": 220000,
+    "goal_name": "GOAL_Sandworm_220000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m38_00_00_00 placement(s) of NpcParam 220000 ('Carthus Sandworm - Smoldering Lake'), think 220000 -> goal 220000 (extracted/ds3/identify/summary.txt). Stationary (it rises from the sand and never walks): no walk / turn clips exist, every movement role is the idle 20. Resident 5404 is the buried start state (Activate then only picks the emerge act 30): the fight is evaluated without it."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 3180,
+    "source_hp": 1171,
+    "area_scaling": {
+      "id": 7070,
+      "hp": 2.716,
+      "atkPhys": 2.046,
+      "atkMag": 2.046,
+      "atkFire": 2.046,
+      "atkThun": 2.046,
+      "atkDark": 2.046
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3010": [
+        600
+      ],
+      "3011": [
+        600
+      ],
+      "3013": [
+        600
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 28 clips; AI from GOAL_Sandworm_220000_Battle (6 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

@@ -1,0 +1,93 @@
+{
+  "id": "ds3.lorian_and_lothric",
+  "display_name": "Lorian, Elder Prince",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6313",
+    "npc_param": 66313010,
+    "think_param": 66313010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Lorian, Elder Prince",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c5250",
+    "npc_param": 525001,
+    "think_param": 525001,
+    "battle_goal": 525000,
+    "goal_name": "GOAL_DarknessBigBrother_525000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m34_01 placement 3410830 (NpcParam / think 525001 'Heatup', goal 525000) with Lothric (3410831) on his back (event 13415841 moves Lothric to Lorian's dummy 50 while Lorian has 11601). Here Lothric is a separate companion: the ride attachment and the revive loop (event 13415843: Lorian at < 1 % HP is revived with 20000 while Lothric lives) are not reproduced."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 3436,
+    "source_hp": 781,
+    "area_scaling": {
+      "id": 7135,
+      "hp": 4.4,
+      "atkPhys": 2.308,
+      "atkMag": 2.308,
+      "atkFire": 2.308,
+      "atkThun": 2.308,
+      "atkDark": 2.308
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3013": [
+        720
+      ],
+      "3023": [
+        700,
+        702
+      ],
+      "3032": [
+        700,
+        702
+      ],
+      "3034": [
+        740
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 72 clips; AI from GOAL_DarknessBigBrother_525000_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "phase",
+  "companions": [
+    {
+      "id": "ds3.lothric",
+      "offset_m": [
+        3.0,
+        -2.0
+      ]
+    }
+  ],
+  "linked_companion": {
+    "id": "ds3.lothric",
+    "revive": {
+      "clip": 20000,
+      "partner_clip": 20000,
+      "below_hp": 0.01,
+      "heal_at_s": 7.83,
+      "heal": 0.62
+    },
+    "death": {
+      "clip": 20001,
+      "after_s": 7.5
+    }
+  }
+}

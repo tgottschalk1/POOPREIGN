@@ -1,0 +1,144 @@
+{
+ "comment": "Minecraft 26.3: AbstractSkeleton.registerGoals / reassessWeaponGoal / performRangedAttack, RangedBowAttackGoal, AbstractArrow; measured (data/reference/minecraft/skeleton.json): chase 2.75 b/s, strafe 1.95 b/s, draw 20 ticks then 40-tick interval, arrows 1.6 b/t, 3-4 damage",
+ "mob": "skeleton",
+ "clips": {
+  "Idle": 3000,
+  "IdleAim": 3001,
+  "Walk": 3002,
+  "ChaseAim": 3003,
+  "StrafeFR": 3050,
+  "StrafeFL": 3051,
+  "StrafeBR": 3052,
+  "StrafeBL": 3053,
+  "Draw": 3060,
+  "DrawChase": 3061,
+  "DrawStrafeFR": 3062,
+  "DrawStrafeFL": 3063,
+  "DrawStrafeBR": 3064,
+  "DrawStrafeBL": 3065,
+  "Shoot": 3070,
+  "ShootChase": 3071,
+  "ShootStrafeFR": 3072,
+  "ShootStrafeFL": 3073,
+  "ShootStrafeBR": 3074,
+  "ShootStrafeBL": 3075,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "IdleAimHurt": 3041,
+  "WalkHurt": 3042,
+  "ChaseAimHurt": 3043,
+  "StrafeFRHurt": 3044,
+  "StrafeFLHurt": 3045,
+  "StrafeBRHurt": 3046,
+  "StrafeBLHurt": 3047
+ },
+ "speeds": {
+  "Walk": 2.752,
+  "ChaseAim": 2.752,
+  "StrafeFR": 1.946,
+  "StrafeFL": 1.946,
+  "StrafeBR": 1.946,
+  "StrafeBL": 1.946,
+  "DrawChase": 2.752,
+  "DrawStrafeFR": 1.946,
+  "DrawStrafeFL": 1.946,
+  "DrawStrafeBR": 1.946,
+  "DrawStrafeBL": 1.946,
+  "ShootChase": 2.752,
+  "ShootStrafeFR": 1.946,
+  "ShootStrafeFL": 1.946,
+  "ShootStrafeBR": 1.946,
+  "ShootStrafeBL": 1.946,
+  "WalkHurt": 2.752,
+  "ChaseAimHurt": 2.752,
+  "StrafeFRHurt": 1.946,
+  "StrafeFLHurt": 1.946,
+  "StrafeBRHurt": 1.946,
+  "StrafeBLHurt": 1.946
+ },
+ "health": 20,
+ "width": 0.6,
+ "height": 1.99,
+ "follow_range": 16,
+ "movement_speed": 0.25,
+ "attack_reach": 0.8283,
+ "look_at_player_range": 8,
+ "stroll_interval": 120,
+ "attack_radius": 15,
+ "attack_interval_ticks": 40,
+ "draw_ticks": 20,
+ "arrow_speed": 1.6,
+ "arrow_inaccuracy": 6,
+ "turn_deg_s": 360,
+ "damage": 0,
+ "eye_height": 1.74,
+ "impacts": {
+  "arrow": "StrikeArrow"
+ },
+ "sounds": {
+  "ambient": {
+   "event": "entity.skeleton.ambient",
+   "files": [
+    "mob_skeleton_say1.wav",
+    "mob_skeleton_say2.wav",
+    "mob_skeleton_say3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.skeleton.hurt",
+   "files": [
+    "mob_skeleton_hurt1.wav",
+    "mob_skeleton_hurt2.wav",
+    "mob_skeleton_hurt3.wav",
+    "mob_skeleton_hurt4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.skeleton.death",
+   "files": [
+    "mob_skeleton_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "step": {
+   "event": "entity.skeleton.step",
+   "files": [
+    "mob_skeleton_step1.wav",
+    "mob_skeleton_step2.wav",
+    "mob_skeleton_step3.wav",
+    "mob_skeleton_step4.wav"
+   ],
+   "volume": 0.15,
+   "pitch": [
+    1.0,
+    1.0
+   ]
+  },
+  "shoot": {
+   "event": "entity.skeleton.shoot",
+   "files": [
+    "random_bow.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.833,
+    1.25
+   ]
+  }
+ }
+}

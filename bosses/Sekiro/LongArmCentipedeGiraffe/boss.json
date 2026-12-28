@@ -1,0 +1,65 @@
+{
+  "id": "sekiro.long_arm_centipede_giraffe",
+  "display_name": "Long-arm Centipede Giraffe",
+  "source_game": "Sekiro",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1040",
+    "npc_param": 61040000,
+    "think_param": 61040000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Long-arm Centipede Giraffe",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1040",
+    "npc_param": 10401000,
+    "think_param": 10400000,
+    "battle_goal": 104000,
+    "behavior_variation": 10400,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 1274,
+    "source_hp": 1274,
+    "poise": 120,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3016": [
+        210
+      ],
+      "3021": [
+        220,
+        221
+      ],
+      "3025": [
+        981
+      ],
+      "3029": [
+        981
+      ],
+      "3055": [
+        981
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/113 clips; AI from source goal 104000 (7 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    275,
+    340,
+    964
+  ]
+}

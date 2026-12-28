@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_crossbow_quick1",
+ "weapon": {
+  "id": 92820000,
+  "model": 9182,
+  "icon": 29192,
+  "trigger": 66990782,
+  "award_event": 9990782,
+  "leaf": 460000231,
+  "name": "Crossbow (Quick Charge I)",
+  "caption": "A crossbow from another world that stays loaded until you shoot.\nQuick Charge: it loads faster.",
+  "tier": 0,
+  "reload_speed": 1.25
+ }
+}

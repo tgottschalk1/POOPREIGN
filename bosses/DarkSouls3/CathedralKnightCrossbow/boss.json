@@ -1,0 +1,79 @@
+{
+  "id": "ds3.cathedral_knight_crossbow",
+  "display_name": "Cathedral Knight (crossbow)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6339",
+    "npc_param": 66339020,
+    "think_param": 66339020,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Cathedral Knight (crossbow)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1190",
+    "npc_param": 119020,
+    "think_param": 119021,
+    "battle_goal": 119000,
+    "goal_name": "GOAL_PriestlyKnight_119000_Battle",
+    "anim_group": 2,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 119020 ('Cathedral Knight - Crossbow - Cathedral of the Deep'), think 119021 -> goal 119000 (extracted/ds3/identify/summary.txt). Crossbow: clip group a002 is the crossbow overlay (2003000 fires bolt 1190010 at 60 m/s in place of 3000; other clips fall back to a000)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 557,
+    "source_hp": 348,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {},
+    "poise": 75,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3001": [
+        255
+      ],
+      "3002": [
+        255
+      ],
+      "3005": [
+        255
+      ],
+      "3007": [
+        170
+      ],
+      "3008": [
+        180
+      ],
+      "3009": [
+        255
+      ],
+      "3013": [
+        255
+      ],
+      "2003000": [
+        10
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 170 clips; AI from GOAL_PriestlyKnight_119000_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

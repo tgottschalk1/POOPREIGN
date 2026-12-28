@@ -1,0 +1,60 @@
+{
+  "id": "ds3.winged_knight_halberd",
+  "display_name": "Winged Knight (halberd)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6332",
+    "npc_param": 66332000,
+    "think_param": 66332000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Winged Knight (halberd)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1290",
+    "npc_param": 129000,
+    "think_param": 129000,
+    "battle_goal": 129000,
+    "goal_name": "GOAL_KingCastleDebu_129000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_00_00_00 placement(s) of NpcParam 129000 ('Winged Knight - Halberd - High Wall of Lothric'), think 129000 -> goal 129000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 509,
+    "source_hp": 456,
+    "area_scaling": {
+      "id": 7010,
+      "hp": 1.116,
+      "atkPhys": 1.113,
+      "atkMag": 1.113,
+      "atkFire": 1.113,
+      "atkThun": 1.113,
+      "atkDark": 1.113
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3013": [
+        190,
+        194,
+        195
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 157 clips; AI from GOAL_KingCastleDebu_129000_Battle (11 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

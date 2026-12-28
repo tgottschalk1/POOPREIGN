@@ -1,0 +1,59 @@
+{
+  "states": [
+    {
+      "animation": 2510,
+      "native_animation": 11010,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2511,
+      "native_animation": 11011,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2250,
+      "native_animation": 11012,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2500,
+      "native_animation": 11000,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 2501,
+      "native_animation": 11001,
+      "time_scale": 1,
+      "event_types": [
+        0,
+        67
+      ]
+    },
+    {
+      "animation": 1500,
+      "native_animation": 8500,
+      "time_scale": 0.389,
+      "event_types": [
+        0,
+        67
+      ]
+    }
+  ],
+  "evidence": "Soldier native riposte and nonlethal backstab verified. Review source eligibility and preserve per-character gameplay status."
+}

@@ -1,0 +1,55 @@
+{
+  "id": "er.rykard.serpent",
+  "display_name": "God-Devouring Serpent",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4710",
+  "health_bar_name": "God-Devouring Serpent",
+  "spawn": {
+    "model": "c8810",
+    "npc_param": 1147100038,
+    "think_param": 1147100000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 22.5
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.rykard",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 16000801,
+    "model": "c4710",
+    "npc_param": 47100038,
+    "think_param": 47100000
+  },
+  "successor": {
+    "id": "er.rykard",
+    "delay_s": 0.0,
+    "skip_death": false,
+    "source_event": 16002811,
+    "at_hp_ratio": 0.009999999776482582,
+    "animation": 20002
+  },
+  "source_events": [
+    {
+      "event": 16002810,
+      "steps": [
+        {
+          "animation": 20002
+        }
+      ]
+    }
+  ],
+  "native_ai": true,
+  "open_arena": true
+}

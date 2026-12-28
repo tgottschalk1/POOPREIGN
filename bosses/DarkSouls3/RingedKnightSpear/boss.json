@@ -1,0 +1,61 @@
+{
+  "id": "ds3.ringed_knight_spear",
+  "display_name": "Ringed Knight (spear and greatshield)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6324",
+    "npc_param": 66324010,
+    "think_param": 66324010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ringed Knight (spear and greatshield)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c6260",
+    "npc_param": 626010,
+    "think_param": 626010,
+    "battle_goal": 626000,
+    "goal_name": "GOAL_626000_CapitalKnight_Spear_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m51_00_00_00 placement(s) of NpcParam 626010 ('Ringed Knight - Spear and Greatshield - Ringed City'), think 626010 -> goal 626000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 2010,
+    "source_hp": 371,
+    "area_scaling": {
+      "id": 7170,
+      "hp": 5.417,
+      "atkPhys": 2.544,
+      "atkMag": 2.544,
+      "atkFire": 2.544,
+      "atkThun": 2.544,
+      "atkDark": 2.544
+    },
+    "statuses": {},
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3017": [
+        710
+      ],
+      "3021": [
+        705
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 283 clips; AI from GOAL_626000_CapitalKnight_Spear_Battle (18 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

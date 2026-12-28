@@ -1,0 +1,110 @@
+{
+ "comment": "Minecraft 26.3: Creeper.registerGoals / SwellGoal / tick / explodeCreeper, CreeperRenderer, ExplosionDamageCalculator bytecode; McLab entity",
+ "mob": "creeper",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Swell0": 3010,
+  "Swell5": 3011,
+  "Swell10": 3012,
+  "Swell15": 3013,
+  "Swell20": 3014,
+  "Swell25": 3015,
+  "Deflate5": 3021,
+  "Deflate10": 3022,
+  "Deflate15": 3023,
+  "Deflate20": 3024,
+  "Deflate25": 3025,
+  "Deflate30": 3026,
+  "Explode0": 3030,
+  "Explode1": 3031,
+  "Explode2": 3032,
+  "Explode3": 3033,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "WalkHurt": 3041,
+  "ChaseHurt": 3042
+ },
+ "speeds": {
+  "Walk": 1.726,
+  "Chase": 2.698,
+  "WalkHurt": 1.726,
+  "ChaseHurt": 2.698
+ },
+ "health": 20,
+ "width": 0.6,
+ "height": 1.7,
+ "follow_range": 16,
+ "movement_speed": 0.25,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 20,
+ "swing_ticks": 6,
+ "look_at_player_range": 8,
+ "stroll_interval": 120,
+ "max_swell": 30,
+ "explosion_radius": 3,
+ "swell_start_sq": 9,
+ "swell_stop_sq": 49,
+ "turn_deg_s": 360,
+ "explode_tiers": [
+  1.5,
+  3.0,
+  4.5,
+  6.0
+ ],
+ "damage": 0,
+ "sounds": {
+  "hurt": {
+   "event": "entity.creeper.hurt",
+   "files": [
+    "mob_creeper_say1.wav",
+    "mob_creeper_say2.wav",
+    "mob_creeper_say3.wav",
+    "mob_creeper_say4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.creeper.death",
+   "files": [
+    "mob_creeper_death.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "primed": {
+   "event": "entity.creeper.primed",
+   "files": [
+    "random_fuse.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.5,
+    0.5
+   ]
+  },
+  "explode": {
+   "event": "entity.generic.explode",
+   "files": [
+    "random_explode1.wav",
+    "random_explode2.wav",
+    "random_explode3.wav",
+    "random_explode4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.56,
+    0.84
+   ]
+  }
+ }
+}

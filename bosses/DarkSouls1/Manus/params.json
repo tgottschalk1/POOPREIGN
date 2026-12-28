@@ -1,0 +1,53 @@
+{
+  "comment": "Independent imported rows. HP/poise tuning provisional.",
+  "name": "Manus",
+  "npc_id": 94500000,
+  "think_id": 94500000,
+  "donor_think": 46000000,
+  "behavior_variation": 94500,
+  "atk_base": 9450000,
+  "donor_npc": 46000000,
+  "donor_behavior": 246000350,
+  "donor_attack": 4600350,
+  "hp": 2666,
+  "poise": 0.0,
+  "damage_scale": 1.0,
+  "projectiles": {
+    "45000": {
+      "id": 99450000,
+      "donor_bullet": 10301000,
+      "attack_id": 99450000,
+      "donor_attack": 4600350
+    },
+    "45009": {
+      "id": 99450100,
+      "donor_bullet": 10653000,
+      "attack_id": 99450100,
+      "donor_attack": 4600350
+    },
+    "45010": {
+      "id": 99450200,
+      "donor_bullet": 10653000,
+      "attack_id": 99450200,
+      "donor_attack": 4600350
+    },
+    "45011": {
+      "id": 99450300,
+      "donor_bullet": 10653000,
+      "attack_id": 99450300,
+      "donor_attack": 4600350
+    },
+    "45020": {
+      "id": 99450400,
+      "donor_bullet": 10301000,
+      "attack_id": 99450400,
+      "donor_attack": 4600350
+    },
+    "45021": {
+      "id": 99450500,
+      "donor_bullet": 10307004,
+      "attack_id": 99450500,
+      "donor_attack": 4600350
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ds1.mushroom_parent",
+  "display_name": "Mushroom Parent",
+  "source_game": "Dark Souls Remastered",
+  "status": "importing",
+  "spawnable": false,
+  "spawn": {
+    "model": "c8707",
+    "npc_param": 87070000,
+    "think_param": 87070000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Mushroom Parent",
+  "test_arena": {
+    "spawn_distance_m": 4
+  },
+  "source": {
+    "chr": "c2270",
+    "npc_param": 227000,
+    "think_param": 227000,
+    "battle_goal": 227000,
+    "behavior_variation": 22700
+  },
+  "pipeline": {
+    "status": "IMPORTING"
+  },
+  "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  }
+}

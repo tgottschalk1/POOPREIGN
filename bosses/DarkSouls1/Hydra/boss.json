@@ -1,0 +1,53 @@
+{
+  "id": "ds1.hydra",
+  "display_name": "Hydra",
+  "source_game": "Dark Souls Remastered",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawn": {
+    "model": "c9536",
+    "npc_param": 95360000,
+    "think_param": 95360000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Hydra",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c3530",
+    "npc_param": 353000,
+    "think_param": 353000,
+    "battle_goal": 353000,
+    "behavior_variation": 35300
+  },
+  "pipeline": {
+    "status": "PARTIAL_STAGED_INSTALLED",
+    "build": "extracted/build/c9536-20261116-112151-273141",
+    "owner_integration": "2026-11-16: owner asked to integrate the DS1 roster into groupings / night bosses; agent-built, owner tests"
+  },
+  "notes": "Experimental source Hydra: original model/rig/clips and FMOD cues, source attack clips with reviewed ranges and provisional weights (head bites only; water blasts, head severing and the water arena are not implemented). Built 2026-11-16, not yet tested in game; original FXR1 visuals missing.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller"
+  },
+  "spawnable": true,
+  "spawn_difficulty": {
+    "rating": 5.5,
+    "role": "boss",
+    "weight": 1,
+    "source_progression": "Darkroot Basin / Ash Lake; multi-headed water serpent",
+    "basis": "Source DSR character data in extracted/ds1_expansion/source. Project source-progression estimate.",
+    "confidence": "source_progression_estimate"
+  },
+  "kind": "boss",
+  "origin": "import",
+  "open_arena": false
+}

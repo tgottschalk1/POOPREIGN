@@ -1,0 +1,4893 @@
+{
+  "schema": 1,
+  "groups": [
+    {
+      "key": "nightreign",
+      "name": "Nightreign (base game)",
+      "about": "The Nightlords, night bosses and creatures of Elden Ring Nightreign itself."
+    },
+    {
+      "key": "daybreak",
+      "name": "Daybreak",
+      "about": "Everything the Daybreak mod itself brings, including its own versions of bosses from other Souls games."
+    },
+    {
+      "key": "eldenring",
+      "name": "Elden Ring",
+      "about": "Demigods, legends and Realm of Shadow bosses from the Lands Between."
+    },
+    {
+      "key": "ds1",
+      "name": "Dark Souls",
+      "about": "Bosses and creatures of Lordran, where it all began."
+    },
+    {
+      "key": "ds2",
+      "name": "Dark Souls II",
+      "about": "Bosses and creatures of the lost kingdom of Drangleic."
+    },
+    {
+      "key": "ds3",
+      "name": "Dark Souls III",
+      "about": "Lords of cinder and the horrors of Lothric."
+    },
+    {
+      "key": "bloodborne",
+      "name": "Bloodborne",
+      "about": "Beasts and nightmares from the city of Yharnam."
+    },
+    {
+      "key": "sekiro",
+      "name": "Sekiro",
+      "about": "Warriors, beasts and spirits from the land of Ashina."
+    },
+    {
+      "key": "lotf",
+      "name": "Lords of the Fallen (2023)",
+      "about": "Holy zealots, Rhogar demons and umbral horrors from Mournstead."
+    },
+    {
+      "key": "mhw",
+      "name": "Monster Hunter World",
+      "about": "Large monsters of the New World and the weapons to hunt them."
+    },
+    {
+      "key": "ror2",
+      "name": "Risk of Rain 2",
+      "about": "The swarms, elites and teleporter bosses of Petrichor V."
+    },
+    {
+      "key": "hd2",
+      "name": "Helldivers 2",
+      "about": "The Automaton legions, from simple troopers to walking factories."
+    },
+    {
+      "key": "minecraft",
+      "name": "Minecraft",
+      "about": "Mobs, bosses and gear from the world of blocks."
+    },
+    {
+      "key": "valheim",
+      "name": "Valheim",
+      "about": "Creatures, Forsaken and weapons from the tenth Norse world."
+    },
+    {
+      "key": "hollowknight",
+      "name": "Hollow Knight",
+      "about": "2D duels from Hallownest and Godhome."
+    },
+    {
+      "key": "silksong",
+      "name": "Hollow Knight: Silksong",
+      "about": "2D duels from the haunted kingdom of Pharloom."
+    },
+    {
+      "key": "terraria",
+      "name": "Terraria",
+      "about": "2D boss fights from the sandbox world of Terraria."
+    },
+    {
+      "key": "memes",
+      "name": "Memes",
+      "about": "Guests that nobody asked for."
+    },
+    {
+      "key": "nightwatch",
+      "name": "Nightwatch guns",
+      "about": "Fourteen firearms made for this mod."
+    },
+    {
+      "key": "strikes",
+      "name": "Strikes",
+      "about": "Single-use call-ins: throw the beacon and step back."
+    },
+    {
+      "key": "base",
+      "name": "Base game weapons",
+      "about": "A few well-known weapons that belong to Nightreign itself."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "nr.c7500",
+      "group": "nightreign",
+      "name": "Gladius, Beast of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Tricephalos expedition",
+      "text": "A three-headed hound with a chained burning sword. It splits into three wolves in the middle of the fight.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7510",
+      "group": "nightreign",
+      "name": "Adel, Baron of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Gaping Jaw expedition",
+      "text": "A dragon-like glutton with a crushing bite and storms of lightning.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7520",
+      "group": "nightreign",
+      "name": "Gnoster, Wisdom of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Sentient Pest expedition",
+      "text": "A great moth that fights from the air with magic and poison, in union with a scorpion.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7530",
+      "group": "nightreign",
+      "name": "Faurtis Stoneshield",
+      "kind": "boss",
+      "where": "Nightlord of the Sentient Pest expedition",
+      "text": "The armoured scorpion half of the Sentient Pest. Keeps you busy while the moth takes aim.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7540",
+      "group": "nightreign",
+      "name": "Maris, Fathom of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Augur expedition",
+      "text": "A floating sea creature that calls jellyfish and waves and puts careless hunters to sleep.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7560",
+      "group": "nightreign",
+      "name": "Libra, Creature of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Equilibrious Beast expedition",
+      "text": "A goat-headed demon that loves bargains. Spreads madness and accepts deals before the fight.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7600",
+      "group": "nightreign",
+      "name": "Fulghor, Champion of Nightglow",
+      "kind": "boss",
+      "where": "Nightlord of the Darkdrift Knight expedition",
+      "text": "A one-armed centaur knight with a spear of dark light and long, sudden charges.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4900",
+      "group": "nightreign",
+      "name": "Caligo, Miasma of Night",
+      "kind": "boss",
+      "where": "Nightlord of the Fissure in the Fog expedition",
+      "text": "An ice dragon that hides in the mist and freezes the whole field.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7580",
+      "group": "nightreign",
+      "name": "Heolstor the Nightlord",
+      "kind": "boss",
+      "where": "Nightlord of the Night Aspect expedition, final boss",
+      "text": "The source of the Night itself. Once it is beaten back the fight starts over, harder.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7620",
+      "group": "nightreign",
+      "name": "Harmonia",
+      "kind": "boss",
+      "where": "Nightlord of the Balancers expedition (The Forsaken Hollows)",
+      "text": "A band of winged warriors that fights as one, added with the game's expansion.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7610",
+      "group": "nightreign",
+      "name": "Straghess",
+      "kind": "boss",
+      "where": "Nightlord of the Dreglord expedition (The Forsaken Hollows)",
+      "text": "A crawling horror of dregs and decay, added with the game's expansion.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c2130",
+      "group": "nightreign",
+      "name": "Margit, the Fell Omen",
+      "kind": "boss",
+      "where": "Elden Ring: Stormhill, before Stormveil Castle",
+      "text": "In Nightreign it can invade an expedition and hunt you. Light daggers, a hammer and very late swings.",
+      "spawn": "encounter.margit"
+    },
+    {
+      "id": "nr.c7900",
+      "group": "nightreign",
+      "name": "Nameless King",
+      "kind": "boss",
+      "where": "Dark Souls III: Archdragon Peak",
+      "text": "Night boss. An exiled god of war with a storm spear.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7910",
+      "group": "nightreign",
+      "name": "King of the Storm",
+      "kind": "boss",
+      "where": "Dark Souls III: Archdragon Peak",
+      "text": "The Nameless King's stormdrake and first half of his fight. Breathes fire and charges through the clouds.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7920",
+      "group": "nightreign",
+      "name": "Dancer of the Boreal Valley",
+      "kind": "boss",
+      "where": "Dark Souls III: High Wall of Lothric",
+      "text": "Night boss. Moves out of step with everything you know, with one blade of fire and one of dark.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7800",
+      "group": "nightreign",
+      "name": "Duke's Dear Freja",
+      "kind": "boss",
+      "where": "Dark Souls II: Brightstone Cove Tseldora",
+      "text": "Night boss. A giant spider with two heads. Hit the heads, not the body.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7820",
+      "group": "nightreign",
+      "name": "Smelter Demon",
+      "kind": "boss",
+      "where": "Dark Souls II: Iron Keep",
+      "text": "Night boss. A horned suit of glowing iron that sets its own sword on fire.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7700",
+      "group": "nightreign",
+      "name": "Gaping Dragon",
+      "kind": "boss",
+      "where": "Dark Souls: the Depths",
+      "text": "Night boss. A dragon so hungry that its whole body became a mouth.",
+      "spawn": "nr.c7700",
+      "also": [
+        "ds1.c5260"
+      ]
+    },
+    {
+      "id": "nr.c7710",
+      "group": "nightreign",
+      "name": "Centipede Demon",
+      "kind": "boss",
+      "where": "Dark Souls: Demon Ruins",
+      "text": "Night boss. A burning demon with many limbs that keep moving after they are cut off.",
+      "spawn": "nr.c7710",
+      "also": [
+        "ds1.c5200"
+      ]
+    },
+    {
+      "id": "nr.c5810",
+      "group": "nightreign",
+      "name": "Demi-Human Swordmaster",
+      "kind": "boss",
+      "where": "Elden Ring: Realm of Shadow",
+      "text": "Night boss beside the Demi-Human Queen. Tiny, very fast and better with a sword than most knights.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4130",
+      "group": "nightreign",
+      "name": "Demi-Human Queen",
+      "kind": "boss",
+      "where": "Elden Ring: caves and ruins of the Lands Between",
+      "text": "The large, staff-waving ruler of a demi-human pack.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3100",
+      "group": "nightreign",
+      "name": "Bell Bearing Hunter",
+      "kind": "boss",
+      "where": "Elden Ring: merchants' shacks at night",
+      "text": "A thorn-wrapped hunter whose sword swings on its own, much further than you expect.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3150",
+      "group": "nightreign",
+      "name": "Night's Cavalry",
+      "kind": "boss",
+      "where": "Elden Ring: roads of the Lands Between at night",
+      "text": "A black rider with flail or glaive. If the horse goes down, it calls a new one.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4950",
+      "group": "nightreign",
+      "name": "Tibia Mariner",
+      "kind": "boss",
+      "where": "Elden Ring: Summonwater Village and other flooded places",
+      "text": "A skeleton in a small boat that blows a horn and raises the dead.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4570",
+      "group": "nightreign",
+      "name": "Wormface",
+      "kind": "boss",
+      "where": "Elden Ring: Altus Plateau and Haligtree region",
+      "text": "A robed creature with worms for a face. Its breath and grab bring death blight.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4770",
+      "group": "nightreign",
+      "name": "Valiant Gargoyle",
+      "kind": "boss",
+      "where": "Elden Ring: Siofra Aqueduct",
+      "text": "A patched-up stone guardian with a set of oversized weapons and a poison breath.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4640",
+      "group": "nightreign",
+      "name": "Ulcerated Tree Spirit",
+      "kind": "boss",
+      "where": "Elden Ring: catacombs and Erdtree roots",
+      "text": "A thrashing serpent of roots, too large for every room it is found in.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3050",
+      "group": "nightreign",
+      "name": "Battlefield Commander",
+      "kind": "boss",
+      "where": "Elden Ring: Caelid and Castle Sol (O'Neil and Niall)",
+      "text": "An old commander with a metal leg who calls his soldiers and raises storms.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4980",
+      "group": "nightreign",
+      "name": "Death Rite Bird",
+      "kind": "boss",
+      "where": "Elden Ring: several regions, at night",
+      "text": "A huge skeletal bird that carries ghostflame and a very long cane.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4510",
+      "group": "nightreign",
+      "name": "Ancient Dragon",
+      "kind": "boss",
+      "where": "Elden Ring: Crumbling Farum Azula and Leyndell",
+      "text": "A dragon of the old age with stone scales and spears of red lightning.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4911",
+      "group": "nightreign",
+      "name": "Great Wyrm",
+      "kind": "boss",
+      "where": "Elden Ring: relative of the magma wyrms",
+      "text": "A wingless dragon that slithers forward, spills lava and swings a giant sword.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4910",
+      "group": "nightreign",
+      "name": "Magma Wyrm",
+      "kind": "boss",
+      "where": "Elden Ring: Mt. Gelmir, Gael Tunnel and other places",
+      "text": "Once a dragon-hunting warrior, now a crawling wyrm with lava breath.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c5010",
+      "group": "nightreign",
+      "name": "Golden Hippopotamus",
+      "kind": "boss",
+      "where": "Elden Ring: Shadow Keep",
+      "text": "A huge beast with a massive bite that grows golden spines when angry.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c2500",
+      "group": "nightreign",
+      "name": "Crucible Knight",
+      "kind": "boss",
+      "where": "Elden Ring: Stormhill evergaol and other places",
+      "text": "One of Godfrey's sixteen knights. Shield, sword, and a tail or wings when needed.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3250",
+      "group": "nightreign",
+      "name": "Draconic Tree Sentinel",
+      "kind": "boss",
+      "where": "Elden Ring: Capital Outskirts and Farum Azula",
+      "text": "A Tree Sentinel in dragon armour that throws fire and lightning from horseback.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3251",
+      "group": "nightreign",
+      "name": "Tree Sentinel",
+      "kind": "boss",
+      "where": "Elden Ring: Limgrave, right at the start",
+      "text": "The golden rider who taught a whole generation to walk around problems.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3252",
+      "group": "nightreign",
+      "name": "Royal Carian Knight",
+      "kind": "boss",
+      "where": "Elden Ring: Caria Manor (Loretta)",
+      "text": "A spectral rider with a magic glaive and a great bow of glintstone.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3560",
+      "group": "nightreign",
+      "name": "Godskin Apostle",
+      "kind": "boss",
+      "where": "Elden Ring: Divine Tower of Caelid and Dominula",
+      "text": "A slim hunter of gods with black flame and a body that stretches.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3570",
+      "group": "nightreign",
+      "name": "Godskin Noble",
+      "kind": "boss",
+      "where": "Elden Ring: Volcano Manor and other places",
+      "text": "The round one. Quick rapier work, black flame and a rolling attack.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4680",
+      "group": "nightreign",
+      "name": "Fallingstar Beast",
+      "kind": "boss",
+      "where": "Elden Ring: Mt. Gelmir, Altus and Caelid",
+      "text": "A bull-like creature from the stars with stone skin and gravity magic.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4620",
+      "group": "nightreign",
+      "name": "Astel, Naturalborn of the Void",
+      "kind": "boss",
+      "where": "Elden Ring: Lake of Rot and Yelough Anix Tunnel",
+      "text": "A star-born insect with a human skull. Meteors, lasers and a teleporting grab.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4670",
+      "group": "nightreign",
+      "name": "Ancestor Spirit",
+      "kind": "boss",
+      "where": "Elden Ring: Siofra River (Hallowhorn Grounds)",
+      "text": "A glowing dead stag that leaps through the air and draws life from other animals.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4470",
+      "group": "nightreign",
+      "name": "Abductor Virgin",
+      "kind": "boss",
+      "where": "Elden Ring: Raya Lucaria and Volcano Manor",
+      "text": "A wheeled iron maiden with chained blades that swallows people.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4260",
+      "group": "nightreign",
+      "name": "Erdtree Burial Watchdog",
+      "kind": "boss",
+      "where": "Elden Ring: catacombs",
+      "text": "A stone cat with stiff movements, a floating sword and fire breath.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4660",
+      "group": "nightreign",
+      "name": "Guardian Golem",
+      "kind": "boss",
+      "where": "Elden Ring: Limgrave and other old battlefields",
+      "text": "A giant of stone. Break the ankles and it falls.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4810",
+      "group": "nightreign",
+      "name": "Erdtree Avatar",
+      "kind": "boss",
+      "where": "Elden Ring: near Minor Erdtrees",
+      "text": "A walking tree with a staff that guards the small Erdtrees. Slow, wide and heavy.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4630",
+      "group": "nightreign",
+      "name": "Runebear",
+      "kind": "boss",
+      "where": "Elden Ring: Mistwood and other forests",
+      "text": "Many players rank this bear above most bosses. They are right.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4500",
+      "group": "nightreign",
+      "name": "Flying Dragon",
+      "kind": "boss",
+      "where": "Elden Ring: Agheel Lake, Caelid and other regions",
+      "text": "A classic fire-breathing dragon. Watch the feet, then the sky.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4503",
+      "group": "nightreign",
+      "name": "Mountaintop Ice Dragon",
+      "kind": "boss",
+      "where": "Elden Ring: Mountaintops of the Giants (Borealis)",
+      "text": "A frost dragon that hides in its own blizzard.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3181",
+      "group": "nightreign",
+      "name": "Red Wolf of Radagon",
+      "kind": "boss",
+      "where": "Elden Ring: Academy of Raya Lucaria",
+      "text": "A red wolf with a magic sword in its teeth and flying glintblades.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3460",
+      "group": "nightreign",
+      "name": "Leonine Misbegotten",
+      "kind": "boss",
+      "where": "Elden Ring: Castle Morne",
+      "text": "A lion-like misbegotten that jumps around with a huge sword.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4690",
+      "group": "nightreign",
+      "name": "Grafted Scion",
+      "kind": "boss",
+      "where": "Elden Ring: Chapel of Anticipation",
+      "text": "Many arms, many swords and usually the first death of a new game.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4750",
+      "group": "nightreign",
+      "name": "Grafted Monarch (Godrick)",
+      "kind": "boss",
+      "where": "Elden Ring: Stormveil Castle",
+      "text": "Godrick the Grafted, a weak heir with borrowed limbs and a dragon's head for an arm.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c7100",
+      "group": "nightreign",
+      "name": "Ancient Hero of Zamor",
+      "kind": "boss",
+      "where": "Elden Ring: Mountaintops of the Giants and hero's graves",
+      "text": "A thin warrior of ice with a curved sword and freezing storms.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c2100",
+      "group": "nightreign",
+      "name": "Black Knife Assassin",
+      "kind": "boss",
+      "where": "Elden Ring: evergaols, catacombs and Ordina",
+      "text": "One of the killers of Godwyn. Nearly invisible, quick, with a blade of Destined Death.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4290",
+      "group": "nightreign",
+      "name": "Bloodhound Knight",
+      "kind": "enemy",
+      "where": "Elden Ring: Limgrave evergaol and Volcano Manor",
+      "text": "A masked knight on all fours that vanishes and strikes from the side.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c3010",
+      "group": "nightreign",
+      "name": "Banished Knight",
+      "kind": "enemy",
+      "where": "Elden Ring: Stormveil Castle and Castle Sol",
+      "text": "A proud knight in torn armour with wind-backed attacks.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4020",
+      "group": "nightreign",
+      "name": "Royal Revenant",
+      "kind": "enemy",
+      "where": "Elden Ring: Liurnia and other hidden places",
+      "text": "A many-armed horror that teleports. Healing magic hurts it in the original.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4350",
+      "group": "nightreign",
+      "name": "Lordsworn Knight",
+      "kind": "enemy",
+      "where": "Elden Ring: camps and castles of the Lands Between",
+      "text": "A trained knight on foot or horseback, the backbone of every fort.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4310",
+      "group": "nightreign",
+      "name": "Lordsworn Soldier",
+      "kind": "enemy",
+      "where": "Elden Ring: camps of Limgrave",
+      "text": "A common soldier with sword, spear or crossbow and a horn to call others.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4150",
+      "group": "nightreign",
+      "name": "Basilisk",
+      "kind": "enemy",
+      "where": "Elden Ring: swamps and catacombs",
+      "text": "A big-eyed frog that breathes instant death. The eyes are not real.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4100",
+      "group": "nightreign",
+      "name": "Demi-Human",
+      "kind": "enemy",
+      "where": "Elden Ring: coasts and caves",
+      "text": "Small, loud and cowardly, unless their chief is watching.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c2270",
+      "group": "nightreign",
+      "name": "Giant Crab",
+      "kind": "enemy",
+      "where": "Elden Ring: Liurnia and coasts",
+      "text": "A crab the size of a cart. Grabs, spits and is said to be tasty.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4480",
+      "group": "nightreign",
+      "name": "Miranda Blossom",
+      "kind": "enemy",
+      "where": "Elden Ring: flower fields of Limgrave and Altus",
+      "text": "A huge flower that spreads poison and calls down light.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4560",
+      "group": "nightreign",
+      "name": "Giant Crow",
+      "kind": "enemy",
+      "where": "Elden Ring: Caelid and Mohgwyn Palace",
+      "text": "An ugly oversized crow with fast pecks and no fear.",
+      "spawn": null
+    },
+    {
+      "id": "nr.c4490",
+      "group": "nightreign",
+      "name": "Living Jar",
+      "kind": "enemy",
+      "where": "Elden Ring: Caelid, Siofra Aqueduct and Jarburg",
+      "text": "A walking warrior jar. The friendly ones are elsewhere.",
+      "spawn": null
+    },
+    {
+      "id": "vanilla.troll",
+      "group": "nightreign",
+      "name": "Troll",
+      "kind": "enemy",
+      "where": "Elden Ring: Limgrave, Mountaintops and other regions",
+      "text": "A hollow-bodied giant that stomps, slams and sometimes pulls a wagon.",
+      "spawn": "vanilla.troll"
+    },
+    {
+      "id": "vanilla.marionette_soldier",
+      "group": "nightreign",
+      "name": "Marionette Soldier",
+      "kind": "enemy",
+      "where": "Elden Ring: Raya Lucaria and sorcerer towers",
+      "text": "A puppet with too many arms that spins, stabs and shoots volleys of arrows.",
+      "spawn": "vanilla.marionette_soldier"
+    },
+    {
+      "id": "daybreak.902700011",
+      "group": "daybreak",
+      "name": "Afflicted Hunter",
+      "kind": "boss",
+      "where": "Added by the Daybreak mod",
+      "text": "A hunter lost to the blood who guards a night together with a partner. Quick steps and savage follow-ups.",
+      "spawn": "daybreak.902700011",
+      "also": [
+        "daybreak.903100010"
+      ]
+    },
+    {
+      "id": "daybreak.52523057",
+      "group": "daybreak",
+      "name": "The Traitorous Divine",
+      "kind": "boss",
+      "where": "Added by the Daybreak mod",
+      "text": "One of Daybreak's own night bosses, used at the end of the first day.",
+      "spawn": "daybreak.52523057"
+    },
+    {
+      "id": "daybreak.43401950",
+      "group": "daybreak",
+      "name": "Skeletal Gladiator",
+      "kind": "boss",
+      "where": "Added by the Daybreak mod",
+      "text": "A bony arena fighter that Daybreak adds as a tougher opponent.",
+      "spawn": "daybreak.43401950"
+    },
+    {
+      "id": "daybreak.47200200",
+      "group": "daybreak",
+      "name": "Godfrey, First Elden Lord (Lord of the Old Order)",
+      "kind": "boss",
+      "where": "Leyndell, Ashen Capital",
+      "text": "The first Elden Lord returns with his axe and stomps that split the ground. Later he drops the crown and wrestles.",
+      "spawn": "daybreak.47200200",
+      "also": [
+        "er.godfrey",
+        "er.godfrey.hoarah_loux",
+        "daybreak.47210070"
+      ]
+    },
+    {
+      "id": "daybreak.20310050",
+      "group": "daybreak",
+      "name": "Rennala, Queen of the Full Moon",
+      "kind": "boss",
+      "where": "Academy of Raya Lucaria",
+      "text": "The academy's lost queen. Throws moons and comets and calls spirits to fight for her.",
+      "spawn": "daybreak.20310050",
+      "also": [
+        "er.rennala",
+        "er.rennala.summon.wolf",
+        "er.rennala.summon.bloodhound_knight",
+        "er.rennala.summon.glintstone_dragon",
+        "er.rennala.summon.troll",
+        "daybreak.20300000"
+      ]
+    },
+    {
+      "id": "daybreak.47301000",
+      "group": "daybreak",
+      "name": "Starscourge Radahn (Starscourge General)",
+      "kind": "boss",
+      "where": "Redmane Castle, Caelid",
+      "text": "A giant general on a tiny horse who holds back the stars. Great arrows, gravity and a meteor landing.",
+      "spawn": "daybreak.47301000",
+      "also": [
+        "er.starscourge_radahn"
+      ]
+    },
+    {
+      "id": "er.morgott",
+      "group": "eldenring",
+      "name": "Morgott, the Omen King",
+      "kind": "boss",
+      "where": "Leyndell, Royal Capital",
+      "text": "The last king of Leyndell, who hid his horns and his love for the Erdtree. Fights with weapons of light.",
+      "spawn": "er.morgott"
+    },
+    {
+      "id": "er.rykard",
+      "group": "eldenring",
+      "name": "Rykard, Lord of Blasphemy",
+      "kind": "boss",
+      "where": "Volcano Manor, Mt. Gelmir",
+      "text": "A lord who let himself be eaten by a serpent and took it over. A lake of fire and a sword of corpses.",
+      "spawn": "er.rykard",
+      "also": [
+        "er.rykard.serpent",
+        "encounter.god_devouring_serpent"
+      ]
+    },
+    {
+      "id": "daybreak.21200100",
+      "group": "daybreak",
+      "name": "Malenia, Blade of Miquella (Undefeated Valkyrie)",
+      "kind": "boss",
+      "where": "Elphael, Brace of the Haligtree",
+      "text": "She has never known defeat. Heals with every hit and dances in deadly flurries of cuts.",
+      "spawn": "daybreak.21200100",
+      "also": [
+        "er.malenia",
+        "er.malenia.phase2"
+      ]
+    },
+    {
+      "id": "er.fire_giant",
+      "group": "eldenring",
+      "name": "Fire Giant",
+      "kind": "boss",
+      "where": "Mountaintops of the Giants",
+      "text": "The last of his people, cursed to tend the great forge. Rolls, burns and tears off a leg to go on.",
+      "spawn": "er.fire_giant",
+      "also": [
+        "er.fire_giant.phase2"
+      ]
+    },
+    {
+      "id": "daybreak.21101050",
+      "group": "daybreak",
+      "name": "Maliketh, the Black Blade",
+      "kind": "boss",
+      "where": "Crumbling Farum Azula",
+      "text": "Marika's shadow and keeper of Destined Death. First a beast priest, then a leaping black blade.",
+      "spawn": "daybreak.21101050",
+      "also": [
+        "er.maliketh",
+        "er.maliketh.phase2"
+      ]
+    },
+    {
+      "id": "er.placidusax",
+      "group": "eldenring",
+      "name": "Dragonlord Placidusax",
+      "kind": "boss",
+      "where": "Crumbling Farum Azula, hidden in the storm",
+      "text": "The old lord of dragons, waiting beyond time for a god who left. Red lightning and laser breath.",
+      "spawn": "er.placidusax"
+    },
+    {
+      "id": "daybreak.45110100",
+      "group": "daybreak",
+      "name": "Lichdragon Fortissax",
+      "kind": "boss",
+      "where": "Deeproot Depths",
+      "text": "A dragon corrupted by Death inside a friend's dream. Fights with spears of dark red lightning.",
+      "spawn": "daybreak.45110100",
+      "also": [
+        "er.fortissax"
+      ]
+    },
+    {
+      "id": "daybreak.21900080",
+      "group": "daybreak",
+      "name": "Radagon of the Golden Order",
+      "kind": "boss",
+      "where": "Inside the Erdtree",
+      "text": "A cracked god who still swings the hammer that tried to mend the Elden Ring.",
+      "spawn": "daybreak.21900080",
+      "also": [
+        "er.radagon"
+      ]
+    },
+    {
+      "id": "er.radagon.elden_beast",
+      "group": "eldenring",
+      "name": "Elden Beast",
+      "kind": "boss",
+      "where": "Inside the Erdtree, final boss",
+      "text": "A vassal of the Greater Will in the shape of a starry dragon. Rings, beams and long runs.",
+      "spawn": "er.radagon.elden_beast"
+    },
+    {
+      "id": "daybreak.51300200",
+      "group": "daybreak",
+      "name": "Messmer the Impaler",
+      "kind": "boss",
+      "where": "Shadow Keep (Shadow of the Erdtree)",
+      "text": "Marika's hidden son, who burnt the Realm of Shadow. Spear, flames and winged snakes.",
+      "spawn": "daybreak.51300200",
+      "also": [
+        "er.messmer",
+        "er.messmer.phase2",
+        "er.messmer.base_serpent",
+        "er.messmer.small_serpent"
+      ]
+    },
+    {
+      "id": "daybreak.53001000",
+      "group": "daybreak",
+      "name": "Rellana, Twin Moon Knight",
+      "kind": "boss",
+      "where": "Castle Ensis (Shadow of the Erdtree)",
+      "text": "A Carian princess who followed Messmer. Two blades, one of fire and one of magic, then twin moons.",
+      "spawn": "daybreak.53001000",
+      "also": [
+        "er.rellana"
+      ]
+    },
+    {
+      "id": "er.bayle",
+      "group": "eldenring",
+      "name": "Bayle the Dread",
+      "kind": "boss",
+      "where": "Jagged Peak (Shadow of the Erdtree)",
+      "text": "A maimed old dragon with fire and lightning that once challenged Placidusax. Igon would like a word.",
+      "spawn": "er.bayle"
+    },
+    {
+      "id": "daybreak.50510100",
+      "group": "daybreak",
+      "name": "Midra, Lord of Frenzied Flame",
+      "kind": "boss",
+      "where": "Midra's Manse, Abyssal Woods (Shadow of the Erdtree)",
+      "text": "A tortured scholar who finally gives in, pulls off his head and lets the frenzied flame take its place.",
+      "spawn": "daybreak.50510100",
+      "also": [
+        "er.midra",
+        "daybreak.50500002"
+      ]
+    },
+    {
+      "id": "daybreak.52000100",
+      "group": "daybreak",
+      "name": "Metyr, Mother of Fingers",
+      "kind": "boss",
+      "where": "Below the Cathedral of Manus Metyr (Shadow of the Erdtree)",
+      "text": "The mother of all Two Fingers and Fingercreepers. A nightmare of hands with cosmic beams.",
+      "spawn": "daybreak.52000100",
+      "also": [
+        "er.metyr"
+      ]
+    },
+    {
+      "id": "daybreak.50301000",
+      "group": "daybreak",
+      "name": "Romina, Saint of the Bud",
+      "kind": "boss",
+      "where": "Church of the Bud, Ancient Ruins of Rauh (Shadow of the Erdtree)",
+      "text": "A keeper of a burnt church who found scarlet rot. Part woman, part centipede, all butterflies.",
+      "spawn": "daybreak.50301000",
+      "also": [
+        "er.romina"
+      ]
+    },
+    {
+      "id": "er.putrescent_knight",
+      "group": "eldenring",
+      "name": "Putrescent Knight",
+      "kind": "boss",
+      "where": "Stone Coffin Fissure (Shadow of the Erdtree)",
+      "text": "A skeletal rider made of putrid leftovers that slides around on a melting horse.",
+      "spawn": "er.putrescent_knight",
+      "also": [
+        "daybreak.50200090"
+      ]
+    },
+    {
+      "id": "er.scadutree_avatar",
+      "group": "eldenring",
+      "name": "Scadutree Avatar",
+      "kind": "boss",
+      "where": "Scadutree Base, Shadow Keep region (Shadow of the Erdtree)",
+      "text": "A giant thorny sunflower that has to be beaten three times. Headbutts, thorns and holy light.",
+      "spawn": "er.scadutree_avatar",
+      "also": [
+        "er.scadutree_avatar.body2",
+        "er.scadutree_avatar.body3",
+        "daybreak.52300080"
+      ]
+    },
+    {
+      "id": "daybreak.50000100",
+      "group": "daybreak",
+      "name": "Commander Gaius (Wild Hog Rider)",
+      "kind": "boss",
+      "where": "Shadow Keep, back gate (Shadow of the Erdtree)",
+      "text": "Messmer's old friend on an armoured boar. The opening charge ended many runs.",
+      "spawn": "daybreak.50000100",
+      "also": [
+        "er.gaius"
+      ]
+    },
+    {
+      "id": "er.consort_radahn",
+      "group": "eldenring",
+      "name": "Promised Consort Radahn",
+      "kind": "boss",
+      "where": "Enir-Ilim (Shadow of the Erdtree)",
+      "text": "Radahn reborn as Miquella's consort, final boss of the expansion. In the second half everything is light.",
+      "spawn": "er.consort_radahn",
+      "also": [
+        "er.consort_radahn.phase2"
+      ]
+    },
+    {
+      "id": "daybreak.45021940",
+      "group": "daybreak",
+      "name": "Moonlit Glintstone Dragon (Adula)",
+      "kind": "boss",
+      "where": "Moonlight Altar, Liurnia",
+      "text": "A glintstone dragon in the service of Ranni. Breathes cold magic and forms a blade of light in its mouth.",
+      "spawn": "daybreak.45021940"
+    },
+    {
+      "id": "daybreak.45020922",
+      "group": "daybreak",
+      "name": "Glintstone Dragon",
+      "kind": "boss",
+      "where": "Liurnia of the Lakes",
+      "text": "A dragon that ate sorcerers for their glintstone. Smarag is the best known of them.",
+      "spawn": "daybreak.45020922"
+    },
+    {
+      "id": "daybreak.46500210",
+      "group": "daybreak",
+      "name": "Dragonkin Soldier",
+      "kind": "boss",
+      "where": "Siofra River, Lake of Rot and other underground places",
+      "text": "A failed imitation of the ancient dragons, slow and huge, with frost or lightning.",
+      "spawn": "daybreak.46500210"
+    },
+    {
+      "id": "daybreak.46011001",
+      "group": "daybreak",
+      "name": "Troll Knight",
+      "kind": "enemy",
+      "where": "Caria Manor region, Liurnia",
+      "text": "A troll that swore itself to the Carian queen. Carries a big sword and uses glintstone.",
+      "spawn": "daybreak.46011001"
+    },
+    {
+      "id": "daybreak.58400610",
+      "group": "daybreak",
+      "name": "Black Knight (Greathammer)",
+      "kind": "enemy",
+      "where": "Messmer's forts in the Realm of Shadow (Shadow of the Erdtree)",
+      "text": "An elite knight of Messmer's army in black plate, here with a heavy hammer.",
+      "spawn": "daybreak.58400610"
+    },
+    {
+      "id": "daybreak.58000050",
+      "group": "daybreak",
+      "name": "Crucible Knight (Hammer)",
+      "kind": "boss",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "One of Godfrey's old knights with a great hammer. Grows a tail or wings when it needs them.",
+      "spawn": "daybreak.58000050"
+    },
+    {
+      "id": "daybreak.52503035",
+      "group": "daybreak",
+      "name": "Divine Beast Warrior",
+      "kind": "boss",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A horned warrior of the tower who wears a beast's likeness and calls wind and storm.",
+      "spawn": "daybreak.52503035"
+    },
+    {
+      "id": "daybreak.41402210",
+      "group": "daybreak",
+      "name": "Spiritcaller Snail",
+      "kind": "enemy",
+      "where": "Catacombs and caves of the Lands Between",
+      "text": "A see-through snail that is harmless itself but summons spirits to fight for it.",
+      "spawn": "daybreak.41402210"
+    },
+    {
+      "id": "daybreak.36650050",
+      "group": "daybreak",
+      "name": "Gostoc",
+      "kind": "enemy",
+      "where": "Stormveil Castle",
+      "text": "The shifty gatekeeper of Stormveil who shows you a side entrance and takes a cut of your runes.",
+      "spawn": "daybreak.36650050"
+    },
+    {
+      "id": "ds1.asylum_demon",
+      "group": "ds1",
+      "name": "Asylum Demon",
+      "kind": "boss",
+      "where": "Northern Undead Asylum",
+      "text": "The first boss most players ever meet: a fat, winged brute with a hammer the size of a tree. Watch for the flying butt slam.",
+      "spawn": "ds1.asylum_demon"
+    },
+    {
+      "id": "ds1.stray_demon",
+      "group": "ds1",
+      "name": "Stray Demon",
+      "kind": "boss",
+      "where": "Undead Asylum, below the broken floor on the return visit",
+      "text": "A cousin of the Asylum Demon that adds magic explosions to its staff swings.",
+      "spawn": "ds1.stray_demon"
+    },
+    {
+      "id": "ds1.demon_firesage",
+      "group": "ds1",
+      "name": "Demon Firesage",
+      "kind": "boss",
+      "where": "Demon Ruins",
+      "text": "The burning version of the Asylum Demon family. Its staff blows send out waves of fire.",
+      "spawn": "ds1.demon_firesage"
+    },
+    {
+      "id": "daybreak.96000010",
+      "group": "daybreak",
+      "name": "Taurus Demon",
+      "kind": "boss",
+      "where": "Undead Burg, on the castle wall",
+      "text": "A horned demon with a huge axe that charges along the ramparts. Plunge attacks were the classic answer.",
+      "spawn": "daybreak.96000010",
+      "also": [
+        "ds1.taurus_demon"
+      ]
+    },
+    {
+      "id": "ds1.capra_demon",
+      "group": "ds1",
+      "name": "Capra Demon",
+      "kind": "boss",
+      "where": "Lower Undead Burg",
+      "text": "A goat-skulled demon with two machetes, infamous for its tiny room and its two dogs.",
+      "spawn": "ds1.capra_demon"
+    },
+    {
+      "id": "ds1.bell_gargoyles",
+      "group": "ds1",
+      "name": "Bell Gargoyles",
+      "kind": "boss",
+      "where": "Undead Parish, on the church roof",
+      "text": "Bronze guardians of the first Bell of Awakening. They breathe fire and rarely fight alone.",
+      "spawn": "ds1.bell_gargoyles"
+    },
+    {
+      "id": "ds1.quelaag",
+      "group": "ds1",
+      "name": "Chaos Witch Quelaag",
+      "kind": "boss",
+      "where": "Quelaag's Domain, below Blighttown",
+      "text": "A daughter of the Witch of Izalith fused to a giant spider that spits lava. She guards the second Bell of Awakening.",
+      "spawn": "ds1.quelaag"
+    },
+    {
+      "id": "ds1.iron_golem",
+      "group": "ds1",
+      "name": "Iron Golem",
+      "kind": "boss",
+      "where": "Top of Sen's Fortress",
+      "text": "The last test before Anor Londo: a walking suit of iron with an axe and a very mean grab.",
+      "spawn": "ds1.iron_golem"
+    },
+    {
+      "id": "ds1.ornstein",
+      "group": "ds1",
+      "name": "Dragon Slayer Ornstein",
+      "kind": "boss",
+      "where": "Anor Londo cathedral",
+      "text": "Captain of Gwyn's four knights. Fast, armoured in gold and armed with a lightning spear.",
+      "spawn": "ds1.ornstein"
+    },
+    {
+      "id": "ds1.smough",
+      "group": "ds1",
+      "name": "Executioner Smough",
+      "kind": "boss",
+      "where": "Anor Londo cathedral",
+      "text": "The royal executioner in bulging armour. Slow, but the great hammer flattens everything in its way.",
+      "spawn": "ds1.smough"
+    },
+    {
+      "id": "ds1.gwyndolin",
+      "group": "ds1",
+      "name": "Dark Sun Gwyndolin",
+      "kind": "boss",
+      "where": "Anor Londo, Darkmoon Tomb",
+      "text": "The hidden youngest child of Gwyn. Keeps away from you and fills the hall with arrows and sorcery.",
+      "spawn": "ds1.gwyndolin"
+    },
+    {
+      "id": "ds1.pinwheel",
+      "group": "ds1",
+      "name": "Pinwheel",
+      "kind": "boss",
+      "where": "End of the Catacombs",
+      "text": "A necromancer of three joined bodies that floats, throws fire and makes copies of itself.",
+      "spawn": "ds1.pinwheel",
+      "also": [
+        "ds1.pinwheel_clone"
+      ]
+    },
+    {
+      "id": "ds1.gravelord_nito",
+      "group": "ds1",
+      "name": "Gravelord Nito",
+      "kind": "boss",
+      "where": "Tomb of the Giants",
+      "text": "The first of the dead, a mass of skeletons in a cloak of darkness. His sword can strike from under the ground.",
+      "spawn": "ds1.gravelord_nito"
+    },
+    {
+      "id": "ds1.four_kings",
+      "group": "ds1",
+      "name": "The Four Kings",
+      "kind": "boss",
+      "where": "The Abyss, below New Londo Ruins",
+      "text": "Rulers of New Londo who fell to the Dark. In the original they join the fight one by one if you are slow.",
+      "spawn": "ds1.four_kings"
+    },
+    {
+      "id": "daybreak.85300000",
+      "group": "daybreak",
+      "name": "Seath the Scaleless (The Scaleless)",
+      "kind": "boss",
+      "where": "Duke's Archives and Crystal Cave",
+      "text": "The pale dragon that betrayed its own kind. Its breath raises crystals that curse those they touch.",
+      "spawn": "daybreak.85300000",
+      "also": [
+        "ds1.seath"
+      ]
+    },
+    {
+      "id": "ds1.sif",
+      "group": "ds1",
+      "name": "Great Grey Wolf Sif",
+      "kind": "boss",
+      "where": "Darkroot Garden, at the grave of Artorias",
+      "text": "A giant wolf that guards its master's grave and fights with his greatsword in its jaws.",
+      "spawn": "ds1.sif"
+    },
+    {
+      "id": "ds1.hydra",
+      "group": "ds1",
+      "name": "Hydra",
+      "kind": "boss",
+      "where": "Darkroot Basin and Ash Lake",
+      "text": "A many-headed lake monster that fires water bolts from far away and lunges with its necks up close.",
+      "spawn": "ds1.hydra"
+    },
+    {
+      "id": "ds1.sanctuary_guardian",
+      "group": "ds1",
+      "name": "Sanctuary Guardian",
+      "kind": "boss",
+      "where": "Oolacile Sanctuary (Artorias of the Abyss)",
+      "text": "A white winged lion with a scorpion tail. It mixes pounces with lightning.",
+      "spawn": "ds1.sanctuary_guardian"
+    },
+    {
+      "id": "ds1.artorias",
+      "group": "ds1",
+      "name": "Artorias the Abysswalker",
+      "kind": "boss",
+      "where": "Royal Wood, near Oolacile Township (Artorias of the Abyss)",
+      "text": "A legendary knight lost to the Abyss. Fights with one good arm and wild somersault slams.",
+      "spawn": "ds1.artorias"
+    },
+    {
+      "id": "ds1.kalameet",
+      "group": "ds1",
+      "name": "Black Dragon Kalameet",
+      "kind": "boss",
+      "where": "Royal Wood (Artorias of the Abyss)",
+      "text": "A one-eyed black dragon that even Anor Londo left alone. Its gaze doubles the damage you take.",
+      "spawn": "ds1.kalameet"
+    },
+    {
+      "id": "daybreak.85000000",
+      "group": "daybreak",
+      "name": "Manus (Father of the Abyss)",
+      "kind": "boss",
+      "where": "Chasm of the Abyss (Artorias of the Abyss)",
+      "text": "The source of the Abyss in Oolacile. A frenzied beast with a huge clawed hand and dark sorcery.",
+      "spawn": "daybreak.85000000",
+      "also": [
+        "ds1.manus"
+      ]
+    },
+    {
+      "id": "ds1.gwyn",
+      "group": "ds1",
+      "name": "Gwyn, Lord of Cinder",
+      "kind": "boss",
+      "where": "Kiln of the First Flame",
+      "text": "The hollowed lord of sunlight and final boss of the game. His burning sword gives you little time to breathe.",
+      "spawn": "ds1.gwyn"
+    },
+    {
+      "id": "ds1.undead_soldier",
+      "group": "ds1",
+      "name": "Undead Soldier",
+      "kind": "enemy",
+      "where": "Undead Burg and Undead Parish",
+      "text": "A basic hollow with rusty gear. One is easy, a crowd is not.",
+      "spawn": "ds1.undead_soldier"
+    },
+    {
+      "id": "ds1.armored_hollow",
+      "group": "ds1",
+      "name": "Armored Hollow",
+      "kind": "enemy",
+      "where": "Undead settlements of Lordran",
+      "text": "A hollow that kept its armour and some of its training. Tougher than the common soldiers.",
+      "spawn": "ds1.armored_hollow"
+    },
+    {
+      "id": "ds1.undead_assassin",
+      "group": "ds1",
+      "name": "Undead Assassin",
+      "kind": "enemy",
+      "where": "Lower Undead Burg",
+      "text": "A hooded thief with quick knives that ambushes from houses and alleys.",
+      "spawn": "ds1.undead_assassin"
+    },
+    {
+      "id": "ds1.balder_knight_sword",
+      "group": "ds1",
+      "name": "Balder Knight",
+      "kind": "enemy",
+      "where": "Undead Parish and Sen's Fortress region",
+      "text": "A fallen knight of Balder who blocks well and parries careless attacks.",
+      "spawn": "ds1.balder_knight_sword"
+    },
+    {
+      "id": "ds1.black_knight_sword",
+      "group": "ds1",
+      "name": "Black Knight",
+      "kind": "enemy",
+      "where": "Scattered over Lordran and in the Kiln",
+      "text": "One of Gwyn's old knights, burnt black by the First Flame. Rare, heavy hitting and patient.",
+      "spawn": "ds1.black_knight_sword"
+    },
+    {
+      "id": "ds1.butcher",
+      "group": "ds1",
+      "name": "Butcher",
+      "kind": "enemy",
+      "where": "The Depths",
+      "text": "A huge sack-headed cook with a cleaver who prefers fresh ingredients.",
+      "spawn": "ds1.butcher"
+    },
+    {
+      "id": "ds1.infested_barbarian_club",
+      "group": "ds1",
+      "name": "Infested Barbarian",
+      "kind": "enemy",
+      "where": "Blighttown",
+      "text": "A swollen swamp dweller with a big club, best known for knocking people off walkways.",
+      "spawn": "ds1.infested_barbarian_club"
+    },
+    {
+      "id": "ds1.engorged_zombie",
+      "group": "ds1",
+      "name": "Engorged Zombie",
+      "kind": "enemy",
+      "where": "Painted World of Ariamis",
+      "text": "A bloated hollow that bursts into a toxic cloud. Do not stand close when it dies.",
+      "spawn": "ds1.engorged_zombie"
+    },
+    {
+      "id": "ds1.sentinel",
+      "group": "ds1",
+      "name": "Sentinel",
+      "kind": "enemy",
+      "where": "Anor Londo",
+      "text": "A giant ceremonial guard with a halberd and a tower-sized shield.",
+      "spawn": "ds1.sentinel"
+    },
+    {
+      "id": "ds1.crystal_golem",
+      "group": "ds1",
+      "name": "Crystal Golem",
+      "kind": "enemy",
+      "where": "Darkroot Basin and Crystal Cave",
+      "text": "A lumbering body of blue crystal with heavy fists and crystal bursts.",
+      "spawn": "ds1.crystal_golem"
+    },
+    {
+      "id": "ds1.golden_crystal_golem",
+      "group": "ds1",
+      "name": "Golden Crystal Golem",
+      "kind": "enemy",
+      "where": "Darkroot Basin and Duke's Archives",
+      "text": "A rare golden golem. In the original some of them hold a captive inside.",
+      "spawn": "ds1.golden_crystal_golem"
+    },
+    {
+      "id": "ds1.bonewheel_skeleton",
+      "group": "ds1",
+      "name": "Bonewheel Skeleton",
+      "kind": "enemy",
+      "where": "The Catacombs and Painted World of Ariamis",
+      "text": "A skeleton strapped into a spiked wheel. It rolls over you, and then its friends do.",
+      "spawn": "ds1.bonewheel_skeleton"
+    },
+    {
+      "id": "ds1.giantskeleton",
+      "group": "ds1",
+      "name": "Giant Skeleton",
+      "kind": "enemy",
+      "where": "Tomb of the Giants",
+      "text": "An oversized skeleton that waits in the pitch dark with a sword as long as you are tall.",
+      "spawn": "ds1.giantskeleton"
+    },
+    {
+      "id": "ds1.skeleton_beast",
+      "group": "ds1",
+      "name": "Skeleton Beast",
+      "kind": "enemy",
+      "where": "Tomb of the Giants",
+      "text": "A giant skeleton on all fours that leaps out of the darkness with long claws.",
+      "spawn": "ds1.skeleton_beast"
+    },
+    {
+      "id": "ds1.mushroom_parent",
+      "group": "ds1",
+      "name": "Mushroom Parent",
+      "kind": "enemy",
+      "where": "Darkroot Garden and the Great Hollow",
+      "text": "It looks silly until it punches. One of the hardest single hits in Lordran.",
+      "spawn": "ds1.mushroom_parent"
+    },
+    {
+      "id": "ds1.mushroom_child",
+      "group": "ds1",
+      "name": "Mushroom Child",
+      "kind": "enemy",
+      "where": "Darkroot Garden and the Great Hollow",
+      "text": "A small, slow mushroom person. Usually the parent is not far away.",
+      "spawn": "ds1.mushroom_child"
+    },
+    {
+      "id": "ds1.armoredtusk",
+      "group": "ds1",
+      "name": "Armored Tusk",
+      "kind": "enemy",
+      "where": "Undead Parish",
+      "text": "A boar in full plate armour that charges anyone near the gate.",
+      "spawn": "ds1.armoredtusk"
+    },
+    {
+      "id": "ds1.serpentsoldier",
+      "group": "ds1",
+      "name": "Man-Serpent Soldier",
+      "kind": "enemy",
+      "where": "Sen's Fortress",
+      "text": "A tall snake-headed guard with a curved greatsword and a grab bite.",
+      "spawn": "ds1.serpentsoldier"
+    },
+    {
+      "id": "ds1.serpentmage",
+      "group": "ds1",
+      "name": "Man-Serpent Mage",
+      "kind": "enemy",
+      "where": "Sen's Fortress and Duke's Archives",
+      "text": "A four-armed snake sorcerer that throws lightning along narrow bridges.",
+      "spawn": "ds1.serpentmage"
+    },
+    {
+      "id": "ds1.humanityphantom",
+      "group": "ds1",
+      "name": "Humanity Phantom",
+      "kind": "enemy",
+      "where": "Chasm of the Abyss (Artorias of the Abyss)",
+      "text": "A drifting ghost of loose humanity. Slow, but every touch hurts and they come in swarms.",
+      "spawn": "ds1.humanityphantom"
+    },
+    {
+      "id": "ds2.lastgiant",
+      "group": "ds2",
+      "name": "The Last Giant",
+      "kind": "boss",
+      "where": "Forest of Fallen Giants",
+      "text": "A captive giant with an old grudge. When hurt enough it tears off its own arm and uses it as a club.",
+      "spawn": "ds2.lastgiant"
+    },
+    {
+      "id": "ds2.pursuer",
+      "group": "ds2",
+      "name": "The Pursuer",
+      "kind": "boss",
+      "where": "Forest of Fallen Giants, then many other places",
+      "text": "A floating knight who hunts the cursed across Drangleic. Turns up when you least want it.",
+      "spawn": "ds2.pursuer"
+    },
+    {
+      "id": "ds2.ruinsentinels",
+      "group": "ds2",
+      "name": "Ruin Sentinels",
+      "kind": "boss",
+      "where": "The Lost Bastille",
+      "text": "Three hollow suits of living armour: Yahim, Alessia and Ricce. In a run they may come one after another.",
+      "spawn": "ds2.ruinsentinels",
+      "also": [
+        "ds2.ruinsentinels_b",
+        "ds2.ruinsentinels_c"
+      ]
+    },
+    {
+      "id": "daybreak.95100010",
+      "group": "daybreak",
+      "name": "The Lost Sinner",
+      "kind": "boss",
+      "where": "Sinners' Rise",
+      "text": "A masked prisoner who punishes herself for wanting to light the First Flame again. Fast with a greatsword.",
+      "spawn": "daybreak.95100010",
+      "also": [
+        "ds2.lostsinner"
+      ]
+    },
+    {
+      "id": "daybreak.95180010",
+      "group": "daybreak",
+      "name": "Scorpioness Najka (Scorpioness of Rot)",
+      "kind": "boss",
+      "where": "Shaded Woods",
+      "text": "Half woman, half scorpion. Two stinging tails and a habit of burrowing under the sand.",
+      "spawn": "daybreak.95180010",
+      "also": [
+        "ds2.najka"
+      ]
+    },
+    {
+      "id": "ds2.covetousdemon",
+      "group": "ds2",
+      "name": "Covetous Demon",
+      "kind": "boss",
+      "where": "Earthen Peak",
+      "text": "A slug-like glutton that rolls, flops and swallows people whole.",
+      "spawn": "ds2.covetousdemon"
+    },
+    {
+      "id": "ds2.mytha",
+      "group": "ds2",
+      "name": "Mytha, the Baneful Queen",
+      "kind": "boss",
+      "where": "Earthen Peak",
+      "text": "A queen who took poison for love and became a snake. She carries her head and throws it as a weapon.",
+      "spawn": "ds2.mytha"
+    },
+    {
+      "id": "ds2.rotten",
+      "group": "ds2",
+      "name": "The Rotten",
+      "kind": "boss",
+      "where": "Black Gulch",
+      "text": "A walking heap of corpses with a cleaver, surrounded by pits of fire.",
+      "spawn": "ds2.rotten"
+    },
+    {
+      "id": "ds2.lookingglassknight",
+      "group": "ds2",
+      "name": "Looking Glass Knight",
+      "kind": "boss",
+      "where": "Drangleic Castle",
+      "text": "A tall knight with a mirror shield. It calls lightning and pulls warriors out of the mirror.",
+      "spawn": "ds2.lookingglassknight",
+      "also": [
+        "ds2.lookingglassphantomugs",
+        "ds2.lookingglassphantomhalberd"
+      ]
+    },
+    {
+      "id": "ds2.demonofsong",
+      "group": "ds2",
+      "name": "Demon of Song",
+      "kind": "boss",
+      "where": "Shrine of Amana",
+      "text": "A giant frog-like beast that wears a pale face and lures victims with its singing.",
+      "spawn": "ds2.demonofsong"
+    },
+    {
+      "id": "ds2.guardiandragon",
+      "group": "ds2",
+      "name": "Guardian Dragon",
+      "kind": "boss",
+      "where": "Aldia's Keep",
+      "text": "A caged red drake that breathes fire while flying and stomps when you hide below it.",
+      "spawn": "ds2.guardiandragon"
+    },
+    {
+      "id": "ds2.giantlord",
+      "group": "ds2",
+      "name": "Giant Lord",
+      "kind": "boss",
+      "where": "Memory of Jeigh",
+      "text": "The leader of the giants' invasion, met inside a memory of the war against Drangleic.",
+      "spawn": "ds2.giantlord"
+    },
+    {
+      "id": "daybreak.95150012",
+      "group": "daybreak",
+      "name": "Darklurker",
+      "kind": "boss",
+      "where": "Dark Chasm of Old",
+      "text": "A winged being of the dark, hidden behind the Pilgrims of Dark. It splits in two halfway through.",
+      "spawn": "daybreak.95150012",
+      "also": [
+        "ds2.darklurker",
+        "ds2.darklurkerclone"
+      ]
+    },
+    {
+      "id": "daybreak.95250010",
+      "group": "daybreak",
+      "name": "Sir Alonne (Samurai of the Iron Keep)",
+      "kind": "boss",
+      "where": "Memory of the Old Iron King (Crown of the Old Iron King)",
+      "text": "A swordsman from the east who made the Iron King great. Long lunges, clean cuts and no wasted moves.",
+      "spawn": "daybreak.95250010",
+      "also": [
+        "ds2.siralonne"
+      ]
+    },
+    {
+      "id": "ds2.ludzallen",
+      "group": "ds2",
+      "name": "Lud and Zallen, the King's Pets",
+      "kind": "boss",
+      "where": "Frigid Outskirts (Crown of the Ivory King)",
+      "text": "Two great snow cats that hunt as a pair at the end of a brutal blizzard.",
+      "spawn": "ds2.ludzallen",
+      "also": [
+        "ds2.zallen"
+      ]
+    },
+    {
+      "id": "daybreak.95000010",
+      "group": "daybreak",
+      "name": "Burnt Ivory King",
+      "kind": "boss",
+      "where": "The Old Chaos below Eleum Loyce (Crown of the Ivory King)",
+      "text": "The king who went into the chaos to hold it back. Fights with a burning, growing blade.",
+      "spawn": "daybreak.95000010",
+      "also": [
+        "ds2.burntivoryking"
+      ]
+    },
+    {
+      "id": "ds2.charredloyceknight",
+      "group": "ds2",
+      "name": "Charred Loyce Knight",
+      "kind": "enemy",
+      "where": "Eleum Loyce and the Old Chaos (Crown of the Ivory King)",
+      "text": "A knight of the Ivory King burnt by chaos, still following its lord into battle.",
+      "spawn": "ds2.charredloyceknight"
+    },
+    {
+      "id": "ds2.ogre",
+      "group": "ds2",
+      "name": "Ogre",
+      "kind": "enemy",
+      "where": "Things Betwixt and other parts of Drangleic",
+      "text": "A fat, towering brute that grabs people and sits on those behind it.",
+      "spawn": "ds2.ogre",
+      "also": [
+        "ds2.ogre_strong"
+      ]
+    },
+    {
+      "id": "ds3.iudex_gundyr",
+      "group": "ds3",
+      "name": "Iudex Gundyr",
+      "kind": "boss",
+      "where": "Cemetery of Ash",
+      "text": "The judge who tests every Ashen One. Halfway through, a black mass bursts from his back.",
+      "spawn": "ds3.iudex_gundyr",
+      "also": [
+        "ds3.iudex_gundyr_phase2"
+      ]
+    },
+    {
+      "id": "daybreak.84000000",
+      "group": "daybreak",
+      "name": "Champion Gundyr (Ashen Champion)",
+      "kind": "boss",
+      "where": "Untended Graves",
+      "text": "Gundyr in his prime: the same halberd, but much faster and with nasty kicks.",
+      "spawn": "daybreak.84000000",
+      "also": [
+        "ds3.champion_gundyr"
+      ]
+    },
+    {
+      "id": "daybreak.22400000",
+      "group": "daybreak",
+      "name": "Vordt (Watchdog of the Boreal Valley)",
+      "kind": "boss",
+      "where": "High Wall of Lothric",
+      "text": "A frost-covered knight turned beast by a ring of Pontiff Sulyvahn. Charges in series and breathes frost.",
+      "spawn": "daybreak.22400000",
+      "also": [
+        "ds3.vordt"
+      ]
+    },
+    {
+      "id": "ds3.crystal_sage",
+      "group": "ds3",
+      "name": "Crystal Sage",
+      "kind": "boss",
+      "where": "Road of Sacrifices",
+      "text": "A sorcerer that teleports, throws crystal magic and later hides among copies of itself.",
+      "spawn": "ds3.crystal_sage",
+      "also": [
+        "ds3.crystal_sage_clone"
+      ]
+    },
+    {
+      "id": "ds3.abyss_watchers",
+      "group": "ds3",
+      "name": "Abyss Watchers",
+      "kind": "boss",
+      "where": "Farron Keep",
+      "text": "An undead legion that shares one wolf's blood. The last one standing fights on in flames.",
+      "spawn": "ds3.abyss_watchers",
+      "also": [
+        "ds3.abyss_watchers_phase2",
+        "ds3.abyss_watcher_add",
+        "ds3.abyss_watcher_red_eye"
+      ]
+    },
+    {
+      "id": "ds3.pontiff_sulyvahn",
+      "group": "ds3",
+      "name": "Pontiff Sulyvahn",
+      "kind": "boss",
+      "where": "Irithyll of the Boreal Valley",
+      "text": "The tyrant of Irithyll with one sword of fire and one of magic. A phantom copy shows his next move early.",
+      "spawn": "ds3.pontiff_sulyvahn",
+      "also": [
+        "ds3.pontiff_clone"
+      ]
+    },
+    {
+      "id": "ds3.aldrich",
+      "group": "ds3",
+      "name": "Aldrich, Devourer of Gods",
+      "kind": "boss",
+      "where": "Anor Londo",
+      "text": "A lord of cinder who ate until he became sludge. He wears a stolen god and rains arrows.",
+      "spawn": "ds3.aldrich"
+    },
+    {
+      "id": "ds3.yhorm",
+      "group": "ds3",
+      "name": "Yhorm the Giant",
+      "kind": "boss",
+      "where": "Profaned Capital",
+      "text": "A giant lord of cinder with a great machete. In the original one special sword makes the fight short.",
+      "spawn": "ds3.yhorm",
+      "also": [
+        "daybreak.84100000"
+      ]
+    },
+    {
+      "id": "daybreak.83300000",
+      "group": "daybreak",
+      "name": "Old Demon King",
+      "kind": "boss",
+      "where": "Smouldering Lake",
+      "text": "The last great demon, its flame nearly out. Its final outburst still fills the room with fire.",
+      "spawn": "daybreak.83300000",
+      "also": [
+        "ds3.old_demon_king"
+      ]
+    },
+    {
+      "id": "daybreak.83000000",
+      "group": "daybreak",
+      "name": "Dragonslayer Armour",
+      "kind": "boss",
+      "where": "Bridge to the Grand Archives, Lothric Castle",
+      "text": "Empty armour that still remembers its duty. Swings a lightning axe and a crushing greatshield.",
+      "spawn": "daybreak.83000000",
+      "also": [
+        "ds3.dragonslayer_armour"
+      ]
+    },
+    {
+      "id": "ds3.oceiros",
+      "group": "ds3",
+      "name": "Oceiros, the Consumed King",
+      "kind": "boss",
+      "where": "Consumed King's Garden",
+      "text": "A king of Lothric who turned himself into a pale half-dragon while chasing Seath's secrets.",
+      "spawn": "ds3.oceiros"
+    },
+    {
+      "id": "ds3.lorian_and_lothric",
+      "group": "ds3",
+      "name": "Lorian and Lothric, Twin Princes",
+      "kind": "boss",
+      "where": "Top of Lothric Castle",
+      "text": "A crippled knight and his sickly brother who share one curse. They teleport and use fire and holy magic.",
+      "spawn": "ds3.lorian_and_lothric",
+      "also": [
+        "ds3.lorian",
+        "ds3.lothric"
+      ]
+    },
+    {
+      "id": "ds3.soul_of_cinder",
+      "group": "ds3",
+      "name": "Soul of Cinder",
+      "kind": "boss",
+      "where": "Kiln of the First Flame",
+      "text": "All who ever linked the fire, in one body. It changes weapons freely and ends on a tune you may know.",
+      "spawn": "ds3.soul_of_cinder",
+      "also": [
+        "ds3.soul_of_cinder_phase2"
+      ]
+    },
+    {
+      "id": "ds3.sister_friede",
+      "group": "ds3",
+      "name": "Sister Friede",
+      "kind": "boss",
+      "where": "Painted World of Ariandel (Ashes of Ariandel)",
+      "text": "A former leader of the Sable Church with an icy scythe. Three phases, and she will not stay down.",
+      "spawn": "ds3.sister_friede",
+      "also": [
+        "ds3.friede_with_ariandel",
+        "ds3.blackflame_friede"
+      ]
+    },
+    {
+      "id": "ds3.father_ariandel",
+      "group": "ds3",
+      "name": "Father Ariandel",
+      "kind": "boss",
+      "where": "Painted World of Ariandel (Ashes of Ariandel)",
+      "text": "The keeper of the painting, bound to his chair. He joins Friede by swinging his burning bowl.",
+      "spawn": "ds3.father_ariandel"
+    },
+    {
+      "id": "ds3.midir",
+      "group": "ds3",
+      "name": "Darkeater Midir",
+      "kind": "boss",
+      "where": "The Ringed City",
+      "text": "An ancient dragon raised to eat the dark, until the dark won. Fire, claws and very long beams.",
+      "spawn": "ds3.midir"
+    },
+    {
+      "id": "daybreak.62000000",
+      "group": "daybreak",
+      "name": "Slave Knight Gael (Vessel of the Dark Soul)",
+      "kind": "boss",
+      "where": "End of the world, past the Ringed City",
+      "text": "An old undead who hunted the Dark Soul to the very end of time. Many see him as the best fight of the series.",
+      "spawn": "daybreak.62000000",
+      "also": [
+        "ds3.slave_knight_gael",
+        "ds3.slave_knight_gael_phase2",
+        "daybreak.62000001"
+      ]
+    },
+    {
+      "id": "daybreak.62201020",
+      "group": "daybreak",
+      "name": "Demon (Fire Demon)",
+      "kind": "boss",
+      "where": "Undead Settlement and Smouldering Lake",
+      "text": "A stocky demon with burning fists. Siegward helps against the first one in the original.",
+      "spawn": "daybreak.62201020",
+      "also": [
+        "ds3.demon"
+      ]
+    },
+    {
+      "id": "ds3.stray_demon",
+      "group": "ds3",
+      "name": "Stray Demon",
+      "kind": "boss",
+      "where": "Farron Keep, above the wolf's tower",
+      "text": "A half-petrified giant demon on an old bridge that throws rocks and crumbles fire.",
+      "spawn": "ds3.stray_demon"
+    },
+    {
+      "id": "daybreak.22500000",
+      "group": "daybreak",
+      "name": "Sulyvahn's Beast",
+      "kind": "boss",
+      "where": "Irithyll of the Boreal Valley",
+      "text": "A crocodile-like horror that waits on the bridge and in the water. Once a knight, long ago.",
+      "spawn": "daybreak.22500000",
+      "also": [
+        "ds3.sulyvahns_beast"
+      ]
+    },
+    {
+      "id": "daybreak.13100010",
+      "group": "daybreak",
+      "name": "Boreal Outrider Knight",
+      "kind": "boss",
+      "where": "High Wall of Lothric and other places",
+      "text": "A crouching ice knight that moves like an animal and builds up frostbite with every cut.",
+      "spawn": "daybreak.13100010",
+      "also": [
+        "ds3.boreal_outrider_knight"
+      ]
+    },
+    {
+      "id": "ds3.deep_accursed",
+      "group": "ds3",
+      "name": "Deep Accursed",
+      "kind": "boss",
+      "where": "Cathedral of the Deep and Anor Londo",
+      "text": "A twisted crawling thing with too many limbs that likes to drop down behind visitors.",
+      "spawn": "ds3.deep_accursed",
+      "also": [
+        "daybreak.31100000"
+      ]
+    },
+    {
+      "id": "ds3.crystal_lizard",
+      "group": "ds3",
+      "name": "Ravenous Crystal Lizard",
+      "kind": "boss",
+      "where": "Cemetery of Ash and other places",
+      "text": "The tiny shy lizard grown huge and hungry. It rolls into a ball and grows spikes of crystal.",
+      "spawn": "ds3.crystal_lizard",
+      "also": [
+        "daybreak.82000000"
+      ]
+    },
+    {
+      "id": "ds3.judicator",
+      "group": "ds3",
+      "name": "Judicator Giant",
+      "kind": "boss",
+      "where": "The Ringed City, first stairs (The Ringed City)",
+      "text": "A pale giant that summons lines of spectral warriors to do the fighting.",
+      "spawn": "ds3.judicator"
+    },
+    {
+      "id": "ds3.monstrosity_of_sin",
+      "group": "ds3",
+      "name": "Monstrosity of Sin",
+      "kind": "boss",
+      "where": "Profaned Capital",
+      "text": "A bloated body with a hand for a head. It grabs, bites and rolls over people.",
+      "spawn": "ds3.monstrosity_of_sin"
+    },
+    {
+      "id": "ds3.pus_of_man",
+      "group": "ds3",
+      "name": "Pus of Man",
+      "kind": "boss",
+      "where": "High Wall of Lothric and Lothric Castle",
+      "text": "A hollow that bursts into a thrashing black mass. Fire is its weakness in the original.",
+      "spawn": "ds3.pus_of_man",
+      "also": [
+        "ds3.pus_of_man_castle"
+      ]
+    },
+    {
+      "id": "ds3.giant_slave",
+      "group": "ds3",
+      "name": "Giant Slave",
+      "kind": "boss",
+      "where": "Irithyll Dungeon and Profaned Capital region",
+      "text": "A chained giant used for labour. Its stomps and swings are slow but very wide.",
+      "spawn": "ds3.giant_slave",
+      "also": [
+        "ds3.massive_giant_slave"
+      ]
+    },
+    {
+      "id": "ds3.angel",
+      "group": "ds3",
+      "name": "Angel",
+      "kind": "boss",
+      "where": "Dreg Heap and the Ringed City (The Ringed City)",
+      "text": "A winged spirit that showers the area with light until its hidden summoner is found.",
+      "spawn": "ds3.angel"
+    },
+    {
+      "id": "ds3.carthus_sand_worm",
+      "group": "ds3",
+      "name": "Carthus Sand Worm",
+      "kind": "boss",
+      "where": "Smouldering Lake",
+      "text": "A giant worm that erupts from the ground, bites and spits lightning.",
+      "spawn": "ds3.carthus_sand_worm"
+    },
+    {
+      "id": "ds3.winged_knight_halberd",
+      "group": "ds3",
+      "name": "Winged Knight",
+      "kind": "enemy",
+      "where": "Lothric Castle and Grand Archives",
+      "text": "A round, heavily armoured knight on small wings with a halberd or two axes.",
+      "spawn": "ds3.winged_knight_halberd",
+      "also": [
+        "ds3.winged_knight_twinaxes"
+      ]
+    },
+    {
+      "id": "ds3.cathedral_knight_mace",
+      "group": "ds3",
+      "name": "Cathedral Knight",
+      "kind": "enemy",
+      "where": "Cathedral of the Deep",
+      "text": "A massive guard of the cathedral with a mace, greatsword or crossbow. Hard to stagger.",
+      "spawn": "ds3.cathedral_knight_mace",
+      "also": [
+        "ds3.cathedral_knight_greatsword",
+        "ds3.cathedral_knight_crossbow"
+      ]
+    },
+    {
+      "id": "ds3.cathedral_evangelist",
+      "group": "ds3",
+      "name": "Cathedral Evangelist",
+      "kind": "enemy",
+      "where": "Undead Settlement and Cathedral of the Deep",
+      "text": "A large preacher in robes who beats you with a spiked club and a burning book.",
+      "spawn": "ds3.cathedral_evangelist"
+    },
+    {
+      "id": "ds3.pontiff_knight_sword",
+      "group": "ds3",
+      "name": "Pontiff Knight",
+      "kind": "enemy",
+      "where": "Irithyll of the Boreal Valley",
+      "text": "A slender, ghostly knight with a frosted curved sword or scythe and long flowing combos.",
+      "spawn": "ds3.pontiff_knight_sword",
+      "also": [
+        "ds3.pontiff_knight_scythe"
+      ]
+    },
+    {
+      "id": "ds3.fire_witch",
+      "group": "ds3",
+      "name": "Fire Witch",
+      "kind": "enemy",
+      "where": "Irithyll of the Boreal Valley",
+      "text": "A knightly spell caster that throws fire from range and is no less dangerous up close.",
+      "spawn": "ds3.fire_witch"
+    },
+    {
+      "id": "ds3.jailer_handmaid",
+      "group": "ds3",
+      "name": "Jailer Handmaid",
+      "kind": "enemy",
+      "where": "Profaned Capital",
+      "text": "A hooded servant of the jailers with a hot soldering iron.",
+      "spawn": "ds3.jailer_handmaid"
+    },
+    {
+      "id": "ds3.ringed_knight_sword",
+      "group": "ds3",
+      "name": "Ringed Knight",
+      "kind": "enemy",
+      "where": "The Ringed City",
+      "text": "An early human knight sealed by the gods with a ring of fire. Comes with sword, spear or two greatswords.",
+      "spawn": "ds3.ringed_knight_sword",
+      "also": [
+        "ds3.ringed_knight_spear",
+        "ds3.ringed_knight_greatswords",
+        "daybreak.62601000"
+      ]
+    },
+    {
+      "id": "ds3.darkwraith",
+      "group": "ds3",
+      "name": "Darkwraith",
+      "kind": "enemy",
+      "where": "Farron Keep and High Wall of Lothric",
+      "text": "A skull-faced knight of the Abyss that drains life with its hand.",
+      "spawn": "ds3.darkwraith"
+    },
+    {
+      "id": "ds3.lycanthrope",
+      "group": "ds3",
+      "name": "Lycanthrope",
+      "kind": "enemy",
+      "where": "Road of Sacrifices and Untended Graves region",
+      "text": "A lanky beast-man that leaps, slashes and does not give up.",
+      "spawn": "ds3.lycanthrope"
+    },
+    {
+      "id": "ds3.lycanthrope_hunter",
+      "group": "ds3",
+      "name": "Lycanthrope Hunter",
+      "kind": "enemy",
+      "where": "Road of Sacrifices",
+      "text": "A hollow with a long stake or pike who hunts beasts in the woods.",
+      "spawn": "ds3.lycanthrope_hunter"
+    },
+    {
+      "id": "ds3.ghru_spear",
+      "group": "ds3",
+      "name": "Ghru",
+      "kind": "enemy",
+      "where": "Farron Keep swamp",
+      "text": "A goat-like descendant of Farron's watchers with a poisoned spear, sword or dagger.",
+      "spawn": "ds3.ghru_spear",
+      "also": [
+        "ds3.ghru_curved_sword",
+        "ds3.ghru_dagger_talisman"
+      ]
+    },
+    {
+      "id": "ds3.ghru_mad_horned",
+      "group": "ds3",
+      "name": "Mad Ghru",
+      "kind": "enemy",
+      "where": "Farron Keep and Smouldering Lake region",
+      "text": "A ghru that lost its mind. It drops its weapon and rushes in on all fours.",
+      "spawn": "ds3.ghru_mad_horned",
+      "also": [
+        "ds3.ghru_mad_bearded"
+      ]
+    },
+    {
+      "id": "daybreak.31200000",
+      "group": "daybreak",
+      "name": "Elder Ghru",
+      "kind": "enemy",
+      "where": "Farron Keep swamp",
+      "text": "A huge old ghru that wades through the swamp and swings a tree trunk.",
+      "spawn": "daybreak.31200000",
+      "also": [
+        "ds3.elder_ghru"
+      ]
+    },
+    {
+      "id": "daybreak.62100015",
+      "group": "daybreak",
+      "name": "Corvian Knight",
+      "kind": "enemy",
+      "where": "Painted World of Ariandel (Ashes of Ariandel)",
+      "text": "A tall crow knight with a rapier or claws. Quick, aggressive and fond of long leaps.",
+      "spawn": "daybreak.62100015",
+      "also": [
+        "ds3.corvian_knight_rapier",
+        "ds3.corvian_knight_talons"
+      ]
+    },
+    {
+      "id": "ds3.corvian",
+      "group": "ds3",
+      "name": "Corvian",
+      "kind": "enemy",
+      "where": "Road of Sacrifices and Painted World",
+      "text": "A crow-like hollow that hobbles about until its wings and screams come out.",
+      "spawn": "ds3.corvian"
+    },
+    {
+      "id": "ds3.corvian_storyteller",
+      "group": "ds3",
+      "name": "Corvian Storyteller",
+      "kind": "enemy",
+      "where": "Road of Sacrifices and Painted World",
+      "text": "A robed corvian with a staff that casts clouds of poison and wakes the others.",
+      "spawn": "ds3.corvian_storyteller"
+    },
+    {
+      "id": "ds3.bonewheel_skeleton",
+      "group": "ds3",
+      "name": "Skeleton Wheel",
+      "kind": "enemy",
+      "where": "Catacombs of Carthus and Irithyll region",
+      "text": "The wheel skeletons are back, with the same simple plan: roll until something dies.",
+      "spawn": "ds3.bonewheel_skeleton"
+    },
+    {
+      "id": "ds3.man_grub",
+      "group": "ds3",
+      "name": "Man-Grub",
+      "kind": "enemy",
+      "where": "Cathedral of the Deep and Rosaria's chamber",
+      "text": "A pale, worm-like follower of Rosaria. Slow, but some cast spells from a distance.",
+      "spawn": "ds3.man_grub",
+      "also": [
+        "ds3.man_grub_caster"
+      ]
+    },
+    {
+      "id": "ds3.angel_pilgrim",
+      "group": "ds3",
+      "name": "Pilgrim of the Angel",
+      "kind": "enemy",
+      "where": "Dreg Heap (The Ringed City)",
+      "text": "The hidden body that dreams an angel into being. Kill it and the angel is gone.",
+      "spawn": "ds3.angel_pilgrim"
+    },
+    {
+      "id": "ds3.mimic",
+      "group": "ds3",
+      "name": "Mimic",
+      "kind": "enemy",
+      "where": "All over Lothric, wherever a chest looks too good",
+      "text": "A treasure chest with teeth, long limbs and surprisingly good kicks.",
+      "spawn": "ds3.mimic"
+    },
+    {
+      "id": "ds3.hollow_slave_axe",
+      "group": "ds3",
+      "name": "Worker Hollow",
+      "kind": "enemy",
+      "where": "Undead Settlement",
+      "text": "A tired-looking labourer of the settlement with an axe, pick or saw-like blade.",
+      "spawn": "ds3.hollow_slave_axe",
+      "also": [
+        "ds3.hollow_slave_pick",
+        "ds3.hollow_slave_flamberge"
+      ]
+    },
+    {
+      "id": "daybreak.12600020",
+      "group": "daybreak",
+      "name": "Hollow Manservant",
+      "kind": "enemy",
+      "where": "Undead Settlement",
+      "text": "A big hollow that swings a great pot, saw or bundle and can take a beating.",
+      "spawn": "daybreak.12600020"
+    },
+    {
+      "id": "daybreak.54000000",
+      "group": "daybreak",
+      "name": "Moon Presence",
+      "kind": "boss",
+      "where": "Hunter's Dream (true ending)",
+      "text": "The Great One behind the Hunter's Dream. It crawls, leaps and can cut your health to almost nothing.",
+      "spawn": "daybreak.54000000"
+    },
+    {
+      "id": "daybreak.901200010",
+      "group": "daybreak",
+      "name": "Darkbeast Paarl (Darkbeast)",
+      "kind": "boss",
+      "where": "Yahar'gul and Graveyard of the Darkbeast",
+      "text": "A skeletal beast wrapped in blue lightning. Break its legs to switch the lightning off for a while.",
+      "spawn": "daybreak.901200010"
+    },
+    {
+      "id": "daybreak.901300011",
+      "group": "daybreak",
+      "name": "Martyr Logarius (Bloodstained Martyr)",
+      "kind": "boss",
+      "where": "Roof of Forsaken Castle Cainhurst",
+      "text": "The leader of the Executioners, still keeping watch over a queen. Scythe, sword and red skull magic.",
+      "spawn": "daybreak.901300011"
+    },
+    {
+      "id": "daybreak.51050000",
+      "group": "daybreak",
+      "name": "Gyoubu Oniwa (Demon Gatekeeper)",
+      "kind": "boss",
+      "where": "Ashina Outskirts, before the castle gate",
+      "text": "A loud general on horseback with a huge spear on a chain.",
+      "spawn": "daybreak.51050000",
+      "also": [
+        "sekiro.gyoubu"
+      ]
+    },
+    {
+      "id": "sekiro.genichiro",
+      "group": "sekiro",
+      "name": "Genichiro Ashina",
+      "kind": "boss",
+      "where": "Top of Ashina Castle",
+      "text": "The heir of Ashina, who will use anything to save his land: bow, floating cuts and stolen lightning.",
+      "spawn": "sekiro.genichiro",
+      "also": [
+        "sekiro.way_of_tomoe"
+      ]
+    },
+    {
+      "id": "sekiro.guardian_ape",
+      "group": "sekiro",
+      "name": "Guardian Ape",
+      "kind": "boss",
+      "where": "Sunken Valley",
+      "text": "A giant white ape with awful manners. Losing its head does not end the fight.",
+      "spawn": "sekiro.guardian_ape",
+      "also": [
+        "sekiro.guardian_ape_headless"
+      ]
+    },
+    {
+      "id": "sekiro.headless_ape",
+      "group": "sekiro",
+      "name": "Headless Ape and Brown Ape",
+      "kind": "boss",
+      "where": "Ashina Depths",
+      "text": "The Guardian Ape again, headless and armed with a sword, soon joined by a brown companion.",
+      "spawn": "sekiro.headless_ape",
+      "also": [
+        "sekiro.brown_ape",
+        "encounter.headless_sword_ape",
+        "encounter.brown_ape"
+      ]
+    },
+    {
+      "id": "sekiro.corrupted_monk",
+      "group": "sekiro",
+      "name": "Corrupted Monk",
+      "kind": "boss",
+      "where": "Mibu Village and Fountainhead Palace",
+      "text": "A tall warrior monk with a naginata, kept alive by a centipede. The village one is only an illusion.",
+      "spawn": "sekiro.corrupted_monk",
+      "also": [
+        "sekiro.corrupted_monk_clone",
+        "sekiro.corrupted_monk_phase2"
+      ]
+    },
+    {
+      "id": "sekiro.owl_father",
+      "group": "sekiro",
+      "name": "Great Shinobi Owl (Father)",
+      "kind": "boss",
+      "where": "Hirata Estate, second memory",
+      "text": "Wolf's foster father at full strength. Big sword, shuriken, smoke and a spectral owl.",
+      "spawn": "sekiro.owl_father"
+    },
+    {
+      "id": "sekiro.isshin_sword_saint",
+      "group": "sekiro",
+      "name": "Isshin, the Sword Saint",
+      "kind": "boss",
+      "where": "Silvergrass field near Ashina Castle",
+      "text": "The final test: the old master in his prime with sword, spear, pistol and finally lightning.",
+      "spawn": "sekiro.isshin_sword_saint",
+      "also": [
+        "sekiro.isshin_phase2",
+        "sekiro.isshin_phase3"
+      ]
+    },
+    {
+      "id": "daybreak.70200010",
+      "group": "daybreak",
+      "name": "Demon of Hatred",
+      "kind": "boss",
+      "where": "Ashina Outskirts, late in the game",
+      "text": "A man consumed by the flames of war. A giant beast with an arm of fire, more Souls than Sekiro.",
+      "spawn": "daybreak.70200010",
+      "also": [
+        "sekiro.demon_of_hatred"
+      ]
+    },
+    {
+      "id": "sekiro.chained_ogre",
+      "group": "sekiro",
+      "name": "Chained Ogre",
+      "kind": "boss",
+      "where": "Ashina Outskirts and Ashina Castle",
+      "text": "A red-eyed giant that breaks loose and throws people around like a wrestler. It hates fire.",
+      "spawn": "sekiro.chained_ogre"
+    },
+    {
+      "id": "sekiro.blazing_bull",
+      "group": "sekiro",
+      "name": "Blazing Bull",
+      "kind": "boss",
+      "where": "Ashina Castle, main gate",
+      "text": "A raging bull with burning hay tied to its horns. It charges, turns and charges again.",
+      "spawn": "sekiro.blazing_bull"
+    },
+    {
+      "id": "sekiro.long_arm_centipede_giraffe",
+      "group": "sekiro",
+      "name": "Long-arm Centipede Giraffe",
+      "kind": "boss",
+      "where": "Sunken Valley, gun fort",
+      "text": "A crouching fighter with very long clawed arms and endless spinning strikes.",
+      "spawn": "sekiro.long_arm_centipede_giraffe"
+    },
+    {
+      "id": "sekiro.shichimen_warrior",
+      "group": "sekiro",
+      "name": "Shichimen Warrior",
+      "kind": "boss",
+      "where": "Abandoned Dungeon, Ashina Depths and Fountainhead",
+      "text": "A floating apparition whose spirit fire builds up terror. Holy confetti helps in the original.",
+      "spawn": "sekiro.shichimen_warrior"
+    },
+    {
+      "id": "sekiro.mist_noble",
+      "group": "sekiro",
+      "name": "Mist Noble",
+      "kind": "boss",
+      "where": "Hidden Forest",
+      "text": "The flute player who makes the forest's mist and ghosts. Famously easy once you find it.",
+      "spawn": "sekiro.mist_noble"
+    },
+    {
+      "id": "sekiro.ashina_sword_soldier",
+      "group": "sekiro",
+      "name": "Ashina Soldier",
+      "kind": "enemy",
+      "where": "Ashina Outskirts and Ashina Castle",
+      "text": "A common swordsman of the Ashina clan, best met one at a time.",
+      "spawn": "sekiro.ashina_sword_soldier"
+    },
+    {
+      "id": "sekiro.ashina_gunner",
+      "group": "sekiro",
+      "name": "Ashina Gunner",
+      "kind": "enemy",
+      "where": "Ashina Outskirts and Ashina Castle",
+      "text": "A soldier with a matchlock gun who fires from behind the front line.",
+      "spawn": "sekiro.ashina_gunner"
+    },
+    {
+      "id": "sekiro.taro_hammer",
+      "group": "sekiro",
+      "name": "Taro Troop",
+      "kind": "enemy",
+      "where": "Lands of Ashina",
+      "text": "A huge, childlike brute with a mallet or a bell. Slow swings, heavy landings.",
+      "spawn": "sekiro.taro_hammer",
+      "also": [
+        "sekiro.taro_bell"
+      ]
+    },
+    {
+      "id": "sekiro.senpou_rat",
+      "group": "sekiro",
+      "name": "Senpou Assassin",
+      "kind": "enemy",
+      "where": "Senpou Temple, Mt. Kongo",
+      "text": "A small assassin in a straw hat that attacks low and in groups. The temple calls them rats.",
+      "spawn": "sekiro.senpou_rat"
+    },
+    {
+      "id": "lotf.pieta",
+      "group": "lotf",
+      "name": "Pieta, She of Blessed Renewal",
+      "kind": "boss",
+      "where": "End of the Defiled Sepulchre, before Skyrest",
+      "text": "The first real wall of the game: a winged holy warrior with a radiant sword and light from above.",
+      "spawn": "lotf.pieta"
+    },
+    {
+      "id": "lotf.visage",
+      "group": "lotf",
+      "name": "Mendacious Visage",
+      "kind": "boss",
+      "where": "Mournstead",
+      "text": "A stitched-looking creature with a false face that hops, headbutts and sends out shockwaves.",
+      "spawn": "lotf.visage"
+    },
+    {
+      "id": "lotf.bellman",
+      "group": "lotf",
+      "name": "The Sacred Resonance of Tenacity",
+      "kind": "boss",
+      "where": "Mournstead",
+      "text": "A big penitent who wears a bell and rings it with his own head before swinging his hammer.",
+      "spawn": "lotf.bellman"
+    },
+    {
+      "id": "lotf.hushed",
+      "group": "lotf",
+      "name": "The Hushed Saint",
+      "kind": "boss",
+      "where": "Forsaken Fen",
+      "text": "A silent rider of the swamp who attacks from horseback and on foot with a long polearm.",
+      "spawn": "lotf.hushed"
+    },
+    {
+      "id": "lotf.spurned",
+      "group": "lotf",
+      "name": "Spurned Progeny",
+      "kind": "boss",
+      "where": "Lower Calrath",
+      "text": "A towering, burning child of the demon god Adyr that sweeps whole streets with its arms.",
+      "spawn": "lotf.spurned"
+    },
+    {
+      "id": "lotf.tancred",
+      "group": "lotf",
+      "name": "Tancred, Master of Castigations",
+      "kind": "boss",
+      "where": "Tower of Penance",
+      "text": "A bell-swinging torturer of the church who shares his body with his brother Reinhold.",
+      "spawn": "lotf.tancred"
+    },
+    {
+      "id": "lotf.reinhold",
+      "group": "lotf",
+      "name": "Reinhold the Immured",
+      "kind": "boss",
+      "where": "Tower of Penance (second half of the Tancred fight)",
+      "text": "Tancred's hidden brother breaks out: a wild, beast-like body with fast claws.",
+      "spawn": "lotf.reinhold"
+    },
+    {
+      "id": "lotf.lightreaper",
+      "group": "lotf",
+      "name": "The Lightreaper",
+      "kind": "boss",
+      "where": "Hunts you in several places, final duel in Upper Calrath",
+      "text": "A grim hunter who arrives on a dragon and fights with two blades and fire.",
+      "spawn": "lotf.lightreaper"
+    },
+    {
+      "id": "lotf.marauder",
+      "group": "lotf",
+      "name": "Ruiner",
+      "kind": "boss",
+      "where": "Fitzroy's Gorge, later a regular enemy",
+      "text": "A Rhogar warlord with a fiery great weapon that breaks the ground open.",
+      "spawn": "lotf.marauder"
+    },
+    {
+      "id": "lotf.hallowedbrother",
+      "group": "lotf",
+      "name": "Crimson Rector",
+      "kind": "enemy",
+      "where": "Holy strongholds of Mournstead",
+      "text": "A red-robed cleric of the Hallowed Sentinels who mixes mace work with offensive prayers.",
+      "spawn": "lotf.hallowedbrother"
+    },
+    {
+      "id": "lotf.umbralassassin",
+      "group": "lotf",
+      "name": "Bringer of Stillness",
+      "kind": "enemy",
+      "where": "Umbral, the realm of the dead",
+      "text": "A quiet umbral killer that closes in quickly with long cuts.",
+      "spawn": "lotf.umbralassassin"
+    },
+    {
+      "id": "lotf.plagueknight",
+      "group": "lotf",
+      "name": "Carrion Knight",
+      "kind": "enemy",
+      "where": "Swamps and ruins of Mournstead",
+      "text": "A rotting knight that spreads sickness along with its heavy blows.",
+      "spawn": "lotf.plagueknight"
+    },
+    {
+      "id": "lotf.rhogarhound",
+      "group": "lotf",
+      "name": "Rhogar Hound",
+      "kind": "enemy",
+      "where": "Places held by the Rhogar demons",
+      "text": "A hellhound of the Rhogar that rushes in packs and bites with fire.",
+      "spawn": "lotf.rhogarhound"
+    },
+    {
+      "id": "lotf.brotherknight",
+      "group": "lotf",
+      "name": "Pureblade",
+      "kind": "enemy",
+      "where": "Holy strongholds of Mournstead",
+      "text": "A disciplined holy swordsman of the Hallowed Sentinels in shining armour.",
+      "spawn": "lotf.brotherknight"
+    },
+    {
+      "id": "lotf.axesthrall",
+      "group": "lotf",
+      "name": "Raw Mangler",
+      "kind": "enemy",
+      "where": "Mournstead",
+      "text": "A flayed-looking brute with axes that attacks in long, reckless combos.",
+      "spawn": "lotf.axesthrall"
+    },
+    {
+      "id": "lotf.venatorix",
+      "group": "lotf",
+      "name": "Sanctified Huntress",
+      "kind": "enemy",
+      "where": "Holy strongholds and forests of Mournstead",
+      "text": "A caped huntress of the church, dangerous both at range and close by.",
+      "spawn": "lotf.venatorix"
+    },
+    {
+      "id": "lotf.radiantwitch",
+      "group": "lotf",
+      "name": "Abbess",
+      "kind": "enemy",
+      "where": "Holy strongholds of Mournstead",
+      "text": "A sister of the church who keeps her distance and casts beams of radiant light.",
+      "spawn": "lotf.radiantwitch"
+    },
+    {
+      "id": "lotf.charredspirit",
+      "group": "lotf",
+      "name": "Seared Soul",
+      "kind": "enemy",
+      "where": "Burning Calrath and other Rhogar places",
+      "text": "A burnt spirit that runs at you and blows itself up in fire.",
+      "spawn": "lotf.charredspirit"
+    },
+    {
+      "id": "lotf.umbralmama",
+      "group": "lotf",
+      "name": "Womb of Despair",
+      "kind": "enemy",
+      "where": "Umbral, the realm of the dead",
+      "text": "A bloated umbral horror that stands its ground and bursts with dark power.",
+      "spawn": "lotf.umbralmama"
+    },
+    {
+      "id": "lotf.strider",
+      "group": "lotf",
+      "name": "Shuja Strider",
+      "kind": "enemy",
+      "where": "Mournstead",
+      "text": "A Shuja on enormous stilts. Pokes from high above and is hard to reach.",
+      "spawn": "lotf.strider"
+    },
+    {
+      "id": "lotf.putrid",
+      "group": "lotf",
+      "name": "Shuja Warrior",
+      "kind": "enemy",
+      "where": "Mournstead",
+      "text": "A fighter of the Shuja, a people from distant lands, long corrupted and very aggressive.",
+      "spawn": "lotf.putrid"
+    },
+    {
+      "id": "mhw.great_jagras",
+      "group": "mhw",
+      "name": "Great Jagras",
+      "kind": "boss",
+      "where": "Ancient Forest",
+      "text": "A big iguana-like wyvern that swallows prey whole and then belly-flops on hunters. Usually the first real hunt.",
+      "spawn": "mhw.great_jagras"
+    },
+    {
+      "id": "mhw.tobi_kadachi",
+      "group": "mhw",
+      "name": "Tobi-Kadachi",
+      "kind": "boss",
+      "where": "Ancient Forest",
+      "text": "A flying squirrel of a wyvern that rubs up static and strikes with an electric tail.",
+      "spawn": "mhw.tobi_kadachi"
+    },
+    {
+      "id": "mhw.anjanath",
+      "group": "mhw",
+      "name": "Anjanath",
+      "kind": "boss",
+      "where": "Ancient Forest and Wildspire Waste",
+      "text": "A bad-tempered tyrannosaur with fur, sails and flaming breath.",
+      "spawn": "mhw.anjanath"
+    },
+    {
+      "id": "mhw.rathalos",
+      "group": "mhw",
+      "name": "Rathalos",
+      "kind": "boss",
+      "where": "Ancient Forest",
+      "text": "The king of the skies and face of the series. Fireballs from above and poisoned claws.",
+      "spawn": "mhw.rathalos"
+    },
+    {
+      "id": "mhw.jyuratodus",
+      "group": "mhw",
+      "name": "Jyuratodus",
+      "kind": "boss",
+      "where": "Wildspire Waste, in the mud",
+      "text": "A lungfish-like wyvern that wears mud as armour. Water washes it off.",
+      "spawn": "mhw.jyuratodus"
+    },
+    {
+      "id": "mhw.diablos",
+      "group": "mhw",
+      "name": "Diablos",
+      "kind": "boss",
+      "where": "Wildspire Waste",
+      "text": "A two-horned desert tyrant that digs, bursts out below you and hates loud noise.",
+      "spawn": "mhw.diablos"
+    },
+    {
+      "id": "mhw.paolumu",
+      "group": "mhw",
+      "name": "Paolumu",
+      "kind": "boss",
+      "where": "Coral Highlands",
+      "text": "A fluffy bat that inflates its neck and floats. Cute until it lands on you.",
+      "spawn": "mhw.paolumu"
+    },
+    {
+      "id": "mhw.radobaan",
+      "group": "mhw",
+      "name": "Radobaan",
+      "kind": "boss",
+      "where": "Rotten Vale",
+      "text": "A black wyvern in a coat of tar and bones that rolls like a wheel.",
+      "spawn": "mhw.radobaan"
+    },
+    {
+      "id": "mhw.dodogama",
+      "group": "mhw",
+      "name": "Dodogama",
+      "kind": "boss",
+      "where": "Elder's Recess",
+      "text": "A wide-jawed wyvern that eats rocks and spits them out as explosives.",
+      "spawn": "mhw.dodogama"
+    },
+    {
+      "id": "mhw.bazelgeuse",
+      "group": "mhw",
+      "name": "Bazelgeuse",
+      "kind": "boss",
+      "where": "Nearly every region, usually uninvited",
+      "text": "A flying bomber that drops explosive scales over other people's hunts.",
+      "spawn": "mhw.bazelgeuse"
+    },
+    {
+      "id": "mhw.deviljho",
+      "group": "mhw",
+      "name": "Deviljho",
+      "kind": "boss",
+      "where": "Roams many regions",
+      "text": "An always hungry brute that will use a smaller monster as a club. Breathes dragon energy.",
+      "spawn": "mhw.deviljho"
+    },
+    {
+      "id": "mhw.barioth",
+      "group": "mhw",
+      "name": "Barioth",
+      "kind": "boss",
+      "where": "Hoarfrost Reach (Iceborne)",
+      "text": "A sabre-toothed snow wyvern that slides over ice and throws small tornadoes.",
+      "spawn": "mhw.barioth"
+    },
+    {
+      "id": "mhw.rajang",
+      "group": "mhw",
+      "name": "Rajang",
+      "kind": "boss",
+      "where": "Guiding Lands and special hunts (Iceborne)",
+      "text": "A furious horned ape that turns golden when angry. Lightning beams and body slams.",
+      "spawn": "mhw.rajang"
+    },
+    {
+      "id": "mhw.nergigante",
+      "group": "mhw",
+      "name": "Nergigante",
+      "kind": "boss",
+      "where": "Elder's Recess and other regions",
+      "text": "An elder dragon that eats elder dragons. Its spikes grow back, harden and then explode.",
+      "spawn": "mhw.nergigante"
+    },
+    {
+      "id": "mhw.teostra",
+      "group": "mhw",
+      "name": "Teostra",
+      "kind": "boss",
+      "where": "Elder's Recess and Wildspire Waste",
+      "text": "A lion-like elder dragon of flame and blast powder. Beware of its supernova.",
+      "spawn": "mhw.teostra"
+    },
+    {
+      "id": "mhw.vaal_hazak",
+      "group": "mhw",
+      "name": "Vaal Hazak",
+      "kind": "boss",
+      "where": "Rotten Vale",
+      "text": "An elder dragon draped in rotting flesh that commands the vale's effluvium.",
+      "spawn": "mhw.vaal_hazak"
+    },
+    {
+      "id": "mhw.xeno_jiiva",
+      "group": "mhw",
+      "name": "Xeno'jiiva",
+      "kind": "boss",
+      "where": "Confluence of Fates, below Elder's Recess",
+      "text": "A newborn, glowing elder dragon and the last boss of the main story.",
+      "spawn": "mhw.xeno_jiiva"
+    },
+    {
+      "id": "mhw.behemoth",
+      "group": "mhw",
+      "name": "Behemoth",
+      "kind": "boss",
+      "where": "Elder's Recess (Final Fantasy XIV crossover)",
+      "text": "A guest from Final Fantasy. Brings charybdis, meteors and the dreaded ecliptic meteor.",
+      "spawn": "mhw.behemoth"
+    },
+    {
+      "id": "mhw.fatalis",
+      "group": "mhw",
+      "name": "Fatalis",
+      "kind": "boss",
+      "where": "Castle Schrade (Iceborne)",
+      "text": "The legendary black dragon and final update boss. One breath can melt a castle wall.",
+      "spawn": "mhw.fatalis"
+    },
+    {
+      "id": "ror2.beetle",
+      "group": "ror2",
+      "name": "Beetle",
+      "kind": "enemy",
+      "where": "Early stages such as Distant Roost and Titanic Plains",
+      "text": "The weakest thing on the planet. Walks up and headbutts, usually with twenty friends.",
+      "spawn": "ror2.beetle"
+    },
+    {
+      "id": "ror2.lemurian",
+      "group": "ror2",
+      "name": "Lemurian",
+      "kind": "enemy",
+      "where": "Many stages, from the very start",
+      "text": "A small lizard fighter that spits fireballs and bites.",
+      "spawn": "ror2.lemurian"
+    },
+    {
+      "id": "ror2.wisp",
+      "group": "ror2",
+      "name": "Lesser Wisp",
+      "kind": "enemy",
+      "where": "Many stages, from the very start",
+      "text": "A floating mask of fire that shoots short bursts from the air.",
+      "spawn": "ror2.wisp"
+    },
+    {
+      "id": "ror2.jellyfish",
+      "group": "ror2",
+      "name": "Jellyfish",
+      "kind": "enemy",
+      "where": "Coastal and wet stages such as Distant Roost",
+      "text": "A drifting jelly that swims up to you and explodes in electricity.",
+      "spawn": "ror2.jellyfish"
+    },
+    {
+      "id": "ror2.imp",
+      "group": "ror2",
+      "name": "Imp",
+      "kind": "enemy",
+      "where": "Mid-game stages and later",
+      "text": "A red creature from another plane that blinks in, slashes and makes you bleed.",
+      "spawn": "ror2.imp"
+    },
+    {
+      "id": "ror2.golem",
+      "group": "ror2",
+      "name": "Stone Golem",
+      "kind": "enemy",
+      "where": "Many stages, from the very start",
+      "text": "A walking rock with one eye. The red laser line means: move now.",
+      "spawn": "ror2.golem"
+    },
+    {
+      "id": "ror2.beetleguard",
+      "group": "ror2",
+      "name": "Beetle Guard",
+      "kind": "enemy",
+      "where": "Stages with beetles",
+      "text": "The muscle of the beetle family. Slams the ground and sends a shockwave forward.",
+      "spawn": "ror2.beetleguard"
+    },
+    {
+      "id": "ror2.greaterwisp",
+      "group": "ror2",
+      "name": "Greater Wisp",
+      "kind": "enemy",
+      "where": "Mid-game stages and later",
+      "text": "A large green wisp that throws two exploding fireballs at once.",
+      "spawn": "ror2.greaterwisp"
+    },
+    {
+      "id": "ror2.parent",
+      "group": "ror2",
+      "name": "Parent",
+      "kind": "enemy",
+      "where": "Sky Meadow and other late stages",
+      "text": "A tall being that teleports next to intruders and slams both hands down.",
+      "spawn": "ror2.parent"
+    },
+    {
+      "id": "ror2.lemurianbruiser",
+      "group": "ror2",
+      "name": "Elder Lemurian",
+      "kind": "boss",
+      "where": "Later stages, often near the teleporter",
+      "text": "A grown lemurian as big as a truck with fireball barrages and a flame breath.",
+      "spawn": "ror2.lemurianbruiser"
+    },
+    {
+      "id": "ror2.claybruiser",
+      "group": "ror2",
+      "name": "Clay Templar",
+      "kind": "boss",
+      "where": "Abandoned Aqueduct and other tar places",
+      "text": "A clay soldier with a tar-powered minigun and a blast that pushes you off.",
+      "spawn": "ror2.claybruiser"
+    },
+    {
+      "id": "ror2.voidjailer",
+      "group": "ror2",
+      "name": "Void Jailer",
+      "kind": "boss",
+      "where": "Void Fields, Void Locus and void-touched stages",
+      "text": "A crab-like warden of the Void that pulls you in and roots you to the spot.",
+      "spawn": "ror2.voidjailer"
+    },
+    {
+      "id": "ror2.beetlequeen",
+      "group": "ror2",
+      "name": "Beetle Queen",
+      "kind": "boss",
+      "where": "Teleporter boss of early stages",
+      "text": "The mother of the beetles. Spits acid pools and calls guards.",
+      "spawn": "ror2.beetlequeen"
+    },
+    {
+      "id": "ror2.titan",
+      "group": "ror2",
+      "name": "Stone Titan",
+      "kind": "boss",
+      "where": "Teleporter boss of early stages",
+      "text": "A giant of stone that raises fists from the ground and burns with a long laser.",
+      "spawn": "ror2.titan"
+    },
+    {
+      "id": "ror2.vagrant",
+      "group": "ror2",
+      "name": "Wandering Vagrant",
+      "kind": "boss",
+      "where": "Teleporter boss of early stages",
+      "text": "A huge floating jellyfish with tracking orbs and a nova that you should hide from.",
+      "spawn": "ror2.vagrant"
+    },
+    {
+      "id": "ror2.magmaworm",
+      "group": "ror2",
+      "name": "Magma Worm",
+      "kind": "boss",
+      "where": "Teleporter boss of hot and later stages",
+      "text": "A burning worm that dives through the ground and showers the area with molten rock.",
+      "spawn": "ror2.magmaworm"
+    },
+    {
+      "id": "ror2.impboss",
+      "group": "ror2",
+      "name": "Imp Overlord",
+      "kind": "boss",
+      "where": "Teleporter boss of mid-game stages",
+      "text": "A massive imp that blinks on top of you and throws spikes that cause bleeding.",
+      "spawn": "ror2.impboss"
+    },
+    {
+      "id": "ror2.clayboss",
+      "group": "ror2",
+      "name": "Clay Dunestrider",
+      "kind": "boss",
+      "where": "Teleporter boss, at home in Abandoned Aqueduct",
+      "text": "A walking tar pot that shoots tar and sucks the life from everything nearby.",
+      "spawn": "ror2.clayboss"
+    },
+    {
+      "id": "ror2.grandparent",
+      "group": "ror2",
+      "name": "Grandparent",
+      "kind": "boss",
+      "where": "Teleporter boss of Sky Meadow",
+      "text": "An enormous seated being that throws rocks and creates its own small sun.",
+      "spawn": "ror2.grandparent"
+    },
+    {
+      "id": "ror2.falsesonboss",
+      "group": "ror2",
+      "name": "False Son",
+      "kind": "boss",
+      "where": "Prime Meridian (Seekers of the Storm)",
+      "text": "A proud warrior made in imitation of a creator's work. Fights with a club, spikes and lasers.",
+      "spawn": "ror2.falsesonboss"
+    },
+    {
+      "id": "ror2.voidraidcrab",
+      "group": "ror2",
+      "name": "Voidling",
+      "kind": "boss",
+      "where": "The Planetarium (Survivors of the Void)",
+      "text": "The crab-like ruler of the Void. Fills the arena with spinning lasers and gravity wells.",
+      "spawn": "ror2.voidraidcrab"
+    },
+    {
+      "id": "ror2.brother",
+      "group": "ror2",
+      "name": "Mithrix, King of Nothing",
+      "kind": "boss",
+      "where": "Commencement, on the moon",
+      "text": "The final boss. Fast hammer, big shockwaves, and at the end he takes your items for himself.",
+      "spawn": "ror2.brother",
+      "also": [
+        "ror2.brotherhurt"
+      ]
+    },
+    {
+      "id": "hd2.trooper",
+      "group": "hd2",
+      "name": "Trooper",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "The basic automaton: a red-eyed skeleton of steel with a rifle and poor aim, but always many.",
+      "spawn": "hd2.trooper"
+    },
+    {
+      "id": "hd2.shotgun_trooper",
+      "group": "hd2",
+      "name": "Shotgun Trooper",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A trooper that prefers to talk things over at close range.",
+      "spawn": "hd2.shotgun_trooper"
+    },
+    {
+      "id": "hd2.claw_trooper",
+      "group": "hd2",
+      "name": "Claw Trooper",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A light automaton with a blade arm that sprints straight at Helldivers.",
+      "spawn": "hd2.claw_trooper"
+    },
+    {
+      "id": "hd2.scout_trooper",
+      "group": "hd2",
+      "name": "Scout Trooper",
+      "kind": "enemy",
+      "where": "Automaton front, on patrols",
+      "text": "A light patrol bot. In the original its first act is often calling a dropship.",
+      "spawn": "hd2.scout_trooper"
+    },
+    {
+      "id": "hd2.pyro_trooper",
+      "group": "hd2",
+      "name": "Pyro Trooper",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A trooper with a flamethrower. Keep some distance and aim well.",
+      "spawn": "hd2.pyro_trooper"
+    },
+    {
+      "id": "hd2.commissar",
+      "group": "hd2",
+      "name": "Commissar",
+      "kind": "enemy",
+      "where": "Automaton front, leading patrols",
+      "text": "An officer bot with a pistol and a sword that drives the others forward.",
+      "spawn": "hd2.commissar"
+    },
+    {
+      "id": "hd2.berserker",
+      "group": "hd2",
+      "name": "Berserker",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "Two chainsaws on legs. It ignores pain and cover and simply walks through you.",
+      "spawn": "hd2.berserker"
+    },
+    {
+      "id": "hd2.devastator",
+      "group": "hd2",
+      "name": "Devastator",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A broad armoured bot with arm cannons. The head is the soft spot.",
+      "spawn": "hd2.devastator"
+    },
+    {
+      "id": "hd2.rocket_devastator",
+      "group": "hd2",
+      "name": "Rocket Devastator",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A devastator with rocket pods on both shoulders. The reason Helldivers learn to dive.",
+      "spawn": "hd2.rocket_devastator"
+    },
+    {
+      "id": "hd2.heavy_devastator",
+      "group": "hd2",
+      "name": "Heavy Devastator",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A devastator behind a big shield that pins you down with a rapid gun.",
+      "spawn": "hd2.heavy_devastator"
+    },
+    {
+      "id": "hd2.hulk_scorcher",
+      "group": "hd2",
+      "name": "Hulk Scorcher",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A walking tank with a flamethrower and a saw. The red eye in front and the vents behind are weak.",
+      "spawn": "hd2.hulk_scorcher"
+    },
+    {
+      "id": "hd2.hulk",
+      "group": "hd2",
+      "name": "Hulk Annihilator",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A hulk that carries heavy guns instead of a saw arm. Slow steps, constant fire.",
+      "spawn": "hd2.hulk"
+    },
+    {
+      "id": "hd2.hulk_bruiser",
+      "group": "hd2",
+      "name": "Hulk Bruiser",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A hulk with a cannon on one arm and crushing force in the other.",
+      "spawn": "hd2.hulk_bruiser"
+    },
+    {
+      "id": "hd2.hulk_obliterator",
+      "group": "hd2",
+      "name": "Hulk Obliterator",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A hulk variant that brings rockets to every argument.",
+      "spawn": "hd2.hulk_obliterator"
+    },
+    {
+      "id": "hd2.hulk_firebomber",
+      "group": "hd2",
+      "name": "Hulk Firebomber",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A hulk that sets the ground around you on fire from a distance.",
+      "spawn": "hd2.hulk_firebomber"
+    },
+    {
+      "id": "hd2.scout_strider",
+      "group": "hd2",
+      "name": "Scout Strider",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A two-legged walker with a gun and an armoured front. The driver is open from behind.",
+      "spawn": "hd2.scout_strider"
+    },
+    {
+      "id": "hd2.rocket_strider",
+      "group": "hd2",
+      "name": "Rocket Strider",
+      "kind": "enemy",
+      "where": "Automaton front",
+      "text": "A stronger strider with rockets on its sides. In the original you can shoot those off.",
+      "spawn": "hd2.rocket_strider"
+    },
+    {
+      "id": "hd2.jet_trooper",
+      "group": "hd2",
+      "name": "Jet Brigade Trooper",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A trooper with a jump pack from the elite Jet Brigade. Drops on you and may blow up when shot.",
+      "spawn": "hd2.jet_trooper"
+    },
+    {
+      "id": "hd2.jet_claw_trooper",
+      "group": "hd2",
+      "name": "Jet Brigade Claw Trooper",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A blade-armed bot that no longer has to run: it lands on you.",
+      "spawn": "hd2.jet_claw_trooper"
+    },
+    {
+      "id": "hd2.jet_commissar",
+      "group": "hd2",
+      "name": "Jet Brigade Commissar",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "An officer with a sword and a jump pack who leads the assault from above.",
+      "spawn": "hd2.jet_commissar"
+    },
+    {
+      "id": "hd2.jet_berserker",
+      "group": "hd2",
+      "name": "Jet Brigade Berserker",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A chainsaw bot that can jump. Exactly as unpleasant as it sounds.",
+      "spawn": "hd2.jet_berserker"
+    },
+    {
+      "id": "hd2.jet_devastator",
+      "group": "hd2",
+      "name": "Jet Brigade Devastator",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A devastator that flies to a better firing position and lands with a thud.",
+      "spawn": "hd2.jet_devastator"
+    },
+    {
+      "id": "hd2.jet_hulk_bruiser",
+      "group": "hd2",
+      "name": "Jet Brigade Hulk Bruiser",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A flying hulk with a cannon. Its shadow is your only warning.",
+      "spawn": "hd2.jet_hulk_bruiser"
+    },
+    {
+      "id": "hd2.jet_hulk_scorcher",
+      "group": "hd2",
+      "name": "Jet Brigade Hulk Scorcher",
+      "kind": "enemy",
+      "where": "Automaton front, Jet Brigade forces",
+      "text": "A flying hulk with a flamethrower. Do not be there when it lands.",
+      "spawn": "hd2.jet_hulk_scorcher"
+    },
+    {
+      "id": "hd2.incineration_trooper",
+      "group": "hd2",
+      "name": "Incineration Corps Trooper",
+      "kind": "enemy",
+      "where": "Automaton front, Incineration Corps forces",
+      "text": "A trooper of the fire-loving Incineration Corps with burning ammunition.",
+      "spawn": "hd2.incineration_trooper"
+    },
+    {
+      "id": "hd2.conflagration_devastator",
+      "group": "hd2",
+      "name": "Conflagration Devastator",
+      "kind": "enemy",
+      "where": "Automaton front, Incineration Corps forces",
+      "text": "A devastator that fires incendiary shot and sets Helldivers alight at mid range.",
+      "spawn": "hd2.conflagration_devastator"
+    },
+    {
+      "id": "hd2.ic_shield_devastator",
+      "group": "hd2",
+      "name": "Incineration Corps Shield Devastator",
+      "kind": "enemy",
+      "where": "Automaton front, Incineration Corps forces",
+      "text": "A shield-bearing devastator with burning rounds. Flank it or stagger it.",
+      "spawn": "hd2.ic_shield_devastator"
+    },
+    {
+      "id": "hd2.cyborg_elite",
+      "group": "hd2",
+      "name": "Cyborg Elite",
+      "kind": "enemy",
+      "where": "Automaton front, cyborg forces",
+      "text": "A heavy fighter of the Cyborgs, the half-human makers of the Automatons.",
+      "spawn": "hd2.cyborg_elite"
+    },
+    {
+      "id": "hd2.cyborg_rusher",
+      "group": "hd2",
+      "name": "Cyborg Rusher",
+      "kind": "enemy",
+      "where": "Automaton front, cyborg forces",
+      "text": "A cyborg soldier that closes the distance as fast as it can.",
+      "spawn": "hd2.cyborg_rusher"
+    },
+    {
+      "id": "hd2.annihilator_tank",
+      "group": "hd2",
+      "name": "Annihilator Tank",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A battle tank with one big cannon. The rear vents are its weak side.",
+      "spawn": "hd2.annihilator_tank"
+    },
+    {
+      "id": "hd2.shredder_tank",
+      "group": "hd2",
+      "name": "Shredder Tank",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A tank with rapid multi-barrel guns that shreds everything in the open.",
+      "spawn": "hd2.shredder_tank"
+    },
+    {
+      "id": "hd2.barrager_tank",
+      "group": "hd2",
+      "name": "Barrager Tank",
+      "kind": "enemy",
+      "where": "Automaton front, higher difficulties",
+      "text": "A tank that launches salvos of rockets high into the air.",
+      "spawn": "hd2.barrager_tank"
+    },
+    {
+      "id": "hd2.gunship",
+      "group": "hd2",
+      "name": "Gunship",
+      "kind": "enemy",
+      "where": "Automaton front, near gunship facilities",
+      "text": "A flying gun platform that circles, fires rockets and sends friends until its base is gone.",
+      "spawn": "hd2.gunship"
+    },
+    {
+      "id": "hd2.dropship",
+      "group": "hd2",
+      "name": "Dropship",
+      "kind": "enemy",
+      "where": "Automaton front, with every reinforcement",
+      "text": "The carrier that brings automaton squads to the fight. Bad news in the sky.",
+      "spawn": "hd2.dropship"
+    },
+    {
+      "id": "hd2.war_strider",
+      "group": "hd2",
+      "name": "War Strider",
+      "kind": "boss",
+      "where": "Automaton front, higher difficulties",
+      "text": "A tall two-legged war machine with heavy lasers and grenades and few weak spots.",
+      "spawn": "hd2.war_strider"
+    },
+    {
+      "id": "hd2.factory_strider",
+      "group": "hd2",
+      "name": "Factory Strider",
+      "kind": "boss",
+      "where": "Automaton front, highest difficulties",
+      "text": "A four-legged walking factory with a giant cannon on top. It builds more bots while it walks.",
+      "spawn": "hd2.factory_strider"
+    },
+    {
+      "id": "minecraft.zombie",
+      "group": "minecraft",
+      "name": "Zombie",
+      "kind": "enemy",
+      "where": "Overworld, at night and in caves",
+      "text": "Groans, shuffles, hits. Not clever, but it always finds your door.",
+      "spawn": "minecraft.zombie"
+    },
+    {
+      "id": "minecraft.skeleton",
+      "group": "minecraft",
+      "name": "Skeleton",
+      "kind": "enemy",
+      "where": "Overworld, at night and in caves",
+      "text": "An archer that keeps its distance and shoots better than you remember.",
+      "spawn": "minecraft.skeleton"
+    },
+    {
+      "id": "minecraft.spider",
+      "group": "minecraft",
+      "name": "Spider",
+      "kind": "enemy",
+      "where": "Overworld, at night and in caves",
+      "text": "Climbs walls and jumps at your face. The red eyes give it away.",
+      "spawn": "minecraft.spider"
+    },
+    {
+      "id": "minecraft.creeper",
+      "group": "minecraft",
+      "name": "Creeper",
+      "kind": "enemy",
+      "where": "Overworld, at night and in caves",
+      "text": "Silent, green and explosive. If you hear the hiss you are already late.",
+      "spawn": "minecraft.creeper"
+    },
+    {
+      "id": "minecraft.enderman",
+      "group": "minecraft",
+      "name": "Enderman",
+      "kind": "enemy",
+      "where": "The End, also the Overworld and Nether",
+      "text": "A tall teleporter that leaves you alone as long as you do not look it in the eyes.",
+      "spawn": "minecraft.enderman"
+    },
+    {
+      "id": "minecraft.pillager",
+      "group": "minecraft",
+      "name": "Pillager",
+      "kind": "enemy",
+      "where": "Pillager outposts, patrols and raids",
+      "text": "A grey-faced illager with a crossbow, seldom alone.",
+      "spawn": "minecraft.pillager"
+    },
+    {
+      "id": "minecraft.vindicator",
+      "group": "minecraft",
+      "name": "Vindicator",
+      "kind": "enemy",
+      "where": "Woodland mansions and raids",
+      "text": "An illager who answers every question with an iron axe.",
+      "spawn": "minecraft.vindicator"
+    },
+    {
+      "id": "minecraft.evoker",
+      "group": "minecraft",
+      "name": "Evoker",
+      "kind": "enemy",
+      "where": "Woodland mansions and raids",
+      "text": "A spell caster that raises snapping fangs from the ground and summons vexes.",
+      "spawn": "minecraft.evoker"
+    },
+    {
+      "id": "minecraft.vex",
+      "group": "minecraft",
+      "name": "Vex",
+      "kind": "enemy",
+      "where": "Summoned by evokers",
+      "text": "A tiny winged spirit with a sword that flies straight through walls.",
+      "spawn": "minecraft.vex"
+    },
+    {
+      "id": "minecraft.ravager",
+      "group": "minecraft",
+      "name": "Ravager",
+      "kind": "enemy",
+      "where": "Village raids",
+      "text": "A bull-like war beast that tramples crops, villagers and you.",
+      "spawn": "minecraft.ravager"
+    },
+    {
+      "id": "minecraft.iron_golem",
+      "group": "minecraft",
+      "name": "Iron Golem",
+      "kind": "enemy",
+      "where": "Villages",
+      "text": "The protector of villagers. Hits you high into the air if you misbehave.",
+      "spawn": "minecraft.iron_golem"
+    },
+    {
+      "id": "minecraft.wither",
+      "group": "minecraft",
+      "name": "Wither",
+      "kind": "boss",
+      "where": "Built by the player from soul sand and three wither skulls",
+      "text": "A three-headed flying boss that shoots exploding skulls and drains life.",
+      "spawn": "minecraft.wither"
+    },
+    {
+      "id": "minecraft.ender_dragon",
+      "group": "minecraft",
+      "name": "Ender Dragon",
+      "kind": "boss",
+      "where": "Main island of the End",
+      "text": "The final boss. It is healed by crystals on tall pillars, so those should go first.",
+      "spawn": "minecraft.ender_dragon",
+      "also": [
+        "minecraft.end_crystal"
+      ]
+    },
+    {
+      "id": "valheim.greydwarf",
+      "group": "valheim",
+      "name": "Greydwarf",
+      "kind": "enemy",
+      "where": "Black Forest",
+      "text": "A small forest creature that throws stones and hates your cabin.",
+      "spawn": "valheim.greydwarf"
+    },
+    {
+      "id": "valheim.greydwarf_brute",
+      "group": "valheim",
+      "name": "Greydwarf Brute",
+      "kind": "enemy",
+      "where": "Black Forest",
+      "text": "The big one of the family. Slow, tough and good at breaking things.",
+      "spawn": "valheim.greydwarf_brute"
+    },
+    {
+      "id": "valheim.greydwarf_shaman",
+      "group": "valheim",
+      "name": "Greydwarf Shaman",
+      "kind": "enemy",
+      "where": "Black Forest",
+      "text": "Heals its friends and breathes a cloud of poison.",
+      "spawn": "valheim.greydwarf_shaman"
+    },
+    {
+      "id": "valheim.skeleton",
+      "group": "valheim",
+      "name": "Skeleton",
+      "kind": "enemy",
+      "where": "Burial chambers of the Black Forest",
+      "text": "Rattling undead with a blade and shield, found in old crypts.",
+      "spawn": "valheim.skeleton"
+    },
+    {
+      "id": "valheim.skeleton_archer",
+      "group": "valheim",
+      "name": "Skeleton Archer",
+      "kind": "enemy",
+      "where": "Burial chambers of the Black Forest",
+      "text": "A skeleton with a bow that guards the long corridors.",
+      "spawn": "valheim.skeleton_archer"
+    },
+    {
+      "id": "valheim.rancid_remains",
+      "group": "valheim",
+      "name": "Rancid Remains",
+      "kind": "enemy",
+      "where": "Burial chambers of the Black Forest",
+      "text": "A stronger, poisonous green skeleton hiding deep in the crypts.",
+      "spawn": "valheim.rancid_remains"
+    },
+    {
+      "id": "valheim.ghost",
+      "group": "valheim",
+      "name": "Ghost",
+      "kind": "enemy",
+      "where": "Burial chambers of the Black Forest",
+      "text": "A pale spirit that drifts through the crypt and slaps the living.",
+      "spawn": "valheim.ghost"
+    },
+    {
+      "id": "valheim.troll",
+      "group": "valheim",
+      "name": "Troll",
+      "kind": "enemy",
+      "where": "Black Forest, often in caves",
+      "text": "A blue giant. Comes with bare fists or a whole tree trunk, which also works on houses.",
+      "spawn": "valheim.troll",
+      "also": [
+        "valheim.troll_log"
+      ]
+    },
+    {
+      "id": "valheim.draugr",
+      "group": "valheim",
+      "name": "Draugr",
+      "kind": "enemy",
+      "where": "Swamp and sunken crypts",
+      "text": "A drowned viking warrior that still remembers how to use an axe.",
+      "spawn": "valheim.draugr"
+    },
+    {
+      "id": "valheim.draugr_archer",
+      "group": "valheim",
+      "name": "Draugr Archer",
+      "kind": "enemy",
+      "where": "Swamp and sunken crypts",
+      "text": "A draugr with a bow. In the fog you notice the arrow first.",
+      "spawn": "valheim.draugr_archer"
+    },
+    {
+      "id": "valheim.blob",
+      "group": "valheim",
+      "name": "Blob",
+      "kind": "enemy",
+      "where": "Swamp",
+      "text": "A hopping lump of slime that surrounds itself with poison gas.",
+      "spawn": "valheim.blob"
+    },
+    {
+      "id": "valheim.deathsquito",
+      "group": "valheim",
+      "name": "Deathsquito",
+      "kind": "enemy",
+      "where": "Plains",
+      "text": "A huge mosquito that kills careless newcomers in one or two stings.",
+      "spawn": "valheim.deathsquito"
+    },
+    {
+      "id": "valheim.fuling",
+      "group": "valheim",
+      "name": "Fuling",
+      "kind": "enemy",
+      "where": "Plains, in villages and camps",
+      "text": "A goblin of the plains. Weak alone, deadly as a village.",
+      "spawn": "valheim.fuling"
+    },
+    {
+      "id": "valheim.eikthyr",
+      "group": "valheim",
+      "name": "Eikthyr",
+      "kind": "boss",
+      "where": "Meadows, first boss",
+      "text": "A mythical stag with chained antlers that calls lightning.",
+      "spawn": "valheim.eikthyr"
+    },
+    {
+      "id": "valheim.elder",
+      "group": "valheim",
+      "name": "The Elder",
+      "kind": "boss",
+      "where": "Black Forest, second boss",
+      "text": "A walking tree that shoots vines and raises roots around you.",
+      "spawn": "valheim.elder",
+      "also": [
+        "valheim.tentaroot"
+      ]
+    },
+    {
+      "id": "valheim.bonemass",
+      "group": "valheim",
+      "name": "Bonemass",
+      "kind": "boss",
+      "where": "Swamp, third boss",
+      "text": "A towering pile of slime and bones. Throws blobs and fills the air with poison.",
+      "spawn": "valheim.bonemass"
+    },
+    {
+      "id": "valheim.moder",
+      "group": "valheim",
+      "name": "Moder",
+      "kind": "boss",
+      "where": "Mountains, fourth boss",
+      "text": "The mother of the drakes. Rains ice from above and breathes frost on the ground.",
+      "spawn": "valheim.moder"
+    },
+    {
+      "id": "hollow_knight_pure_vessel",
+      "group": "hollowknight",
+      "name": "Pure Vessel",
+      "kind": "boss",
+      "where": "Godhome, Pantheon of the Knight",
+      "text": "The Hollow Knight as it once was: calm, precise and very fast with nail and void.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_absolute_radiance",
+      "group": "hollowknight",
+      "name": "Absolute Radiance",
+      "kind": "boss",
+      "where": "Godhome, end of the Pantheon of Hallownest",
+      "text": "The old light at full power. Swords of light, beams and a long climb at the end.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_nightmare_king_grimm",
+      "group": "hollowknight",
+      "name": "Nightmare King Grimm",
+      "kind": "boss",
+      "where": "Dirtmouth, inside Grimm's dream (The Grimm Troupe)",
+      "text": "The troupe master's true form. A fast dance of fire bats, pillars and uppercuts.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_hornet_sentinel",
+      "group": "hollowknight",
+      "name": "Hornet Sentinel",
+      "kind": "boss",
+      "where": "Kingdom's Edge",
+      "text": "The second duel with Hornet. She adds spiked traps to her needle and thread.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_sisters_of_battle",
+      "group": "hollowknight",
+      "name": "Sisters of Battle",
+      "kind": "boss",
+      "where": "Godhome, harder version of the Mantis Lords",
+      "text": "The Mantis Lords again, but this time all three attack together.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_watcher_knights",
+      "group": "hollowknight",
+      "name": "Watcher Knights",
+      "kind": "boss",
+      "where": "City of Tears, Watcher's Spire",
+      "text": "Armoured beetle guards brought back by the infection. Two fight at a time, many wait in line.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_failed_champion",
+      "group": "hollowknight",
+      "name": "Failed Champion",
+      "kind": "boss",
+      "where": "Forgotten Crossroads, dream of the False Knight",
+      "text": "The maggot in stolen armour as it wishes to be remembered. Stronger, faster, falling rocks included.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_soul_tyrant",
+      "group": "hollowknight",
+      "name": "Soul Tyrant",
+      "kind": "boss",
+      "where": "City of Tears, Soul Sanctum, dream of the Soul Master",
+      "text": "The mad scholar of souls in his dream. Teleports, dives and throws orbs of soul.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_lost_kin",
+      "group": "hollowknight",
+      "name": "Lost Kin",
+      "kind": "boss",
+      "where": "Ancient Basin, dream of the Broken Vessel",
+      "text": "A fallen sibling of the Knight, kept moving by the infection. Restless leaps and dashes.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_white_defender",
+      "group": "hollowknight",
+      "name": "White Defender",
+      "kind": "boss",
+      "where": "Royal Waterways, dream of the Dung Defender",
+      "text": "Ogrim in his days as one of the Five Great Knights. A joyful fight with shining dung.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_grey_prince_zote",
+      "group": "hollowknight",
+      "name": "Grey Prince Zote",
+      "kind": "boss",
+      "where": "Dirtmouth, Bretta's dream",
+      "text": "Zote as Bretta imagines him: tall, handsome and dangerous mostly by accident.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_winged_nosk",
+      "group": "hollowknight",
+      "name": "Winged Nosk",
+      "kind": "boss",
+      "where": "Godhome",
+      "text": "The shape-stealing hunter from Deepnest with wings. It drops infection from above.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_great_nailsage_sly",
+      "group": "hollowknight",
+      "name": "Great Nailsage Sly",
+      "kind": "boss",
+      "where": "Godhome, Pantheon of the Sage",
+      "text": "The little shopkeeper is the master of the Nailmasters. Prices are the smaller problem.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_paintmaster_sheo",
+      "group": "hollowknight",
+      "name": "Paintmaster Sheo",
+      "kind": "boss",
+      "where": "Godhome, Pantheon of the Artist",
+      "text": "A Nailmaster who found his calling in art. Attacks with a giant brush and four colours.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_god_tamer",
+      "group": "hollowknight",
+      "name": "God Tamer",
+      "kind": "boss",
+      "where": "Colosseum of Fools, Trial of the Fool",
+      "text": "A champion fighter and her rolling beast. The beast takes the hits, she takes the glory.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_savage_beastfly",
+      "group": "silksong",
+      "name": "Savage Beastfly",
+      "kind": "boss",
+      "where": "Hunter's March and Far Fields",
+      "text": "A bulky flying beast that charges from wall to wall and slams down from above.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_moorwing",
+      "group": "silksong",
+      "name": "Moorwing",
+      "kind": "boss",
+      "where": "Greymoor",
+      "text": "A large winged hunter of the moor that throws spinning blades and dives at Hornet.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_widow",
+      "group": "silksong",
+      "name": "Widow",
+      "kind": "boss",
+      "where": "Bellhart",
+      "text": "The spinner who bound a whole town in silk. She fights with needles, bells and threads.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_last_judge",
+      "group": "silksong",
+      "name": "Last Judge",
+      "kind": "boss",
+      "where": "Top of the Blasted Steps, gate of the Citadel",
+      "text": "A towering guard who swings a burning censer and decides who may enter the Citadel.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_cogwork_dancers",
+      "group": "silksong",
+      "name": "Cogwork Dancers",
+      "kind": "boss",
+      "where": "Cogwork Core, in the Citadel",
+      "text": "Two clockwork dancers that move in step with the music. Learn the rhythm and you learn the fight.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_trobbio",
+      "group": "silksong",
+      "name": "Trobbio",
+      "kind": "boss",
+      "where": "Whispering Vaults, on a stage in the Citadel",
+      "text": "A theatrical performer with bombs, whirlwinds and a great love of applause.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_seth",
+      "group": "silksong",
+      "name": "Seth",
+      "kind": "boss",
+      "where": "Shellwood, at a hidden shrine",
+      "text": "A shrine guardian of the old faith, almost as quick as Hornet herself.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_karmelita",
+      "group": "silksong",
+      "name": "Karmelita",
+      "kind": "boss",
+      "where": "Inside a memory, home of the hunter ants",
+      "text": "The singing queen of the hunter ants in her prime. Graceful, fast and full of spinning blades.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_grand_mother_silk",
+      "group": "silksong",
+      "name": "Grand Mother Silk",
+      "kind": "boss",
+      "where": "The Cradle, top of the Citadel",
+      "text": "The sleeping ruler of Pharloom, who holds the kingdom with her threads.",
+      "spawn": null
+    },
+    {
+      "id": "hollow_knight_silksong_lost_lace",
+      "group": "silksong",
+      "name": "Lost Lace",
+      "kind": "boss",
+      "where": "The Abyss, final boss of the third act",
+      "text": "Lace, taken over by the void. Her elegant duel style with darkness in every step.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_king_slime",
+      "group": "terraria",
+      "name": "King Slime",
+      "kind": "boss",
+      "where": "Surface; can be summoned with a Slime Crown",
+      "text": "A mountain of blue slime with a crown and a ninja inside. Shrinks as it loses health.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_eye_of_cthulhu",
+      "group": "terraria",
+      "name": "Eye of Cthulhu",
+      "kind": "boss",
+      "where": "Surface at night; Suspicious Looking Eye",
+      "text": "A giant eye that watches you, then grows teeth and charges.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_eater_of_worlds",
+      "group": "terraria",
+      "name": "Eater of Worlds",
+      "kind": "boss",
+      "where": "The Corruption; break shadow orbs or use Worm Food",
+      "text": "A long worm that splits into smaller worms when you cut it in the middle.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_brain_of_cthulhu",
+      "group": "terraria",
+      "name": "Brain of Cthulhu",
+      "kind": "boss",
+      "where": "The Crimson; break crimson hearts or use a Bloody Spine",
+      "text": "A floating brain protected by small eyes, then by mirror images.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_queen_bee",
+      "group": "terraria",
+      "name": "Queen Bee",
+      "kind": "boss",
+      "where": "Hives of the Underground Jungle",
+      "text": "Appears when somebody breaks her larva. Charges, stingers and plenty of bees.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_skeletron",
+      "group": "terraria",
+      "name": "Skeletron",
+      "kind": "boss",
+      "where": "The Dungeon entrance at night",
+      "text": "The curse of the Old Man: a giant skull with two hands that guards the Dungeon.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_deerclops",
+      "group": "terraria",
+      "name": "Deerclops",
+      "kind": "boss",
+      "where": "Snow biome at night (Don't Starve Together crossover)",
+      "text": "A one-eyed giant deer with ice spikes and shadow hands, a guest from another game.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_queen_slime",
+      "group": "terraria",
+      "name": "Queen Slime",
+      "kind": "boss",
+      "where": "Underground Hallow; Gelatin Crystal",
+      "text": "A crystal slime with wings. Bounces first and flies later.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_the_twins",
+      "group": "terraria",
+      "name": "The Twins",
+      "kind": "boss",
+      "where": "Surface at night in Hardmode; Mechanical Eye",
+      "text": "Two mechanical eyes, Retinazer with lasers and Spazmatism with cursed flames.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_the_destroyer",
+      "group": "terraria",
+      "name": "The Destroyer",
+      "kind": "boss",
+      "where": "Surface at night in Hardmode; Mechanical Worm",
+      "text": "A mechanical worm of absurd length, every segment armed with a laser.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_skeletron_prime",
+      "group": "terraria",
+      "name": "Skeletron Prime",
+      "kind": "boss",
+      "where": "Surface at night in Hardmode; Mechanical Skull",
+      "text": "A steel skull with four arms: cannon, laser, saw and vice.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_plantera",
+      "group": "terraria",
+      "name": "Plantera",
+      "kind": "boss",
+      "where": "Underground Jungle in Hardmode",
+      "text": "Wakes when a pink bulb is broken. A flower with hooks, seeds and later a great many teeth.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_golem",
+      "group": "terraria",
+      "name": "Golem",
+      "kind": "boss",
+      "where": "Jungle Temple; Lihzahrd Altar",
+      "text": "The stone idol of the Lihzahrd. Punches, jumps and finally lets its head fly.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_duke_fishron",
+      "group": "terraria",
+      "name": "Duke Fishron",
+      "kind": "boss",
+      "where": "Ocean; fish with a Truffle Worm",
+      "text": "Part pig, part dragon, part shark. Charges in series and throws water tornadoes.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_empress_of_light",
+      "group": "terraria",
+      "name": "Empress of Light",
+      "kind": "boss",
+      "where": "The Hallow at night; Prismatic Lacewing",
+      "text": "A rainbow fairy with a storm of light. By day every hit of hers kills.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_lunatic_cultist",
+      "group": "terraria",
+      "name": "Lunatic Cultist",
+      "kind": "boss",
+      "where": "Dungeon entrance, after Golem",
+      "text": "The leader of the cult. Casts fire, ice and lightning and makes copies for his ritual.",
+      "spawn": null
+    },
+    {
+      "id": "terraria_moon_lord",
+      "group": "terraria",
+      "name": "Moon Lord",
+      "kind": "boss",
+      "where": "After the four Celestial Pillars",
+      "text": "The final boss. Eyes in its hands and head, and one very wide death ray.",
+      "spawn": null
+    },
+    {
+      "id": "tung.tung_tung_tung_sahur",
+      "group": "memes",
+      "name": "Tung Tung Tung Sahur",
+      "kind": "boss",
+      "where": "Internet meme (2025)",
+      "text": "A wooden log person with a baseball bat from the Italian brainrot wave. If you hear drums, it is too late.",
+      "spawn": "tung.tung_tung_tung_sahur",
+      "also": [
+        "encounter.tung_guest"
+      ]
+    },
+    {
+      "id": "granny.granny",
+      "group": "memes",
+      "name": "Granny",
+      "kind": "boss",
+      "where": "Her house in the horror game Granny",
+      "text": "The old lady who hears everything. In the original you have five days to escape from her house.",
+      "spawn": "granny.granny"
+    }
+  ],
+  "weapons": [
+    {
+      "id": "mhw_sns",
+      "group": "mhw",
+      "name": "Hunter's Knife I",
+      "where": "Starter gear, Sword and Shield",
+      "text": "The basic sword and shield. Quick, flexible and good for learning."
+    },
+    {
+      "id": "mhw_db",
+      "group": "mhw",
+      "name": "Matched Slicers I",
+      "where": "Starter gear, Dual Blades",
+      "text": "Two short blades. Demon mode turns them into a whirlwind at the cost of stamina."
+    },
+    {
+      "id": "mhw_greatsword",
+      "group": "mhw",
+      "name": "Buster Sword I",
+      "where": "Starter gear, Great Sword",
+      "text": "A huge slab of iron. Charge it, time it and one hit does the work of ten."
+    },
+    {
+      "id": "mhw_ls",
+      "group": "mhw",
+      "name": "Iron Katana I",
+      "where": "Starter gear, Long Sword",
+      "text": "A long blade that builds spirit with each hit and rewards well-timed counters."
+    },
+    {
+      "id": "mhw_hammer",
+      "group": "mhw",
+      "name": "Iron Hammer I",
+      "where": "Starter gear, Hammer",
+      "text": "Charge, swing, repeat. Best used on heads."
+    },
+    {
+      "id": "mhw_hh",
+      "group": "mhw",
+      "name": "Metal Bagpipe I",
+      "where": "Starter gear, Hunting Horn",
+      "text": "A musical club. The notes you play while hitting turn into helpful songs."
+    },
+    {
+      "id": "mhw_lance",
+      "group": "mhw",
+      "name": "Iron Lance I",
+      "where": "Starter gear, Lance",
+      "text": "Long reach behind a big shield. Stand your ground, block and poke."
+    },
+    {
+      "id": "mhw_gl",
+      "group": "mhw",
+      "name": "Iron Gunlance I",
+      "where": "Starter gear, Gunlance",
+      "text": "A lance with shells inside. Ends its combos with an explosion."
+    },
+    {
+      "id": "mhw_sa",
+      "group": "mhw",
+      "name": "Proto Iron Axe I",
+      "where": "Starter gear, Switch Axe",
+      "text": "Wide axe swings that fill the gauge for an energy sword."
+    },
+    {
+      "id": "mhw_cb",
+      "group": "mhw",
+      "name": "Proto Commission Axe I",
+      "where": "Starter gear, Charge Blade",
+      "text": "A sword that loads phials and joins its shield to become an exploding axe."
+    },
+    {
+      "id": "mhw_ig",
+      "group": "mhw",
+      "name": "Iron Blade I",
+      "where": "Starter gear, Insect Glaive",
+      "text": "A pole weapon for jumping hunters, with a trained insect that collects buffs."
+    },
+    {
+      "id": "mhw_lbg",
+      "group": "mhw",
+      "name": "Chain Blitz I",
+      "where": "Starter gear, Light Bowgun",
+      "text": "A light gun for hunters who like to stay on the move."
+    },
+    {
+      "id": "mhw_hbg",
+      "group": "mhw",
+      "name": "Iron Assault I",
+      "where": "Starter gear, Heavy Bowgun",
+      "text": "A heavy gun: slow to carry, but nothing in the hunt hits harder from afar."
+    },
+    {
+      "id": "mhw_lbg_1",
+      "group": "mhw",
+      "name": "Gulgoleth's Ruin",
+      "where": "Late-game Light Bowgun",
+      "text": "A stronger light bowgun for a later stage of the run."
+    },
+    {
+      "id": "mhw_lbg_2",
+      "group": "mhw",
+      "name": "Devil's Madness",
+      "where": "Late-game Light Bowgun",
+      "text": "A high-rank light bowgun with a name that does not promise peace."
+    },
+    {
+      "id": "mhw_hbg_1",
+      "group": "mhw",
+      "name": "Burning Igna",
+      "where": "Late-game Heavy Bowgun",
+      "text": "A stronger heavy bowgun for hunters who like it hot."
+    },
+    {
+      "id": "mhw_hbg_2",
+      "group": "mhw",
+      "name": "Baleful Night",
+      "where": "Late-game Heavy Bowgun",
+      "text": "A dark heavy bowgun with serious stopping power."
+    },
+    {
+      "id": "mhw_sns_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis Sword",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "The black dragon's sword and shield, among the strongest of its kind."
+    },
+    {
+      "id": "mhw_sns_teostra",
+      "group": "mhw",
+      "name": "Teostra's Emblem",
+      "where": "Made from Teostra parts",
+      "text": "A regal sword and shield with the blast power of the flame emperor."
+    },
+    {
+      "id": "mhw_db_fatalis",
+      "group": "mhw",
+      "name": "Fatalis Dual Skies",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "Dual blades cut from the black dragon. Fast hits with dragon power."
+    },
+    {
+      "id": "mhw_db_zireael",
+      "group": "mhw",
+      "name": "Zireael+",
+      "where": "Reward of the Witcher 3 crossover",
+      "text": "Ciri's sword as a pair of blades, straight from another universe."
+    },
+    {
+      "id": "mhw_ls_fatalis",
+      "group": "mhw",
+      "name": "Fatalis Zaggespanon",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A long sword of black dragon scale with enormous raw power."
+    },
+    {
+      "id": "mhw_ls_rathalos",
+      "group": "mhw",
+      "name": "Wyvern Blade \"Blood\"",
+      "where": "Made from Rathalos parts",
+      "text": "A red flame katana, a favourite since the early days of the series."
+    },
+    {
+      "id": "mhw_hammer_fatalis",
+      "group": "mhw",
+      "name": "Fatalis Demolisher",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A hammer worthy of a dragon that levels castles."
+    },
+    {
+      "id": "mhw_hammer_nergigante",
+      "group": "mhw",
+      "name": "Ruinous Obliteration",
+      "where": "Made from Nergigante parts",
+      "text": "A hammer covered in the spikes of an eater of dragons."
+    },
+    {
+      "id": "mhw_hh_fatalis",
+      "group": "mhw",
+      "name": "Fatalis Menace Wailer",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A hunting horn that sounds as friendly as the dragon it came from."
+    },
+    {
+      "id": "mhw_hh_nergigante",
+      "group": "mhw",
+      "name": "Ruinous Desolation",
+      "where": "Made from Nergigante parts",
+      "text": "A spiked horn for hunters who prefer percussion."
+    },
+    {
+      "id": "mhw_lance_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis Lance",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "The black dragon's lance. A safe place to stand, just behind its shield."
+    },
+    {
+      "id": "mhw_lance_rathalos",
+      "group": "mhw",
+      "name": "Red Tail",
+      "where": "Made from Rathalos parts",
+      "text": "A fire lance shaped after the king of the skies."
+    },
+    {
+      "id": "mhw_gl_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis Gunlance",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A gunlance with the black dragon's temper in every shell."
+    },
+    {
+      "id": "mhw_gl_rathalos",
+      "group": "mhw",
+      "name": "Red Rook",
+      "where": "Made from Rathalos parts",
+      "text": "A classic red gunlance that adds fire to the explosions."
+    },
+    {
+      "id": "mhw_sa_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis End",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A switch axe of black scale for long, brutal sword sessions."
+    },
+    {
+      "id": "mhw_sa_hades",
+      "group": "mhw",
+      "name": "Axe of Hades",
+      "where": "Late-game Switch Axe",
+      "text": "A grim switch axe with a fitting name."
+    },
+    {
+      "id": "mhw_cb_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis Charger",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "A charge blade that puts the black dragon's force into every discharge."
+    },
+    {
+      "id": "mhw_cb_dante",
+      "group": "mhw",
+      "name": "Dante's Devil Sword+",
+      "where": "Reward of the Devil May Cry crossover",
+      "text": "Dante's demonic sword as a charge blade. Style points are up to you."
+    },
+    {
+      "id": "mhw_ig_fatalis",
+      "group": "mhw",
+      "name": "True Fatalis Dyaus",
+      "where": "Made from Fatalis parts (Iceborne)",
+      "text": "An insect glaive of the black dragon for attacks from above."
+    },
+    {
+      "id": "mhw_ig_rathalos",
+      "group": "mhw",
+      "name": "Azure Flightmaster",
+      "where": "Made from Azure Rathalos parts",
+      "text": "A blue fire glaive for hunters who are never on the ground."
+    },
+    {
+      "id": "nw_cinderhail",
+      "group": "nightwatch",
+      "name": "Harrow",
+      "where": "Made for this mod",
+      "text": "A plain assault rifle with a thirty-round magazine. Never the best choice and never the wrong one."
+    },
+    {
+      "id": "nw_gravebloom",
+      "group": "nightwatch",
+      "name": "Marrowgate",
+      "where": "Made for this mod",
+      "text": "A pump-action shotgun with six shells. Clears whatever stands in the door."
+    },
+    {
+      "id": "nw_longvigil",
+      "group": "nightwatch",
+      "name": "Farwarden",
+      "where": "Made for this mod",
+      "text": "A scoped bolt-action sniper rifle. Its bullet passes through the first enemy into the next."
+    },
+    {
+      "id": "nw_kilnmouth",
+      "group": "nightwatch",
+      "name": "Doorbreaker",
+      "where": "Made for this mod",
+      "text": "A rocket launcher with a single rocket and a very wide blast. Mind your own feet."
+    },
+    {
+      "id": "ar_curfew",
+      "group": "nightwatch",
+      "name": "Curfew",
+      "where": "Made for this mod",
+      "text": "A fifteen-round pistol that shoots as fast as you can click."
+    },
+    {
+      "id": "ar_ironvow",
+      "group": "nightwatch",
+      "name": "Iron Vow",
+      "where": "Made for this mod",
+      "text": "A heavy revolver. Six rounds, each one a firm promise."
+    },
+    {
+      "id": "ar_wasp",
+      "group": "nightwatch",
+      "name": "Wasp",
+      "where": "Made for this mod",
+      "text": "A submachine gun with 32 rounds that lets you keep your full speed while aiming."
+    },
+    {
+      "id": "ar_palisade",
+      "group": "nightwatch",
+      "name": "Palisade",
+      "where": "Made for this mod",
+      "text": "A semi-automatic battle rifle with twenty hard-hitting rounds."
+    },
+    {
+      "id": "ar_stillwater",
+      "group": "nightwatch",
+      "name": "Stillwater",
+      "where": "Made for this mod",
+      "text": "A scoped marksman rifle: ten quick, accurate shots for medium to long range."
+    },
+    {
+      "id": "ar_dustwarden",
+      "group": "nightwatch",
+      "name": "Dustwarden",
+      "where": "Made for this mod",
+      "text": "A sawn-off double barrel. Two shells and a huge argument at close range."
+    },
+    {
+      "id": "ar_tollkeeper",
+      "group": "nightwatch",
+      "name": "Tollkeeper",
+      "where": "Made for this mod",
+      "text": "An automatic shotgun with twelve shells. Everybody pays."
+    },
+    {
+      "id": "ar_threshold",
+      "group": "nightwatch",
+      "name": "Threshold",
+      "where": "Made for this mod",
+      "text": "A belt-fed machine gun with a hundred rounds. Lie down with it for the best aim."
+    },
+    {
+      "id": "ar_lastword",
+      "group": "nightwatch",
+      "name": "Last Word",
+      "where": "Made for this mod",
+      "text": "A heavy anti-armour rifle whose five rounds go through everything in line."
+    },
+    {
+      "id": "ar_kingsfall",
+      "group": "nightwatch",
+      "name": "Kingsfall",
+      "where": "Made for this mod",
+      "text": "A four-tube launcher whose rockets steer to the enemy you have locked on to."
+    },
+    {
+      "id": "st_skylance",
+      "group": "strikes",
+      "name": "Skyfire Lance",
+      "where": "Made for this mod, single use",
+      "text": "A beam from the sky that hunts enemies around the beacon for twelve seconds."
+    },
+    {
+      "id": "st_titan",
+      "group": "strikes",
+      "name": "Titan Barrage",
+      "where": "Made for this mod, single use",
+      "text": "Fifteen huge shells over twelve seconds, all around the beacon. Leave the area."
+    },
+    {
+      "id": "st_marching",
+      "group": "strikes",
+      "name": "Marching Thunder",
+      "where": "Made for this mod, single use",
+      "text": "Five rows of shells that walk away from you over forty metres."
+    },
+    {
+      "id": "st_judgement",
+      "group": "strikes",
+      "name": "Judgement Spike",
+      "where": "Made for this mod, single use",
+      "text": "A single shot from the sky at the strongest enemy within forty metres."
+    },
+    {
+      "id": "st_ironrain",
+      "group": "strikes",
+      "name": "Iron Rain",
+      "where": "Made for this mod, single use",
+      "text": "Rapid fire from the sky on one spot for five seconds."
+    },
+    {
+      "id": "st_widowbell",
+      "group": "strikes",
+      "name": "Widowbell",
+      "where": "Made for this mod, single use",
+      "text": "One very heavy bomb with a fourteen metre blast. Throw it and run."
+    },
+    {
+      "id": "st_scatter",
+      "group": "strikes",
+      "name": "Scatterwing",
+      "where": "Made for this mod, single use",
+      "text": "Twenty small bombs across a wide strip, good against crowds."
+    },
+    {
+      "id": "st_talon",
+      "group": "strikes",
+      "name": "Talon Volley",
+      "where": "Made for this mod, single use",
+      "text": "Three rockets that steer to the largest enemy near the beacon."
+    },
+    {
+      "id": "mc_sword_wood",
+      "group": "minecraft",
+      "name": "Wooden Sword",
+      "where": "Crafted from planks and a stick",
+      "text": "Every world starts with one. It is better than your fists."
+    },
+    {
+      "id": "mc_sword_stone",
+      "group": "minecraft",
+      "name": "Stone Sword",
+      "where": "Crafted from cobblestone and a stick",
+      "text": "The second sword of every player, about five minutes in."
+    },
+    {
+      "id": "mc_sword_copper",
+      "group": "minecraft",
+      "name": "Copper Sword",
+      "where": "Crafted from copper ingots and a stick",
+      "text": "A newer step between stone and iron. It does not turn green here."
+    },
+    {
+      "id": "mc_sword_iron",
+      "group": "minecraft",
+      "name": "Iron Sword",
+      "where": "Crafted from iron ingots and a stick",
+      "text": "The honest working sword. Good enough for most nights."
+    },
+    {
+      "id": "mc_sword_gold",
+      "group": "minecraft",
+      "name": "Golden Sword",
+      "where": "Crafted from gold ingots; carried by piglins",
+      "text": "Beautiful, easy to enchant and famously fragile in the original."
+    },
+    {
+      "id": "mc_sword_diamond",
+      "group": "minecraft",
+      "name": "Diamond Sword",
+      "where": "Crafted from diamonds and a stick",
+      "text": "The blue blade everybody digs for."
+    },
+    {
+      "id": "mc_sword_netherite",
+      "group": "minecraft",
+      "name": "Netherite Sword",
+      "where": "A diamond sword upgraded with netherite from the Nether",
+      "text": "The strongest sword of the game, dark and proof against lava."
+    },
+    {
+      "id": "mc_bow_power1",
+      "group": "minecraft",
+      "name": "Bow (Power I)",
+      "where": "Crafted from sticks and string",
+      "text": "Draw it for a full second for the strongest shot."
+    },
+    {
+      "id": "mc_bow_power2",
+      "group": "minecraft",
+      "name": "Bow (Power II)",
+      "where": "Crafted from sticks and string, then enchanted",
+      "text": "The same simple bow with a stronger enchantment."
+    },
+    {
+      "id": "mc_bow_power3",
+      "group": "minecraft",
+      "name": "Bow (Power III)",
+      "where": "Crafted from sticks and string, then enchanted",
+      "text": "A well-enchanted bow that starts to hurt."
+    },
+    {
+      "id": "mc_bow_power5",
+      "group": "minecraft",
+      "name": "Bow (Power V)",
+      "where": "Crafted from sticks and string, then enchanted",
+      "text": "The highest level of Power. Skeletons would be jealous."
+    },
+    {
+      "id": "mc_crossbow_quick1",
+      "group": "minecraft",
+      "name": "Crossbow (Quick Charge I)",
+      "where": "Crafted, or carried by pillagers",
+      "text": "Stays loaded until you shoot. This one loads a bit faster."
+    },
+    {
+      "id": "mc_crossbow_pierce2",
+      "group": "minecraft",
+      "name": "Crossbow (Piercing II)",
+      "where": "Crafted, or carried by pillagers",
+      "text": "Its bolts fly on through the enemies they hit."
+    },
+    {
+      "id": "mc_crossbow_multi",
+      "group": "minecraft",
+      "name": "Crossbow (Multishot)",
+      "where": "Crafted, or carried by pillagers",
+      "text": "Shoots three bolts at once in a fan."
+    },
+    {
+      "id": "mc_crossbow_quick3",
+      "group": "minecraft",
+      "name": "Crossbow (Quick Charge III, Piercing IV)",
+      "where": "Crafted, or carried by pillagers",
+      "text": "Loads very fast and shoots through whole groups."
+    },
+    {
+      "id": "mc_trident_loyalty1",
+      "group": "minecraft",
+      "name": "Trident (Loyalty III, Impaling I)",
+      "where": "Dropped by drowned",
+      "text": "A spear of the sea. Throw it and it flies back to your hand."
+    },
+    {
+      "id": "mc_trident_loyalty2",
+      "group": "minecraft",
+      "name": "Trident (Loyalty III, Impaling II)",
+      "where": "Dropped by drowned",
+      "text": "A returning trident with a sharper stab."
+    },
+    {
+      "id": "mc_trident_loyalty3",
+      "group": "minecraft",
+      "name": "Trident (Loyalty III, Impaling III)",
+      "where": "Dropped by drowned",
+      "text": "A returning trident that hits hard in the hand and in the air."
+    },
+    {
+      "id": "mc_trident_impaling5",
+      "group": "minecraft",
+      "name": "Trident (Loyalty III, Impaling V)",
+      "where": "Dropped by drowned",
+      "text": "The best of the tridents. Always comes home."
+    },
+    {
+      "id": "mc_vh_stagbreaker",
+      "group": "valheim",
+      "name": "Stagbreaker",
+      "where": "Black Forest age, crafted at a workbench",
+      "text": "A log of a hammer with antlers. Every slam hits all around the point of impact."
+    },
+    {
+      "id": "mc_vh_draugr_fang",
+      "group": "valheim",
+      "name": "Draugr Fang",
+      "where": "Mountain age, crafted at a forge",
+      "text": "A bow of bone and sinew whose arrows poison the target."
+    },
+    {
+      "id": "mc_vh_frostner",
+      "group": "valheim",
+      "name": "Frostner",
+      "where": "Mountain age, crafted at a forge from silver",
+      "text": "A cold silver hammer that slows, freezes and punishes the undead."
+    },
+    {
+      "id": "mc_vh_atgeir_blackmetal",
+      "group": "valheim",
+      "name": "Black Metal Atgeir",
+      "where": "Plains age, crafted at a forge from black metal",
+      "text": "A long polearm. Its whirling attack keeps a whole Fuling village at a distance."
+    },
+    {
+      "id": "mc_vh_mistwalker",
+      "group": "valheim",
+      "name": "Mistwalker",
+      "where": "Mistlands age, crafted at a black forge",
+      "text": "A pale sword wrapped in fog that chills whatever it cuts."
+    },
+    {
+      "id": "dryleaf_arts",
+      "group": "eldenring",
+      "name": "Dryleaf Arts",
+      "where": "From Dryleaf Dane at Moorth Ruins",
+      "text": "Martial arts for people who find weapons impolite. Palms, kicks and flowing combos."
+    },
+    {
+      "id": "danes_footwork",
+      "group": "eldenring",
+      "name": "Dane's Footwork",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "The kicking counterpart of Dryleaf Arts, all legs and speed."
+    },
+    {
+      "id": "rellana_twin_blades",
+      "group": "eldenring",
+      "name": "Rellana's Twin Blades",
+      "where": "From the Remembrance of the Twin Moon Knight",
+      "text": "Two light greatswords, one of fire and one of magic."
+    },
+    {
+      "id": "milady",
+      "group": "eldenring",
+      "name": "Milady",
+      "where": "Castle Ensis",
+      "text": "A light greatsword with elegant, quick cuts and thrusts."
+    },
+    {
+      "id": "backhand_blade",
+      "group": "eldenring",
+      "name": "Backhand Blade",
+      "where": "Gravesite Plain",
+      "text": "A pair of reverse-grip blades for quick steps around the enemy."
+    },
+    {
+      "id": "smithscript_dagger",
+      "group": "eldenring",
+      "name": "Smithscript Dagger",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A throwing dagger that returns by the magic of the old smiths."
+    },
+    {
+      "id": "smithscript_cirque",
+      "group": "eldenring",
+      "name": "Smithscript Cirque",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A ringed blade that can be thrown and comes back."
+    },
+    {
+      "id": "smithscript_axe",
+      "group": "eldenring",
+      "name": "Smithscript Axe",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "An axe made for throwing, with smithing script on the blade."
+    },
+    {
+      "id": "smithscript_greathammer",
+      "group": "eldenring",
+      "name": "Smithscript Greathammer",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A great hammer that flies. It lands exactly as you imagine."
+    },
+    {
+      "id": "smithscript_spear",
+      "group": "eldenring",
+      "name": "Smithscript Spear",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A throwing spear with a long, straight flight."
+    },
+    {
+      "id": "smithscript_shield",
+      "group": "eldenring",
+      "name": "Smithscript Shield",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A shield that doubles as a heavy throwing disc."
+    },
+    {
+      "id": "golem_fist",
+      "group": "eldenring",
+      "name": "Golem Fist",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A stone fist from a golem. Slow, simple and heavy."
+    },
+    {
+      "id": "red_bears_claw",
+      "group": "eldenring",
+      "name": "Red Bear's Claw",
+      "where": "From the Red Bear in a nameless mausoleum",
+      "text": "Beast claws for a wild style that charges like a bear."
+    },
+    {
+      "id": "dragon_hunters_great_katana",
+      "group": "eldenring",
+      "name": "Dragon-Hunter's Great Katana",
+      "where": "Dragon's Pit",
+      "text": "A very long katana made for killing dragons."
+    },
+    {
+      "id": "carian_thrusting_shield",
+      "group": "eldenring",
+      "name": "Carian Thrusting Shield",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A shield with a blade of Carian magic at its front."
+    },
+    {
+      "id": "lightning_perfume_bottle",
+      "group": "eldenring",
+      "name": "Lightning Perfume Bottle",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "Sprays sparks that burst with lightning in front of you."
+    },
+    {
+      "id": "frenzyflame_perfume_bottle",
+      "group": "eldenring",
+      "name": "Frenzyflame Perfume Bottle",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A bottle that sprays the maddening yellow flame."
+    },
+    {
+      "id": "pata",
+      "group": "eldenring",
+      "name": "Pata",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A blade worn over the hand for punching thrusts."
+    },
+    {
+      "id": "euporia",
+      "group": "eldenring",
+      "name": "Euporia",
+      "where": "Enir-Ilim",
+      "text": "A twinblade of the tower that grows brighter the longer you fight."
+    },
+    {
+      "id": "spear_of_the_impaler",
+      "group": "eldenring",
+      "name": "Spear of the Impaler",
+      "where": "From the Remembrance of the Impaler",
+      "text": "Messmer's own spear. Throw it and flames burst out where it lands."
+    },
+    {
+      "id": "claws_of_night",
+      "group": "eldenring",
+      "name": "Claws of Night",
+      "where": "From a Swordhand of Night",
+      "text": "Claws of the assassins of Manus Metyr that also throw dark blades."
+    },
+    {
+      "id": "sword_of_night",
+      "group": "eldenring",
+      "name": "Sword of Night",
+      "where": "From a Swordhand of Night",
+      "text": "A dark katana with a sudden cut that reaches further than its blade."
+    },
+    {
+      "id": "obsidian_lamina",
+      "group": "eldenring",
+      "name": "Obsidian Lamina",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A curved black blade with sweeping, reaping swings."
+    },
+    {
+      "id": "ancient_meteoric_ore_greatsword",
+      "group": "eldenring",
+      "name": "Ancient Meteoric Ore Greatsword",
+      "where": "Ruined Forge of Starfall Past",
+      "text": "A greatsword of star metal that pulls enemies in with gravity."
+    },
+    {
+      "id": "greatsword_of_damnation",
+      "group": "eldenring",
+      "name": "Greatsword of Damnation",
+      "where": "From the Remembrance of the Lord of Frenzied Flame",
+      "text": "The barbed thing that kept Midra in torment. Impales and bursts."
+    },
+    {
+      "id": "death_knights_twin_axes",
+      "group": "eldenring",
+      "name": "Death Knight's Twin Axes",
+      "where": "From a Death Knight in the catacombs",
+      "text": "Two winged axes with the lightning of Godwyn's guard."
+    },
+    {
+      "id": "gazing_finger",
+      "group": "eldenring",
+      "name": "Gazing Finger",
+      "where": "From the Remembrance of the Mother of Fingers",
+      "text": "A giant finger used as a hammer. It looks back at you."
+    },
+    {
+      "id": "staff_of_the_great_beyond",
+      "group": "eldenring",
+      "name": "Staff of the Great Beyond",
+      "where": "From the Remembrance of the Mother of Fingers",
+      "text": "A staff of Metyr that works for sorceries and incantations."
+    },
+    {
+      "id": "spirit_sword",
+      "group": "eldenring",
+      "name": "Spirit Sword",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A thin, ghostly curved sword with long, sweeping cuts."
+    },
+    {
+      "id": "carian_sorcery_sword",
+      "group": "eldenring",
+      "name": "Carian Sorcery Sword",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A sword that can cast sorceries, so no staff is needed."
+    },
+    {
+      "id": "repeating_crossbow",
+      "group": "eldenring",
+      "name": "Repeating Crossbow",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A crossbow that fires bolts in quick bursts."
+    },
+    {
+      "id": "spread_crossbow",
+      "group": "eldenring",
+      "name": "Spread Crossbow",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A crossbow that shoots a wide fan of bolts."
+    },
+    {
+      "id": "rabbaths_cannon",
+      "group": "eldenring",
+      "name": "Rabbath's Cannon",
+      "where": "Rabbath's Rise",
+      "text": "A hand cannon for people who found ballistae too small."
+    },
+    {
+      "id": "lizard_greatsword",
+      "group": "eldenring",
+      "name": "Lizard Greatsword",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A curved greatsword with a lizard's shape and wide swings."
+    },
+    {
+      "id": "velvet_sword_of_st_trina",
+      "group": "eldenring",
+      "name": "Velvet Sword of St. Trina",
+      "where": "Realm of Shadow (Shadow of the Erdtree)",
+      "text": "A soft purple sword that puts enemies to sleep."
+    },
+    {
+      "id": "base.wylders_greatsword",
+      "group": "base",
+      "name": "Wylder's Greatsword",
+      "where": "Starting weapon of the Wylder",
+      "text": "An all-round greatsword for the most all-round Nightfarer."
+    },
+    {
+      "id": "base.guardians_halberd",
+      "group": "base",
+      "name": "Guardian's Halberd",
+      "where": "Starting weapon of the Guardian",
+      "text": "A halberd made to be used from behind a great shield."
+    },
+    {
+      "id": "base.ironeyes_bow",
+      "group": "base",
+      "name": "Ironeye's Bow",
+      "where": "Starting weapon of the Ironeye",
+      "text": "A bow that keeps up with close combat fighters and never runs dry."
+    },
+    {
+      "id": "base.moonlight_greatsword",
+      "group": "base",
+      "name": "Dark Moon Greatsword",
+      "where": "Elden Ring: gift from Ranni",
+      "text": "The moonlight sword of this world. Its strong attacks throw waves of cold magic."
+    },
+    {
+      "id": "base.rivers_of_blood",
+      "group": "base",
+      "name": "Rivers of Blood",
+      "where": "Elden Ring: Mountaintops of the Giants, from Okina",
+      "text": "A cursed katana with a flurry of blood that needs no introduction."
+    },
+    {
+      "id": "base.blasphemous_blade",
+      "group": "base",
+      "name": "Blasphemous Blade",
+      "where": "Elden Ring: from Rykard's remembrance",
+      "text": "A burning sword that heals its owner with every enemy it kills."
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "comment": "Not loaded by Boss Lab. Merge by id while preserving every unrelated entry after copying definitions to bosses/DarkSouls1; all records remain unspawnable until packages exist.",
+  "replacements": [
+    {
+      "replaces": "ds1.c5390",
+      "entry": {
+        "id": "ds1.four_kings",
+        "display_name": "Four Kings",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c5390",
+        "kind": "boss",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/FourKings/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c5220",
+      "entry": {
+        "id": "ds1.gravelord_nito",
+        "display_name": "Gravelord Nito",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c5220",
+        "kind": "boss",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/GravelordNito/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c3320",
+      "entry": {
+        "id": "ds1.pinwheel",
+        "display_name": "Pinwheel",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c3320",
+        "kind": "boss",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/Pinwheel/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c4510",
+      "entry": {
+        "id": "ds1.kalameet",
+        "display_name": "Black Dragon Kalameet",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c4510",
+        "kind": "boss",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/Kalameet/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c3471",
+      "entry": {
+        "id": "ds1.sanctuary_guardian",
+        "display_name": "Sanctuary Guardian",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c3471",
+        "kind": "boss",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/SanctuaryGuardian/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c2930",
+      "entry": {
+        "id": "ds1.bonewheel_skeleton",
+        "display_name": "Bonewheel Skeleton",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c2930",
+        "kind": "enemy",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/BonewheelSkeleton/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c2950",
+      "entry": {
+        "id": "ds1.skeleton_beast",
+        "display_name": "Skeleton Beast",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c2950",
+        "kind": "enemy",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/SkeletonBeast/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c2270",
+      "entry": {
+        "id": "ds1.mushroom_parent",
+        "display_name": "Mushroom Parent",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c2270",
+        "kind": "enemy",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/MushroomParent/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    },
+    {
+      "replaces": "ds1.c2280",
+      "entry": {
+        "id": "ds1.mushroom_child",
+        "display_name": "Mushroom Child",
+        "source_game": "Dark Souls 1",
+        "source_chr": "c2280",
+        "kind": "enemy",
+        "origin": "import",
+        "status": "IMPORTING",
+        "spawnable": false,
+        "identity_review": "reviewed_absent",
+        "definition": "bosses/DarkSouls1/MushroomChild/boss.json",
+        "notes": "ISOLATED SOURCE IMPLEMENTATION: no asset conversion, installation, builds or tests. Major missing mechanics are listed in fidelity.json. This is not a playable/complete import.",
+        "evidence": [
+          "Original installed DSR model, clip headers, material references, battle Lua, TAE and combat rows inspected; target collisions must be rechecked at activation."
+        ]
+      }
+    }
+  ],
+  "additions": [
+    {
+      "id": "ds1.solaire_hostile",
+      "display_name": "Solaire of Astora (Hostile)",
+      "source_game": "Dark Souls 1",
+      "source_chr": "c0000",
+      "kind": "npc",
+      "origin": "import",
+      "status": "IMPORTING",
+      "spawnable": false,
+      "identity_review": "reviewed",
+      "definition": "bosses/DarkSouls1/SolaireHostile/boss.json",
+      "notes": "BLOCKED SOURCE IMPLEMENTATION: authentic hostile loadout identified. Multipart c0000 assembly, source player animation groups, equipment switching, guarding, NPC miracles and hostile controller are not implemented. No generic humanoid substitute. No build/install/tests or live catalog registration."
+    }
+  ]
+}

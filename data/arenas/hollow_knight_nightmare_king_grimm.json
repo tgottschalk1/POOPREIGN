@@ -1,0 +1,55 @@
+{
+  "id": "hollow_knight.nightmare_king_grimm",
+  "name": "Nightmare King Grimm",
+  "source_game": "Hollow Knight",
+  "source_scene": "GG_Grimm_Nightmare.unity",
+  "scenery_model": "c8422",
+  "scenery_npc_param": 68422000,
+  "scenery_think_param": 68422000,
+  "half_width": 7.65,
+  "source_world_scale": 0.45,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 509.31,
+  "return_floor_height": 9.31,
+  "spawn_x": 0.0,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 21.435470936311205,
+    "height": 3.20625,
+    "follow_horizontal": false,
+    "follow_limit": 0,
+    "follow_vertical": false
+  },
+  "keyboard_left": 65,
+  "keyboard_right": 68,
+  "keyboard_forward": 87,
+  "keyboard_back": 83,
+  "keyboard_aim_left": 74,
+  "keyboard_aim_right": 76,
+  "notes": "Arena scenery is baked from the named refight scene. A separate arena host and native sky collision bound the 2D play plane.",
+  "boss_key": "nightmare_king_grimm",
+  "source_visual_scale": 0.45,
+  "source_center_x": 86.0,
+  "source_floor_y": 5.0,
+  "visual_bounds": [
+    -8.1,
+    -1.35,
+    8.1,
+    7.7625
+  ],
+  "source_hazards": [
+    {
+      "name": "Spike Collider",
+      "bounds": [
+        44.71959037979683,
+        -3.0575470695256874,
+        134.27731465998983,
+        3.1400261030894465
+      ],
+      "damage": 1,
+      "hazard_type": 2,
+      "active": true
+    }
+  ]
+}

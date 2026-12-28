@@ -1,0 +1,89 @@
+{
+  "comment": "Source-derived table (2026-11-16 roster import). Weights provisional (source Activate not decoded for this enemy). Band weights limited to clips present in the source anibnd.",
+  "walk": 0,
+  "run": 0,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 0,
+    "right90": 0,
+    "left180": 0,
+    "right180": 0
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 0.0,
+      "max": 8.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 8.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 8.0,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 20,
+        "3001": 20,
+        "3002": 20
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "3002": 0
+  },
+  "reposition": {
+    "step_back": 201,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [],
+  "death": 2200,
+  "idle": 0,
+  "owner_fixes": [
+    {
+      "note": "2026-12-13 owner 'flys at me super fast pushing me away super fast': DS1's Hydra never leaves its spot (heads only), but the table walked it with 200 and repositioned with 201-203 -> idle 0 for walk / run / turns (controller rotates it in place), no repositioning, bite ranges unchanged (out of reach it waits in place)",
+      "previous": {
+        "idle": null,
+        "walk": 200,
+        "run": 200,
+        "turn": {
+          "left90": 602,
+          "right90": 603,
+          "left180": 602,
+          "right180": 603
+        },
+        "reposition_odds": {
+          "3000": 30,
+          "3001": 30,
+          "3002": 30
+        }
+      }
+    },
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

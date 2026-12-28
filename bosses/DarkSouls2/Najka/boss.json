@@ -1,0 +1,109 @@
+{
+  "id": "ds2.najka",
+  "display_name": "Scorpioness Najka",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6406",
+    "npc_param": 66406000,
+    "think_param": 66406000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Scorpioness Najka",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c5030",
+    "enemy_param": 503000,
+    "behaviour": 503000,
+    "evidence": "m10_32_00_0 generator 50300000 -> EnemyParam 503000 (hp 5910), logic 503010/503000 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 3731,
+    "source_hp": 5910,
+    "poise": 108,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65001030": [
+        14
+      ],
+      "65011050": [
+        17
+      ],
+      "65021050": [
+        18
+      ],
+      "65121010": [
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        48,
+        49,
+        50,
+        51,
+        54,
+        55,
+        57,
+        58,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "65201010": [
+        83
+      ],
+      "65211010": [
+        84,
+        85,
+        86,
+        87,
+        88
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no usable critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash: no converted clip, or a clip with no record in its own timeact), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 10 of 10 DS2 effect(s) converted as DLsE billboards / lights; not converted: model particle, point sprite, tracer",
+      "EzState AI weights read from the character's own battle loop: 3 distance band(s), 12 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "7 attack(s) are not in the source EzState table and were given weight 1: 90005, 90006, 90007, 90008, 90009, 90012, 90013",
+      "EzState: band 0.0-6.0 m: 2 roll range(s) repeat one above them in machine 2147483642 state 5 and never fire",
+      "EzState: a second table for distance 0.0 m sits behind tests [5207, 7003, 7004] (machine 2147483642 state 9): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [7003, 7004] (machine 2147483642 state 7): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [5207, 7003, 7004] (machine 2147483642 state 8): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [7003, 7004] (machine 2147483642 state 6): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [5207, 7004] (machine 2147483642 state 11): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [7004] (machine 2147483642 state 10): not read, the unconditional one is used",
+      "EzState: band 6.0-13.0 m: 2 roll range(s) repeat one above them in machine 2147483642 state 12 and never fire",
+      "EzState: band 13.0-100.0 m: 2 roll range(s) repeat one above them in machine 2147483642 state 13 and never fire",
+      "EzState: unresolved game-state tests gating some branches: [5014, 5091, 5093, 5207] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 95 clips (clean-room NSA decoder); 15 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

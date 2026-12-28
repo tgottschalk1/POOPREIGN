@@ -1,0 +1,785 @@
+{
+ "scenarios": {
+  "approach": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 50,
+    "moving_fraction": 0.845,
+    "speed_median": 6.939,
+    "speed_p90": 7.0,
+    "speed_max": 7.046,
+    "speed_mean_moving": 6.689,
+    "locomotion_speed_mean": 6.038,
+    "locomotion_seconds": 2.35,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 98.223,
+    "turn_rate_max_deg_s": 183.725,
+    "model_vs_body_horizontal_max": 0.162,
+    "model_above_foot_median": -0.12,
+    "lockon_vs_body_horizontal_median": 0.464,
+    "locomotion_clips": [
+     "VoidJailer|Idle",
+     "VoidJailer|Pitch",
+     "VoidJailer|Fire, Additive",
+     "VoidJailer|WalkForward",
+     "VoidJailer|WalkLeft",
+     "VoidJailer|WalkRight"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 22.06,
+    "capsule": {
+     "capsuleRadius": 3,
+     "capsuleHeight": 9,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 6.15,
+    "distance_min": 0.369,
+    "height_above_target_median": 3.523
+   },
+   "ai_timeline": [
+    {
+     "t": 0.53,
+     "driver": "PrimaryStrafe",
+     "dist": 20.32
+    },
+    {
+     "t": 9.63,
+     "driver": "PathFromAfar",
+     "dist": 22.16
+    },
+    {
+     "t": 14.67,
+     "driver": "PrimaryStrafe",
+     "dist": 5.21
+    },
+    {
+     "t": 17.69,
+     "driver": "PathFromAfar",
+     "dist": 7.48
+    },
+    {
+     "t": 19.87,
+     "driver": "PrimaryStrafe",
+     "dist": 5.29
+    }
+   ],
+   "damage_events_to_player": 4
+  },
+  "orbit": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 50,
+    "moving_fraction": 0.809,
+    "speed_median": 6.962,
+    "speed_p90": 7.0,
+    "speed_max": 7.043,
+    "speed_mean_moving": 6.788,
+    "locomotion_speed_mean": 6.076,
+    "locomotion_seconds": 1.49,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 94.965,
+    "turn_rate_max_deg_s": 231.869,
+    "model_vs_body_horizontal_max": 0.154,
+    "model_above_foot_median": -0.12,
+    "lockon_vs_body_horizontal_median": 0.141,
+    "locomotion_clips": [
+     "VoidJailer|Idle",
+     "VoidJailer|Pitch",
+     "VoidJailer|WalkLeft",
+     "VoidJailer|Fire, Additive",
+     "VoidJailer|WalkForward",
+     "VoidJailer|ChargeFire, Additive"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [
+     "VoidJailer|Spawn"
+    ],
+    "recorded_seconds": 18.05,
+    "capsule": {
+     "capsuleRadius": 3,
+     "capsuleHeight": 9,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 13.176,
+    "distance_min": 2.728,
+    "height_above_target_median": 3.447
+   },
+   "ai_timeline": [
+    {
+     "t": 0.48,
+     "driver": "PrimaryStrafe",
+     "dist": 20.32
+    },
+    {
+     "t": 12.59,
+     "driver": "PathFromAfar",
+     "dist": 16.71
+    },
+    {
+     "t": 14.95,
+     "driver": "PrimaryStrafe",
+     "dist": 21.52
+    },
+    {
+     "t": 17.98,
+     "driver": "PathFromAfar",
+     "dist": 12.35
+    }
+   ],
+   "damage_events_to_player": 10
+  },
+  "kite": {
+   "movement": {
+    "base_move_speed": 7,
+    "base_acceleration": 50,
+    "moving_fraction": 0.809,
+    "speed_median": 6.932,
+    "speed_p90": 7.0,
+    "speed_max": 9.945,
+    "speed_mean_moving": 6.802,
+    "locomotion_speed_mean": 6.508,
+    "locomotion_seconds": 1.39,
+    "root_motion_frames": 0,
+    "root_motion_step_median": null,
+    "turn_rate_p90_deg_s": 21.636,
+    "turn_rate_max_deg_s": 27.112,
+    "model_vs_body_horizontal_max": 0.191,
+    "model_above_foot_median": -0.12,
+    "lockon_vs_body_horizontal_median": 0.39,
+    "locomotion_clips": [
+     "VoidJailer|Idle",
+     "VoidJailer|Pitch",
+     "VoidJailer|WalkLeft",
+     "VoidJailer|Fire, Additive",
+     "VoidJailer|ChargeFire, Additive",
+     "VoidJailer|WalkForward"
+    ],
+    "walkSpeed_param_median": 7.0,
+    "base_layer_speed_median": 1.4,
+    "is_flying": false,
+    "motor": "CharacterMotor",
+    "idle_clips": [],
+    "recorded_seconds": 18.06,
+    "capsule": {
+     "capsuleRadius": 3,
+     "capsuleHeight": 9,
+     "capsuleCenter": [
+      0,
+      0,
+      0
+     ]
+    }
+   },
+   "spacing": {
+    "distance_median_after_approach": 30.84,
+    "distance_min": 16.721,
+    "height_above_target_median": 2.492
+   },
+   "ai_timeline": [
+    {
+     "t": 0.47,
+     "driver": "PrimaryStrafe",
+     "dist": 20.31
+    },
+    {
+     "t": 12.57,
+     "driver": "PathFromAfar",
+     "dist": 33.68
+    },
+    {
+     "t": 14.88,
+     "driver": "PrimaryStrafe",
+     "dist": 29.75
+    },
+    {
+     "t": 17.91,
+     "driver": "PathFromAfar",
+     "dist": 54.44
+    }
+   ],
+   "damage_events_to_player": 2
+  }
+ },
+ "body": "VoidJailerBody",
+ "master": "VoidJailerMaster",
+ "ai_drivers": [
+  {
+   "name": "Capture",
+   "skillSlot": "Secondary",
+   "minDistance": 0,
+   "maxDistance": 80,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "PrimaryCharge",
+   "skillSlot": "Primary",
+   "minDistance": 45,
+   "maxDistance": 80,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 3,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "PrimaryStrafe",
+   "skillSlot": "Primary",
+   "minDistance": 1,
+   "maxDistance": 45,
+   "movementType": "StrafeMovetarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": true,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": true,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": 3,
+   "noRepeat": false,
+   "ignoreNodeGraph": true,
+   "aimVectorMaxSpeedOverride": -1
+  },
+  {
+   "name": "PathFromAfar",
+   "skillSlot": "None",
+   "minDistance": 0,
+   "maxDistance": null,
+   "movementType": "ChaseMoveTarget",
+   "aimType": "AtMoveTarget",
+   "moveTargetType": "CurrentEnemy",
+   "moveInputScale": 1,
+   "requireSkillReady": false,
+   "selectionRequiresTargetLoS": true,
+   "activationRequiresAimConfirmation": false,
+   "shouldSprint": false,
+   "driverUpdateTimerOverride": -1,
+   "noRepeat": false,
+   "ignoreNodeGraph": false,
+   "aimVectorMaxSpeedOverride": -1
+  }
+ ],
+ "ai": {
+  "aimVectorDampTime": 0.05,
+  "aimVectorMaxSpeed": 180,
+  "fullVision": false,
+  "enemyAttentionDuration": 5
+ },
+ "skills": [
+  {
+   "slot": "Primary",
+   "skill": "ChargeFire",
+   "state": "EntityStates.VoidJailer.Weapon.ChargeFire",
+   "machine": "Weapon",
+   "recharge": 4,
+   "maxStock": 3
+  },
+  {
+   "slot": "Secondary",
+   "skill": "ChargeCapture",
+   "state": "EntityStates.VoidJailer.Weapon.ChargeCapture",
+   "machine": "Weapon",
+   "recharge": 10,
+   "maxStock": 1
+  }
+ ],
+ "direction": {
+  "turnSpeed": 180,
+  "driveFromRootRotation": false,
+  "modelAnimator": "mdlVoidJailer"
+ },
+ "hit_boxes": [],
+ "hurt_boxes": [
+  {
+   "name": "Hurtbox (6)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/hips_left_jnt/leg_left_jnt/twist_leg_left_jnt/knee_left_jnt/twist_knee_left_jnt/foot_left_jnt/Hurtbox (6)",
+   "bullseye": false,
+   "local": [
+    -0.3536,
+    -16.9227,
+    -2.395
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.1171,
+   "h": 1.033,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (5)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/hips_left_jnt/leg_left_jnt/Hurtbox (5)",
+   "bullseye": false,
+   "local": [
+    0.099,
+    -15.5264,
+    -2.8511
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.2539,
+   "h": 1.2975,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (4)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/hips_right_jnt/leg_right_jnt/twist_leg_right_jnt/knee_right_jnt/twist_knee_right_jnt/foot_right_jnt/Hurtbox (4)",
+   "bullseye": false,
+   "local": [
+    0.8029,
+    -16.9724,
+    -5.0169
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.1171,
+   "h": 1.033,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (3)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/hips_right_jnt/leg_right_jnt/Hurtbox (3)",
+   "bullseye": false,
+   "local": [
+    0.6778,
+    -15.1606,
+    -4.5946
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.2539,
+   "h": 1.2975,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (2)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/arm_left_jnt/twist_arm_left_jnt/elbow_left_jnt/Hurtbox (2)",
+   "bullseye": false,
+   "local": [
+    -0.6393,
+    -6.7392,
+    1.1349
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.7829,
+   "h": 4.3731,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (1)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/arm_left_jnt/Hurtbox (1)",
+   "bullseye": false,
+   "local": [
+    -0.9413,
+    -11.0449,
+    -1.0601
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.7829,
+   "h": 2.969,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (10)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/clavicle_right_jnt/arm_right_jnt/twist_arm_right_jnt/elbow_right_jnt/mouth_anemone_jnt/Hurtbox (10)",
+   "bullseye": false,
+   "local": [
+    1.2286,
+    -14.2426,
+    -7.7642
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 1.5633,
+   "h": 3.3642,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (9)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/clavicle_right_jnt/arm_right_jnt/twist_arm_right_jnt/elbow_right_jnt/Hurtbox (9)",
+   "bullseye": false,
+   "local": [
+    0.034,
+    -13.571,
+    -7.9651
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.3411,
+   "h": 2.3831,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (7)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/clavicle_right_jnt/arm_right_jnt/Hurtbox (7)",
+   "bullseye": false,
+   "local": [
+    0.4126,
+    -12.0735,
+    -6.7341
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.3411,
+   "h": 1.6899,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "name": "Hurtbox (8)",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/spine_03_jnt/spine_04_jnt/clavicle_right_jnt/Hurtbox (8)",
+   "bullseye": false,
+   "local": [
+    -0.2217,
+    -11.2757,
+    -4.7358
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.5987,
+   "h": 1.512,
+   "dir": 1,
+   "c": [
+    0.2284,
+    0.4036,
+    0.0292
+   ]
+  },
+  {
+   "name": "Hurtbox",
+   "path": "VoidJailerArmature/root_jnt/spine_01_jnt/spine_02_jnt/Hurtbox",
+   "bullseye": true,
+   "local": [
+    -0.6338,
+    -11.781,
+    -3.7537
+   ],
+   "scale": [
+    1.75,
+    1.75,
+    1.75
+   ],
+   "shape": "capsule",
+   "r": 0.8567,
+   "h": 3.5568,
+   "dir": 1,
+   "c": [
+    0,
+    0,
+    0
+   ]
+  }
+ ],
+ "main_hurt_box": "Hurtbox",
+ "states": {
+  "Weapon/ChargeFire": {
+   "state": "EntityStates.VoidJailer.Weapon.ChargeFire",
+   "count": 5,
+   "duration_median": 1.02,
+   "events": {
+    "sound:Play_voidJailer_m1_chargeUp": {
+     "t_median": 0.0,
+     "per_run": 2.0
+    },
+    "anim:Gesture, Additive,ChargeFire,Fire.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "attach:ClawMuzzle": {
+     "t_median": 0.017,
+     "per_run": 1.0
+    },
+    "attach:VoidJailerChargeFire(Clone)": {
+     "t_median": 0.017,
+     "per_run": 5.0
+    },
+    "sound:Play_voidJailer_step": {
+     "t_median": 0.586,
+     "per_run": 1.8
+    },
+    "anim:Gesture, Additive,Fire,Fire.playbackRate": {
+     "t_median": 1.02,
+     "per_run": 1.0
+    },
+    "projectile:VoidJailerDart": {
+     "t_median": 1.02,
+     "per_run": 11.0
+    },
+    "sound:Play_voidJailer_idle_VO": {
+     "t_median": 0.87,
+     "per_run": 0.2
+    }
+   },
+   "facing_error_entry_median_deg": 10.112,
+   "facing_error_during_p90_deg": 78.886,
+   "aim_error_during_median_deg": 1.151,
+   "fields": {
+    "_totalDuration": 1,
+    "_crossFadeDuration": 0.25,
+    "_chargingDuration": 0.75,
+    "_chargeVfxInstance": "VoidJailerChargeFire(Clone)",
+    "attackSpeedStat": 1,
+    "damageStat": 14,
+    "critStat": 0,
+    "moveSpeedStat": 7
+   },
+   "displacement_median": 5.395,
+   "displacement_dir_vs_facing_median_deg": -17.7,
+   "turn_during_median_deg": 19.757,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "VoidJailer|Fire, Additive"
+     ],
+     [
+      0.251,
+      "VoidJailer|ChargeFire, Additive"
+     ]
+    ]
+   },
+   "first_hit": 1.02
+  },
+  "Weapon/Fire": {
+   "state": "EntityStates.VoidJailer.Weapon.Fire",
+   "count": 4,
+   "duration_median": 2.529,
+   "events": {
+    "anim:Gesture, Additive,Fire,Fire.playbackRate": {
+     "t_median": 0.0,
+     "per_run": 1.0
+    },
+    "projectile:VoidJailerDart": {
+     "t_median": 0.0,
+     "per_run": 12.0
+    },
+    "sound:Play_voidJailer_idle_VO": {
+     "t_median": 0.292,
+     "per_run": 0.5
+    },
+    "sound:Play_voidJailer_m1_shoot": {
+     "t_median": 0.05,
+     "per_run": 1.0
+    },
+    "fx:VoidJailerDartMuzzleFlash": {
+     "t_median": 0.05,
+     "per_run": 1.0
+    },
+    "sound:Play_voidJailer_step": {
+     "t_median": 1.288,
+     "per_run": 5.25
+    },
+    "sound:Play_voidJailer_m1_chargeUp": {
+     "t_median": 2.029,
+     "per_run": 1.0
+    },
+    "anim:Gesture, Additive,ChargeFire,Fire.playbackRate": {
+     "t_median": 2.029,
+     "per_run": 0.5
+    },
+    "damage_to_player": {
+     "t_median": 0.143,
+     "per_run": 0.5
+    }
+   },
+   "facing_error_entry_median_deg": 10.526,
+   "facing_error_during_p90_deg": 45.446,
+   "aim_error_during_median_deg": 1.133,
+   "fields": {
+    "priorityReductionDuration": 2,
+    "muzzleTransform": "ClawMuzzle",
+    "effectPrefab": "VoidJailerDartMuzzleFlash",
+    "projectilePrefab": "VoidJailerDart",
+    "damageCoefficient": 2,
+    "force": 700,
+    "minSpread": 0,
+    "maxSpread": 3,
+    "baseDuration": 3,
+    "recoilAmplitude": 1,
+    "attackSoundString": "Play_voidJailer_m1_shoot",
+    "projectilePitchBonus": 0,
+    "baseDelayBeforeFiringProjectile": 0.06,
+    "targetMuzzle": "ClawMuzzle",
+    "bloom": 1,
+    "stopwatch": 0,
+    "duration": 3,
+    "delayBeforeFiringProjectile": 0.06,
+    "attackSpeedStat": 1,
+    "damageStat": 14,
+    "critStat": 0,
+    "moveSpeedStat": 7
+   },
+   "displacement_median": 14.003,
+   "displacement_dir_vs_facing_median_deg": -19.375,
+   "turn_during_median_deg": 46.017,
+   "bullets": null,
+   "summons": null,
+   "clip_timeline": {
+    "layer": "Gesture, Additive",
+    "clips": [
+     [
+      0.0,
+      "VoidJailer|ChargeFire, Additive"
+     ],
+     [
+      0.017,
+      "VoidJailer|Fire, Additive"
+     ]
+    ]
+   },
+   "first_hit": 0.0
+  }
+ },
+ "lines": {},
+ "projectiles": {
+  "VoidJailerDart": {
+   "count": 48,
+   "speed_median": 99.683,
+   "lifetime_median": 0.368,
+   "ghost": "VoidJailerDartGhost",
+   "components": [
+    "NetworkIdentity",
+    "ProjectileController",
+    "ProjectileNetworkTransform",
+    "ProjectileSimple",
+    "ProjectileSingleTargetImpact",
+    "ProjectileDamage",
+    "TeamFilter",
+    "AkGameObj"
+   ]
+  }
+ },
+ "effects": {
+  "VoidJailerDartMuzzleFlash": 13
+ },
+ "attached_effects": {
+  "ClawMuzzle": 13,
+  "VoidJailerChargeFire(Clone)": 65
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ds3.monstrosity_of_sin",
+  "display_name": "Monstrosity of Sin",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6346",
+    "npc_param": 66346000,
+    "think_param": 66346000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Monstrosity of Sin",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c2040",
+    "npc_param": 204000,
+    "think_param": 204000,
+    "battle_goal": 204000,
+    "goal_name": "GOAL_HungryJack_204000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m39_00_00_00 placement(s) of NpcParam 204000 ('Monstrosity of Sin'), think 204000 -> goal 204000 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 3947,
+    "source_hp": 1471,
+    "area_scaling": {
+      "id": 7090,
+      "hp": 2.683,
+      "atkPhys": 1.953,
+      "atkMag": 1.953,
+      "atkFire": 1.953,
+      "atkThun": 1.953,
+      "atkDark": 1.953
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 53 clips; AI from GOAL_HungryJack_204000_Battle (9 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

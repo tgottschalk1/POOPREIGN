@@ -1,0 +1,71 @@
+{
+  "id": "hollow_knight.sisters_of_battle",
+  "name": "Sisters of Battle",
+  "source_game": "Hollow Knight",
+  "source_scene": "GG_Mantis_Lords_V.unity",
+  "scenery_model": "c8425",
+  "scenery_npc_param": 68425000,
+  "scenery_think_param": 68425000,
+  "half_width": 6.75,
+  "source_world_scale": 0.45,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 510.21,
+  "pit_floor_height": 509.31,
+  "native_center_x": -148.3,
+  "platform_offset_x": -180.0,
+  "ground_spans": [[15.0, 16.0], [21.0, 39.0], [43.0, 45.0]],
+  "return_floor_height": 9.31,
+  "spawn_x": 0.0,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 19.05375194338774,
+    "height": 2.7,
+    "follow_horizontal": false,
+    "follow_limit": 0,
+    "follow_vertical": false
+  },
+  "keyboard_left": 65,
+  "keyboard_right": 68,
+  "keyboard_forward": 87,
+  "keyboard_back": 83,
+  "keyboard_aim_left": 74,
+  "keyboard_aim_right": 76,
+  "notes": "Arena scenery is baked from the named refight scene. A separate arena host and native sky collision bound the 2D play plane.",
+  "boss_key": "sisters_of_battle",
+  "source_visual_scale": 0.45,
+  "source_center_x": 30.0,
+  "source_floor_y": 6.0,
+  "visual_bounds": [
+    -7.2,
+    -1.35,
+    7.2,
+    6.75
+  ],
+  "source_hazards": [
+    {
+      "name": "Cave Spikes Invis (1)",
+      "bounds": [
+        39.19499124985129,
+        4.636815279722214,
+        44.33431171388526,
+        5.683184713125229
+      ],
+      "damage": 1,
+      "hazard_type": 2,
+      "active": true
+    },
+    {
+      "name": "Cave Spikes Invis",
+      "bounds": [
+        15.664990563205784,
+        4.636815279722214,
+        20.804311027239756,
+        5.683184713125229
+      ],
+      "damage": 1,
+      "hazard_type": 2,
+      "active": true
+    }
+  ]
+}

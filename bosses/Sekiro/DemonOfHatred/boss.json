@@ -1,0 +1,88 @@
+{
+  "id": "sekiro.demon_of_hatred",
+  "display_name": "Demon of Hatred",
+  "source_game": "Sekiro",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c7020",
+    "npc_param": 67020000,
+    "think_param": 67020000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Demon of Hatred",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c7020",
+    "npc_param": 70200000,
+    "think_param": 70200000,
+    "battle_goal": 702000,
+    "behavior_variation": 70200,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "large",
+    "physics": "source",
+    "critical": "stance-break only (native throwType 24/25 in SpEffect36 window)",
+    "hp": 4792,
+    "source_hp": 3195,
+    "poise": 960,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3007": [
+        126
+      ],
+      "3008": [
+        122,
+        982
+      ],
+      "3025": [
+        980
+      ],
+      "3036": [
+        350,
+        356,
+        364,
+        365,
+        366,
+        440,
+        981
+      ],
+      "3038": [
+        222
+      ],
+      "3042": [
+        460
+      ],
+      "3047": [
+        231,
+        234
+      ],
+      "3048": [
+        270
+      ],
+      "3049": [
+        320
+      ],
+      "3093": [
+        300
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/94 clips; AI from source goal 702000 (35 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    120,
+    270,
+    275,
+    964
+  ]
+}

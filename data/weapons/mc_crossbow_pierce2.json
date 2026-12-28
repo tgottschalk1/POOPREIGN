@@ -1,0 +1,17 @@
+{
+ "comment": "Written by tools/weapons/block/stage.py",
+ "runner": "native",
+ "key": "mc_crossbow_pierce2",
+ "weapon": {
+  "id": 92830000,
+  "model": 9182,
+  "icon": 29193,
+  "trigger": 66990783,
+  "award_event": 9990783,
+  "leaf": 460000232,
+  "name": "Crossbow (Piercing II)",
+  "caption": "A crossbow from another world that stays loaded until you shoot.\nPiercing: its bolts fly on through the enemies they hit.",
+  "tier": 1,
+  "reload_speed": 1.0
+ }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ds3.abyss_watchers",
+  "display_name": "Abyss Watchers",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6311",
+    "npc_param": 66311000,
+    "think_param": 66311000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Abyss Watchers",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3040",
+    "npc_param": 304000,
+    "think_param": 304005,
+    "battle_goal": 304020,
+    "goal_name": "GOAL_DarkGuardian_304020_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m33_00_00_00 placement c3040_0000 entity 3300801 (NpcParam 304000 'Abyss Watcher - Main', think 304005 -> goal 304020), boss bar 903040. Phase 2: m33 event 13305814 waits for SpEffect 12246 (the collapse clips 20002 / 20003 / 30000 / 30001), plays cutscene 33000000, sets AI think 304010, adds 12240 / 12241 / 5404 / 12245 (fire) and ForceAnimation 20 -> successor ds3.abyss_watchers_phase2."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 1549,
+    "source_hp": 830,
+    "area_scaling": {
+      "id": 7045,
+      "hp": 1.866,
+      "atkPhys": 1.569,
+      "atkMag": 1.569,
+      "atkFire": 1.569,
+      "atkThun": 1.569,
+      "atkDark": 1.569
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 106 clips; AI from GOAL_DarkGuardian_304020_Battle (11 heads, 3 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.abyss_watchers_phase2",
+    "delay_s": 3.0,
+    "skip_death": false,
+    "at_hp_ratio": 0.0,
+    "carry_hp": false,
+    "animation": 20
+  }
+}

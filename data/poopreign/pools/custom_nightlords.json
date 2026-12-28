@@ -1,0 +1,439 @@
+{
+  "schema": 1,
+  "comment": "Custom-only final/day-3 authoring receipts. Runtime selection is compiled into the native final package; exporting metadata does not activate a fight. No vanilla/ordinary-boss fallback.",
+  "entries": [],
+  "pending": [
+    {
+      "id": "custom.nightlord.the_ape_convention",
+      "name": "The Ape Convention",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.troll_toll",
+      "name": "Troll Toll",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.dragon_party",
+      "name": "Dragon Party",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Kalameet"
+    },
+    {
+      "id": "custom.nightlord.ornstein_smough",
+      "name": "Ornstein & Smough",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Super Ornstein / Super Smough (survivor power-up); actors pending integration/verification: ds1.ornstein, ds1.sentinel, ds1.smough"
+    },
+    {
+      "id": "custom.nightlord.headless_ape_duo",
+      "name": "Headless Ape Duo",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_four_kings",
+      "name": "The Four Kings",
+      "difficulty": 9,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Four Kings"
+    },
+    {
+      "id": "custom.nightlord.the_monkey_business",
+      "name": "The Monkey Business",
+      "difficulty": 8,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_undead_union",
+      "name": "The Undead Union",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.gravelord_nito"
+    },
+    {
+      "id": "custom.nightlord.lightning_round",
+      "name": "Lightning Round",
+      "difficulty": 8,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_swordmasters",
+      "name": "The Swordmasters",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.black_knight_sword, ds1.gwyn"
+    },
+    {
+      "id": "custom.nightlord.the_abyss",
+      "name": "The Abyss",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.artorias, ds1.manus"
+    },
+    {
+      "id": "custom.nightlord.the_worst_zoo",
+      "name": "The Worst Zoo",
+      "difficulty": 8,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.sif"
+    },
+    {
+      "id": "custom.nightlord.the_fire_department",
+      "name": "The Fire Department",
+      "difficulty": 8,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_skeleton_olympics",
+      "name": "The Skeleton Olympics",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.gravelord_nito"
+    },
+    {
+      "id": "custom.nightlord.the_royal_rumble",
+      "name": "The Royal Rumble",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.black_knight_sword, ds1.gwyn"
+    },
+    {
+      "id": "custom.nightlord.the_clay_army",
+      "name": "The Clay Army",
+      "difficulty": 7,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_flying_circus",
+      "name": "The Flying Circus",
+      "difficulty": 8,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Sanctuary Guardian; actors pending integration/verification: ds1.bell_gargoyles"
+    },
+    {
+      "id": "custom.nightlord.the_final_exam",
+      "name": "The Final Exam",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: ds2.aldia, ds2.nashandra, sekiro.isshin_ashina, valheim.fader, vanilla.nightlord.dreglord_straghess, vanilla.nightlord.night_aspect_heolstor; actors pending integration/verification: ds1.black_knight_sword, ds1.gwyn, ds1.manus"
+    },
+    {
+      "id": "custom.nightlord.ashina_palace_army",
+      "name": "Ashina Palace Army",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.eat_my_butthole",
+      "name": "Eat My Butthole",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: ds2.aldia, ds2.nashandra, sekiro.isshin_ashina, valheim.fader, vanilla.nightlord.dreglord_straghess, vanilla.nightlord.night_aspect_heolstor; actors pending integration/verification: ds1.black_knight_sword, ds1.gwyn, ds1.manus"
+    },
+    {
+      "id": "custom.nightlord.demon_princes",
+      "name": "Demon Princes",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Demon in Pain + Demon from Below -> Demon Prince complete source encounter; actors pending integration/verification: ds1.demon_firesage, ds1.stray_demon"
+    },
+    {
+      "id": "custom.nightlord.the_monkey_industrial_complex",
+      "name": "The Monkey Industrial Complex",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.oops_all_malenias",
+      "name": "Oops! All Malenias",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_fire_nation_attacks",
+      "name": "The Fire Nation Attacks",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_skeleton_war",
+      "name": "The Skeleton War",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.gravelord_nito"
+    },
+    {
+      "id": "custom.nightlord.the_elden_ring_experience",
+      "name": "The Elden Ring Experience",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_abyss_watches_back",
+      "name": "The Abyss Watches Back",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Four Kings; actors pending integration/verification: ds1.manus"
+    },
+    {
+      "id": "custom.nightlord.the_family_reunion",
+      "name": "The Family Reunion",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.black_knight_sword, ds1.gwyn, ds1.ornstein, ds1.sif, ds1.smough"
+    },
+    {
+      "id": "custom.nightlord.performance_test",
+      "name": "Performance Test",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.fat_cuck_nesting_doll",
+      "name": "Fat Cuck Nesting Doll",
+      "difficulty": 9,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.demon_firesage, ds1.stray_demon"
+    },
+    {
+      "id": "custom.nightlord.silly_goblin_extreme",
+      "name": "Silly Goblin Party!",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.messmer_s_birthday_party",
+      "name": "Messmer's Birthday Party",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.black_knight_sword"
+    },
+    {
+      "id": "custom.nightlord.radahn_s_daycare",
+      "name": "Radahn's Daycare",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_snake_pit",
+      "name": "The Snake Pit",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_ultimate_gank_squad",
+      "name": "The Ultimate Gank Squad",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.furnace_of_nightmares",
+      "name": "Furnace of Nightmares",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_divine_beast_circus",
+      "name": "Silly Circus",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; actors pending integration/verification: ds1.sif"
+    },
+    {
+      "id": "custom.nightlord.the_dlc_final_exam",
+      "name": "The DLC Final Exam",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.the_lord_of_frenzied_flame",
+      "name": "The Lord of Frenzied Flame",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.tickle_my_toes",
+      "name": "Tickle My Toes",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.finger_your_butthole",
+      "name": "Finger Your Butthole",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.my_favorite_game",
+      "name": "My Favorite Game",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.granny",
+      "name": "Granny",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.granny_party",
+      "name": "Granny Party",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification"
+    },
+    {
+      "id": "custom.nightlord.thanksgiving_in_limveld",
+      "name": "Thanksgiving in Limveld",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Augur / Maris complete fight adapter, Balancers / Harmonia complete fight adapter, Darkdrift Knight / Fulghor complete fight adapter, Dreglord / Straghess complete fight adapter, Equilibrious Beast / Libra complete fight adapter, Fissure in the Fog / Caligo complete fight adapter, Gaping Jaw / Adel complete fight adapter, Night Aspect / Heolstor complete fight adapter, Sentient Pest / Gnoster complete fight adapter, Tricephalos / Gladius complete fight adapter"
+    },
+    {
+      "id": "custom.nightlord.don_t_eat_too_many_chocolates",
+      "name": "Don't eat too many chocolates!",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Heolstor complete fight adapter, Straghess complete fight adapter"
+    },
+    {
+      "id": "custom.nightlord.sex_party",
+      "name": "Sex Party!",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: Complete Balancers fight adapter; actors pending integration/verification: ds1.smough"
+    },
+    {
+      "id": "custom.nightlord.the_dragon_breeding_program",
+      "name": "The Dragon Breeding Program",
+      "difficulty": 10,
+      "pool": "custom_nightlord",
+      "status": "APPROVED",
+      "enabled": false,
+      "reason": "native custom Nightlord package not installed; final HUD/flow need gameplay verification; missing actor definitions: DS2 Ancient Dragon, DS2 Ancient Wyvern / Dragon Aerie dragon, DS2 Sinh, the Slumbering Dragon, DS3 Ancient Wyvern, DS3 Lothric Wyvern, Kalameet"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "comment": "Source-derived table (2026-11-16 roster import). Source battle532000 Activate (first set; thresholds 75/25/12/6 m): Act01 arrows 30/40/30/5, Act02 soul masses 35/35/40/35, Act03 3006 35/25/30/60; arrows split over 3000/3001.",
+  "walk": 200,
+  "run": 200,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 6,
+      "max": 40,
+      "combo_require_range": false,
+      "track_until": 1.8,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 6,
+      "max": 40,
+      "combo_require_range": false,
+      "track_until": 1.6,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 6.0,
+      "combo_require_range": false,
+      "effects": [
+        {
+          "kind": "teleport",
+          "at": 2.57,
+          "distance": 16,
+          "random": true
+        }
+      ]
+    },
+    "3003": {
+      "min": 0,
+      "max": 40,
+      "combo_require_range": false,
+      "track_until": 1.4,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 0.0,
+      "max": 6.0,
+      "combo_require_range": false
+    },
+    "3006": {
+      "min": 0,
+      "max": 40,
+      "combo_require_range": false,
+      "track_until": 2.3,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 25,
+      "weights": {
+        "3000": 15,
+        "3001": 15,
+        "3003": 35,
+        "3006": 35
+      }
+    },
+    {
+      "min_dist": 12,
+      "weights": {
+        "3000": 20,
+        "3001": 20,
+        "3003": 35,
+        "3006": 25
+      }
+    },
+    {
+      "min_dist": 6,
+      "weights": {
+        "3000": 15,
+        "3001": 15,
+        "3003": 40,
+        "3006": 30
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3003": 35,
+        "3006": 60,
+        "3004": 5
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 30,
+    "3001": 30,
+    "3002": 30,
+    "3003": 30,
+    "3004": 30,
+    "3006": 30
+  },
+  "reposition": {
+    "step_back": 701,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2004,
+    2005,
+    2006,
+    2007,
+    2040,
+    2080,
+    2081,
+    2082,
+    2083
+  ],
+  "death": 2200,
+  "hit_escape": {
+    "clip": 3002,
+    "chance": 100,
+    "cooldown": 2.0,
+    "within_m": 3.0,
+    "enter_m": 15.0
+  },
+  "hit_escape_source": "532000_battle Interupt: INTERUPT_Damaged with the player within 3 m, or INTERUPT_Inside_ObserveArea (Activate: AddObserveArea 0, TARGET_ENE_0, 360 deg, 15 m), each without an event override -> ClearSubGoal, (3004 weapon swap when 5400 is set,) AttackTunableSpin 3002. TAE 3002: opacity 1->0 at 1.5-2.37 s, lock-on off from 2.33 s, EzState request 600 at 2.57 s = the m15_01 map event's warp to another corridor point; here a random point 16 m from the player (outside the 15 m area). Cooldown 2 s is the project's guard against the area re-triggering on arrival.",
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

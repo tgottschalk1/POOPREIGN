@@ -1,0 +1,43 @@
+{
+ "comment": "DS1 Ornstein & Smough duo power-up (owner 2026-12-08): applied by the DLL to the survivor when its partner falls (boss.json duo.speffect). Rates from DSR NpcParam 236000->236001 / 527000->527100 and their attack rows (Super Smough's 10000-offset lightning attacks: same physical + 120 lightning; Super Ornstein behaviour 52710 median 255 vs 197.5).",
+ "rows": [
+  {
+   "param": "SpEffectParam",
+   "id": 99990800,
+   "copy_from": 5255,
+   "name": "[DS1] Super Smough (NpcParam 236001: HP 1950/1260, +120 lightning per strike)",
+   "set": {
+    "effectEndurance": -1.0,
+    "effectTargetSelf": 1,
+    "effectTargetAI": 1,
+    "effectTargetLive": 1,
+    "effectTargetGhost": 1,
+    "maxHpRate": 1.548,
+    "physicsAttackPowerRate": 1.6,
+    "magicAttackPowerRate": 1.6,
+    "fireAttackPowerRate": 1.6,
+    "thunderAttackPowerRate": 1.6,
+    "darkAttackPowerRate": 1.6
+   }
+  },
+  {
+   "param": "SpEffectParam",
+   "id": 99990801,
+   "copy_from": 5255,
+   "name": "[DS1] Super Ornstein (NpcParam 527100: HP 1420/782, attacks x1.29)",
+   "set": {
+    "effectEndurance": -1.0,
+    "effectTargetSelf": 1,
+    "effectTargetAI": 1,
+    "effectTargetLive": 1,
+    "effectTargetGhost": 1,
+    "maxHpRate": 1.816,
+    "physicsAttackPowerRate": 1.29,
+    "magicAttackPowerRate": 1.29,
+    "fireAttackPowerRate": 1.29,
+    "thunderAttackPowerRate": 1.29,
+    "darkAttackPowerRate": 1.29
+   }
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ds1.ornstein",
+  "display_name": "Ornstein",
+  "source_game": "Dark Souls Remastered",
+  "status": "partial",
+  "spawn": {
+    "model": "c5270",
+    "npc_param": 52700000,
+    "think_param": 52700000,
+    "chara_init_param": -1
+  },
+  "controller": {
+    "type": "ds1-table",
+    "config": "ai.json"
+  },
+  "health_bar_name": "Ornstein",
+  "test_arena": {
+    "spawn_distance_m": 16
+  },
+  "source": {
+    "chr": "c5270",
+    "npc_param": 527000,
+    "think_param": 527000,
+    "battle_goal": 527000,
+    "behavior_variation": 52700
+  },
+  "pipeline": {
+    "status": "PARTIAL"
+  },
+  "notes": "Freshbuild c5270-20261005-132016-082167 passed. PARTIAL individual sourceGriffith527000 melee: sourcebands12.3/10.8/6.2/2.5/0, lightningcasts3011/3016 excludedandremainingweightsrenormalized.3000 source5single10double45triple40quad;3008 source10single20double70triple;3017 source50single50double; charge3013->3014 retainedbutintermediateApproachTarget/nativechargegoal pending. Originalfriendobserve/Smoughavoidance/duotransformation/nativeinterrupts/postspacing/lightningbullets52700/52701 and VFX pending. Notruntimecertified.",
+  "import": {
+    "donor": "c4600",
+    "params": "params.json",
+    "graph_map": "graph_map.json",
+    "rig_map": "rig_map.json",
+    "animation_purposes": "anim_purposes.json",
+    "required_animations": "controller",
+    "projectile_events": "projectile_events.json"
+  },
+  "spawnable": true,
+  "duo": {
+    "partner": "ds1.smough",
+    "offset_m": [
+      5.0,
+      0.0
+    ],
+    "speffect": 99990801,
+    "label": "duo (Ornstein & Smough)"
+  }
+}

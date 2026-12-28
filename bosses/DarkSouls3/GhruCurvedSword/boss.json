@@ -1,0 +1,99 @@
+{
+  "id": "ds3.ghru_curved_sword",
+  "display_name": "Ghru (curved sword)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6340",
+    "npc_param": 66340010,
+    "think_param": 66340010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ghru (curved sword)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1210",
+    "npc_param": 121010,
+    "think_param": 121010,
+    "battle_goal": 121010,
+    "goal_name": "GOAL_BlueMan_DirectSword_121010_battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m33_00_00_00 placement(s) of NpcParam 121010 ('Ghru - Curved Sword - Farron Keep'), think 121010 -> goal 121010 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 437,
+    "source_hp": 234,
+    "area_scaling": {
+      "id": 7045,
+      "hp": 1.866,
+      "atkPhys": 1.569,
+      "atkMag": 1.569,
+      "atkFire": 1.569,
+      "atkThun": 1.569,
+      "atkDark": 1.569
+    },
+    "statuses": {
+      "1210200": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210210": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210220": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210230": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210240": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210250": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      },
+      "1210280": {
+        "ds3": 20006,
+        "native": 20006,
+        "poizonAttackPower": 70
+      }
+    },
+    "poise": 60,
+    "skipped_judges": [
+      {
+        "judge": 260,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {
+      "1003008": [
+        280
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 361 clips; AI from GOAL_BlueMan_DirectSword_121010_battle (6 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

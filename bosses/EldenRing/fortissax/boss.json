@@ -1,0 +1,37 @@
+{
+  "id": "er.fortissax",
+  "display_name": "Lichdragon Fortissax",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c4511",
+  "health_bar_name": "Lichdragon Fortissax",
+  "spawn": {
+    "model": "c8791",
+    "npc_param": 1145110066,
+    "think_param": 1145110000,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 21.0
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.fortissax",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 12030850,
+    "model": "c4511",
+    "npc_param": 45110066,
+    "think_param": 45110000
+  },
+  "native_ai": true,
+  "open_arena": true
+}

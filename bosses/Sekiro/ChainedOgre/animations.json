@@ -1,0 +1,1357 @@
+{
+  "animations": [
+    {
+      "id": 0,
+      "name": "original Sekiro animation a000_000000",
+      "duration": 4.333333492279053,
+      "loop": true,
+      "source": "a000_000000.hkx",
+      "request": 3032
+    },
+    {
+      "id": 401,
+      "name": "original Sekiro animation a000_000401",
+      "duration": 6.166666507720947,
+      "loop": false,
+      "source": "a000_000401.hkx",
+      "request": 3033
+    },
+    {
+      "id": 402,
+      "name": "original Sekiro animation a000_000402",
+      "duration": 2.5,
+      "loop": false,
+      "source": "a000_000402.hkx",
+      "request": 3034
+    },
+    {
+      "id": 700,
+      "name": "original Sekiro animation a000_000700",
+      "duration": 1.0,
+      "loop": false,
+      "source": "a000_000700.hkx",
+      "request": 3035
+    },
+    {
+      "id": 710,
+      "name": "original Sekiro animation a000_000710",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a000_000710.hkx",
+      "request": 3036
+    },
+    {
+      "id": 1040,
+      "name": "original Sekiro animation a000_001040",
+      "duration": 1.5,
+      "loop": false,
+      "source": "a000_001040.hkx",
+      "request": 3037
+    },
+    {
+      "id": 3000,
+      "name": "original Sekiro animation a000_003000",
+      "duration": 6.166666507720947,
+      "loop": false,
+      "source": "a000_003000.hkx",
+      "request": 3038
+    },
+    {
+      "id": 3001,
+      "name": "original Sekiro animation a000_003001",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a000_003001.hkx",
+      "request": 3039
+    },
+    {
+      "id": 3002,
+      "name": "original Sekiro animation a000_003002",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a000_003002.hkx",
+      "request": -1
+    },
+    {
+      "id": 3003,
+      "name": "original Sekiro animation a000_003003",
+      "duration": 3.799999952316284,
+      "loop": false,
+      "source": "a000_003003.hkx",
+      "request": -1
+    },
+    {
+      "id": 3004,
+      "name": "original Sekiro animation a000_003004",
+      "duration": 3.799999952316284,
+      "loop": false,
+      "source": "a000_003004.hkx",
+      "request": -1
+    },
+    {
+      "id": 3010,
+      "name": "original Sekiro animation a000_003010",
+      "duration": 3.3333332538604736,
+      "loop": false,
+      "source": "a000_003010.hkx",
+      "request": -1
+    },
+    {
+      "id": 3015,
+      "name": "original Sekiro animation a000_003015",
+      "duration": 4.166666507720947,
+      "loop": false,
+      "source": "a000_003015.hkx",
+      "request": -1
+    },
+    {
+      "id": 5000,
+      "name": "original Sekiro animation a000_005000",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_005000.hkx",
+      "request": -1
+    },
+    {
+      "id": 5400,
+      "name": "original Sekiro animation a000_005400",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_005400.hkx",
+      "request": -1
+    },
+    {
+      "id": 5401,
+      "name": "original Sekiro animation a000_005401",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_005401.hkx",
+      "request": -1
+    },
+    {
+      "id": 5402,
+      "name": "original Sekiro animation a000_005402",
+      "duration": 2.4000000953674316,
+      "loop": false,
+      "source": "a000_005402.hkx",
+      "request": -1
+    },
+    {
+      "id": 5403,
+      "name": "original Sekiro animation a000_005403",
+      "duration": 2.5,
+      "loop": false,
+      "source": "a000_005403.hkx",
+      "request": -1
+    },
+    {
+      "id": 7000,
+      "name": "original Sekiro animation a000_007000",
+      "duration": 0.3333333432674408,
+      "loop": false,
+      "source": "a000_007000.hkx",
+      "request": -1
+    },
+    {
+      "id": 7010,
+      "name": "original Sekiro animation a000_007010",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_007010.hkx",
+      "request": -1
+    },
+    {
+      "id": 7020,
+      "name": "original Sekiro animation a000_007020",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a000_007020.hkx",
+      "request": -1
+    },
+    {
+      "id": 7021,
+      "name": "original Sekiro animation a000_007021",
+      "duration": 3.5333333015441895,
+      "loop": false,
+      "source": "a000_007021.hkx",
+      "request": -1
+    },
+    {
+      "id": 8200,
+      "name": "original Sekiro animation a000_008200",
+      "duration": 4.766666889190674,
+      "loop": false,
+      "source": "a000_008200.hkx",
+      "request": -1
+    },
+    {
+      "id": 8300,
+      "name": "original Sekiro animation a000_008300",
+      "duration": 7.166666507720947,
+      "loop": false,
+      "source": "a000_008300.hkx",
+      "request": -1
+    },
+    {
+      "id": 8301,
+      "name": "original Sekiro animation a000_008301",
+      "duration": 7.166666507720947,
+      "loop": false,
+      "source": "a000_008301.hkx",
+      "request": -1
+    },
+    {
+      "id": 8310,
+      "name": "original Sekiro animation a000_008310",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a000_008310.hkx",
+      "request": -1
+    },
+    {
+      "id": 8900,
+      "name": "original Sekiro animation a000_008900",
+      "duration": 5.0,
+      "loop": false,
+      "source": "a000_008900.hkx",
+      "request": -1
+    },
+    {
+      "id": 9510,
+      "name": "original Sekiro animation a000_009510",
+      "duration": 0.8333333134651184,
+      "loop": false,
+      "source": "a000_009510.hkx",
+      "request": -1
+    },
+    {
+      "id": 9511,
+      "name": "original Sekiro animation a000_009511",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a000_009511.hkx",
+      "request": -1
+    },
+    {
+      "id": 9514,
+      "name": "original Sekiro animation a000_009514",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a000_009514.hkx",
+      "request": -1
+    },
+    {
+      "id": 9515,
+      "name": "original Sekiro animation a000_009515",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a000_009515.hkx",
+      "request": -1
+    },
+    {
+      "id": 9999,
+      "name": "original Sekiro animation a000_009999",
+      "duration": 0.03333333507180214,
+      "loop": false,
+      "source": "a000_009999.hkx",
+      "request": -1
+    },
+    {
+      "id": 10000,
+      "name": "original Sekiro animation a000_010000",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a000_010000.hkx",
+      "request": -1
+    },
+    {
+      "id": 10001,
+      "name": "original Sekiro animation a000_010001",
+      "duration": 0.03333333507180214,
+      "loop": false,
+      "source": "a000_010001.hkx",
+      "request": -1
+    },
+    {
+      "id": 12200,
+      "name": "original Sekiro animation a000_012200",
+      "duration": 4.833333492279053,
+      "loop": false,
+      "source": "a000_012200.hkx",
+      "request": -1
+    },
+    {
+      "id": 12300,
+      "name": "original Sekiro animation a000_012300",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_012300.hkx",
+      "request": -1
+    },
+    {
+      "id": 12310,
+      "name": "original Sekiro animation a000_012310",
+      "duration": 7.333333492279053,
+      "loop": false,
+      "source": "a000_012310.hkx",
+      "request": -1
+    },
+    {
+      "id": 20000,
+      "name": "original Sekiro animation a000_020000",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a000_020000.hkx",
+      "request": -1
+    },
+    {
+      "id": 20001,
+      "name": "original Sekiro animation a000_020001",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a000_020001.hkx",
+      "request": -1
+    },
+    {
+      "id": 20002,
+      "name": "original Sekiro animation a000_020002",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a000_020002.hkx",
+      "request": -1
+    },
+    {
+      "id": 20003,
+      "name": "original Sekiro animation a000_020003",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a000_020003.hkx",
+      "request": -1
+    },
+    {
+      "id": 20006,
+      "name": "original Sekiro animation a000_020006",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a000_020006.hkx",
+      "request": -1
+    },
+    {
+      "id": 20007,
+      "name": "original Sekiro animation a000_020007",
+      "duration": 6.833333492279053,
+      "loop": false,
+      "source": "a000_020007.hkx",
+      "request": -1
+    },
+    {
+      "id": 20100,
+      "name": "original Sekiro animation a000_020100",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a000_020100.hkx",
+      "request": -1
+    },
+    {
+      "id": 20105,
+      "name": "original Sekiro animation a000_020105",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a000_020105.hkx",
+      "request": -1
+    },
+    {
+      "id": 20110,
+      "name": "original Sekiro animation a000_020110",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a000_020110.hkx",
+      "request": -1
+    },
+    {
+      "id": 20130,
+      "name": "original Sekiro animation a000_020130",
+      "duration": 4.666666507720947,
+      "loop": false,
+      "source": "a000_020130.hkx",
+      "request": -1
+    },
+    {
+      "id": 40000,
+      "name": "original Sekiro animation a000_040000",
+      "duration": 7.333333492279053,
+      "loop": false,
+      "source": "a000_040000.hkx",
+      "request": -1
+    },
+    {
+      "id": 41500,
+      "name": "original Sekiro animation a000_041500",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_041500.hkx",
+      "request": -1
+    },
+    {
+      "id": 41501,
+      "name": "original Sekiro animation a000_041501",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_041501.hkx",
+      "request": -1
+    },
+    {
+      "id": 41502,
+      "name": "original Sekiro animation a000_041502",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_041502.hkx",
+      "request": -1
+    },
+    {
+      "id": 200000,
+      "name": "original Sekiro animation a000_200000",
+      "duration": 9.333333015441895,
+      "loop": false,
+      "source": "a000_200000.hkx",
+      "request": -1
+    },
+    {
+      "id": 201000,
+      "name": "original Sekiro animation a000_201000",
+      "duration": 1.6666666269302368,
+      "loop": false,
+      "source": "a000_201000.hkx",
+      "request": -1
+    },
+    {
+      "id": 201040,
+      "name": "original Sekiro animation a000_201040",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a000_201040.hkx",
+      "request": -1
+    },
+    {
+      "id": 205000,
+      "name": "original Sekiro animation a000_205000",
+      "duration": 6.133333206176758,
+      "loop": false,
+      "source": "a000_205000.hkx",
+      "request": -1
+    },
+    {
+      "id": 400000,
+      "name": "original Sekiro animation a000_400000",
+      "duration": 4.666666507720947,
+      "loop": false,
+      "source": "a000_400000.hkx",
+      "request": -1
+    },
+    {
+      "id": 400600,
+      "name": "original Sekiro animation a000_400600",
+      "duration": 8.0,
+      "loop": false,
+      "source": "a000_400600.hkx",
+      "request": -1
+    },
+    {
+      "id": 401020,
+      "name": "original Sekiro animation a000_401020",
+      "duration": 0.3333333432674408,
+      "loop": false,
+      "source": "a000_401020.hkx",
+      "request": -1
+    },
+    {
+      "id": 405000,
+      "name": "original Sekiro animation a000_405000",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_405000.hkx",
+      "request": -1
+    },
+    {
+      "id": 405001,
+      "name": "original Sekiro animation a000_405001",
+      "duration": 2.4666666984558105,
+      "loop": false,
+      "source": "a000_405001.hkx",
+      "request": -1
+    },
+    {
+      "id": 405002,
+      "name": "original Sekiro animation a000_405002",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_405002.hkx",
+      "request": -1
+    },
+    {
+      "id": 405003,
+      "name": "original Sekiro animation a000_405003",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a000_405003.hkx",
+      "request": -1
+    },
+    {
+      "id": 405010,
+      "name": "original Sekiro animation a000_405010",
+      "duration": 1.1333333253860474,
+      "loop": false,
+      "source": "a000_405010.hkx",
+      "request": -1
+    },
+    {
+      "id": 405400,
+      "name": "original Sekiro animation a000_405400",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_405400.hkx",
+      "request": -1
+    },
+    {
+      "id": 405401,
+      "name": "original Sekiro animation a000_405401",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a000_405401.hkx",
+      "request": -1
+    },
+    {
+      "id": 405402,
+      "name": "original Sekiro animation a000_405402",
+      "duration": 2.066666603088379,
+      "loop": false,
+      "source": "a000_405402.hkx",
+      "request": -1
+    },
+    {
+      "id": 405403,
+      "name": "original Sekiro animation a000_405403",
+      "duration": 2.066666603088379,
+      "loop": false,
+      "source": "a000_405403.hkx",
+      "request": -1
+    },
+    {
+      "id": 100000000,
+      "name": "original Sekiro animation a100_000000",
+      "duration": 4.333333492279053,
+      "loop": false,
+      "source": "a100_000000.hkx",
+      "request": 20000
+    },
+    {
+      "id": 100000401,
+      "name": "original Sekiro animation a100_000401",
+      "duration": 8.333333015441895,
+      "loop": false,
+      "source": "a100_000401.hkx",
+      "request": -1
+    },
+    {
+      "id": 100000402,
+      "name": "original Sekiro animation a100_000402",
+      "duration": 2.6666667461395264,
+      "loop": false,
+      "source": "a100_000402.hkx",
+      "request": -1
+    },
+    {
+      "id": 100000700,
+      "name": "original Sekiro animation a100_000700",
+      "duration": 1.0,
+      "loop": false,
+      "source": "a100_000700.hkx",
+      "request": -1
+    },
+    {
+      "id": 100000710,
+      "name": "original Sekiro animation a100_000710",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a100_000710.hkx",
+      "request": -1
+    },
+    {
+      "id": 100001040,
+      "name": "original Sekiro animation a100_001040",
+      "duration": 1.5,
+      "loop": false,
+      "source": "a100_001040.hkx",
+      "request": -1
+    },
+    {
+      "id": 100003000,
+      "name": "original Sekiro animation a100_003000",
+      "duration": 6.166666507720947,
+      "loop": false,
+      "source": "a100_003000.hkx",
+      "request": 3000
+    },
+    {
+      "id": 100003001,
+      "name": "original Sekiro animation a100_003001",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a100_003001.hkx",
+      "request": 3001
+    },
+    {
+      "id": 100003002,
+      "name": "original Sekiro animation a100_003002",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a100_003002.hkx",
+      "request": 3002
+    },
+    {
+      "id": 100003003,
+      "name": "original Sekiro animation a100_003003",
+      "duration": 3.799999952316284,
+      "loop": false,
+      "source": "a100_003003.hkx",
+      "request": 3003
+    },
+    {
+      "id": 100003004,
+      "name": "original Sekiro animation a100_003004",
+      "duration": 3.799999952316284,
+      "loop": false,
+      "source": "a100_003004.hkx",
+      "request": 3004
+    },
+    {
+      "id": 100003005,
+      "name": "original Sekiro animation a100_003005",
+      "duration": 2.8333332538604736,
+      "loop": false,
+      "source": "a100_003005.hkx",
+      "request": 20001
+    },
+    {
+      "id": 100003006,
+      "name": "original Sekiro animation a100_003006",
+      "duration": 4.166666507720947,
+      "loop": false,
+      "source": "a100_003006.hkx",
+      "request": 20002
+    },
+    {
+      "id": 100003007,
+      "name": "original Sekiro animation a100_003007",
+      "duration": 5.833333492279053,
+      "loop": false,
+      "source": "a100_003007.hkx",
+      "request": 20003
+    },
+    {
+      "id": 100003008,
+      "name": "original Sekiro animation a100_003008",
+      "duration": 4.666666507720947,
+      "loop": false,
+      "source": "a100_003008.hkx",
+      "request": 20010
+    },
+    {
+      "id": 100003011,
+      "name": "original Sekiro animation a100_003011",
+      "duration": 3.8333332538604736,
+      "loop": false,
+      "source": "a100_003011.hkx",
+      "request": 20020
+    },
+    {
+      "id": 100003013,
+      "name": "original Sekiro animation a100_003013",
+      "duration": 4.333333492279053,
+      "loop": false,
+      "source": "a100_003013.hkx",
+      "request": 20021
+    },
+    {
+      "id": 100003014,
+      "name": "original Sekiro animation a100_003014",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a100_003014.hkx",
+      "request": 20022
+    },
+    {
+      "id": 100003015,
+      "name": "original Sekiro animation a100_003015",
+      "duration": 4.166666507720947,
+      "loop": false,
+      "source": "a100_003015.hkx",
+      "request": 20025
+    },
+    {
+      "id": 100003016,
+      "name": "original Sekiro animation a100_003016",
+      "duration": 3.633333444595337,
+      "loop": false,
+      "source": "a100_003016.hkx",
+      "request": 20026
+    },
+    {
+      "id": 100003017,
+      "name": "original Sekiro animation a100_003017",
+      "duration": 3.8333332538604736,
+      "loop": false,
+      "source": "a100_003017.hkx",
+      "request": 3005
+    },
+    {
+      "id": 100004100,
+      "name": "original Sekiro animation a100_004100",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004100.hkx",
+      "request": -1
+    },
+    {
+      "id": 100004101,
+      "name": "original Sekiro animation a100_004101",
+      "duration": 3.0,
+      "loop": false,
+      "source": "a100_004101.hkx",
+      "request": -1
+    },
+    {
+      "id": 100004110,
+      "name": "original Sekiro animation a100_004110",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004110.hkx",
+      "request": -1
+    },
+    {
+      "id": 100004111,
+      "name": "original Sekiro animation a100_004111",
+      "duration": 2.6666667461395264,
+      "loop": false,
+      "source": "a100_004111.hkx",
+      "request": -1
+    },
+    {
+      "id": 100005000,
+      "name": "original Sekiro animation a100_005000",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_005000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100005400,
+      "name": "original Sekiro animation a100_005400",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_005400.hkx",
+      "request": 3006
+    },
+    {
+      "id": 100005401,
+      "name": "original Sekiro animation a100_005401",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_005401.hkx",
+      "request": 3007
+    },
+    {
+      "id": 100005402,
+      "name": "original Sekiro animation a100_005402",
+      "duration": 2.4000000953674316,
+      "loop": false,
+      "source": "a100_005402.hkx",
+      "request": 3009
+    },
+    {
+      "id": 100005403,
+      "name": "original Sekiro animation a100_005403",
+      "duration": 2.5,
+      "loop": false,
+      "source": "a100_005403.hkx",
+      "request": 3010
+    },
+    {
+      "id": 100007000,
+      "name": "original Sekiro animation a100_007000",
+      "duration": 0.3333333432674408,
+      "loop": false,
+      "source": "a100_007000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100007010,
+      "name": "original Sekiro animation a100_007010",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a100_007010.hkx",
+      "request": -1
+    },
+    {
+      "id": 100007020,
+      "name": "original Sekiro animation a100_007020",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a100_007020.hkx",
+      "request": -1
+    },
+    {
+      "id": 100007021,
+      "name": "original Sekiro animation a100_007021",
+      "duration": 3.5333333015441895,
+      "loop": false,
+      "source": "a100_007021.hkx",
+      "request": -1
+    },
+    {
+      "id": 100008200,
+      "name": "original Sekiro animation a100_008200",
+      "duration": 4.766666889190674,
+      "loop": false,
+      "source": "a100_008200.hkx",
+      "request": 3016
+    },
+    {
+      "id": 100008210,
+      "name": "original Sekiro animation a100_008210",
+      "duration": 0.3333333432674408,
+      "loop": false,
+      "source": "a100_008210.hkx",
+      "request": -1
+    },
+    {
+      "id": 100008220,
+      "name": "original Sekiro animation a100_008220",
+      "duration": 1.0,
+      "loop": false,
+      "source": "a100_008220.hkx",
+      "request": -1
+    },
+    {
+      "id": 100008230,
+      "name": "original Sekiro animation a100_008230",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a100_008230.hkx",
+      "request": -1
+    },
+    {
+      "id": 100008300,
+      "name": "original Sekiro animation a100_008300",
+      "duration": 7.166666507720947,
+      "loop": false,
+      "source": "a100_008300.hkx",
+      "request": 3018
+    },
+    {
+      "id": 100008301,
+      "name": "original Sekiro animation a100_008301",
+      "duration": 7.166666507720947,
+      "loop": false,
+      "source": "a100_008301.hkx",
+      "request": 3020
+    },
+    {
+      "id": 100008900,
+      "name": "original Sekiro animation a100_008900",
+      "duration": 5.5,
+      "loop": false,
+      "source": "a100_008900.hkx",
+      "request": 3021
+    },
+    {
+      "id": 100009510,
+      "name": "original Sekiro animation a100_009510",
+      "duration": 0.8333333134651184,
+      "loop": false,
+      "source": "a100_009510.hkx",
+      "request": -1
+    },
+    {
+      "id": 100009511,
+      "name": "original Sekiro animation a100_009511",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a100_009511.hkx",
+      "request": -1
+    },
+    {
+      "id": 100009512,
+      "name": "original Sekiro animation a100_009512",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a100_009512.hkx",
+      "request": -1
+    },
+    {
+      "id": 100009513,
+      "name": "original Sekiro animation a100_009513",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a100_009513.hkx",
+      "request": -1
+    },
+    {
+      "id": 100009514,
+      "name": "original Sekiro animation a100_009514",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a100_009514.hkx",
+      "request": -1
+    },
+    {
+      "id": 100009515,
+      "name": "original Sekiro animation a100_009515",
+      "duration": 0.6666666865348816,
+      "loop": false,
+      "source": "a100_009515.hkx",
+      "request": -1
+    },
+    {
+      "id": 100010000,
+      "name": "original Sekiro animation a100_010000",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a100_010000.hkx",
+      "request": 3022
+    },
+    {
+      "id": 100010001,
+      "name": "original Sekiro animation a100_010001",
+      "duration": 0.03333333507180214,
+      "loop": false,
+      "source": "a100_010001.hkx",
+      "request": 3023
+    },
+    {
+      "id": 100012000,
+      "name": "original Sekiro animation a100_012000",
+      "duration": 7.666666507720947,
+      "loop": false,
+      "source": "a100_012000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012001,
+      "name": "original Sekiro animation a100_012001",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a100_012001.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012200,
+      "name": "original Sekiro animation a100_012200",
+      "duration": 4.833333492279053,
+      "loop": false,
+      "source": "a100_012200.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012201,
+      "name": "original Sekiro animation a100_012201",
+      "duration": 2.6666667461395264,
+      "loop": false,
+      "source": "a100_012201.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012210,
+      "name": "original Sekiro animation a100_012210",
+      "duration": 3.6666667461395264,
+      "loop": false,
+      "source": "a100_012210.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012220,
+      "name": "original Sekiro animation a100_012220",
+      "duration": 6.5,
+      "loop": false,
+      "source": "a100_012220.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012230,
+      "name": "original Sekiro animation a100_012230",
+      "duration": 3.0,
+      "loop": false,
+      "source": "a100_012230.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012300,
+      "name": "original Sekiro animation a100_012300",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a100_012300.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012310,
+      "name": "original Sekiro animation a100_012310",
+      "duration": 7.333333492279053,
+      "loop": false,
+      "source": "a100_012310.hkx",
+      "request": -1
+    },
+    {
+      "id": 100012311,
+      "name": "original Sekiro animation a100_012311",
+      "duration": 3.8333332538604736,
+      "loop": false,
+      "source": "a100_012311.hkx",
+      "request": -1
+    },
+    {
+      "id": 100013400,
+      "name": "original Sekiro animation a100_013400",
+      "duration": 3.1666667461395264,
+      "loop": false,
+      "source": "a100_013400.hkx",
+      "request": -1
+    },
+    {
+      "id": 100013900,
+      "name": "original Sekiro animation a100_013900",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a100_013900.hkx",
+      "request": -1
+    },
+    {
+      "id": 100014300,
+      "name": "original Sekiro animation a100_014300",
+      "duration": 3.0,
+      "loop": false,
+      "source": "a100_014300.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020000,
+      "name": "original Sekiro animation a100_020000",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a100_020000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020001,
+      "name": "original Sekiro animation a100_020001",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a100_020001.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020002,
+      "name": "original Sekiro animation a100_020002",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a100_020002.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020003,
+      "name": "original Sekiro animation a100_020003",
+      "duration": 3.2666666507720947,
+      "loop": false,
+      "source": "a100_020003.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020030,
+      "name": "original Sekiro animation a100_020030",
+      "duration": 3.6666667461395264,
+      "loop": false,
+      "source": "a100_020030.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020031,
+      "name": "original Sekiro animation a100_020031",
+      "duration": 3.6666667461395264,
+      "loop": false,
+      "source": "a100_020031.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020100,
+      "name": "original Sekiro animation a100_020100",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a100_020100.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020105,
+      "name": "original Sekiro animation a100_020105",
+      "duration": 3.3333332538604736,
+      "loop": false,
+      "source": "a100_020105.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020110,
+      "name": "original Sekiro animation a100_020110",
+      "duration": 3.5,
+      "loop": false,
+      "source": "a100_020110.hkx",
+      "request": -1
+    },
+    {
+      "id": 100020130,
+      "name": "original Sekiro animation a100_020130",
+      "duration": 4.666666507720947,
+      "loop": false,
+      "source": "a100_020130.hkx",
+      "request": -1
+    },
+    {
+      "id": 100021000,
+      "name": "original Sekiro animation a100_021000",
+      "duration": 10.0,
+      "loop": false,
+      "source": "a100_021000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100021001,
+      "name": "original Sekiro animation a100_021001",
+      "duration": 0.03333333507180214,
+      "loop": false,
+      "source": "a100_021001.hkx",
+      "request": -1
+    },
+    {
+      "id": 100200000,
+      "name": "original Sekiro animation a100_200000",
+      "duration": 9.333333015441895,
+      "loop": false,
+      "source": "a100_200000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100201000,
+      "name": "original Sekiro animation a100_201000",
+      "duration": 1.6666666269302368,
+      "loop": false,
+      "source": "a100_201000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100201040,
+      "name": "original Sekiro animation a100_201040",
+      "duration": 1.3333333730697632,
+      "loop": false,
+      "source": "a100_201040.hkx",
+      "request": -1
+    },
+    {
+      "id": 100205000,
+      "name": "original Sekiro animation a100_205000",
+      "duration": 6.133333206176758,
+      "loop": false,
+      "source": "a100_205000.hkx",
+      "request": 3024
+    },
+    {
+      "id": 100400000,
+      "name": "original Sekiro animation a100_400000",
+      "duration": 4.666666507720947,
+      "loop": false,
+      "source": "a100_400000.hkx",
+      "request": -1
+    },
+    {
+      "id": 100400600,
+      "name": "original Sekiro animation a100_400600",
+      "duration": 8.0,
+      "loop": false,
+      "source": "a100_400600.hkx",
+      "request": -1
+    },
+    {
+      "id": 100401020,
+      "name": "original Sekiro animation a100_401020",
+      "duration": 0.3333333432674408,
+      "loop": false,
+      "source": "a100_401020.hkx",
+      "request": -1
+    },
+    {
+      "id": 100405000,
+      "name": "original Sekiro animation a100_405000",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_405000.hkx",
+      "request": 3026
+    },
+    {
+      "id": 100405001,
+      "name": "original Sekiro animation a100_405001",
+      "duration": 2.4666666984558105,
+      "loop": false,
+      "source": "a100_405001.hkx",
+      "request": 3027
+    },
+    {
+      "id": 100405002,
+      "name": "original Sekiro animation a100_405002",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_405002.hkx",
+      "request": 3030
+    },
+    {
+      "id": 100405003,
+      "name": "original Sekiro animation a100_405003",
+      "duration": 2.3333332538604736,
+      "loop": false,
+      "source": "a100_405003.hkx",
+      "request": 3031
+    },
+    {
+      "id": 100405010,
+      "name": "original Sekiro animation a100_405010",
+      "duration": 1.1333333253860474,
+      "loop": false,
+      "source": "a100_405010.hkx",
+      "request": -1
+    },
+    {
+      "id": 100405400,
+      "name": "original Sekiro animation a100_405400",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a100_405400.hkx",
+      "request": -1
+    },
+    {
+      "id": 100405401,
+      "name": "original Sekiro animation a100_405401",
+      "duration": 2.0,
+      "loop": false,
+      "source": "a100_405401.hkx",
+      "request": -1
+    },
+    {
+      "id": 100405402,
+      "name": "original Sekiro animation a100_405402",
+      "duration": 2.066666603088379,
+      "loop": false,
+      "source": "a100_405402.hkx",
+      "request": -1
+    },
+    {
+      "id": 100405403,
+      "name": "original Sekiro animation a100_405403",
+      "duration": 2.066666603088379,
+      "loop": false,
+      "source": "a100_405403.hkx",
+      "request": -1
+    },
+    {
+      "id": 4100,
+      "name": "original Sekiro animation a100_004100",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004100.hkx",
+      "request": -1,
+      "label": "Native paired state 4100 (original group100)"
+    },
+    {
+      "id": 4101,
+      "name": "original Sekiro animation a100_004101",
+      "duration": 3.0,
+      "loop": false,
+      "source": "a100_004101.hkx",
+      "request": -1,
+      "label": "Native paired state 4101 (original group100)"
+    },
+    {
+      "id": 4102,
+      "name": "original Sekiro animation a100_004101",
+      "duration": 3.0,
+      "loop": false,
+      "source": "a100_004101.hkx",
+      "request": -1,
+      "label": "Native paired state 4102 (original group100)"
+    },
+    {
+      "id": 4103,
+      "name": "original Sekiro animation a100_004100",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004100.hkx",
+      "request": -1,
+      "label": "Native paired state 4103 (original group100)"
+    },
+    {
+      "id": 4110,
+      "name": "original Sekiro animation a100_004110",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004110.hkx",
+      "request": -1,
+      "label": "Native paired state 4110 (original group100)"
+    },
+    {
+      "id": 4111,
+      "name": "original Sekiro animation a100_004111",
+      "duration": 2.6666667461395264,
+      "loop": false,
+      "source": "a100_004111.hkx",
+      "request": -1,
+      "label": "Native paired state 4111 (original group100)"
+    },
+    {
+      "id": 4112,
+      "name": "original Sekiro animation a100_004111",
+      "duration": 2.6666667461395264,
+      "loop": false,
+      "source": "a100_004111.hkx",
+      "request": -1,
+      "label": "Native paired state 4112 (original group100)"
+    },
+    {
+      "id": 4113,
+      "name": "original Sekiro animation a100_004110",
+      "duration": 7.5,
+      "loop": false,
+      "source": "a100_004110.hkx",
+      "request": -1,
+      "label": "Native paired state 4113 (original group100)"
+    },
+    {
+      "id": 8700,
+      "name": "original Sekiro animation a100_008300",
+      "duration": 7.166666507720947,
+      "loop": false,
+      "source": "a100_008300.hkx",
+      "request": -1,
+      "label": "Native posture break (original source8300)"
+    },
+    {
+      "id": 11050,
+      "name": "native backstab receiver using original Ogre deathblow",
+      "duration": 6.0,
+      "loop": false,
+      "source": "a100_012000.hkx",
+      "request": -1
+    },
+    {
+      "id": 11051,
+      "name": "native backstab receiver using original Ogre deathblow",
+      "duration": 4.0,
+      "loop": false,
+      "source": "a100_012001.hkx",
+      "request": -1
+    }
+  ]
+}

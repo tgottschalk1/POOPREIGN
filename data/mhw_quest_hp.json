@@ -1,0 +1,215 @@
+{
+ "comment": "Each imported MHW monster's real in-quest HP (solo) from mhw.poedb.tw quest pages (data mined from the game's quest",
+ "source": "https://mhw.poedb.tw quest pages (solo Health)",
+ "monsters": {
+  "anjanath": {
+   "quest_hp": 3528,
+   "part_hp_mult": 1.0,
+   "base_hp": 2990,
+   "quest": "★4 The Encroaching Anjanath (00306)",
+   "monsters_in_quest": {
+    "Anjanath": 3528,
+    "Great Jagras": 1408,
+    "Rathalos": 4908
+   }
+  },
+  "barioth": {
+   "quest_hp": 19200,
+   "part_hp_mult": 4.6,
+   "base_hp": 3000,
+   "quest": "M★3 Blizzard Blitz (01301)",
+   "monsters_in_quest": {
+    "Barioth": 19200,
+    "Banbaro": 16240,
+    "Viper Tobi-Kadachi": 17690,
+    "Fulgur Anjanath": 19136
+   }
+  },
+  "bazelgeuse": {
+   "quest_hp": 9191,
+   "part_hp_mult": 1.6,
+   "base_hp": 4550,
+   "quest": "★7 Bazelgeuse in the Field of Fire (00794)",
+   "monsters_in_quest": {
+    "Bazelgeuse": 9191,
+    "Dodogama": 5700,
+    "Uragaan": 8686,
+    "Azure Rathalos": 6565,
+    "Deviljho": 8888
+   }
+  },
+  "behemoth": {
+   "quest_hp": 35000,
+   "part_hp_mult": 1.0,
+   "base_hp": 35000,
+   "quest": "★9 He Taketh It with His Eyes (50906)",
+   "monsters_in_quest": {
+    "Behemoth": 35000
+   }
+  },
+  "deviljho": {
+   "quest_hp": 8888,
+   "part_hp_mult": 1.6,
+   "base_hp": 4400,
+   "quest": "★7 The Food Chain Dominator (50701)",
+   "monsters_in_quest": {
+    "Deviljho": 8888,
+    "Great Jagras": 3850,
+    "Tobi-Kadachi": 5510
+   }
+  },
+  "diablos": {
+   "quest_hp": 4908,
+   "part_hp_mult": 1.0,
+   "base_hp": 3250,
+   "quest": "★5 Horned Tyrant Below the Sands (00503)",
+   "monsters_in_quest": {
+    "Diablos": 4908,
+    "Rathian": 3540,
+    "Barroth": 2156
+   }
+  },
+  "dodogama": {
+   "quest_hp": 5700,
+   "part_hp_mult": 1.45,
+   "base_hp": 3000,
+   "quest": "★6 Dodogama Drama (00693)",
+   "monsters_in_quest": {
+    "Dodogama": 5700,
+    "Uragaan": 8686,
+    "Lavasioth": 8080,
+    "Bazelgeuse": 9191,
+    "Deviljho": 8888
+   }
+  },
+  "fatalis": {
+   "quest_hp": 66000,
+   "part_hp_mult": 10.0,
+   "base_hp": 5500,
+   "quest": "M★6 The Black Dragon (51612)",
+   "monsters_in_quest": {
+    "Fatalis": 66000
+   }
+  },
+  "great_jagras": {
+   "quest_hp": 1408,
+   "part_hp_mult": 0.9,
+   "base_hp": 2200,
+   "quest": "★2 The Great Jagras Hunt (00103)",
+   "monsters_in_quest": {
+    "Great Jagras": 1408
+   }
+  },
+  "jyuratodus": {
+   "quest_hp": 2464,
+   "part_hp_mult": 1.0,
+   "base_hp": 2800,
+   "quest": "★3 Sinister Shadows in the Swamp (00302)",
+   "monsters_in_quest": {
+    "Jyuratodus": 2464,
+    "Rathian": 3540,
+    "Barroth": 2156
+   }
+  },
+  "leshen": {
+   "quest_hp": 900,
+   "part_hp_mult": 0.7,
+   "base_hp": 9000,
+   "quest": "★9 Contract: Trouble in the Ancient Forest (50910)",
+   "monsters_in_quest": {
+    "Leshen": 900,
+    "Pukei-Pukei": 4900
+   }
+  },
+  "nergigante": {
+   "quest_hp": 7110,
+   "part_hp_mult": 2.0,
+   "base_hp": 3520,
+   "quest": "★8 A Wound and a Thirst (00701)",
+   "monsters_in_quest": {
+    "Nergigante": 7110
+   }
+  },
+  "paolumu": {
+   "quest_hp": 3481,
+   "part_hp_mult": 1.0,
+   "base_hp": 2950,
+   "quest": "★4 Ballooning Problems (00405)",
+   "monsters_in_quest": {
+    "Paolumu": 3481,
+    "Tzitzi-Ya-Ku": 3127,
+    "Legiana": 4530
+   }
+  },
+  "radobaan": {
+   "quest_hp": 3540,
+   "part_hp_mult": 1.0,
+   "base_hp": 3000,
+   "quest": "★4 Radobaan Roadblock (00407)",
+   "monsters_in_quest": {
+    "Radobaan": 3540,
+    "Great Girros": 2832
+   }
+  },
+  "rajang": {
+   "quest_hp": 18900,
+   "part_hp_mult": 5.0,
+   "base_hp": 2700,
+   "quest": "M★6 Reveal Thyself, Destroyer (51601)",
+   "monsters_in_quest": {
+    "Rajang": 18900,
+    "Savage Deviljho": 23040,
+    "Azure Rathalos": 20800
+   }
+  },
+  "rathalos": {
+   "quest_hp": 4908,
+   "part_hp_mult": 1.0,
+   "base_hp": 3250,
+   "quest": "★5 A Fiery Throne Atop the Forest (00502)",
+   "monsters_in_quest": {
+    "Rathalos": 4908,
+    "Anjanath": 3528,
+    "Tobi-Kadachi": 2552
+   }
+  },
+  "teostra": {
+   "quest_hp": 8686,
+   "part_hp_mult": 2.0,
+   "base_hp": 4300,
+   "quest": "★8 Teostra the Infernal (00802)",
+   "monsters_in_quest": {
+    "Teostra": 8686
+   }
+  },
+  "tobi_kadachi": {
+   "quest_hp": 2552,
+   "part_hp_mult": 1.0,
+   "base_hp": 2900,
+   "quest": "★3 Flying Sparks: Tobi-Kadachi (00305)",
+   "monsters_in_quest": {
+    "Tobi-Kadachi": 2552,
+    "Great Jagras": 1408,
+    "Anjanath": 3528
+   }
+  },
+  "vaal_hazak": {
+   "quest_hp": 9494,
+   "part_hp_mult": 2.0,
+   "base_hp": 4700,
+   "quest": "★8 Hellish Fiend Vaal Hazak (00803)",
+   "monsters_in_quest": {
+    "Vaal Hazak": 9494
+   }
+  },
+  "xeno_jiiva": {
+   "quest_hp": 15150,
+   "part_hp_mult": 2.0,
+   "base_hp": 7500,
+   "quest": "★9 Land of Convergence (00804)",
+   "monsters_in_quest": {
+    "Xeno'jiiva": 15150
+   }
+  }
+ }
+}

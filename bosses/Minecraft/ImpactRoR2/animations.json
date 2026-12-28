@@ -1,0 +1,438 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Minecraft Idle",
+   "duration": 14.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3002,
+   "name": "Minecraft Walk",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3003,
+   "name": "Minecraft Chase",
+   "duration": 1.0,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3006,
+   "name": "Minecraft Death",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3007,
+   "name": "Minecraft Hurt",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3100,
+   "name": "Minecraft StrikeRor2D59P2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3101,
+   "name": "Minecraft StrikeRor2D30F2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3102,
+   "name": "Minecraft StrikeRor2D19F2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3103,
+   "name": "Minecraft StrikeRor2D74F2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3104,
+   "name": "Minecraft StrikeRor2D149P2K25",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3105,
+   "name": "Minecraft StrikeRor2D118M2K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3106,
+   "name": "Minecraft StrikeRor2D13M2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3107,
+   "name": "Minecraft StrikeRor2D109M2K55",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3108,
+   "name": "Minecraft StrikeRor2D37P2K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3109,
+   "name": "Minecraft StrikeRor2D25P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3110,
+   "name": "Minecraft StrikeRor2D59F2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3111,
+   "name": "Minecraft StrikeRor2D59P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3112,
+   "name": "Minecraft StrikeRor2D187P3K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3113,
+   "name": "Minecraft StrikeRor2D59M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3114,
+   "name": "Minecraft StrikeRor2D80P2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3115,
+   "name": "Minecraft StrikeRor2D74P2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3116,
+   "name": "Minecraft StrikeRor2D149P3K40",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3117,
+   "name": "Minecraft StrikeRor2D74M2K25",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3118,
+   "name": "Minecraft StrikeRor2D12M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3119,
+   "name": "Minecraft StrikeRor2D14P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3120,
+   "name": "Minecraft StrikeRor2D94P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3121,
+   "name": "Minecraft StrikeRor2D47P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3122,
+   "name": "Minecraft StrikeRor2D19F2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3123,
+   "name": "Minecraft StrikeRor2D64P2K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3124,
+   "name": "Minecraft StrikeRor2D187P3K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3125,
+   "name": "Minecraft StrikeRor2D149M3K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3126,
+   "name": "Minecraft StrikeRor2D74P2K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3127,
+   "name": "Minecraft StrikeRor2D297P3K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3128,
+   "name": "Minecraft StrikeRor2D74M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3129,
+   "name": "Minecraft StrikeRor2D118M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3130,
+   "name": "Minecraft StrikeRor2D23M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3131,
+   "name": "Minecraft StrikeRor2D187M3K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3132,
+   "name": "Minecraft StrikeRor2D94L2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3133,
+   "name": "Minecraft StrikeRor2D23L2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3134,
+   "name": "Minecraft StrikeRor2D74F2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3135,
+   "name": "Minecraft StrikeRor2D23F2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3136,
+   "name": "Minecraft StrikeRor2D37M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3137,
+   "name": "Minecraft StrikeRor2D11M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3138,
+   "name": "Minecraft StrikeRor2D55M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 3139,
+   "name": "Minecraft StrikeRor2D19M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 3140,
+   "name": "Minecraft StrikeRor2D109M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 3141,
+   "name": "Minecraft StrikeRor2D10M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 3142,
+   "name": "Minecraft StrikeRor2D69M2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 3143,
+   "name": "Minecraft StrikeRor2D87P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 3144,
+   "name": "Minecraft StrikeRor2D128P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 3145,
+   "name": "Minecraft StrikeRor2D174M3K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 3146,
+   "name": "Minecraft StrikeRor2D87M2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 3147,
+   "name": "Minecraft StrikeRor2D43M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 3148,
+   "name": "Minecraft StrikeRor2D43P2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 3149,
+   "name": "Minecraft StrikeRor2D87M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 3150,
+   "name": "Minecraft StrikeRor2D128L2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 3151,
+   "name": "Minecraft StrikeRor2D236P3K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 3152,
+   "name": "Minecraft StrikeRor2D149P3K60",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 3153,
+   "name": "Minecraft StrikeRor2D149M2K10",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 3154,
+   "name": "Minecraft StrikeRor2D128P2K15",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 3155,
+   "name": "Minecraft StrikeRor2D37P2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 3156,
+   "name": "Minecraft StrikeRor2D32F2K5",
+   "duration": 14.0,
+   "loop": false,
+   "request": 3200
+  }
+ ]
+}

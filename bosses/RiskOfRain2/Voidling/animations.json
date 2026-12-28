@@ -1,0 +1,683 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 VoidRaidCrab|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 VoidRaidCrab|TurnLeft22",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 VoidRaidCrab|TurnRight22",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3201
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 VoidRaidCrab|Spawn",
+   "duration": 5.5,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 VoidRaidCrab|SpinBeamPrep",
+   "duration": 0.43333333333333335,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireSpinBeamLoop",
+   "duration": 0.9333333333333333,
+   "loop": false,
+   "request": 3202
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 VoidRaidCrab|ExitSpinBeam",
+   "duration": 0.5333333333333333,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 VoidRaidCrab|SpinBeamReady",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 VoidRaidCrab|SuckEnter",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 VoidRaidCrab|SuckLoop",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 3203
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 VoidRaidCrab|SuckExit",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 VoidRaidCrab|ChargeWipe",
+   "duration": 5.0,
+   "loop": false,
+   "request": 3204
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 VoidRaidCrab|WipeFire",
+   "duration": 5.0,
+   "loop": false,
+   "request": 3500
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 VoidRaidCrab|TrueDeath",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flee2",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3501
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast2",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3502
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3503
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup",
+   "duration": 0.6,
+   "loop": false,
+   "request": 3504
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 20000
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 VoidRaidCrab|Yaw",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20001
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 VoidRaidCrab|Pitch",
+   "duration": 0.3333333333333333,
+   "loop": false,
+   "request": 20003
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch3",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20004
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch2",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 3000
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch1",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 VoidRaidCrab|Blink1",
+   "duration": 0.3,
+   "loop": false,
+   "request": 3001
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 VoidRaidCrab|Idle, AdditiveLoop1",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3002
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3003
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup",
+   "duration": 0.6,
+   "loop": false,
+   "request": 3004
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 VoidRaidCrab|Yaw",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 3005
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast2 + idle",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3006
+  },
+  {
+   "id": 3031,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 + idle",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3007
+  },
+  {
+   "id": 3032,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup + idle",
+   "duration": 0.6,
+   "loop": false,
+   "request": 3008
+  },
+  {
+   "id": 3033,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig + idle",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3009
+  },
+  {
+   "id": 3034,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch3 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 3010
+  },
+  {
+   "id": 3035,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch2 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 3011
+  },
+  {
+   "id": 3036,
+   "name": "Risk of Rain 2 VoidRaidCrab|Flinch1 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3037,
+   "name": "Risk of Rain 2 StriderWalk",
+   "duration": 1.2,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3038,
+   "name": "Risk of Rain 2 VoidRaidCrab|SpinBeamReady (attack copy)",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3039,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy)",
+   "duration": 0.6,
+   "loop": false,
+   "request": 3012
+  },
+  {
+   "id": 3040,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy)",
+   "duration": 0.6333333333333333,
+   "loop": false,
+   "request": 3013
+  },
+  {
+   "id": 3041,
+   "name": "Risk of Rain 2 VoidRaidCrab|Idle, Single (attack copy)",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3042,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireSpinBeamLoop (loop for 8s)",
+   "duration": 8.0,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3043,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (x1.67 ChargeMultiBeam)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 3014
+  },
+  {
+   "id": 3044,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup over idle",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3045,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (moving forward)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3046,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (moving back)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3047,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (moving left)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3048,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (moving right)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3049,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (x0.63 FireMultiBeamSmall)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 3015
+  },
+  {
+   "id": 3050,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 over idle",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3051,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving forward)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3052,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving back)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3053,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving left)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3054,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving right)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3055,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (x0.63 FireMultiBeamSmall)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 3016
+  },
+  {
+   "id": 3056,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 over idle",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3057,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving forward)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3058,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving back)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3059,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving left)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3060,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving right)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3061,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (x0.63 FireMultiBeamSmall)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 3017
+  },
+  {
+   "id": 3062,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 over idle",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3063,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving forward)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20035
+  },
+  {
+   "id": 3064,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving back)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 3065,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving left)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 3066,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving right)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 3067,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (x0.63 FireMultiBeamSmall)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 3018
+  },
+  {
+   "id": 3068,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 over idle",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20039
+  },
+  {
+   "id": 3069,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving forward)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20040
+  },
+  {
+   "id": 3070,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving back)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20041
+  },
+  {
+   "id": 3071,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving left)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20042
+  },
+  {
+   "id": 3072,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (moving right)",
+   "duration": 0.4,
+   "loop": false,
+   "request": 20043
+  },
+  {
+   "id": 3073,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig (x4.74 FireMultiBeamFinale)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 3019
+  },
+  {
+   "id": 3074,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig over idle",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20044
+  },
+  {
+   "id": 3075,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig (moving forward)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20045
+  },
+  {
+   "id": 3076,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig (moving back)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20046
+  },
+  {
+   "id": 3077,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig (moving left)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20047
+  },
+  {
+   "id": 3078,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlastBig (moving right)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20048
+  },
+  {
+   "id": 3079,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) (x3.33 ChargeMissiles)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 3020
+  },
+  {
+   "id": 3080,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20049
+  },
+  {
+   "id": 3081,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) (moving forward)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20050
+  },
+  {
+   "id": 3082,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) (moving back)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20051
+  },
+  {
+   "id": 3083,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) (moving left)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 3084,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeblastWindup (attack copy) (moving right)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 3085,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) (x7.89 FireMissiles)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 3021
+  },
+  {
+   "id": 3086,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) over idle",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 3087,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) (moving forward)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20055
+  },
+  {
+   "id": 3088,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) (moving back)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20056
+  },
+  {
+   "id": 3089,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) (moving left)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 3090,
+   "name": "Risk of Rain 2 VoidRaidCrab|FireEyeBlast1 (attack copy) (moving right)",
+   "duration": 5.0,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 3091,
+   "name": "Risk of Rain 2 Idle hold (ChargeGravityBump)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 3092,
+   "name": "Risk of Rain 2 VoidRaidCrab|SuckLoop (loop for 10s)",
+   "duration": 10.0,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 3093,
+   "name": "Risk of Rain 2 VoidRaidCrab|ChargeWipe (x1.60 ChargeWardWipe)",
+   "duration": 8.0,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 3094,
+   "name": "Risk of Rain 2 VoidRaidCrab|WipeFire (x1.20 FireWardWipe)",
+   "duration": 6.0,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 3095,
+   "name": "Risk of Rain 2 StriderWalk (forward x0.5, root motion 1.95 m/s)",
+   "duration": 2.4,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 3096,
+   "name": "Risk of Rain 2 StriderWalk (forward x1.0, root motion 3.89 m/s)",
+   "duration": 1.2,
+   "loop": true,
+   "request": 3104
+  }
+ ]
+}

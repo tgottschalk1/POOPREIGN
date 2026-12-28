@@ -1,0 +1,92 @@
+{
+  "id": "ds3.crystal_lizard",
+  "display_name": "Ravenous Crystal Lizard",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6326",
+    "npc_param": 66326000,
+    "think_param": 66326000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ravenous Crystal Lizard",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3100",
+    "npc_param": 310000,
+    "think_param": 310000,
+    "battle_goal": 310000,
+    "goal_name": "GOAL_CrystalLizardKing_310000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "Owner correction 2026-10-28: the large crystal creature that rolls at the player. DS3 character alias c3100 = Ravenous Crystal Lizard; legacy registry id ds3.crystal_lizard retained."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 979,
+    "source_hp": 459,
+    "area_scaling": {
+      "id": 7060,
+      "hp": 2.133,
+      "atkPhys": 1.687,
+      "atkMag": 1.687,
+      "atkFire": 1.687,
+      "atkThun": 1.687,
+      "atkDark": 1.687
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [
+      {
+        "judge": 160,
+        "reason": "source Bullet 3100160 absent in source params"
+      },
+      {
+        "judge": 180,
+        "reason": "source Bullet 3100180 absent in source params"
+      }
+    ],
+    "projectile_events": {
+      "3004": [
+        50,
+        220,
+        221
+      ],
+      "3005": [
+        60,
+        230,
+        231
+      ],
+      "3006": [
+        70
+      ],
+      "3010": [
+        240
+      ],
+      "3011": [
+        240
+      ],
+      "3012": [
+        240
+      ],
+      "3014": [
+        160
+      ],
+      "3015": [
+        180
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 52 clips; AI from GOAL_CrystalLizardKing_310000_Battle (15 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

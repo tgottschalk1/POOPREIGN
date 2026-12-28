@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "effects": { "16208": 9906208 },
+  "vfx": { "54340": 9905434 },
+  "tae": [
+    { "model": "c2130", "animation": 3024, "event_type": 66, "effect": 16208, "count": 1 }
+  ]
+}

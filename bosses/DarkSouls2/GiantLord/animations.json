@@ -1,0 +1,445 @@
+{
+ "animations": [
+  {
+   "id": 0,
+   "name": "original DS2 a00_00_0000_Idle",
+   "duration": 8.0,
+   "loop": true,
+   "request": 20025
+  },
+  {
+   "id": 4000,
+   "name": "original DS2 a00_00_4000_RagdollLoop_untit_883312b8.nsa",
+   "duration": 0.06666667014360428,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 7001,
+   "name": "original DS2 a00_00_7001_Wep01_Idle_untitl_91e9413b.nsa",
+   "duration": 8.0,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 10011,
+   "name": "original DS2 a00_01_0011_WalkStayTurnRight_faab01a1.nsa",
+   "duration": 2.3333332538604736,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 10012,
+   "name": "original DS2 a00_01_0012_WalkStayTurnRight_795a7c08.nsa",
+   "duration": 3.3333332538604736,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 30010,
+   "name": "original DS2 a00_03_0010_Walk",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20029
+  },
+  {
+   "id": 30011,
+   "name": "original DS2 a00_03_0011_WalkBankingRight__8504601e.nsa",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 30040,
+   "name": "original DS2 a00_03_0040_WalkToIdle_untitl_fe98a843.nsa",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 30071,
+   "name": "original DS2 a00_03_0071_WalkTurn180_untit_7e417c77.nsa",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 37001,
+   "name": "original DS2 a00_03_7001_Wep01_Walk_untitl_ac272418.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 37041,
+   "name": "original DS2 a00_03_7041_Wep01_WalkToIdle__61d8d2fc.nsa",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 37071,
+   "name": "original DS2 a00_03_7071_Wep01_WalkTurn180_3c1b23f7.nsa",
+   "duration": 1.3333333730697632,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 40010,
+   "name": "original DS2 a00_04_0010_Jog",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20035
+  },
+  {
+   "id": 40011,
+   "name": "original DS2 a00_04_0011_JogBankingRight_u_1eecdd8a.nsa",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20036
+  },
+  {
+   "id": 40071,
+   "name": "original DS2 a00_04_0071_JogTurn180_untitl_9987dede.nsa",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20037
+  },
+  {
+   "id": 47001,
+   "name": "original DS2 a00_04_7001_Wep01_Jog_untitle_2d4b00e3.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20007
+  },
+  {
+   "id": 47071,
+   "name": "original DS2 a00_04_7071_Wep01_JogTurn180__589acdfc.nsa",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20038
+  },
+  {
+   "id": 60011,
+   "name": "original DS2 a00_06_0011_SideWalkForward_u_ed10c2a0.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20039
+  },
+  {
+   "id": 60012,
+   "name": "original DS2 a00_06_0012_SideWalkBack_unti_cd029920.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20040
+  },
+  {
+   "id": 60013,
+   "name": "original DS2 a00_06_0013_SideWalkLeft_unti_a059656a.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20041
+  },
+  {
+   "id": 60014,
+   "name": "original DS2 a00_06_0014_SideWalkRight_unt_f12baa2e.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20042
+  },
+  {
+   "id": 67011,
+   "name": "original DS2 a00_06_7011_Wep01_SideWalkFor_bd5765bb.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20043
+  },
+  {
+   "id": 67012,
+   "name": "original DS2 a00_06_7012_Wep01_SideWalkBac_a4f152e9.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20008
+  },
+  {
+   "id": 67013,
+   "name": "original DS2 a00_06_7013_Wep01_SideWalkLeft_c95cb12.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 67014,
+   "name": "original DS2 a00_06_7014_Wep01_SideWalkRig_b6b0f62d.nsa",
+   "duration": 2.6666667461395264,
+   "loop": true,
+   "request": 20010
+  },
+  {
+   "id": 70011,
+   "name": "original DS2 a00_07_0011_SideWalkJog_untit_eb278d9e.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20044
+  },
+  {
+   "id": 70012,
+   "name": "original DS2 a00_07_0012_SideWalkJogBack_u_7526ce30.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20045
+  },
+  {
+   "id": 70013,
+   "name": "original DS2 a00_07_0013_SideWalkJogLeft_u_63f1b5a2.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20046
+  },
+  {
+   "id": 70014,
+   "name": "original DS2 a00_07_0014_SideWalkJogRight__d99be04b.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20047
+  },
+  {
+   "id": 77011,
+   "name": "original DS2 a00_07_7011_Wep01_SideWalkJog_e39227fc.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20048
+  },
+  {
+   "id": 77012,
+   "name": "original DS2 a00_07_7012_Wep01_SideWalkJog_417b5ee5.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20049
+  },
+  {
+   "id": 77013,
+   "name": "original DS2 a00_07_7013_Wep01_SideWalkJog_4c7e644d.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20050
+  },
+  {
+   "id": 77014,
+   "name": "original DS2 a00_07_7014_Wep01_SideWalkJog_f024f4b8.nsa",
+   "duration": 2.0,
+   "loop": true,
+   "request": 20051
+  },
+  {
+   "id": 130020,
+   "name": "original DS2 a00_13_0020_JumpTakeoff_untit_7ca2b69d.nsa",
+   "duration": 2.5,
+   "loop": false,
+   "request": 20052
+  },
+  {
+   "id": 130021,
+   "name": "original DS2 a00_13_0021_StandJumpTakeoff__5871c886.nsa",
+   "duration": 3.1666667461395264,
+   "loop": false,
+   "request": 20053
+  },
+  {
+   "id": 140020,
+   "name": "original DS2 a00_14_0020_RollLanding_untit_e75178e1.nsa",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20054
+  },
+  {
+   "id": 168000,
+   "name": "original DS2 a00_16_8000_DmgBossHit_untitl_e5023318.nsa",
+   "duration": 0.6666666865348816,
+   "loop": true,
+   "request": 20055
+  },
+  {
+   "id": 170010,
+   "name": "original DS2 a00_17_0010_DieNormalSlash_F__70e5a71f.nsa",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 170020,
+   "name": "original DS2 a00_17_0020_DieNormalSlash_B__a8c38b20.nsa",
+   "duration": 4.0,
+   "loop": true,
+   "request": 20056
+  },
+  {
+   "id": 500020,
+   "name": "original DS2 a00_50_0020_AdditiveTireIdle__79c52e9e.nsa",
+   "duration": 8.0,
+   "loop": false,
+   "request": 20057
+  },
+  {
+   "id": 500410,
+   "name": "original DS2 a00_50_0410_AdditiveTurn_unti_9174cb4d.nsa",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20058
+  },
+  {
+   "id": 500415,
+   "name": "original DS2 a00_50_0415_AdditivePitch_unt_592f7efd.nsa",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20059
+  },
+  {
+   "id": 500416,
+   "name": "original DS2 a00_50_0416_AdditiveRoll_unti_a6ecb1be.nsa",
+   "duration": 1.0,
+   "loop": false,
+   "request": 3100
+  },
+  {
+   "id": 507011,
+   "name": "original DS2 a00_50_7011_AdditiveTireFront_77f0c7e5.nsa",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 3101
+  },
+  {
+   "id": 507012,
+   "name": "original DS2 a00_50_7012_AdditiveTireBack__f9ed2575.nsa",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 3102
+  },
+  {
+   "id": 507013,
+   "name": "original DS2 a00_50_7013_AdditiveTireLeft_u_b46ddf3.nsa",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 3103
+  },
+  {
+   "id": 507014,
+   "name": "original DS2 a00_50_7014_AdditiveTireRight_bfd663c6.nsa",
+   "duration": 2.6666667461395264,
+   "loop": false,
+   "request": 3104
+  },
+  {
+   "id": 65101010,
+   "name": "original DS2 a65_10_1010_Attack_10_1_1_unt_2f2305b8.nsa",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 65101020,
+   "name": "original DS2 a65_10_1020_Attack_10_2_1_unt_d4d1717d.nsa",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 65101120,
+   "name": "original DS2 a65_10_1120_Attack_10_2_2_unt_aa8f7a1d.nsa",
+   "duration": 5.333333492279053,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 65111010,
+   "name": "original DS2 a65_11_1010_Attack_11_1_1_unt_20cfda38.nsa",
+   "duration": 4.833333492279053,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 65111020,
+   "name": "original DS2 a65_11_1020_Attack_11_2_1_unt_db3daefd.nsa",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 65111030,
+   "name": "original DS2 a65_11_1030_Attack_11_3_1_unt_8d9382be.nsa",
+   "duration": 4.5,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 65121010,
+   "name": "original DS2 a65_12_1010_Attack_12_1_1_unt_30fabab8.nsa",
+   "duration": 5.333333492279053,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 65121020,
+   "name": "original DS2 a65_12_1020_Attack_12_2_1_unt_cb08ce7d.nsa",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 65131010,
+   "name": "original DS2 a65_13_1010_Attack_13_1_1_unt_3f166538.nsa",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 65141010,
+   "name": "original DS2 a65_14_1010_Attack_14_1_1_unt_10907bb8.nsa",
+   "duration": 4.666666507720947,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 65151010,
+   "name": "original DS2 a65_15_1010_Attack_15_1_1_unt_1f7ca438.nsa",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 65161010,
+   "name": "original DS2 a65_16_1010_Attack_16_1_1_unti_f49c4b8.nsa",
+   "duration": 5.666666507720947,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 65171010,
+   "name": "original DS2 a65_17_1010_Attack_17_1_1_untit_a51b38.nsa",
+   "duration": 5.333333492279053,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 65181010,
+   "name": "original DS2 a65_18_1010_Attack_18_1_1_unt_5045f9b8.nsa",
+   "duration": 6.333333492279053,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 75017100,
+   "name": "original DS2 a75_01_7100_Wep01_StartUp_01__1845af63.nsa",
+   "duration": 0.6666666865348816,
+   "loop": false,
+   "request": 3200
+  },
+  {
+   "id": 75017101,
+   "name": "original DS2 a75_01_7101_Wep01_StartUp_01__2ca5a740.nsa",
+   "duration": 9.0,
+   "loop": false,
+   "request": 3201
+  }
+ ]
+}

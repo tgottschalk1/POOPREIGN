@@ -1,0 +1,109 @@
+{
+  "comment": "UNBUILT/UNTESTED source-derived subset. Full source policy and unavailable mechanics are documented separately; this table does not certify a complete encounter. Kinoko227000 lines36-41,67-75: 30% single,60% double,10% triple punch. Source postaction 70% no action/10% leave/20% wait is deferred; no invented side-stepping.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 120.0,
+  "death": 2200,
+  "attacks": {
+    "3000": {
+      "min": 0,
+      "max": 2.5,
+      "combo_require_range": false,
+      "combo_branches": [
+        {
+          "chance": 60,
+          "clips": [
+            3001
+          ]
+        },
+        {
+          "chance": 10,
+          "clips": [
+            3001,
+            10000
+          ]
+        }
+      ]
+    },
+    "3001": {
+      "min": 0,
+      "max": 2.5,
+      "combo_require_range": false
+    },
+    "10000": {
+      "min": 0,
+      "max": 2.5,
+      "combo_require_range": false,
+      "animation": 3000
+    },
+    "3002": {
+      "min": 0,
+      "max": 3.2,
+      "combo_require_range": false
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 8,
+      "weights": {
+        "3000": 70,
+        "3002": 30
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 60,
+        "3002": 40
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 0,
+    "3001": 0,
+    "10000": 0,
+    "3002": 0
+  },
+  "reposition": {
+    "step_back": 201,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "leave": 201,
+    "step_back_weight": 0,
+    "strafe_weight": 0,
+    "leave_weight": 100,
+    "strafe_time": 0,
+    "leave_time": 0
+  },
+  "track_time": 0,
+  "recover_time": [
+    0,
+    0
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2004,
+    2005,
+    2006,
+    2007
+  ],
+  "reposition_from_root": true,
+  "source_attack_ranges": {
+    "3000": {
+      "min": 0.0,
+      "max": 2.5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 3.2
+    }
+  }
+}

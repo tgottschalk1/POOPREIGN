@@ -1,0 +1,58 @@
+{
+  "comment": "Source-derived table (2026-11-16 roster import). Weights provisional (source Activate not decoded for this enemy). Band weights limited to clips present in the source anibnd.",
+  "walk": 200,
+  "run": 200,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 200,
+    "right90": 200,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 0.0,
+      "max": 2.5,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 0,
+      "weights": {
+        "3000": 30
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 30
+  },
+  "reposition": {
+    "step_back": 201,
+    "step_back_weight": 30,
+    "strafe_left": 202,
+    "strafe_right": 203,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750,
+    2000,
+    2006
+  ],
+  "death": 2200,
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

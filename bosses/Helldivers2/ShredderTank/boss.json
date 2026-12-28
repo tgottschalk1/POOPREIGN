@@ -1,0 +1,51 @@
+{
+  "id": "hd2.shredder_tank",
+  "display_name": "Shredder Tank",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6832",
+    "npc_param": 66832000,
+    "think_param": 66832000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Shredder Tank",
+  "test_arena": {
+    "spawn_distance_m": 34.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/vehicles/cyborg_tank/cyborg_tank",
+    "entity": "content/fac_cyborgs/vehicles/cyborg_tank/cyborg_tank_autocannons",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 16000,
+    "poise": 999,
+    "attacks": []
+  },
+  "spawn_difficulty": {
+    "rating": 7.0,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton vehicle",
+    "basis": "4000 HP Shredder Tank: tank (4000 HP): twin autocannon turret. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Shredder_Tank"
+    ],
+    "research_date": "2026-11-08"
+  },
+  "notes": "HELLDIVERS 2 Shredder Tank: the game's own model, baked LUT material and clips (28); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

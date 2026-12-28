@@ -1,0 +1,50 @@
+{
+  "comment": "Valheim imports (owner's list 2026-10-18). Source: the owner's Valheim install (Unity 6) - prefabs from the SoftRef bundles (tools/valheim/vh_index.py), animations sampled by the reference lab (tools/reflab/valheim), AI from assembly_valheim.dll (MonsterAI / BaseAI / Humanoid / Attack). Built by tools/valheim/build_valheim_enemy.py; controller type 'valheim' (src/lab/vh_ai.*). IDs c86xx, NpcParam 686xx000. random_weapon / weapon_set pick the loadout Humanoid.GiveDefaultItems would roll (index into the prefab's m_randomWeapon / m_randomSets); loco is derived from the Movement blend tree unless given.",
+  "hp_scale": 4.5,
+  "damage_scale": 7.0,
+  "biomes": {
+      "comment": "hp_scale = Nightreign ~150 per player hit / a typical weapon hit in that biome; damage_scale = share of a typical player's health (food, armour) there carried to Nightreign's ~1000 HP. Troll (Black Forest) was the reference: punch 60 -> 420.",
+      "meadows": {
+          "hp_scale": 6.0,
+          "damage_scale": 12.0
+      },
+      "black_forest": {
+          "hp_scale": 4.5,
+          "damage_scale": 7.0
+      },
+      "swamp": {
+          "hp_scale": 3.5,
+          "damage_scale": 6.0
+      },
+      "mountain": {
+          "hp_scale": 3.0,
+          "damage_scale": 5.0
+      },
+      "plains": {
+          "hp_scale": 2.5,
+          "damage_scale": 4.5
+      }
+  },
+  "summons": {"comment": "Valheim prefab names a SpawnAbility spawns -> registry ids (Elder roots, Bonemass blobs / skeletons)", "Skeleton": "valheim.skeleton", "Blob": "valheim.blob", "TentaRoot": "valheim.tentaroot"},
+  "mobs": {
+    "troll": {"name": "Troll", "dst": "c8600", "folder": "Troll", "kind": "enemy", "size": "large", "prefab": "Assets/Characters/Troll/Troll.prefab", "weapon_set": 0, "spawn_distance_m": 14.0, "biome": "black_forest"},
+    "greydwarf": {"name": "Greydwarf", "dst": "c8601", "folder": "Greydwarf", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/GreyDwarf/Greydwarf.prefab", "spawn_distance_m": 9.0, "biome": "black_forest"},
+    "greydwarf_brute": {"name": "Greydwarf Brute", "dst": "c8602", "folder": "GreydwarfBrute", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/GreyDwarf/Greydwarf_Elite.prefab", "spawn_distance_m": 9.0, "biome": "black_forest"},
+    "greydwarf_shaman": {"name": "Greydwarf Shaman", "dst": "c8603", "folder": "GreydwarfShaman", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/GreyDwarf/Greydwarf_Shaman.prefab", "spawn_distance_m": 9.0, "biome": "black_forest"},
+    "skeleton": {"name": "Skeleton", "dst": "c8604", "folder": "Skeleton", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Skeleton/Skeleton.prefab", "random_weapon": 0, "spawn_distance_m": 8.0, "biome": "black_forest"},
+    "skeleton_archer": {"name": "Skeleton Archer", "dst": "c8605", "folder": "SkeletonArcher", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Skeleton/Skeleton.prefab", "random_weapon": 2, "lab_key": "skeleton", "spawn_distance_m": 12.0, "biome": "black_forest"},
+    "rancid_remains": {"name": "Rancid Remains", "dst": "c8606", "folder": "RancidRemains", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Skeleton/Skeleton_Poison.prefab", "spawn_distance_m": 8.0, "biome": "swamp"},
+    "ghost": {"name": "Ghost", "dst": "c8607", "folder": "Ghost", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Ghost/Ghost.prefab", "spawn_distance_m": 9.0, "biome": "black_forest"},
+    "draugr": {"name": "Draugr", "dst": "c8608", "folder": "Draugr", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Draugr/Draugr.prefab", "random_weapon": 0, "spawn_distance_m": 9.0, "biome": "swamp"},
+    "draugr_archer": {"name": "Draugr Archer", "dst": "c8609", "folder": "DraugrArcher", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Draugr/Draugr_Ranged.prefab", "random_weapon": 0, "spawn_distance_m": 14.0, "biome": "swamp"},
+    "deathsquito": {"name": "Deathsquito", "dst": "c8610", "folder": "Deathsquito", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Deathsquito/Deathsquito.prefab", "hover_m": 1.2, "spawn_distance_m": 10.0, "biome": "plains"},
+    "fuling": {"name": "Fuling", "dst": "c8611", "folder": "Fuling", "kind": "enemy", "size": "human", "prefab": "Assets/Characters/Goblin/Goblin.prefab", "random_weapon": 0, "spawn_distance_m": 9.0, "biome": "plains"},
+    "eikthyr": {"name": "Eikthyr", "dst": "c8612", "folder": "Eikthyr", "kind": "boss", "size": "large", "prefab": "Assets/Characters/Eikthyr/Eikthyr.prefab", "spawn_distance_m": 16.0, "biome": "meadows"},
+    "elder": {"name": "The Elder", "dst": "c8613", "folder": "Elder", "kind": "boss", "size": "large", "prefab": "Assets/Characters/Greydwarf_king/gd_king.prefab", "spawn_distance_m": 18.0, "biome": "black_forest"},
+    "bonemass": {"name": "Bonemass", "dst": "c8614", "folder": "Bonemass", "kind": "boss", "size": "large", "prefab": "Assets/Characters/Bonemass/Bonemass.prefab", "spawn_distance_m": 18.0, "biome": "swamp"},
+    "moder": {"name": "Moder", "dst": "c8615", "folder": "Moder", "kind": "boss", "size": "large", "prefab": "Assets/Characters/Dragon/Dragon.prefab", "movement_state": "Movement_Ground", "spawn_distance_m": 22.0, "biome": "mountain"},
+    "blob": {"name": "Blob", "dst": "c8616", "folder": "Blob", "kind": "enemy", "size": "human", "biome": "swamp", "prefab": "Assets/Characters/Blob/Blob.prefab", "spawn_distance_m": 8.0, "comment": "Bonemass summons it (bonemass_spawn SpawnAbility: Skeleton / Blob)"},
+    "troll_log": {"name": "Troll (log)", "dst": "c8618", "folder": "TrollLog", "kind": "enemy", "size": "large", "prefab": "Assets/Characters/Troll/Troll.prefab", "weapon_set": 2, "lab_key": "troll", "spawn_distance_m": 14.0, "biome": "black_forest", "comment": "The Troll's third random set (Humanoid.m_randomSets 'Log'): the log held in the right hand, vertical / horizontal log swings"},
+    "tentaroot": {"name": "Root", "dst": "c8617", "folder": "TentaRoot", "kind": "enemy", "size": "human", "biome": "black_forest", "prefab": "Assets/Characters/Greydwarf_king/TentaRoot.prefab", "spawn_distance_m": 6.0, "health_bar": false, "comment": "The Elder summons 15 round the player (spawn_roots SpawnAbility); they wither after their timed destruction"}
+  }
+}

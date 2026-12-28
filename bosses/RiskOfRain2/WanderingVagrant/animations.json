@@ -1,0 +1,221 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 VagrantArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 VagrantArmature|Spawn",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 VagrantArmature|Idle Legs, Additive",
+   "duration": 3.3333333333333335,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 VagrantArmature|PreNova",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 VagrantArmature|PostNova",
+   "duration": 2.066666666666667,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 VagrantArmature|ChargeTrackingBomb",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 VagrantArmature|FireTrackingBomb",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 VagrantArmature|Idle Hull, Additive",
+   "duration": 3.3333333333333335,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 VagrantArmature|PullUpFeet",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20022
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch2",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20023
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch1",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch3",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20024
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 3.3333333333333335,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch2 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20025
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch1 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 VagrantArmature|Flinch3 + idle",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20026
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 VagrantArmature|PreNova + idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20027
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 VagrantArmature|PostNova + idle",
+   "duration": 2.066666666666667,
+   "loop": false,
+   "request": 20028
+  },
+  {
+   "id": 3018,
+   "name": "Risk of Rain 2 VagrantArmature|ChargeTrackingBomb + idle",
+   "duration": 1.4333333333333333,
+   "loop": false,
+   "request": 20029
+  },
+  {
+   "id": 3019,
+   "name": "Risk of Rain 2 VagrantArmature|FireTrackingBomb + idle",
+   "duration": 1.4666666666666666,
+   "loop": false,
+   "request": 20030
+  },
+  {
+   "id": 3020,
+   "name": "Risk of Rain 2 VagrantArmature|Idle, Single (attack copy)",
+   "duration": 0.03333333333333333,
+   "loop": false,
+   "request": 20009
+  },
+  {
+   "id": 3021,
+   "name": "Risk of Rain 2 VagrantArmature|PreNova (x2.00 ChargeMegaNova)",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20031
+  },
+  {
+   "id": 3022,
+   "name": "Risk of Rain 2 VagrantArmature|PreNova over idle",
+   "duration": 4.0,
+   "loop": false,
+   "request": 20010
+  },
+  {
+   "id": 3023,
+   "name": "Risk of Rain 2 VagrantArmature|PostNova (x1.45 FireMegaNova)",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20032
+  },
+  {
+   "id": 3024,
+   "name": "Risk of Rain 2 VagrantArmature|PostNova over idle",
+   "duration": 3.0,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3025,
+   "name": "Risk of Rain 2 VagrantArmature|ChargeTrackingBomb (x1.40 ChargeTrackingBomb)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20033
+  },
+  {
+   "id": 3026,
+   "name": "Risk of Rain 2 VagrantArmature|ChargeTrackingBomb over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3027,
+   "name": "Risk of Rain 2 VagrantArmature|FireTrackingBomb (x1.36 FireTrackingBomb)",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20034
+  },
+  {
+   "id": 3028,
+   "name": "Risk of Rain 2 VagrantArmature|FireTrackingBomb over idle",
+   "duration": 2.0,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3029,
+   "name": "Risk of Rain 2 Idle (breathing) (forward x1.0, root motion 1.94 m/s)",
+   "duration": 3.3333333333333335,
+   "loop": true,
+   "request": 20014
+  },
+  {
+   "id": 3030,
+   "name": "Risk of Rain 2 Death (RoR2 ragdolls; carries the death effects)",
+   "duration": 0.26666666666666666,
+   "loop": false,
+   "request": 20015
+  }
+ ]
+}

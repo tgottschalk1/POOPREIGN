@@ -1,0 +1,67 @@
+{
+  "id": "sekiro.senpou_rat",
+  "display_name": "Senpou Temple Rat (Assassin)",
+  "source_game": "Sekiro",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c1360",
+    "npc_param": 61360000,
+    "think_param": 61360000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Senpou Temple Rat (Assassin)",
+  "test_arena": {
+    "spawn_distance_m": 5
+  },
+  "source": {
+    "chr": "c1360",
+    "npc_param": 13600000,
+    "think_param": 13600000,
+    "battle_goal": 136000,
+    "behavior_variation": 13600,
+    "anim_group": 0
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/convert/build_sekiro_enemy.py",
+    "size": "human",
+    "physics": "source",
+    "critical": "parry/riposte only, no backstab",
+    "hp": 396,
+    "source_hp": 396,
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3004": [
+        130,
+        131,
+        132
+      ],
+      "3010": [
+        160,
+        161
+      ],
+      "3011": [
+        160,
+        161
+      ],
+      "3015": [
+        170
+      ],
+      "3016": [
+        980
+      ]
+    }
+  },
+  "notes": "Original model/textures/skeleton/168 clips; AI from source goal 136000 (32 acts); source hitboxes/damage; source physics. Gameplay testing by user pending.",
+  "audio_states": [
+    951,
+    964
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "id": "ror2.beetlequeen",
+  "display_name": "Beetle Queen",
+  "source_game": "Risk of Rain 2",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8280",
+    "npc_param": 68280000,
+    "think_param": 68280000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Beetle Queen",
+  "test_arena": {
+    "spawn_distance_m": 13.1
+  },
+  "source": {
+    "body": "BeetleQueen2Body",
+    "master": "BeetleQueenMaster",
+    "bundles": [
+      "beetlequeen"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "stance",
+    "hp": 6510,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "projectile",
+        "damage": 60,
+        "projectile": "BeetleQueenAcid",
+        "speed": 12.8,
+        "blast": 5.0
+      },
+      {
+        "judge": 102,
+        "kind": "projectile",
+        "damage": 78,
+        "projectile": "BeetleQueenSpit",
+        "speed": 32.0,
+        "blast": 6.0
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/26 clips; RoR2 BaseAI port over 4 skill drivers and 3 skills; RoR2 effects drawn by the Boss Lab; height 3.60 m. Gameplay testing by user pending.",
+  "intro": [
+    3001
+  ]
+}

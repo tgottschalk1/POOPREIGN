@@ -1,0 +1,13 @@
+{
+  "comment": "Native template c4600 animation3000 judge101 (body dummy, zero offset). Left swing 3012 debris spray (18 bullets) with Rock Blaster impacts; abyss charge 3013 7m magic burst uses Gravity Stone blast. Source shooter buff SpEffect5510 dropped (no Nightreign equivalent mapped).",
+  "template_animation": 3000,
+  "template_judge": 101,
+  "animations": {
+    "3012": [
+      500
+    ],
+    "3013": [
+      510
+    ]
+  }
+}

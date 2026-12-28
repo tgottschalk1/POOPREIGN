@@ -1,0 +1,54 @@
+{
+  "id": "ds2.ruinsentinels_b",
+  "display_name": "Ruin Sentinel (Alessia)",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": false,
+  "spawn": {
+    "model": "c6402",
+    "npc_param": 66402010,
+    "think_param": 66402010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Ruin Sentinel (Alessia)",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3250",
+    "enemy_param": 325000,
+    "behaviour": 325000,
+    "evidence": "second / third Ruin Sentinel of the m10_16 fight (same EnemyParam 325000)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 1394,
+    "source_hp": 2330,
+    "poise": 64,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65201010": [
+        12,
+        13
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no usable critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash: no converted clip, or a clip with no record in its own timeact), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 1 of 1 DS2 effect(s) converted as DLsE billboards / lights; not converted: model particle",
+      "EzState AI weights read from the character's own battle loop: 4 distance band(s), 10 distinct weight(s); any band/attack it could not resolve is listed separately",
+      "1 attack(s) are not in the source EzState table and were given weight 1: 90007",
+      "EzState: a second table for distance 0.0 m sits behind tests [5900] (machine 2147483611 state 25): not read, the unconditional one is used",
+      "EzState: a second table for distance 0.0 m sits behind tests [] (machine 2147483611 state 11): not read, the unconditional one is used",
+      "EzState: band 10.0-999.0 m: 7 roll range(s) repeat one above them in machine 2147483611 state 12 and never fire",
+      "EzState: unresolved game-state tests gating some branches: [5900] - those weights hold only while the test passes; the roll range is counted in full because a failed test only re-rolls"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 112 clips (clean-room NSA decoder); 10 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

@@ -1,0 +1,64 @@
+{
+  "id": "ds3.pontiff_clone",
+  "display_name": "Pontiff's Phantom",
+  "source_game": "Dark Souls III",
+  "kind": "miniboss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6307",
+    "npc_param": 66307010,
+    "think_param": 66307010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Pontiff's Phantom",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c5140",
+    "npc_param": 514010,
+    "think_param": 514010,
+    "battle_goal": 514010,
+    "goal_name": "GOAL_BlackOldKingPhantom_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m37_00_00_00 placement entity 3700851 (NpcParam 514010, 156 HP, think / goal 514010 GOAL_BlackOldKingPhantom_Battle); enabled by the phase-2 events. Mirror: m37 event 13705700 forwards each of Pontiff's attacks to the phantom as an AI command; here it replays his attack clips 0.6 s after him (mirror_leader). Corrected: source m37 event 13705700 directs Pontiff from the phantom (10600-10625 cues), rather than replaying Pontiff on the phantom. Original PhantomParam 33 restored."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 408,
+    "source_hp": 156,
+    "area_scaling": {
+      "id": 7080,
+      "hp": 2.616,
+      "atkPhys": 1.822,
+      "atkMag": 1.822,
+      "atkFire": 1.822,
+      "atkThun": 1.822,
+      "atkDark": 1.822
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3019": [
+        201
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 97 clips; AI from GOAL_BlackOldKingPhantom_Battle (21 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "support",
+  "arrival": {
+    "clip": 3039,
+    "behind_m": 1.5,
+    "comment": "m37 event 13705880: 2004[42] warps the phantom to Pontiff's dummy poly 100 copying his floor, 2003[18] plays 3039 (6.3 s emergence)"
+  }
+}

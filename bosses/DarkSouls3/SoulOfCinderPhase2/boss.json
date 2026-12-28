@@ -1,0 +1,75 @@
+{
+  "id": "ds3.soul_of_cinder_phase2",
+  "display_name": "Soul of Cinder",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6315",
+    "npc_param": 66315010,
+    "think_param": 66315010,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Soul of Cinder",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c5280",
+    "npc_param": 528000,
+    "think_param": 528000,
+    "battle_goal": 528000,
+    "goal_name": "GOAL_LastBoss_Gwyn_Battle",
+    "anim_group": 5,
+    "effects": [
+      5408
+    ],
+    "evidence": "Same actor after 20005 (5408): GOAL_LastBoss_Gwyn_Battle on clip group a005 (Gwyn's moveset); BGM region 4104801 (heat-up). DS3 refills his HP for this phase."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 6557,
+    "source_hp": 1452,
+    "area_scaling": {
+      "id": 7140,
+      "hp": 4.516,
+      "atkPhys": 2.282,
+      "atkMag": 2.282,
+      "atkFire": 2.282,
+      "atkThun": 2.282,
+      "atkDark": 2.282
+    },
+    "statuses": {},
+    "poise": 255,
+    "skipped_judges": [
+      {
+        "judge": 505,
+        "reason": "paired grab without a converted family"
+      }
+    ],
+    "projectile_events": {
+      "5003022": [
+        535
+      ],
+      "5003023": [
+        540
+      ],
+      "5003024": [
+        550
+      ],
+      "5003030": [
+        604
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 126 clips; AI from GOAL_LastBoss_Gwyn_Battle (14 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "encounter_role": "phase"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "ror2.impboss",
+  "display_name": "Imp Overlord",
+  "source_game": "Risk of Rain 2",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8290",
+    "npc_param": 68290000,
+    "think_param": 68290000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Imp Overlord",
+  "test_arena": {
+    "spawn_distance_m": 10.1
+  },
+  "source": {
+    "body": "ImpBossBody",
+    "master": "ImpBossMaster",
+    "bundles": [
+      "impboss",
+      "imp"
+    ]
+  },
+  "controller": {
+    "type": "ror2",
+    "config": "ror2.json"
+  },
+  "pipeline": {
+    "tool": "tools/ror2/build_ror2_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "stance",
+    "hp": 8680,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "blast",
+        "damage": 77
+      },
+      {
+        "judge": 102,
+        "kind": "blast",
+        "damage": 154
+      },
+      {
+        "judge": 103,
+        "kind": "melee",
+        "damage": 77
+      },
+      {
+        "judge": 104,
+        "kind": "projectile",
+        "damage": 12,
+        "projectile": "ImpVoidspikeProjectile",
+        "speed": 38.4,
+        "blast": 2.0
+      }
+    ]
+  },
+  "notes": "Original RoR2 model/textures/skeleton/66 clips; RoR2 BaseAI port over 4 skill drivers and 3 skills; RoR2 effects drawn by the Boss Lab; height 4.50 m. Gameplay testing by user pending.",
+  "intro": [
+    3008
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "note": "Permanent original MSB SpEffectSets for manual actors, applied through unused private NPC resident slots. Source events must not remove these effects. This does not implement original phase events.",
+  "actors": {
+    "er.rellana": {"source_entity": 2048440800, "source_npc": 53000082, "set": 109000, "effect": 4301, "field": "spEffectID31"},
+    "er.putrescent_knight": {"source_entity": 22000800, "source_npc": 50200087, "set": 103020, "effect": 8086, "field": "spEffectID30"}
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "hd2.scout_strider",
+  "display_name": "Scout Strider",
+  "source_game": "HELLDIVERS 2",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6813",
+    "npc_param": 66813000,
+    "think_param": 66813000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Scout Strider",
+  "test_arena": {
+    "spawn_distance_m": 26.0
+  },
+  "source": {
+    "unit": "content/fac_cyborgs/vehicles/cyborg_walker_scout/cyborg_walker_scout",
+    "entity": "content/fac_cyborgs/vehicles/cyborg_walker_scout/cyborg_walker_scout",
+    "game": "HELLDIVERS 2 (Steam build, prod_slim)"
+  },
+  "controller": {
+    "type": "hd2",
+    "config": "hd2.json"
+  },
+  "pipeline": {
+    "tool": "tools/hd2/build_hd2_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 2000,
+    "poise": 999,
+    "attacks": [
+      {
+        "judge": 10,
+        "kind": "melee",
+        "damage": 175
+      }
+    ]
+  },
+  "spawn_difficulty": {
+    "rating": 4.0,
+    "role": "enemy",
+    "weight": 1,
+    "confidence": "estimated",
+    "source_progression": "HELLDIVERS 2 Automaton light vehicle: from Medium (2) up",
+    "basis": "500 HP armoured walker with a frontal gun and an exposed pilot; stomps. Editorial estimate.",
+    "evidence_scope": "source_role_context",
+    "source_refs": [
+      "https://helldivers.wiki.gg/wiki/Scout_Strider"
+    ],
+    "research_date": "2026-11-07"
+  },
+  "notes": "HELLDIVERS 2 Scout Strider: the game's own model, baked LUT material and clips (42); its entity data (health zones, weapon, grenade, melee, AI settings) drives the hd2 controller (DLL). Gameplay testing by user pending."
+}

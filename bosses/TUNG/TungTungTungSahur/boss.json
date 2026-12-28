@@ -1,0 +1,39 @@
+{
+  "id": "tung.tung_tung_tung_sahur",
+  "display_name": "Tung Tung Tung Sahur",
+  "source_game": "TUNG",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6600",
+    "npc_param": 66600000,
+    "think_param": 66600000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "",
+  "test_arena": {
+    "spawn_distance_m": 25.0
+  },
+  "source": {
+    "blueprint": "/Game/SYSTEM/TUNG/BP_TUNG",
+    "version": "TUNG (UE 5.8.3-58210709)"
+  },
+  "controller": {
+    "type": "tung",
+    "config": "tung.json"
+  },
+  "pipeline": {
+    "tool": "tools/tung/build_tung.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 1,
+    "poise": 999,
+    "attacks": []
+  },
+  "notes": "TUNG's Tung Tung Tung Sahur: the game's own mesh, nail bat, textures, BlendSpace locomotion and jumpscare clip; BP_TUNG perception / BT_RandomRoam / jumpscare / WB_DEAD port (DLL). Gameplay testing by user pending.",
+  "lab_hidden": true,
+  "lab_hidden_reason": "owner 2026-12-14: 'not sure why theres two' - the encounter version (encounter.tung_guest, 'just perfect') stays; hidden from the Boss Lab list only"
+}

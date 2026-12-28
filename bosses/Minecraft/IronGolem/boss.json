@@ -1,0 +1,44 @@
+{
+  "id": "minecraft.iron_golem",
+  "display_name": "Iron Golem",
+  "source_game": "Minecraft",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8510",
+    "npc_param": 68510000,
+    "think_param": 68510000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Iron Golem",
+  "test_arena": {
+    "spawn_distance_m": 9.0
+  },
+  "source": {
+    "entity": "net.minecraft.world.entity.animal.golem.IronGolem",
+    "layer": "minecraft:iron_golem#main",
+    "version": "Minecraft Java 26.3"
+  },
+  "controller": {
+    "type": "minecraft",
+    "config": "minecraft.json"
+  },
+  "pipeline": {
+    "tool": "tools/minecraft/build_minecraft_enemy.py",
+    "size": "large",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 2500,
+    "poise": 400,
+    "attacks": [
+      {
+        "judge": 101,
+        "kind": "melee",
+        "damage": 725
+      }
+    ]
+  },
+  "notes": "Minecraft Iron Golem: the game's own model, texture and setupAnim clips (40), Minecraft goal AI port (DLL). Gameplay testing by user pending."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "ds3.hollow_slave_flamberge",
+  "display_name": "Worker Hollow (flamberge)",
+  "source_game": "Dark Souls III",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6334",
+    "npc_param": 66334020,
+    "think_param": 66334020,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Worker Hollow (flamberge)",
+  "test_arena": {
+    "spawn_distance_m": 6
+  },
+  "source": {
+    "chr": "c1200",
+    "npc_param": 120020,
+    "think_param": 120020,
+    "battle_goal": 120001,
+    "goal_name": "GOAL_DwarfishHuman_120001_Battle",
+    "anim_group": 1,
+    "effects": [],
+    "evidence": "m35_00_00_00 placement(s) of NpcParam 120020 ('Hollow Slave - Flamberge - Cathedral of the Deep'), think 120020 -> goal 120001 (extracted/ds3/identify/summary.txt)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 182,
+    "source_hp": 114,
+    "area_scaling": {
+      "id": 7040,
+      "hp": 1.6,
+      "atkPhys": 1.426,
+      "atkMag": 1.426,
+      "atkFire": 1.426,
+      "atkThun": 1.426,
+      "atkDark": 1.426
+    },
+    "statuses": {
+      "1200300": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200310": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200320": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200330": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200340": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200350": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      },
+      "1200360": {
+        "ds3": 22007,
+        "native": 22007,
+        "bloodAttackPower": 80
+      }
+    },
+    "poise": 60,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 235 clips; AI from GOAL_DwarfishHuman_120001_Battle (8 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

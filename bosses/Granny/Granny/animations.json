@@ -1,0 +1,46 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Granny Idle",
+   "duration": 6.333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Granny Loco Patrol",
+   "duration": 1.1666666666666667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3002,
+   "name": "Granny Loco Chase",
+   "duration": 0.7,
+   "loop": true,
+   "request": 20006
+  },
+  {
+   "id": 3003,
+   "name": "Granny Hit",
+   "duration": 2.433333333333333,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3004,
+   "name": "Granny Look",
+   "duration": 3.2666666666666666,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3005,
+   "name": "Granny Death",
+   "duration": 1.2,
+   "loop": false,
+   "request": 20007
+  }
+ ]
+}

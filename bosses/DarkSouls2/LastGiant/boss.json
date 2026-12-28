@@ -1,0 +1,78 @@
+{
+  "id": "ds2.lastgiant",
+  "display_name": "The Last Giant",
+  "source_game": "Dark Souls II",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6401",
+    "npc_param": 66401000,
+    "think_param": 66401000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "The Last Giant",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c3096",
+    "enemy_param": 309600,
+    "behaviour": 309600,
+    "evidence": "m10_10_00_0 generator 30960000 -> EnemyParam 309600 (hp 2530), logic 309610/309600 (extracted/ds2/identify/placements.json)"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds2/build_ds2_enemy.py",
+    "size": "large",
+    "hp": 2320,
+    "source_hp": 2530,
+    "poise": 160,
+    "skipped_judges": [],
+    "projectile_events": {
+      "65011050": [
+        89,
+        91
+      ],
+      "65101020": [
+        103
+      ],
+      "65111020": [
+        110
+      ],
+      "65121010": [
+        116
+      ],
+      "65131010": [
+        120
+      ],
+      "65141010": [
+        124,
+        126,
+        128
+      ],
+      "65151010": [
+        136
+      ],
+      "65151020": [
+        138
+      ],
+      "65151030": [
+        140
+      ],
+      "65181010": [
+        162
+      ]
+    },
+    "limitations": [
+      "critical receivers: the source character has no critical victim motion (DS2 group a79 CatchGuardBreakSlash/CatchParryBreakSlash/CatchBackStabSlash absent), so the native critical critical does not apply to this actor - it is not advertised with a receiver it cannot play",
+      "source effects: 2 of 2 DS2 effect(s) converted as DLsE billboards / lights (3 native effects)",
+      "EzState attack weights not read (no resolvable distance/roll table): every attack is equally likely"
+    ]
+  },
+  "notes": "Original DS2 model / textures / morpheme skeleton / 99 clips (clean-room NSA decoder); 10 attack heads from TAE hits / combos; DS2 damage rows / hit capsules. Gameplay testing by the owner pending."
+}

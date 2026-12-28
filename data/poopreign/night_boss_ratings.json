@@ -1,0 +1,2996 @@
+{
+  "schema": 1,
+  "method": "corrected_neutral_full_fight_health_v1",
+  "scaling_build": "..\\..\\extracted\\sekiro\\build\\regulation-20261116-133216",
+  "entries": {
+    "ds1.bell_gargoyles": {
+      "review_id": "ds1.bell_gargoyles",
+      "name": "Bell Gargoyles",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.bell_gargoyles"
+      ],
+      "source_progression_rating": 3,
+      "chosen_registry_root": "ds1.bell_gargoyles",
+      "source_progression": "Undead Parish / first bell",
+      "neutral_fight_hp": 3004.86,
+      "health_rating": 4.98,
+      "revised_rating": 4.59,
+      "mechanics_reference": 5.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.bell_gargoyles",
+          "npc": 53500000,
+          "base_hp": 1642,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3004.86,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3004.86,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "ds1.bell_gargoyles: PARTIAL"
+      ],
+      "notes": "night 1"
+    },
+    "review.native.7ff0376bf0dcc61a": {
+      "review_id": "review.native.7ff0376bf0dcc61a",
+      "name": "Centipede Demon",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.8fbe1f3bf37e"
+      ],
+      "source_progression_rating": 6.0,
+      "chosen_registry_root": "native.encounter.8fbe1f3bf37e",
+      "source_progression": "Unresolved source area; provisional mid-tier until source placement is reviewed",
+      "neutral_fight_hp": 4099.2,
+      "health_rating": 5.71,
+      "revised_rating": 5.8,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.8fbe1f3bf37e",
+          "npc": 77100010,
+          "base_hp": 2240,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4099.2,
+          "hp_effects": [
+            {
+              "effect": 7755,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4099.2,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "use nightreign version"
+    },
+    "review.native.bcb453b4d676b4fc": {
+      "review_id": "review.native.bcb453b4d676b4fc",
+      "name": "Gaping Dragon",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.ef4182045a2d"
+      ],
+      "source_progression_rating": 3.5,
+      "chosen_registry_root": "native.encounter.ef4182045a2d",
+      "source_progression": "Dark Souls I / Depths",
+      "neutral_fight_hp": 5398.5,
+      "health_rating": 6.41,
+      "revised_rating": 5.79,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.ef4182045a2d",
+          "npc": 77000010,
+          "base_hp": 2950,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5398.5,
+          "hp_effects": [
+            {
+              "effect": 7755,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5398.5,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "use nightreign version"
+    },
+    "ds1.gwyn": {
+      "review_id": "ds1.gwyn",
+      "name": "Gwyn",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.gwyn"
+      ],
+      "source_progression_rating": 9.25,
+      "chosen_registry_root": "ds1.gwyn",
+      "source_progression": "Final boss / DLC finale",
+      "neutral_fight_hp": 5709.6,
+      "health_rating": 6.56,
+      "revised_rating": 5.74,
+      "mechanics_reference": 3.0,
+      "owner_adjustment": -1.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.gwyn",
+          "npc": 53700000,
+          "base_hp": 3120,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5709.6,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5709.6,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "ds1.gwyn: PARTIAL"
+      ],
+      "notes": "night2"
+    },
+    "review.native.fa8ddb21bb5a9f81": {
+      "review_id": "review.native.fa8ddb21bb5a9f81",
+      "name": "Knight Artorias",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.f71ccc1185a5"
+      ],
+      "source_progression_rating": 6.0,
+      "chosen_registry_root": "native.encounter.f71ccc1185a5",
+      "source_progression": "Unresolved source area; provisional mid-tier until source placement is reviewed",
+      "neutral_fight_hp": 7773.67,
+      "health_rating": 7.39,
+      "revised_rating": 7.07,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.f71ccc1185a5",
+          "npc": 77200010,
+          "base_hp": 2880,
+          "permanent_hp_rate": 2.69919,
+          "effective_hp": 7773.67,
+          "hp_effects": [
+            {
+              "effect": 7391,
+              "max_hp_rate": 1.3
+            },
+            {
+              "effect": 7396,
+              "max_hp_rate": 0.769
+            },
+            {
+              "effect": 7756,
+              "max_hp_rate": 2.7
+            }
+          ],
+          "damage_budget_hp": 7773.67,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "why is there a repeat"
+    },
+    "ds1.manus": {
+      "review_id": "ds1.manus",
+      "name": "Manus",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.manus"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "ds1.manus",
+      "source_progression": "Final boss / DLC finale",
+      "neutral_fight_hp": 13141.23,
+      "health_rating": 8.87,
+      "revised_rating": 8.81,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.manus",
+          "npc": 94500000,
+          "base_hp": 7181,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 13141.23,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 13141.23,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "ds1.manus: PARTIAL"
+      ],
+      "notes": "night 1"
+    },
+    "ds1.ornstein": {
+      "review_id": "ds1.ornstein",
+      "name": "Ornstein",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.ornstein"
+      ],
+      "source_progression_rating": 7.0,
+      "chosen_registry_root": "ds1.ornstein",
+      "source_progression": "Anor Londo / Lordvessel milestone",
+      "neutral_fight_hp": 1716.54,
+      "health_rating": 3.82,
+      "revised_rating": 4.67,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.ornstein",
+          "npc": 52700000,
+          "base_hp": 938,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1716.54,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1716.54,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "ds1.ornstein: PARTIAL"
+      ],
+      "notes": "night 1 w/ smough"
+    },
+    "ds1.smough": {
+      "review_id": "ds1.smough",
+      "name": "Smough",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.smough"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "ds1.smough",
+      "source_progression": "Anor Londo / Lordvessel milestone",
+      "neutral_fight_hp": 5616.27,
+      "health_rating": 6.51,
+      "revised_rating": 6.46,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.smough",
+          "npc": 23600000,
+          "base_hp": 3069,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5616.27,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5616.27,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "ds1.smough: PARTIAL"
+      ],
+      "notes": "night 1 w/ ornstein"
+    },
+    "ds2.lookingglassknight": {
+      "review_id": "ds2.lookingglassknight",
+      "name": "Looking Glass Knight",
+      "game": "Dark Souls II",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds2.lookingglassknight"
+      ],
+      "source_progression_rating": 7,
+      "chosen_registry_root": "ds2.lookingglassknight",
+      "source_progression": "Drangleic Castle / late main route",
+      "neutral_fight_hp": 1716.54,
+      "health_rating": 3.82,
+      "revised_rating": 4.77,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds2.lookingglassknight",
+          "npc": 66408000,
+          "base_hp": 938,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1716.54,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1716.54,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1, make him spawn his dudes w his shield like in ds1"
+    },
+    "ds2.ruinsentinels": {
+      "review_id": "ds2.ruinsentinels",
+      "name": "Ruin Sentinel (Yahim)",
+      "game": "Dark Souls II",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds2.ruinsentinels"
+      ],
+      "source_progression_rating": 4.5,
+      "chosen_registry_root": "ds2.ruinsentinels",
+      "source_progression": "Lost Bastille / early Great Soul route",
+      "neutral_fight_hp": 10211.4,
+      "health_rating": 8.15,
+      "revised_rating": 7.3,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds2.ruinsentinels",
+          "npc": 66402000,
+          "base_hp": 1860,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3403.8,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3403.8,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds2.ruinsentinels_b",
+          "npc": 66402010,
+          "base_hp": 1860,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3403.8,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3403.8,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds2.ruinsentinels_c",
+          "npc": 66402020,
+          "base_hp": 1860,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3403.8,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3403.8,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1 with all 3 ruin sentinals"
+    },
+    "ds2.siralonne": {
+      "review_id": "ds2.siralonne",
+      "name": "Sir Alonne",
+      "game": "Dark Souls II",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds2.siralonne"
+      ],
+      "source_progression_rating": 9.5,
+      "chosen_registry_root": "ds2.siralonne",
+      "source_progression": "Late Crown DLC",
+      "neutral_fight_hp": 1586.61,
+      "health_rating": 3.67,
+      "revised_rating": 5.07,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds2.siralonne",
+          "npc": 66413000,
+          "base_hp": 867,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1586.61,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1586.61,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "review.native.95d3dfe325a9510c": {
+      "review_id": "review.native.95d3dfe325a9510c",
+      "name": "Smelter Demon",
+      "game": "Dark Souls II",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.4385150484ed"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "native.encounter.4385150484ed",
+      "source_progression": "Dark Souls II / Iron Keep; midgame optional boss",
+      "neutral_fight_hp": 6827.73,
+      "health_rating": 7.03,
+      "revised_rating": 6.82,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.4385150484ed",
+          "npc": 78200010,
+          "base_hp": 3731,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 6827.73,
+          "hp_effects": [
+            {
+              "effect": 7755,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 6827.73,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "use nightreign version"
+    },
+    "ds3.abyss_watchers": {
+      "review_id": "ds3.abyss_watchers",
+      "name": "Abyss Watchers",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.abyss_watchers"
+      ],
+      "source_progression_rating": 5,
+      "chosen_registry_root": "ds3.abyss_watchers",
+      "source_progression": "Farron Keep / first Lord of Cinder",
+      "neutral_fight_hp": 7777.5,
+      "health_rating": 7.39,
+      "revised_rating": 6.77,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.abyss_watchers",
+          "npc": 66311000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.abyss_watchers_phase2",
+          "npc": 66349000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ds3.aldrich": {
+      "review_id": "ds3.aldrich",
+      "name": "Aldrich, Devourer of Gods",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.aldrich"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "ds3.aldrich",
+      "source_progression": "Irithyll / Anor Londo / Profaned Capital",
+      "neutral_fight_hp": 3513.6,
+      "health_rating": 5.34,
+      "revised_rating": 5.74,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.aldrich",
+          "npc": 66305000,
+          "base_hp": 1920,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3513.6,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3513.6,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "review.native.33055adbace0cb18": {
+      "review_id": "review.native.33055adbace0cb18",
+      "name": "Dancer of the Boreal Valley",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.5e6b644087cd"
+      ],
+      "source_progression_rating": 8.0,
+      "chosen_registry_root": "native.encounter.5e6b644087cd",
+      "source_progression": "Dark Souls III / late-intended High Wall return",
+      "neutral_fight_hp": 4838.4,
+      "health_rating": 6.13,
+      "revised_rating": 6.59,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.5e6b644087cd",
+          "npc": 79200010,
+          "base_hp": 1792,
+          "permanent_hp_rate": 2.7,
+          "effective_hp": 4838.4,
+          "hp_effects": [
+            {
+              "effect": 7756,
+              "max_hp_rate": 2.7
+            }
+          ],
+          "damage_budget_hp": 4838.4,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "use nightreign version"
+    },
+    "ds3.midir": {
+      "review_id": "ds3.midir",
+      "name": "Darkeater Midir",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "field_boss",
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.midir"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "ds3.midir",
+      "source_progression": "Main / DLC finale",
+      "neutral_fight_hp": 12008.46,
+      "health_rating": 8.61,
+      "revised_rating": 8.83,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.midir",
+          "npc": 66308000,
+          "base_hp": 6562,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 12008.46,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 12008.46,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "this and night2 boss"
+    },
+    "review.native.3d2ddec9516edf3a": {
+      "review_id": "review.native.3d2ddec9516edf3a",
+      "name": "Demon Prince/Demon in Pain/Demon from Below",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.046064d0bfb9",
+        "native.encounter.d52780f5211b"
+      ],
+      "source_progression_rating": 6.0,
+      "chosen_registry_root": "native.encounter.046064d0bfb9",
+      "source_progression": "Unresolved source area; provisional mid-tier until source placement is reviewed",
+      "neutral_fight_hp": 2808.07,
+      "health_rating": 4.83,
+      "revised_rating": 5.18,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.046064d0bfb9",
+          "npc": 79300010,
+          "base_hp": 1536,
+          "permanent_hp_rate": 1.82817,
+          "effective_hp": 2808.07,
+          "hp_effects": [
+            {
+              "effect": 7390,
+              "max_hp_rate": 1.35
+            },
+            {
+              "effect": 7395,
+              "max_hp_rate": 0.74
+            },
+            {
+              "effect": 7755,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2808.07,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "Complete Demon Prince phase/encounter contract remains unverified; do not substitute just the first demons"
+      ],
+      "notes": "use nightreign version"
+    },
+    "review.native.633f3e125d35fea2": {
+      "review_id": "review.native.633f3e125d35fea2",
+      "name": "King of the Storm (Nameless King)",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "nightboss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "native.encounter.d397aee809d8"
+      ],
+      "source_progression_rating": 9.75,
+      "chosen_registry_root": "native.encounter.d397aee809d8",
+      "source_progression": "Dark Souls III / Archdragon Peak optional finale",
+      "neutral_fight_hp": 6990.3,
+      "health_rating": 7.1,
+      "revised_rating": 7.72,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "known_registered_bodies_only",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.d397aee809d8",
+          "npc": 79100010,
+          "base_hp": 819,
+          "permanent_hp_rate": 2.7,
+          "effective_hp": 2211.3,
+          "hp_effects": [
+            {
+              "effect": 7756,
+              "max_hp_rate": 2.7
+            }
+          ],
+          "damage_budget_hp": 2211.3,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "native.c7900.boss",
+          "npc": 79000010,
+          "base_hp": 1770,
+          "permanent_hp_rate": 2.7,
+          "effective_hp": 4779.0,
+          "hp_effects": [
+            {
+              "effect": 7756,
+              "max_hp_rate": 2.7
+            }
+          ],
+          "damage_budget_hp": 4779.0,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [
+        "Native Nameless King complete phase hand-off requires verification"
+      ],
+      "notes": "use nightreign version"
+    },
+    "ds3.lorian": {
+      "review_id": "ds3.lorian",
+      "name": "Lorian, Elder Prince",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.lorian"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "ds3.lorian",
+      "source_progression": "Grand Archives / late DLC",
+      "neutral_fight_hp": 7301.61,
+      "health_rating": 7.21,
+      "revised_rating": 7.45,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.lorian",
+          "npc": 66313000,
+          "base_hp": 1208,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2210.64,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2210.64,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.lorian_and_lothric",
+          "npc": 66313010,
+          "base_hp": 2611,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4778.13,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4778.13,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.lothric",
+          "npc": 66314000,
+          "base_hp": 198,
+          "permanent_hp_rate": 1.58,
+          "effective_hp": 312.84,
+          "hp_effects": [
+            {
+              "effect": 7740,
+              "max_hp_rate": 1.58
+            }
+          ],
+          "damage_budget_hp": 312.84,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night2"
+    },
+    "ds3.pontiff_sulyvahn": {
+      "review_id": "ds3.pontiff_sulyvahn",
+      "name": "Pontiff Sulyvahn",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.pontiff_sulyvahn"
+      ],
+      "source_progression_rating": 7.25,
+      "chosen_registry_root": "ds3.pontiff_sulyvahn",
+      "source_progression": "Irithyll / Anor Londo / Profaned Capital",
+      "neutral_fight_hp": 4838.52,
+      "health_rating": 6.13,
+      "revised_rating": 6.54,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.pontiff_sulyvahn",
+          "npc": 66307000,
+          "base_hp": 2644,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4838.52,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4838.52,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "ds3.sister_friede": {
+      "review_id": "ds3.sister_friede",
+      "name": "Sister Friede",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.sister_friede"
+      ],
+      "source_progression_rating": 9.75,
+      "chosen_registry_root": "ds3.sister_friede",
+      "source_progression": "Painted World of Ariandel; DLC finale (early access possible)",
+      "neutral_fight_hp": 22054.6,
+      "health_rating": 10.0,
+      "revised_rating": 9.85,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.sister_friede",
+          "npc": 66316000,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.father_ariandel",
+          "npc": 66317000,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.friede_with_ariandel",
+          "npc": 66316010,
+          "base_hp": 3062,
+          "permanent_hp_rate": 1.58,
+          "effective_hp": 4837.96,
+          "hp_effects": [
+            {
+              "effect": 7740,
+              "max_hp_rate": 1.58
+            }
+          ],
+          "damage_budget_hp": 4837.96,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ds3.blackflame_friede",
+          "npc": 66316020,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ds3.slave_knight_gael": {
+      "review_id": "ds3.slave_knight_gael",
+      "name": "Slave Knight Gael",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.slave_knight_gael"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "ds3.slave_knight_gael",
+      "source_progression": "Main / DLC finale",
+      "neutral_fight_hp": 17218.47,
+      "health_rating": 9.67,
+      "revised_rating": 9.57,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.slave_knight_gael",
+          "npc": 66309000,
+          "base_hp": 9409,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 17218.47,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 6026.46,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.65
+        },
+        {
+          "registry": "ds3.slave_knight_gael_phase2",
+          "npc": 66310000,
+          "base_hp": 9409,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 17218.47,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 11192.01,
+          "entry_fraction": 0.65,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ds3.soul_of_cinder": {
+      "review_id": "ds3.soul_of_cinder",
+      "name": "Soul of Cinder",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.soul_of_cinder"
+      ],
+      "source_progression_rating": 9.5,
+      "chosen_registry_root": "ds3.soul_of_cinder",
+      "source_progression": "Main / DLC finale",
+      "neutral_fight_hp": 15179.21,
+      "health_rating": 9.3,
+      "revised_rating": 9.01,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.soul_of_cinder",
+          "npc": 66315000,
+          "base_hp": 2867,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5246.61,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4984.28,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.05
+        },
+        {
+          "registry": "ds3.soul_of_cinder_phase2",
+          "npc": 66315010,
+          "base_hp": 5571,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 10194.93,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 10194.93,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ds3.vordt": {
+      "review_id": "ds3.vordt",
+      "name": "Vordt of the Boreal Valley",
+      "game": "Dark Souls III",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds3.vordt"
+      ],
+      "source_progression_rating": 2,
+      "chosen_registry_root": "ds3.vordt",
+      "source_progression": "High Wall of Lothric / early route",
+      "neutral_fight_hp": 4684.8,
+      "health_rating": 6.05,
+      "revised_rating": 5.03,
+      "mechanics_reference": 4.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds3.vordt",
+          "npc": 66301000,
+          "base_hp": 2560,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4684.8,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4684.8,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "er.bayle": {
+      "review_id": "er.bayle",
+      "name": "Bayle the Dread",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.bayle"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "er.bayle",
+      "source_progression": "Shadow of the Erdtree / expansion finale or late optional boss",
+      "neutral_fight_hp": 12017.84,
+      "health_rating": 8.62,
+      "revised_rating": 8.93,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.bayle",
+          "npc": 1151200085,
+          "base_hp": 428,
+          "permanent_hp_rate": 28.079062500000003,
+          "effective_hp": 12017.84,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007130,
+              "max_hp_rate": 15.34375
+            }
+          ],
+          "damage_budget_hp": 12017.84,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "er.maliketh": {
+      "review_id": "er.maliketh",
+      "name": "Beast Clergyman",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.maliketh"
+      ],
+      "source_progression_rating": 9.5,
+      "chosen_registry_root": "er.maliketh",
+      "source_progression": "Elden Ring / Crumbling Farum Azula; Beast Clergyman and Maliketh encounter",
+      "neutral_fight_hp": 7775.67,
+      "health_rating": 7.39,
+      "revised_rating": 7.87,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.maliketh",
+          "npc": 1121100072,
+          "base_hp": 4249,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 7775.67,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3499.05,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.550000011920929
+        },
+        {
+          "registry": "er.maliketh.phase2",
+          "npc": 1121101072,
+          "base_hp": 4249,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 7775.67,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4276.62,
+          "entry_fraction": 0.550000011920929,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "er.placidusax": {
+      "review_id": "er.placidusax",
+      "name": "Dragonlord Placidusax",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.placidusax"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "er.placidusax",
+      "source_progression": "Elden Ring / Mountaintops and Farum Azula",
+      "neutral_fight_hp": 12008.46,
+      "health_rating": 8.61,
+      "revised_rating": 8.43,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.placidusax",
+          "npc": 1145200072,
+          "base_hp": 6562,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 12008.46,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 12008.46,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "review.native.7842aabfdb635448": {
+      "review_id": "review.native.7842aabfdb635448",
+      "name": "Margit, the Fell Omen (vanilla Nightreign)",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night1",
+        "preserve_vanilla"
+      ],
+      "preserve_existing_vanilla_fight": true,
+      "registry_roots": [
+        "native.encounter.5ab75ed06e85"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "native.encounter.5ab75ed06e85",
+      "source_progression": "Altus / Leyndell / later optional routes",
+      "neutral_fight_hp": 4099.2,
+      "health_rating": 5.71,
+      "revised_rating": 5.9,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "native.encounter.5ab75ed06e85",
+          "npc": 21300010,
+          "base_hp": 2240,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4099.2,
+          "hp_effects": [
+            {
+              "effect": 7752,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4099.2,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 1; existing vanilla Margit fight, not another copy."
+    },
+    "er.godfrey": {
+      "review_id": "er.godfrey",
+      "name": "Godfrey, First Elden Lord",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.godfrey"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "er.godfrey",
+      "source_progression": "Elden Ring / Mountaintops and Farum Azula",
+      "neutral_fight_hp": 4684.8,
+      "health_rating": 6.05,
+      "revised_rating": 6.63,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.godfrey",
+          "npc": 1147200070,
+          "base_hp": 1280,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2342.4,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2342.4,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "er.godfrey.hoarah_loux",
+          "npc": 1147210070,
+          "base_hp": 1280,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2342.4,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2342.4,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night2"
+    },
+    "er.malenia": {
+      "review_id": "er.malenia",
+      "name": "Malenia, Blade of Miquella",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.malenia"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "er.malenia",
+      "source_progression": "Elden Ring / final boss or late optional finale",
+      "neutral_fight_hp": 7777.5,
+      "health_rating": 7.39,
+      "revised_rating": 8.07,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.malenia",
+          "npc": 1121200056,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "er.malenia.phase2",
+          "npc": 1121200057,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night2"
+    },
+    "er.messmer": {
+      "review_id": "er.messmer",
+      "name": "Messmer the Impaler",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.messmer"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "er.messmer",
+      "source_progression": "Shadow of the Erdtree / later main and optional bosses",
+      "neutral_fight_hp": 4682.78,
+      "health_rating": 6.05,
+      "revised_rating": 6.93,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.messmer",
+          "npc": 1151300099,
+          "base_hp": 195,
+          "permanent_hp_rate": 24.075937500000002,
+          "effective_hp": 4694.81,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007090,
+              "max_hp_rate": 13.15625
+            }
+          ],
+          "damage_budget_hp": 2347.41,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.5
+        },
+        {
+          "registry": "er.messmer.phase2",
+          "npc": 1151301099,
+          "base_hp": 97,
+          "permanent_hp_rate": 24.075937500000002,
+          "effective_hp": 2335.37,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007090,
+              "max_hp_rate": 13.15625
+            }
+          ],
+          "damage_budget_hp": 2335.37,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "er.midra": {
+      "review_id": "er.midra",
+      "name": "Midra, Lord of Frenzied Flame",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.midra"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "er.midra",
+      "source_progression": "Shadow of the Erdtree / later main and optional bosses",
+      "neutral_fight_hp": 7763.26,
+      "health_rating": 7.38,
+      "revised_rating": 7.57,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.midra",
+          "npc": 1150510086,
+          "base_hp": 301,
+          "permanent_hp_rate": 25.7915625,
+          "effective_hp": 7763.26,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007110,
+              "max_hp_rate": 14.09375
+            }
+          ],
+          "damage_budget_hp": 7763.26,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "er.consort_radahn": {
+      "review_id": "er.consort_radahn",
+      "name": "Promised Consort Radahn",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.consort_radahn"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "er.consort_radahn",
+      "source_progression": "Shadow of the Erdtree / expansion finale or late optional boss",
+      "neutral_fight_hp": 7780.29,
+      "health_rating": 7.39,
+      "revised_rating": 8.07,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.consort_radahn",
+          "npc": 1152200089,
+          "base_hp": 417,
+          "permanent_hp_rate": 26.649375000000003,
+          "effective_hp": 11112.79,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007120,
+              "max_hp_rate": 14.5625
+            }
+          ],
+          "damage_budget_hp": 3889.48,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.6499999761581421
+        },
+        {
+          "registry": "er.consort_radahn.phase2",
+          "npc": 1152201089,
+          "base_hp": 146,
+          "permanent_hp_rate": 26.649375000000003,
+          "effective_hp": 3890.81,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007120,
+              "max_hp_rate": 14.5625
+            }
+          ],
+          "damage_budget_hp": 3890.81,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night2"
+    },
+    "er.radagon": {
+      "review_id": "er.radagon",
+      "name": "Radagon of the Golden Order",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.radagon"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "er.radagon",
+      "source_progression": "Elden Ring / final boss or late optional finale",
+      "neutral_fight_hp": 15179.85,
+      "health_rating": 9.3,
+      "revised_rating": 9.11,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.radagon",
+          "npc": 1121900078,
+          "base_hp": 2724,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 4984.92,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 4984.92,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "er.radagon.elden_beast",
+          "npc": 1122000078,
+          "base_hp": 5571,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 10194.93,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 10194.93,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "er.rellana": {
+      "review_id": "er.rellana",
+      "name": "Rellana, Twin Moon Knight",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.rellana"
+      ],
+      "source_progression_rating": 8,
+      "chosen_registry_root": "er.rellana",
+      "source_progression": "Shadow of the Erdtree / early main expansion boss",
+      "neutral_fight_hp": 4839.43,
+      "health_rating": 6.13,
+      "revised_rating": 6.69,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.rellana",
+          "npc": 1153000082,
+          "base_hp": 246,
+          "permanent_hp_rate": 19.6725,
+          "effective_hp": 4839.43,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            },
+            {
+              "effect": 20007050,
+              "max_hp_rate": 10.75
+            }
+          ],
+          "damage_budget_hp": 4839.43,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "er.rennala": {
+      "review_id": "er.rennala",
+      "name": "Rennala, Queen of the Full Moon (combat phase)",
+      "game": "Elden Ring / Nightreign",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "er.rennala"
+      ],
+      "source_progression_rating": 4,
+      "chosen_registry_root": "er.rennala",
+      "source_progression": "Elden Ring / Liurnia main boss",
+      "neutral_fight_hp": 3513.58,
+      "health_rating": 5.34,
+      "revised_rating": 5.14,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "er.rennala",
+          "npc": 1120310024,
+          "base_hp": 798,
+          "permanent_hp_rate": 4.4029798150062565,
+          "effective_hp": 3513.58,
+          "hp_effects": [
+            {
+              "effect": 7070,
+              "max_hp_rate": 2.4059998989105225
+            },
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3513.58,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "granny.granny": {
+      "review_id": "granny.granny",
+      "name": "Granny",
+      "game": "Granny",
+      "owner_roles": [
+        "nightboss",
+        "poi_boss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "granny.granny"
+      ],
+      "source_progression_rating": 8,
+      "chosen_registry_root": "granny.granny",
+      "source_progression": "Standalone pursuer; explicit difficulty exception",
+      "neutral_fight_hp": 46134.3,
+      "health_rating": 10.0,
+      "revised_rating": 9.4,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "granny.granny",
+          "npc": 66610000,
+          "base_hp": 25210,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 46134.3,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 46134.3,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "I want this to also be a poi boss with health scaled way down"
+    },
+    "minecraft.ender_dragon": {
+      "review_id": "minecraft.ender_dragon",
+      "name": "Ender Dragon",
+      "game": "Minecraft",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "minecraft.ender_dragon"
+      ],
+      "source_progression_rating": 9.5,
+      "chosen_registry_root": "minecraft.ender_dragon",
+      "source_progression": "End dimension / main progression finale",
+      "neutral_fight_hp": 5184.39,
+      "health_rating": 6.31,
+      "revised_rating": 7.01,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "minecraft.ender_dragon",
+          "npc": 68512000,
+          "base_hp": 2833,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5184.39,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5184.39,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night1"
+    },
+    "minecraft.wither": {
+      "review_id": "minecraft.wither",
+      "name": "Wither",
+      "game": "Minecraft",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "minecraft.wither"
+      ],
+      "source_progression_rating": 9,
+      "chosen_registry_root": "minecraft.wither",
+      "source_progression": "Player-summoned boss requiring Nether fortress resources",
+      "neutral_fight_hp": 3513.6,
+      "health_rating": 5.34,
+      "revised_rating": 6.24,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "minecraft.wither",
+          "npc": 68511000,
+          "base_hp": 1920,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3513.6,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3513.6,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night2"
+    },
+    "mhw.fatalis": {
+      "review_id": "mhw.fatalis",
+      "name": "Fatalis",
+      "game": "Monster Hunter: World",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "mhw.fatalis"
+      ],
+      "source_progression_rating": 10.0,
+      "chosen_registry_root": "mhw.fatalis",
+      "source_progression": "MHW Iceborne Master Rank 6 star: The Black Dragon (Castle Schrade)",
+      "neutral_fight_hp": 17218.47,
+      "health_rating": 9.67,
+      "revised_rating": 9.67,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "mhw.fatalis",
+          "npc": 66717000,
+          "base_hp": 9409,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 17218.47,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 17218.47,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "mhw.nergigante": {
+      "review_id": "mhw.nergigante",
+      "name": "Nergigante",
+      "game": "Monster Hunter: World",
+      "owner_roles": [
+        "night1",
+        "field_boss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "mhw.nergigante"
+      ],
+      "source_progression_rating": 7.5,
+      "chosen_registry_root": "mhw.nergigante",
+      "source_progression": "MHW High Rank 8 star: The Eater of Elders (Ancient Forest)",
+      "neutral_fight_hp": 3464.19,
+      "health_rating": 5.31,
+      "revised_rating": 6.02,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "mhw.nergigante",
+          "npc": 66707000,
+          "base_hp": 1893,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3464.19,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3464.19,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1 and field"
+    },
+    "mhw.rathalos": {
+      "review_id": "mhw.rathalos",
+      "name": "Rathalos",
+      "game": "Monster Hunter: World",
+      "owner_roles": [
+        "night1",
+        "field_boss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "mhw.rathalos"
+      ],
+      "source_progression_rating": 5.5,
+      "chosen_registry_root": "mhw.rathalos",
+      "source_progression": "MHW Low Rank 5-star assignment 'A Fiery Throne Atop the Forest' (Ancient Forest), the last Low Rank tier of the base game; a High Rank and Master Rank staple afterwards",
+      "neutral_fight_hp": 3672.81,
+      "health_rating": 5.45,
+      "revised_rating": 5.61,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "mhw.rathalos",
+          "npc": 66700000,
+          "base_hp": 2007,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3672.81,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3672.81,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1 and field"
+    },
+    "mhw.vaal_hazak": {
+      "review_id": "mhw.vaal_hazak",
+      "name": "Vaal Hazak",
+      "game": "Monster Hunter: World",
+      "owner_roles": [
+        "night1",
+        "field_boss"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "mhw.vaal_hazak"
+      ],
+      "source_progression_rating": 7.0,
+      "chosen_registry_root": "mhw.vaal_hazak",
+      "source_progression": "MHW High Rank 8 star: Hellish Fiend Vaal Hazak (Rotten Vale)",
+      "neutral_fight_hp": 2613.24,
+      "health_rating": 4.67,
+      "revised_rating": 5.47,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "mhw.vaal_hazak",
+          "npc": 66715000,
+          "base_hp": 1428,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2613.24,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2613.24,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1 and field"
+    },
+    "mhw.xeno_jiiva": {
+      "review_id": "mhw.xeno_jiiva",
+      "name": "Xeno'jiiva",
+      "game": "Monster Hunter: World",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "mhw.xeno_jiiva"
+      ],
+      "source_progression_rating": 8.0,
+      "chosen_registry_root": "mhw.xeno_jiiva",
+      "source_progression": "MHW High Rank 9 star: Land of Convergence (Origin of the Elder Crossing)",
+      "neutral_fight_hp": 12008.46,
+      "health_rating": 8.61,
+      "revised_rating": 8.43,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "mhw.xeno_jiiva",
+          "npc": 66709000,
+          "base_hp": 6562,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 12008.46,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 12008.46,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ror2.brother": {
+      "review_id": "ror2.brother",
+      "name": "Mithrix, King of Nothing",
+      "game": "Risk of Rain 2",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ror2.brother"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "ror2.brother",
+      "source_progression": "Final / alternate final boss route",
+      "neutral_fight_hp": 7777.5,
+      "health_rating": 7.39,
+      "revised_rating": 8.07,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ror2.brother",
+          "npc": 68320000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "ror2.brotherhurt",
+          "npc": 68321000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "ror2.voidraidcrab": {
+      "review_id": "ror2.voidraidcrab",
+      "name": "Voidling",
+      "game": "Risk of Rain 2",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ror2.voidraidcrab"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "ror2.voidraidcrab",
+      "source_progression": "Final / alternate final boss route",
+      "neutral_fight_hp": 17218.47,
+      "health_rating": 9.67,
+      "revised_rating": 9.67,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ror2.voidraidcrab",
+          "npc": 68350000,
+          "base_hp": 9409,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 17218.47,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 17218.47,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "sekiro.corrupted_monk": {
+      "review_id": "sekiro.corrupted_monk",
+      "name": "Corrupted Monk",
+      "game": "Sekiro",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "sekiro.corrupted_monk"
+      ],
+      "source_progression_rating": 8,
+      "chosen_registry_root": "sekiro.corrupted_monk",
+      "source_progression": "Fountainhead Palace entrance / True Corrupted Monk; late main route",
+      "neutral_fight_hp": 7777.5,
+      "health_rating": 7.39,
+      "revised_rating": 7.47,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "sekiro.corrupted_monk",
+          "npc": 65000000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "sekiro.corrupted_monk_phase2",
+          "npc": 65001000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "sekiro.genichiro": {
+      "review_id": "sekiro.genichiro",
+      "name": "Genichiro Ashina",
+      "game": "Sekiro",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "sekiro.genichiro"
+      ],
+      "source_progression_rating": 5.75,
+      "chosen_registry_root": "sekiro.genichiro",
+      "source_progression": "Ashina Castle / Genichiro milestone",
+      "neutral_fight_hp": 7777.5,
+      "health_rating": 7.39,
+      "revised_rating": 7.02,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "sekiro.genichiro",
+          "npc": 67190000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "sekiro.way_of_tomoe",
+          "npc": 67110000,
+          "base_hp": 2125,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3888.75,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3888.75,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "sekiro.headless_ape": {
+      "review_id": "sekiro.headless_ape",
+      "name": "Headless Ape Duo",
+      "game": "Sekiro",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "sekiro.headless_ape"
+      ],
+      "source_progression_rating": 7.25,
+      "chosen_registry_root": "sekiro.headless_ape",
+      "source_progression": "Sunken Valley / Guardian Ape milestone",
+      "neutral_fight_hp": 2023.98,
+      "health_rating": 4.14,
+      "revised_rating": 5.05,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "sekiro.headless_ape",
+          "npc": 65100010,
+          "base_hp": 553,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1011.99,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1011.99,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "sekiro.brown_ape",
+          "npc": 65100020,
+          "base_hp": 553,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1011.99,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1011.99,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "sekiro.isshin_sword_saint": {
+      "review_id": "sekiro.isshin_sword_saint",
+      "name": "Isshin, the Sword Saint",
+      "game": "Sekiro",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "sekiro.isshin_sword_saint"
+      ],
+      "source_progression_rating": 10,
+      "chosen_registry_root": "sekiro.isshin_sword_saint",
+      "source_progression": "Final boss",
+      "neutral_fight_hp": 17216.64,
+      "health_rating": 9.67,
+      "revised_rating": 9.67,
+      "mechanics_reference": 9.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "sekiro.isshin_sword_saint",
+          "npc": 65400000,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "sekiro.isshin_phase2",
+          "npc": 65401000,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        },
+        {
+          "registry": "sekiro.isshin_phase3",
+          "npc": 65402000,
+          "base_hp": 3136,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5738.88,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5738.88,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "sekiro.owl_father": {
+      "review_id": "sekiro.owl_father",
+      "name": "Owl (Father)",
+      "game": "Sekiro",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "sekiro.owl_father"
+      ],
+      "source_progression_rating": 9.75,
+      "chosen_registry_root": "sekiro.owl_father",
+      "source_progression": "Late optional memory / final invasion",
+      "neutral_fight_hp": 7775.67,
+      "health_rating": 7.39,
+      "revised_rating": 7.92,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "sekiro.owl_father",
+          "npc": 65060000,
+          "base_hp": 4249,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 7775.67,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 7775.67,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 2"
+    },
+    "valheim.moder": {
+      "review_id": "valheim.moder",
+      "name": "Moder",
+      "game": "Valheim",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "valheim.moder"
+      ],
+      "source_progression_rating": 7.5,
+      "chosen_registry_root": "valheim.moder",
+      "source_progression": "Mountains / fourth biome boss",
+      "neutral_fight_hp": 5184.39,
+      "health_rating": 6.31,
+      "revised_rating": 6.61,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "valheim.moder",
+          "npc": 68615000,
+          "base_hp": 2833,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5184.39,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5184.39,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "night 1"
+    },
+    "ds1.sanctuary_guardian": {
+      "review_id": "ds1.sanctuary_guardian",
+      "name": "Sanctuary Guardian",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.sanctuary_guardian"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "ds1.sanctuary_guardian",
+      "source_progression": "Sanctuary Garden (Artorias of the Abyss DLC); first DLC boss, guards the entrance to Oolacile",
+      "neutral_fight_hp": 2164.89,
+      "health_rating": 4.27,
+      "revised_rating": 4.89,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.sanctuary_guardian",
+          "npc": 95260000,
+          "base_hp": 1183,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2164.89,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2164.89,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 1 duo with a copy of itself (owner suggestion)."
+    },
+    "ds1.quelaag": {
+      "review_id": "ds1.quelaag",
+      "name": "Chaos Witch Quelaag",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.quelaag"
+      ],
+      "source_progression_rating": 6.5,
+      "chosen_registry_root": "ds1.quelaag",
+      "source_progression": "Blighttown / Quelaag's Domain; first Bell of Awakening boss, mid early game",
+      "neutral_fight_hp": 2214.3,
+      "health_rating": 4.32,
+      "revised_rating": 4.92,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.quelaag",
+          "npc": 95250000,
+          "base_hp": 1210,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 2214.3,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 2214.3,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 1 duo with Kalameet (\"Witch and Dragon\"): solo Quelaag is too light for a night."
+    },
+    "ds1.kalameet": {
+      "review_id": "ds1.kalameet",
+      "name": "Black Dragon Kalameet",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night1"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.kalameet"
+      ],
+      "source_progression_rating": 9.0,
+      "chosen_registry_root": "ds1.kalameet",
+      "source_progression": "Royal Wood (Artorias of the Abyss DLC); optional DLC dragon, among the hardest DS1 bosses",
+      "neutral_fight_hp": 3703.92,
+      "health_rating": 5.47,
+      "revised_rating": 6.43,
+      "mechanics_reference": 8.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.kalameet",
+          "npc": 95230000,
+          "base_hp": 2024,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 3703.92,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 3703.92,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 1 duo with Quelaag (\"Witch and Dragon\"): solo Kalameet (3,704 HP, 6.43) rated below every Night 2 fight."
+    },
+    "ds1.four_kings": {
+      "review_id": "ds1.four_kings",
+      "name": "The Four Kings",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.four_kings"
+      ],
+      "source_progression_rating": 8.0,
+      "chosen_registry_root": "ds1.four_kings",
+      "source_progression": "The Abyss; Lord Soul boss after New Londo, requires the Covenant of Artorias",
+      "neutral_fight_hp": 6906.42,
+      "health_rating": 7.06,
+      "revised_rating": 7.24,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.four_kings",
+          "npc": 95270000,
+          "base_hp": 3774,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 6906.42,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 6906.42,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 2: two Kings at once (stand-in for the stacking four-King fight)."
+    },
+    "ds1.seath": {
+      "review_id": "ds1.seath",
+      "name": "Seath the Scaleless",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.seath"
+      ],
+      "source_progression_rating": 7.5,
+      "chosen_registry_root": "ds1.seath",
+      "source_progression": "Crystal Cave; Lord Soul boss after the Duke's Archives",
+      "neutral_fight_hp": 5184.39,
+      "health_rating": 6.31,
+      "revised_rating": 6.61,
+      "mechanics_reference": 7.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.seath",
+          "npc": 95290000,
+          "base_hp": 2833,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 5184.39,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 5184.39,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 2 duo with Gwyndolin (Archives of Anor Londo)."
+    },
+    "ds1.gwyndolin": {
+      "review_id": "ds1.gwyndolin",
+      "name": "Dark Sun Gwyndolin",
+      "game": "Dark Souls 1",
+      "owner_roles": [
+        "night2"
+      ],
+      "preserve_existing_vanilla_fight": false,
+      "registry_roots": [
+        "ds1.gwyndolin"
+      ],
+      "source_progression_rating": 6.0,
+      "chosen_registry_root": "ds1.gwyndolin",
+      "source_progression": "Anor Londo, Darkmoon Tomb; optional covenant boss",
+      "neutral_fight_hp": 1484.13,
+      "health_rating": 3.56,
+      "revised_rating": 4.29,
+      "mechanics_reference": 6.0,
+      "owner_adjustment": 0.0,
+      "mechanics_basis": "Editorial reference from documented project mechanics/phase contracts and owner feedback; independently editable, not a reused progression score or a measured challenge value.",
+      "health_coverage": "registered_full_fight_contract",
+      "rating_confidence": "static_health_estimate_not_a_gameplay_measurement",
+      "basis": "70% corrected full-fight HP, 20% previous source-progression reference, 10% mechanics reference. Gwyn -1: owner's easy-boss feedback. Source conversion and permanent HP effects included; shared HP counted once.",
+      "actors": [
+        {
+          "registry": "ds1.gwyndolin",
+          "npc": 95280000,
+          "base_hp": 811,
+          "permanent_hp_rate": 1.83,
+          "effective_hp": 1484.13,
+          "hp_effects": [
+            {
+              "effect": 7750,
+              "max_hp_rate": 1.83
+            }
+          ],
+          "damage_budget_hp": 1484.13,
+          "entry_fraction": 1.0,
+          "exit_fraction": 0.0
+        }
+      ],
+      "blockers": [],
+      "notes": "Night 2 duo partner of Seath."
+    }
+  }
+}

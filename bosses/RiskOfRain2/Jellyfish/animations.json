@@ -1,0 +1,130 @@
+{
+ "animations": [
+  {
+   "id": 3000,
+   "name": "Risk of Rain 2 JellyfishArmature|Idle, Single",
+   "duration": 0.03333333333333333,
+   "loop": true,
+   "request": 20002
+  },
+  {
+   "id": 3001,
+   "name": "Risk of Rain 2 JellyfishArmature|Detonate",
+   "duration": 2.3,
+   "loop": false,
+   "request": 20011
+  },
+  {
+   "id": 3002,
+   "name": "Risk of Rain 2 JellyfishArmature|Hurt1",
+   "duration": 0.9,
+   "loop": false,
+   "request": 20006
+  },
+  {
+   "id": 3003,
+   "name": "Risk of Rain 2 JellyfishArmature|SpawnTwirl",
+   "duration": 0.8666666666666667,
+   "loop": false,
+   "request": 20007
+  },
+  {
+   "id": 3004,
+   "name": "Risk of Rain 2 JellyfishArmature|Swim",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20012
+  },
+  {
+   "id": 3005,
+   "name": "Risk of Rain 2 JellyfishArmature|aimPitch",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20013
+  },
+  {
+   "id": 3006,
+   "name": "Risk of Rain 2 JellyfishArmature|aimYaw",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20014
+  },
+  {
+   "id": 3007,
+   "name": "Risk of Rain 2 JellyfishArmature|aimRoll",
+   "duration": 0.6666666666666666,
+   "loop": false,
+   "request": 20015
+  },
+  {
+   "id": 3008,
+   "name": "Risk of Rain 2 JellyfishArmature|Flinch2",
+   "duration": 0.43333333333333335,
+   "loop": false,
+   "request": 20016
+  },
+  {
+   "id": 3009,
+   "name": "Risk of Rain 2 JellyfishArmature|Flinch1",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20017
+  },
+  {
+   "id": 3010,
+   "name": "Risk of Rain 2 JellyfishArmature|Hurt1",
+   "duration": 0.9,
+   "loop": false,
+   "request": 20018
+  },
+  {
+   "id": 3011,
+   "name": "Risk of Rain 2 JellyfishArmature|Swim",
+   "duration": 1.6666666666666667,
+   "loop": false,
+   "request": 20019
+  },
+  {
+   "id": 3012,
+   "name": "Risk of Rain 2 Idle (breathing)",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20005
+  },
+  {
+   "id": 3013,
+   "name": "Risk of Rain 2 JellyfishArmature|Flinch2 + idle",
+   "duration": 0.43333333333333335,
+   "loop": false,
+   "request": 20020
+  },
+  {
+   "id": 3014,
+   "name": "Risk of Rain 2 JellyfishArmature|Flinch1 + idle",
+   "duration": 0.5,
+   "loop": false,
+   "request": 20021
+  },
+  {
+   "id": 3015,
+   "name": "Risk of Rain 2 JellyfishArmature|Detonate (x0.43 JellyNova)",
+   "duration": 1.0,
+   "loop": false,
+   "request": 20008
+  },
+  {
+   "id": 3016,
+   "name": "Risk of Rain 2 Idle (breathing) (forward x1.0, root motion 5.05 m/s)",
+   "duration": 1.6666666666666667,
+   "loop": true,
+   "request": 20009
+  },
+  {
+   "id": 3017,
+   "name": "Risk of Rain 2 Death (RoR2 ragdolls; carries the death effects)",
+   "duration": 0.9,
+   "loop": false,
+   "request": 20010
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "ds3.slave_knight_gael",
+  "display_name": "Slave Knight Gael",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6309",
+    "npc_param": 66309000,
+    "think_param": 66309000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Slave Knight Gael",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c6201",
+    "npc_param": 620100,
+    "think_param": 620100,
+    "battle_goal": 620100,
+    "goal_name": "GOAL_YUPA620100_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m51_01 event: the cloaked Gael (NpcParam 620100, entity 5110801) refers its damage to the main pool 5110800 (NpcParam 620000); at main HP < 0.65 a cutscene replaces it with 5110800 entering with ForceAnimation 3037 (event 15115811). Phase 1 therefore uses the main pool's HP."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 15038,
+    "source_hp": 1031,
+    "area_scaling": {
+      "id": 7170,
+      "hp": 5.417,
+      "atkPhys": 2.544,
+      "atkMag": 2.544,
+      "atkFire": 2.544,
+      "atkThun": 2.544,
+      "atkDark": 2.544
+    },
+    "statuses": {},
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {},
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 76 clips; AI from GOAL_YUPA620100_Battle (17 heads, 1 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending.",
+  "successor": {
+    "id": "ds3.slave_knight_gael_phase2",
+    "delay_s": 0.0,
+    "skip_death": true,
+    "at_hp_ratio": 0.65,
+    "carry_hp": true,
+    "animation": 3037
+  }
+}

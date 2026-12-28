@@ -1,0 +1,46 @@
+{
+  "id": "er.gaius",
+  "display_name": "Commander Gaius",
+  "source_game": "Elden Ring — Shadow of the Erdtree",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "source_chr": "c5000",
+  "health_bar_name": "Commander Gaius",
+  "spawn": {
+    "model": "c8850",
+    "npc_param": 1150000092,
+    "think_param": 1150000010,
+    "chara_init_param": -1
+  },
+  "notes": "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues. Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced. Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md). Owner gameplay test pending; multiplayer is not certified.",
+  "limitations": [
+    "Original ELDEN RING actor: original model, rig, animations, engine AI (source Lua goals, HKS, TAE), music and sound cues.",
+    "Source phase transitions and self-effect events run through the successor hand-off and source_events rules (content/eldenring/phase_handoffs.json); cutscenes, camera changes and arena relocation are not reproduced.",
+    "Event-driven helpers/summons, map-object projectiles and a few NR-reworked shared effects remain open (docs/CLAUDE_HANDOFF_20261022.md).",
+    "Owner gameplay test pending; multiplayer is not certified."
+  ],
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source_recipe": "content/eldenring/encounters.json#er.gaius",
+  "encounter_role": "combat",
+  "source_actor": {
+    "entity_id": 2049480800,
+    "model": "c5000",
+    "npc_param": 50000092,
+    "think_param": 50000010
+  },
+  "source_events": [
+    {
+      "event": 2049482810,
+      "steps": [
+        {
+          "add": 5000
+        }
+      ]
+    }
+  ],
+  "native_ai": true
+}

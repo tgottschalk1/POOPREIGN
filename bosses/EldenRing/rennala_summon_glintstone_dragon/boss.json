@@ -1,0 +1,28 @@
+{
+  "id": "er.rennala.summon.glintstone_dragon",
+  "display_name": "Rennala's spirit Glintstone Dragon",
+  "source_game": "Elden Ring — Base Game",
+  "kind": "enemy",
+  "origin": "existing",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "lab_hidden": true,
+  "health_bar_name": "",
+  "encounter_role": "summon",
+  "universal_exclude_reason": "source-event summon of er.rennala (effect_helpers); never placed on its own",
+  "spawn": {
+    "model": "c4500",
+    "npc_param": 45008000,
+    "think_param": 45000000,
+    "chara_init_param": -1
+  },
+  "source_actor": {
+    "entity_id": 14000846,
+    "model": "c4500",
+    "npc_param": 45008024,
+    "think_param": 45008000
+  },
+  "native_ai": true,
+  "native_assets": true,
+  "notes": "Rennala's phase-2 spirit summon (source event 14575 on effect 14575 / anim 3030, dummy 65, clip 20026). NR's own native summon row 45008000 (1310 HP, enemy team) with think 45000000 (goal 450000). Spawned only by er.rennala's effect_helpers (owner 2026-12-13: 'doesn't summon anything at all')."
+}

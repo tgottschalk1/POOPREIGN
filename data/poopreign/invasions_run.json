@@ -1,0 +1,99 @@
+{
+ "schema": 2,
+ "comment": "Invasions of the endless run (docs/ROGUELIKE_DESIGN.md). Format: docs/INVASIONS.md, 'Invasions of the endless run'. Every [[c, value], ...] list is a curve over RunProgress.coefficient (1 = run start, 3 = end of loop 1, 6 = end of loop 2, 9 = end of loop 3, 14 = end of loop 4): straight lines between the points, held past the ends. Staged for the addon by tools/daybreak/invasion_stream.py; the standalone never reads this file.",
+ "enabled": true,
+ "pressure": {
+  "first_check_s": 240,
+  "interval_s": [[1, 150], [2, 120], [3, 95], [5, 70], [9, 45], [14, 35]],
+  "chance": [[1, 0.08], [1.5, 0.15], [2.3, 0.25], [3, 0.35], [5, 0.6], [8, 0.85], [12, 0.97]],
+  "miss_bonus": 0.05,
+  "cooldown_s": [[1, 420], [2.3, 300], [3.5, 210], [6, 110], [10, 45]],
+  "max_active": [[1, 1], [3.5, 2], [7, 3], [11, 4]],
+  "body_budget": [[1, 10], [3, 14], [6, 20], [10, 26]],
+  "min_bodies": 3,
+  "leash_m": 110,
+  "leash_s": 10,
+  "corpse_s": 8
+ },
+ "invasions": [
+  {
+   "id": "invasion.automatons",
+   "name": "Automaton Invasion",
+   "enabled": true,
+   "weight": [[1, 10]],
+   "cooldown_s": [[1, 0]],
+   "warning": {"title": "AUTOMATON INVASION", "text": "Dropships inbound", "sound": "mod/audio/c6842/bots_dropship-0125-event__r_.wav", "seconds": 6, "lead_s": 2.5},
+   "defeated": "Automatons destroyed",
+   "arrival": {
+    "kind": "transport",
+    "distance_m": [15, 24],
+    "stagger_s": 5,
+    "count": [[1, 1], [2.2, 2], [3.6, 3], [6, 4], [10, 5]],
+    "transports": [
+     {"id": "hd2.dropship", "from": 1, "weight": [[1, 10]], "capacity": 6, "drop_at_s": 7.5, "gone_at_s": 17, "drop_height_m": 10, "drop_radius_m": 4.5, "drop_gap_s": 0.25},
+     {"id": "hd2.gunship", "from": 1, "weight": [[1, 5], [4, 3]], "capacity": 4, "drop_at_s": 6.5, "gone_at_s": 15, "drop_height_m": 9, "drop_radius_m": 3, "drop_gap_s": 0.25}
+    ]
+   },
+   "credits": [[1, 4], [1.7, 9], [2.4, 18], [3, 28], [4, 45], [6, 80], [9, 130], [14, 220]],
+   "bodies": [[1, 4], [2, 8], [3, 11], [5, 14], [8, 18], [14, 24]],
+   "units": [
+    {"id": "hd2.trooper", "cost": 1, "hp": 240, "weight": [[1, 10], [6, 3]]},
+    {"id": "hd2.scout_trooper", "cost": 1, "hp": 220, "weight": [[1, 6], [6, 2]]},
+    {"id": "hd2.shotgun_trooper", "cost": 1, "hp": 260, "weight": [[1, 6], [6, 2]]},
+    {"id": "hd2.claw_trooper", "cost": 1, "hp": 240, "weight": [[1, 6], [6, 2]]},
+    {"id": "hd2.commissar", "cost": 1, "hp": 300, "weight": [[1, 3]], "max": [[1, 1], [4, 2]]},
+    {"id": "hd2.cyborg_rusher", "cost": 2, "hp": 420, "from": 1.6, "weight": [[1, 4]]},
+    {"id": "hd2.pyro_trooper", "cost": 2, "hp": 400, "from": 1.7, "weight": [[1, 3]]},
+    {"id": "hd2.incineration_trooper", "cost": 2, "hp": 420, "from": 2.0, "weight": [[1, 3]]},
+    {"id": "hd2.jet_trooper", "cost": 2, "hp": 280, "from": 1.8, "weight": [[1, 4]]},
+    {"id": "hd2.jet_claw_trooper", "cost": 2, "hp": 280, "from": 2.0, "weight": [[1, 3]]},
+    {"id": "hd2.jet_commissar", "cost": 2, "hp": 340, "from": 2.2, "weight": [[1, 2]], "max": [[1, 1], [6, 2]]},
+    {"id": "hd2.scout_strider", "cost": 3, "slots": 2, "hp": 900, "from": 1.6, "weight": [[1, 4]], "max": [[1, 1], [3, 2], [6, 4]]},
+    {"id": "hd2.devastator", "cost": 3, "hp": 900, "from": 1.7, "weight": [[1, 6]]},
+    {"id": "hd2.berserker", "cost": 3, "hp": 850, "from": 1.9, "weight": [[1, 6]]},
+    {"id": "hd2.rocket_devastator", "cost": 4, "hp": 900, "from": 2.2, "weight": [[1, 4]]},
+    {"id": "hd2.heavy_devastator", "cost": 4, "hp": 1000, "from": 2.4, "weight": [[1, 4]]},
+    {"id": "hd2.cyborg_elite", "cost": 4, "hp": 1000, "from": 2.4, "weight": [[1, 3]]},
+    {"id": "hd2.conflagration_devastator", "cost": 4, "hp": 950, "from": 2.6, "weight": [[1, 3]]},
+    {"id": "hd2.ic_shield_devastator", "cost": 4, "hp": 1000, "from": 2.8, "weight": [[1, 3]]},
+    {"id": "hd2.jet_devastator", "cost": 4, "hp": 950, "from": 2.8, "weight": [[1, 3]]},
+    {"id": "hd2.jet_berserker", "cost": 4, "hp": 900, "from": 2.8, "weight": [[1, 3]]},
+    {"id": "hd2.rocket_strider", "cost": 5, "slots": 2, "hp": 1300, "from": 2.8, "weight": [[1, 4]], "max": [[1, 1], [4, 2], [8, 4]]},
+    {"id": "hd2.hulk_bruiser", "cost": 9, "slots": 2, "hp": 2600, "from": 2.6, "weight": [[1, 4]], "max": [[1, 1], [5, 2], [9, 3]]},
+    {"id": "hd2.hulk_scorcher", "cost": 9, "slots": 2, "hp": 2600, "from": 2.8, "weight": [[1, 4]], "max": [[1, 1], [5, 2], [9, 3]]},
+    {"id": "hd2.hulk", "cost": 9, "slots": 2, "hp": 2600, "from": 3.0, "weight": [[1, 4]], "max": [[1, 1], [5, 2], [9, 3]]},
+    {"id": "hd2.hulk_obliterator", "cost": 10, "slots": 2, "hp": 2800, "from": 3.4, "weight": [[1, 3]], "max": [[1, 1], [5, 2], [9, 3]]},
+    {"id": "hd2.hulk_firebomber", "cost": 10, "slots": 2, "hp": 2800, "from": 3.4, "weight": [[1, 3]], "max": [[1, 1], [7, 2]]},
+    {"id": "hd2.jet_hulk_bruiser", "cost": 11, "slots": 2, "hp": 2800, "from": 3.8, "weight": [[1, 3]], "max": [[1, 1], [7, 2]]},
+    {"id": "hd2.jet_hulk_scorcher", "cost": 11, "slots": 2, "hp": 2800, "from": 3.8, "weight": [[1, 3]], "max": [[1, 1], [7, 2]]},
+    {"id": "hd2.annihilator_tank", "cost": 15, "slots": 6, "hp": 4000, "from": 3.4, "weight": [[1, 5]], "max": [[1, 1], [8, 2]]},
+    {"id": "hd2.shredder_tank", "cost": 15, "slots": 6, "hp": 4000, "from": 3.6, "weight": [[1, 5]], "max": [[1, 1], [8, 2]]},
+    {"id": "hd2.barrager_tank", "cost": 16, "slots": 6, "hp": 4000, "from": 4.0, "weight": [[1, 5]], "max": [[1, 1], [8, 2]]},
+    {"id": "hd2.war_strider", "cost": 26, "slots": 6, "hp": 5500, "from": 4.6, "weight": [[1, 9]], "max": [[1, 1], [9, 2]]},
+    {"id": "hd2.factory_strider", "cost": 42, "slots": 6, "hp": 9000, "from": 6.2, "weight": [[1, 12]], "max": [[1, 1], [13, 2]]}
+   ],
+   "reward": {"quality": [[1, 0.3], [3, 0.55], [6, 0.8], [10, 1]], "drops": [[1, 1], [5, 2], [10, 3]], "min_killed": 0.7},
+   "timeout_s": 300
+  },
+  {
+   "id": "invasion.pillagers",
+   "name": "Pillager Raid",
+   "enabled": true,
+   "weight": [[1, 10], [3, 8], [6, 6]],
+   "cooldown_s": [[1, 0]],
+   "warning": {"title": "PILLAGER RAID", "text": "A raid approaches", "sound": "mod/audio/invasions/raid_horn.wav", "seconds": 6, "lead_s": 4},
+   "defeated": "Raid defeated",
+   "arrival": {"kind": "ground", "distance_m": [16, 26], "waves": [[1, 1], [2, 2], [4, 3], [8, 4]], "wave_gap_s": 3},
+   "credits": [[1, 5], [1.7, 9], [2.4, 16], [3, 24], [4, 38], [6, 65], [9, 105], [14, 180]],
+   "bodies": [[1, 4], [2, 8], [3, 11], [5, 14], [8, 18], [14, 24]],
+   "units": [
+    {"id": "minecraft.pillager", "cost": 1, "hp": 420, "weight": [[1, 10], [6, 5]]},
+    {"id": "minecraft.vindicator", "cost": 2, "hp": 520, "weight": [[1, 6]]},
+    {"id": "minecraft.evoker", "cost": 6, "hp": 860, "from": 2.0, "weight": [[1, 5]], "max": [[2, 1], [4, 2], [8, 4]]},
+    {"id": "minecraft.ravager", "cost": 11, "hp": 3400, "from": 2.8, "weight": [[1, 6]], "max": [[2.8, 1], [5, 2], [8, 3], [12, 5]]}
+   ],
+   "reward": {"quality": [[1, 0.3], [3, 0.55], [6, 0.8], [10, 1]], "drops": [[1, 1], [5, 2], [10, 3]], "min_killed": 0.7},
+   "timeout_s": 300
+  }
+ ]
+}

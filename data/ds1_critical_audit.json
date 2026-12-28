@@ -1,0 +1,170 @@
+[
+  {
+    "id": "ds1.armored_hollow",
+    "source_mode": "both",
+    "parry_clips": 20,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.artorias",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.undead_assassin",
+    "source_mode": "both",
+    "parry_clips": 6,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.asylum_demon",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 2,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.balder_knight_sword",
+    "source_mode": "both",
+    "parry_clips": 12,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.bell_gargoyles",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.black_knight_sword",
+    "source_mode": "both",
+    "parry_clips": 44,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.butcher",
+    "source_mode": "both",
+    "parry_clips": 5,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.capra_demon",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.crystal_golem",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.demon_firesage",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 2,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.engorged_zombie",
+    "source_mode": "both",
+    "parry_clips": 9,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.golden_crystal_golem",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.gwyn",
+    "source_mode": "parryable",
+    "parry_clips": 17,
+    "receiver_rows": 2,
+    "runtime_status": "PAIRED_RIPOSTE_VERIFIED"
+  },
+  {
+    "id": "ds1.infested_barbarian_club",
+    "source_mode": "both",
+    "parry_clips": 6,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  },
+  {
+    "id": "ds1.iron_golem",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.manus",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.ornstein",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.sentinel",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.sif",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.smough",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.stray_demon",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 0,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.taurus_demon",
+    "source_mode": "neither",
+    "parry_clips": 0,
+    "receiver_rows": 2,
+    "runtime_status": "PENDING"
+  },
+  {
+    "id": "ds1.undead_soldier",
+    "source_mode": "both",
+    "parry_clips": 15,
+    "receiver_rows": 4,
+    "runtime_status": "PAIRED_CRITICALS_VERIFIED"
+  }
+]

@@ -1,0 +1,6314 @@
+{
+ "mode": "universal",
+ "seed": 201030,
+ "nights": {
+  "1": "universal.native.encounter.d42a769aa84b",
+  "2": "universal.ror2.brother"
+ },
+ "pools": {
+  "enemy": 225,
+  "boss": 251,
+  "night1": 244,
+  "night2": 247
+ },
+ "encounter_weight": 1,
+ "coverage": {
+  "maps": [
+   {
+    "map": "m10_00_00_00",
+    "name": "Roundtable Hold",
+    "hostile": 14,
+    "replaced": 0,
+    "retained": 14,
+    "supported": false
+   },
+   {
+    "map": "m11_00_00_00",
+    "name": "Roundtable Hold Ending",
+    "hostile": 2,
+    "replaced": 0,
+    "retained": 2,
+    "supported": false
+   },
+   {
+    "map": "m13_00_00_00",
+    "name": "High Clifftop",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m13_20_00_00",
+    "name": "Amphitheatre",
+    "hostile": 4,
+    "replaced": 0,
+    "retained": 4,
+    "supported": false
+   },
+   {
+    "map": "m15_00_00_00",
+    "name": "Library",
+    "hostile": 43,
+    "replaced": 0,
+    "retained": 43,
+    "supported": false
+   },
+   {
+    "map": "m16_00_00_00",
+    "name": "Balancers - Boss Arena",
+    "hostile": 25,
+    "replaced": 0,
+    "retained": 25,
+    "supported": false
+   },
+   {
+    "map": "m16_10_00_00",
+    "name": "Dreglord & Co - Boss Arena",
+    "hostile": 23,
+    "replaced": 0,
+    "retained": 23,
+    "supported": false
+   },
+   {
+    "map": "m16_11_00_00",
+    "name": "Dreglord - Boss Arena",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m18_00_00_00",
+    "name": "Nightlord - Final Boss",
+    "hostile": 3,
+    "replaced": 0,
+    "retained": 3,
+    "supported": false
+   },
+   {
+    "map": "m19_00_00_00",
+    "name": "Nightlord - Others",
+    "hostile": 193,
+    "replaced": 193,
+    "retained": 0,
+    "supported": false
+   },
+   {
+    "map": "m20_00_00_00",
+    "name": "Map Event - 0",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_10_00_00",
+    "name": "Map Event - 1",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_20_00_00",
+    "name": "Map Event - 2",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_30_00_00",
+    "name": "Map Event - 3",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_40_00_00",
+    "name": "Map Event - 4",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_50_00_00",
+    "name": "Map Event - 5",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_60_00_00",
+    "name": "Map Event - 6",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_70_00_00",
+    "name": "Map Event - 7",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_80_00_00",
+    "name": "Map Event - 8",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m20_90_00_00",
+    "name": "Map Event - 9",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_00_00_00",
+    "name": "Map Event - 10",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_10_00_00",
+    "name": "Map Event - 11",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_20_00_00",
+    "name": "Map Event - 12",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_30_00_00",
+    "name": "Map Event - 13",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_40_00_00",
+    "name": "Map Event - 14",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m21_50_00_00",
+    "name": "Map Event - 15",
+    "hostile": 1,
+    "replaced": 0,
+    "retained": 1,
+    "supported": false
+   },
+   {
+    "map": "m30_00_00_00",
+    "name": "Fort - Lordsworn Captain; Abductor Virgin",
+    "hostile": 32,
+    "replaced": 32,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m30_30_00_00",
+    "name": "Fort - Guardian Golem; Crystalians",
+    "hostile": 41,
+    "replaced": 41,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m31_90_00_00",
+    "name": "Fort - Rotted Woods",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m32_00_00_00",
+    "name": "Camp - Banished Knights; Elder Lion",
+    "hostile": 56,
+    "replaced": 56,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m32_10_00_00",
+    "name": "Camp - Leonine Misbegotten; Redmane Knights; Royal Army Knights",
+    "hostile": 62,
+    "replaced": 62,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m32_20_00_00",
+    "name": "Camp - Flame Chariots; Frenzied Flame Troll",
+    "hostile": 59,
+    "replaced": 59,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m34_00_00_00",
+    "name": "Ruins - Erdtree Burial Watchdogs; Sanguine Noble; Ancient Heroes of Zamor; Large Albinaurics",
+    "hostile": 121,
+    "replaced": 121,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m34_10_00_00",
+    "name": "Ruins - Perfumer; Depraved Perfumer; Battlemages; Albinauric Archers; Runebear",
+    "hostile": 130,
+    "replaced": 130,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m34_20_00_00",
+    "name": "Ruins - Wormface; Beastmen of Farum Azula",
+    "hostile": 27,
+    "replaced": 27,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m34_30_00_00",
+    "name": "Ruins - Beastmen of Farum Azula",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m35_90_00_00",
+    "name": "Ruins - Tutorial and Revenant Encounter",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m38_00_00_00",
+    "name": "Great Church - Oracle Envoys; Guardian Golem",
+    "hostile": 49,
+    "replaced": 49,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m38_10_00_00",
+    "name": "Great Church - Mausoleum Knight; Fire Monk",
+    "hostile": 36,
+    "replaced": 36,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m40_00_00_00",
+    "name": "Sorcerer's Rise - Normal",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m40_90_00_00",
+    "name": "Sorcerer's Rise - Ruined",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m41_00_00_00",
+    "name": "Church - Dogs",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m41_01_00_00",
+    "name": "Church - Rats; Rats Alt",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_00_00_00",
+    "name": "Small Camp - Dogs and Soldiers; Soldiers",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_01_00_00",
+    "name": "Small Camp - Wandering Nobles; Wandering Nobles and Soldiers",
+    "hostile": 12,
+    "replaced": 12,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_02_00_00",
+    "name": "Small Camp - Foot Soldiers",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_30_00_00",
+    "name": "Small Camp - Putrid Ancestral Followers; Putrid Ancestral Followers Alt",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_40_00_00",
+    "name": "Small Camp - Dogs; Misbegotten",
+    "hostile": 13,
+    "replaced": 13,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_41_00_00",
+    "name": "Small Camp - Demi-Humans; Dogs and Demi-Humans",
+    "hostile": 12,
+    "replaced": 12,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m43_50_00_00",
+    "name": "Small Camp - Guilty; Guilty Alt",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m44_01_00_00",
+    "name": "Small Camp - Shack",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m45_01_00_00",
+    "name": "Small Camp - Caravans and Soldiers",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m45_51_00_00",
+    "name": "Field Boss - Black Knife Assassin",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m45_52_00_00",
+    "name": "Event - Maris",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m45_53_00_00",
+    "name": "Event - Gnoster",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m45_55_00_00",
+    "name": "Event - Libra",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_00_00_00",
+    "name": "Night Horde - Frenzied Horde",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_01_00_00",
+    "name": "Night Horde - Caelid Horde",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_02_00_00",
+    "name": "Night Horde - Ant Horde",
+    "hostile": 13,
+    "replaced": 13,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_03_00_00",
+    "name": "Night Horde - Finger Horde",
+    "hostile": 11,
+    "replaced": 11,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_04_00_00",
+    "name": "Night Horde - Dragon Horde",
+    "hostile": 3,
+    "replaced": 3,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_05_00_00",
+    "name": "Night Horde - Golem Horde",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_06_00_00",
+    "name": "Night Horde - Wraith Horde",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_50_00_00",
+    "name": "Evergaol - Unused Banished Knights; Unused Nox Duo; Omen; Grave Warden Duelist; Beastman of Farum Azula; Beastly Brigade; Unused Bloodhound Knight",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_51_00_00",
+    "name": "Field Boss - Red Wolf",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_52_00_00",
+    "name": "Field Boss - Draconic Tree Sentinel",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_53_00_00",
+    "name": "Field Boss - Tree Sentinel",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_54_00_00",
+    "name": "Field Boss - Royal Carian Knight",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_55_00_00",
+    "name": "Field Boss - Leonine Misbegotten",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_56_00_00",
+    "name": "Field Boss - Bell Bearing Hunter",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_57_00_00",
+    "name": "Field Boss - Elder Lion",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_58_00_00",
+    "name": "Field Boss - Flying Dragon of the Hills",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_59_00_00",
+    "name": "Field Boss - Royal Revenant",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_60_00_00",
+    "name": "Evergaol - Crucible Knight with Sword; Crucible Knight with Spear; Crystalians; Stoneskin Lords; Banished Knights; Nox Duo; Bloodhound Knight",
+    "hostile": 11,
+    "replaced": 11,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_62_00_00",
+    "name": "Field Boss - Night's Cavalry",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_63_00_00",
+    "name": "Field Boss - Ulcerated Tree Spirit",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_64_00_00",
+    "name": "Field Boss - Ancestor Spirit",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_65_00_00",
+    "name": "Field Boss - Grafted Scion",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_66_00_00",
+    "name": "Field Boss - Valiant Gargoyle",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_67_00_00",
+    "name": "Field Boss - Erdtree Avatar",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_68_00_00",
+    "name": "Field Boss - Magma Wyrm",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_69_00_00",
+    "name": "Field Boss - Ancient Hero of Zamor",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_70_00_00",
+    "name": "Evergaol - Dragonkin Soldier; Godskin Apostle; Godskin Noble; Crucible Knight with Sword; Crucible Knight with Spear",
+    "hostile": 5,
+    "replaced": 5,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_71_00_00",
+    "name": "Field Boss - Miranda Blossom",
+    "hostile": 11,
+    "replaced": 11,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_72_00_00",
+    "name": "Field Boss - Golden Hippopotamus",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_74_00_00",
+    "name": "Field Boss - Death Rite Bird",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_77_00_00",
+    "name": "Field Boss - Demi-Human Queen",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_78_00_00",
+    "name": "Event - Fell Omen",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_80_00_00",
+    "name": "Evergaol - Death Rite Bird; Ancient Dragon; Godskin Duo",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_81_00_00",
+    "name": "Basement Boss - Black Knife Assassin",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_82_00_00",
+    "name": "Basement Boss - Red Wolf",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_86_00_00",
+    "name": "Basement Boss - Leonine Misbegotten",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_87_00_00",
+    "name": "Basement Boss - Bell Bearing Hunter",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_88_00_00",
+    "name": "Basement Boss - Royal Revenant",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_90_00_00",
+    "name": "Basement Boss - Ancestor Spirit",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_91_00_00",
+    "name": "Basement Boss - Grafted Scion",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m46_95_00_00",
+    "name": "Basement Boss - Ancient Hero of Zamor",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m47_70_00_00",
+    "name": "Night Boss - Tibia Mariner",
+    "hostile": 22,
+    "replaced": 22,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m47_80_00_00",
+    "name": "Night Boss - Gaping Dragon",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m47_90_00_00",
+    "name": "Night Boss - Centipede Demon",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_00_00_00",
+    "name": "Night Boss - The Duke's Dear Freja",
+    "hostile": 28,
+    "replaced": 28,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_10_00_00",
+    "name": "Night Boss - Smelter Demon",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_20_00_00",
+    "name": "Night Boss - Nameless King",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_30_00_00",
+    "name": "Night Boss - Dancer of the Boreal Valley",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_40_00_00",
+    "name": "Night Boss - Fell Omen",
+    "hostile": 3,
+    "replaced": 3,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_50_00_00",
+    "name": "Night Boss - Draconic Tree Sentinel and Royal Cavalrymen",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_60_00_00",
+    "name": "Night Boss - Tree Sentinel and Royal Cavalrymen",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_70_00_00",
+    "name": "Night Boss - Godskin Apostle",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_80_00_00",
+    "name": "Night Boss - Godskin Duo",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m48_90_00_00",
+    "name": "Night Boss - Wormface",
+    "hostile": 24,
+    "replaced": 24,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_10_00_00",
+    "name": "Night Boss - Grafted Monarch",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_17_00_00",
+    "name": "Night Boss - Valiant Gargoyle",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_18_00_00",
+    "name": "Night Boss - Great Wyrm",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_19_00_00",
+    "name": "Night Boss - Ancient Dragon",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_20_00_00",
+    "name": "Night Boss - Full Grown Fallingstar Beast",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_21_00_00",
+    "name": "Night Boss - Death Rite Bird",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_23_00_00",
+    "name": "Night Boss - Dragonkin Soldier",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_24_00_00",
+    "name": "Night Boss - Bell Bearing Hunter",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_25_00_00",
+    "name": "Night Boss - Crucible Knight and Golden Hippopotamus",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_26_00_00",
+    "name": "Night Boss - Outland Commander",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_27_00_00",
+    "name": "Night Boss - Battlefield Commander",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_28_00_00",
+    "name": "Night Boss - Night's Cavalry Duo",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_29_00_00",
+    "name": "Night Boss - Demi-Human Queen and Swordmaster",
+    "hostile": 18,
+    "replaced": 18,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_30_00_00",
+    "name": "Night Boss - Royal Revenant",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_40_00_00",
+    "name": "Event - Libra Alt",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_41_00_00",
+    "name": "Castle - Banished Knights",
+    "hostile": 48,
+    "replaced": 48,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_42_00_00",
+    "name": "Castle - Trolls",
+    "hostile": 39,
+    "replaced": 39,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_43_00_00",
+    "name": "Castle - Crucible Knights",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m49_90_00_00",
+    "name": "Night Boss - Ulcerated Tree Spirit",
+    "hostile": 4,
+    "replaced": 4,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_00_00_00",
+    "name": "m50_00_00_00",
+    "hostile": 45,
+    "replaced": 45,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_01_00_00",
+    "name": "m50_01_00_00",
+    "hostile": 33,
+    "replaced": 33,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_02_00_00",
+    "name": "m50_02_00_00",
+    "hostile": 25,
+    "replaced": 25,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_03_00_00",
+    "name": "m50_03_00_00",
+    "hostile": 42,
+    "replaced": 42,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_04_00_00",
+    "name": "m50_04_00_00",
+    "hostile": 37,
+    "replaced": 37,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_05_00_00",
+    "name": "m50_05_00_00",
+    "hostile": 40,
+    "replaced": 40,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_06_00_00",
+    "name": "m50_06_00_00",
+    "hostile": 43,
+    "replaced": 43,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_10_00_00",
+    "name": "m50_10_00_00",
+    "hostile": 198,
+    "replaced": 198,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m50_11_00_00",
+    "name": "m50_11_00_00",
+    "hostile": 216,
+    "replaced": 216,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m51_05_00_00",
+    "name": "m51_05_00_00",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m51_10_00_00",
+    "name": "m51_10_00_00",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_00_00_00",
+    "name": "m52_00_00_00",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_01_00_00",
+    "name": "m52_01_00_00",
+    "hostile": 3,
+    "replaced": 3,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_02_00_00",
+    "name": "m52_02_00_00",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_03_00_00",
+    "name": "m52_03_00_00",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_10_00_00",
+    "name": "m52_10_00_00",
+    "hostile": 16,
+    "replaced": 16,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_11_00_00",
+    "name": "m52_11_00_00",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_12_00_00",
+    "name": "m52_12_00_00",
+    "hostile": 50,
+    "replaced": 50,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_13_00_00",
+    "name": "m52_13_00_00",
+    "hostile": 19,
+    "replaced": 19,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_40_00_00",
+    "name": "m52_40_00_00",
+    "hostile": 74,
+    "replaced": 74,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_42_00_00",
+    "name": "m52_42_00_00",
+    "hostile": 74,
+    "replaced": 74,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_45_00_00",
+    "name": "m52_45_00_00",
+    "hostile": 79,
+    "replaced": 79,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_46_00_00",
+    "name": "m52_46_00_00",
+    "hostile": 88,
+    "replaced": 88,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_50_00_00",
+    "name": "m52_50_00_00",
+    "hostile": 91,
+    "replaced": 91,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_52_00_00",
+    "name": "m52_52_00_00",
+    "hostile": 86,
+    "replaced": 86,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_55_00_00",
+    "name": "m52_55_00_00",
+    "hostile": 68,
+    "replaced": 68,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m52_57_00_00",
+    "name": "m52_57_00_00",
+    "hostile": 71,
+    "replaced": 71,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_00_00_00",
+    "name": "m53_00_00_00",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_05_00_00",
+    "name": "m53_05_00_00",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_49_00_00",
+    "name": "m53_49_00_00",
+    "hostile": 7,
+    "replaced": 7,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_50_00_00",
+    "name": "m53_50_00_00",
+    "hostile": 69,
+    "replaced": 69,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_51_00_00",
+    "name": "m53_51_00_00",
+    "hostile": 38,
+    "replaced": 38,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_52_00_00",
+    "name": "m53_52_00_00",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_53_00_00",
+    "name": "m53_53_00_00",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_54_00_00",
+    "name": "m53_54_00_00",
+    "hostile": 5,
+    "replaced": 5,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_55_00_00",
+    "name": "m53_55_00_00",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_56_00_00",
+    "name": "m53_56_00_00",
+    "hostile": 11,
+    "replaced": 11,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_57_00_00",
+    "name": "m53_57_00_00",
+    "hostile": 12,
+    "replaced": 12,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_58_00_00",
+    "name": "m53_58_00_00",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_59_00_00",
+    "name": "m53_59_00_00",
+    "hostile": 3,
+    "replaced": 3,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_60_00_00",
+    "name": "m53_60_00_00",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_61_00_00",
+    "name": "m53_61_00_00",
+    "hostile": 6,
+    "replaced": 6,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_62_00_00",
+    "name": "m53_62_00_00",
+    "hostile": 26,
+    "replaced": 26,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_63_00_00",
+    "name": "m53_63_00_00",
+    "hostile": 22,
+    "replaced": 22,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_64_00_00",
+    "name": "m53_64_00_00",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_67_00_00",
+    "name": "m53_67_00_00",
+    "hostile": 65,
+    "replaced": 65,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_68_00_00",
+    "name": "m53_68_00_00",
+    "hostile": 44,
+    "replaced": 44,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_70_00_00",
+    "name": "m53_70_00_00",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_71_00_00",
+    "name": "m53_71_00_00",
+    "hostile": 15,
+    "replaced": 15,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_72_00_00",
+    "name": "m53_72_00_00",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_80_00_00",
+    "name": "m53_80_00_00",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_81_00_00",
+    "name": "m53_81_00_00",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_82_00_00",
+    "name": "m53_82_00_00",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_83_00_00",
+    "name": "m53_83_00_00",
+    "hostile": 10,
+    "replaced": 10,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_86_00_00",
+    "name": "m53_86_00_00",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_87_00_00",
+    "name": "m53_87_00_00",
+    "hostile": 12,
+    "replaced": 12,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_88_00_00",
+    "name": "m53_88_00_00",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_89_00_00",
+    "name": "m53_89_00_00",
+    "hostile": 16,
+    "replaced": 16,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_90_00_00",
+    "name": "m53_90_00_00",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m53_91_00_00",
+    "name": "m53_91_00_00",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_10_09_12",
+    "name": "Limveld - East (Mountaintop)",
+    "hostile": 1,
+    "replaced": 1,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_36_00",
+    "name": "Limveld - Southwest Corner, West Lake",
+    "hostile": 38,
+    "replaced": 38,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_36_10",
+    "name": "Limveld - Southwest Corner, West Lake (Mountaintop)",
+    "hostile": 38,
+    "replaced": 38,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_36_20",
+    "name": "Limveld - Southwest Corner, West Lake (Crater)",
+    "hostile": 38,
+    "replaced": 38,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_36_40",
+    "name": "Forsaken Hollows - Southwest Corner",
+    "hostile": 14,
+    "replaced": 14,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_36_50",
+    "name": "Limveld - Noklateo Inner Tier (Noklateo)",
+    "hostile": 57,
+    "replaced": 57,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_37_00",
+    "name": "Limveld - Gatefront",
+    "hostile": 30,
+    "replaced": 30,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_37_10",
+    "name": "Limveld - Gatefront (Mountaintop)",
+    "hostile": 30,
+    "replaced": 30,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_37_20",
+    "name": "Limveld - Gatefront (Crater)",
+    "hostile": 30,
+    "replaced": 30,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_37_40",
+    "name": "Forsaken Hollows - Ruined Village",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_37_50",
+    "name": "Limveld - Noklateo North Wall (Noklateo)",
+    "hostile": 49,
+    "replaced": 49,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_38_00",
+    "name": "Limveld - Southwest Stormhill",
+    "hostile": 36,
+    "replaced": 36,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_38_10",
+    "name": "Limveld - Southwest Mountaintop (Mountaintop)",
+    "hostile": 50,
+    "replaced": 50,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_38_20",
+    "name": "Limveld - Southwest Stormhill (Crater)",
+    "hostile": 36,
+    "replaced": 36,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_38_40",
+    "name": "Forsaken Hollows - Western Tower",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_38_50",
+    "name": "Limveld - Southwest Stormhill (Noklateo)",
+    "hostile": 36,
+    "replaced": 36,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_39_00",
+    "name": "Limveld - Northwest Corner",
+    "hostile": 24,
+    "replaced": 24,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_39_10",
+    "name": "Limveld - Northwest Mountaintop (Mountaintop)",
+    "hostile": 9,
+    "replaced": 9,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_39_20",
+    "name": "Limveld - Northwest Corner (Crater)",
+    "hostile": 24,
+    "replaced": 24,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_39_40",
+    "name": "Forsaken Hollows - North-west Corner",
+    "hostile": 43,
+    "replaced": 43,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_42_39_50",
+    "name": "Limveld - Northwest Corner (Noklateo)",
+    "hostile": 24,
+    "replaced": 24,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_36_00",
+    "name": "Limveld - Central Lake",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_36_10",
+    "name": "Limveld - Central Lake (Mountaintop)",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_36_20",
+    "name": "Limveld - Central Lake (Crater)",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_36_40",
+    "name": "Forsaken Hollows - Sparse Ridge",
+    "hostile": 22,
+    "replaced": 22,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_36_50",
+    "name": "Limveld - Noklateo East Wall, West Lake (Noklateo)",
+    "hostile": 37,
+    "replaced": 37,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_37_00",
+    "name": "Limveld - Castle",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_37_10",
+    "name": "Limveld - Castle (Mountaintop)",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_37_20",
+    "name": "Limveld - Castle (Crater)",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_37_40",
+    "name": "Forsaken Hollows - Collapsed Tower",
+    "hostile": 47,
+    "replaced": 47,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_37_50",
+    "name": "Limveld - Noklateo Entrance (Noklateo)",
+    "hostile": 54,
+    "replaced": 54,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_38_00",
+    "name": "Limveld - West Murkwater, Southeast Stormhill",
+    "hostile": 57,
+    "replaced": 57,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_38_10",
+    "name": "Limveld - Southeast Mountaintop (Mountaintop)",
+    "hostile": 43,
+    "replaced": 43,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_38_20",
+    "name": "Limveld - Southwest Crater (Crater)",
+    "hostile": 92,
+    "replaced": 92,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_38_40",
+    "name": "Forsaken Hollows - Blue-Dome Ruins (South)",
+    "hostile": 57,
+    "replaced": 57,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_38_50",
+    "name": "Limveld - West Murkwater, Southeast Stormhill (Noklateo)",
+    "hostile": 57,
+    "replaced": 57,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_39_00",
+    "name": "Limveld - West Saintsbridge",
+    "hostile": 32,
+    "replaced": 32,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_39_10",
+    "name": "Limveld - Northeast Mountaintop (Mountaintop)",
+    "hostile": 22,
+    "replaced": 22,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_39_20",
+    "name": "Limveld - Northwest Crater (Crater)",
+    "hostile": 96,
+    "replaced": 96,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_39_40",
+    "name": "Forsaken Hollows - Blue-Dome Ruins (North)",
+    "hostile": 36,
+    "replaced": 36,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_43_39_50",
+    "name": "Limveld - West Saintsbridge (Noklateo)",
+    "hostile": 32,
+    "replaced": 32,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_36_00",
+    "name": "Limveld - East Lake",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_36_20",
+    "name": "Limveld - East Lake (Crater)",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_36_30",
+    "name": "Limveld - Southwest Rotted Woods (Rotted Woods)",
+    "hostile": 67,
+    "replaced": 67,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_36_40",
+    "name": "Forsaken Hollows - Ruined Hold",
+    "hostile": 38,
+    "replaced": 38,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_36_50",
+    "name": "Limveld - East Lake (Noklateo)",
+    "hostile": 51,
+    "replaced": 51,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_37_00",
+    "name": "Limveld - Castle Front",
+    "hostile": 34,
+    "replaced": 34,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_37_20",
+    "name": "Limveld - Castle Front (Crater)",
+    "hostile": 34,
+    "replaced": 34,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_37_30",
+    "name": "Limveld - Northwest Rotted Woods (Rotted Woods)",
+    "hostile": 40,
+    "replaced": 40,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_37_40",
+    "name": "Forsaken Hollows - Shimmering Crystal Ridge",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_37_50",
+    "name": "Limveld - East of Noklateo Entrance (Noklateo)",
+    "hostile": 16,
+    "replaced": 16,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_38_00",
+    "name": "Limveld - East Murkwater",
+    "hostile": 37,
+    "replaced": 37,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_38_20",
+    "name": "Limveld - Southeast Crater (Crater)",
+    "hostile": 81,
+    "replaced": 81,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_38_30",
+    "name": "Limveld - East Murkwater (Rotted Woods)",
+    "hostile": 37,
+    "replaced": 37,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_38_40",
+    "name": "Forsaken Hollows - Isolated Tower (South)",
+    "hostile": 29,
+    "replaced": 29,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_38_50",
+    "name": "Limveld - East Murkwater (Noklateo)",
+    "hostile": 37,
+    "replaced": 37,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_39_00",
+    "name": "Limveld - Saintsbridge to Summonwater",
+    "hostile": 54,
+    "replaced": 54,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_39_20",
+    "name": "Limveld - Northeast Crater (Crater)",
+    "hostile": 67,
+    "replaced": 67,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_39_30",
+    "name": "Limveld - Saintsbridge to Summonwater (Rotted Woods)",
+    "hostile": 54,
+    "replaced": 54,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_44_39_50",
+    "name": "Limveld - Saintsbridge to Summonwater (Noklateo)",
+    "hostile": 54,
+    "replaced": 54,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_36_00",
+    "name": "Limveld - South Mistwood",
+    "hostile": 29,
+    "replaced": 29,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_36_20",
+    "name": "Limveld - South Mistwood (Crater)",
+    "hostile": 29,
+    "replaced": 29,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_36_30",
+    "name": "Limveld - Southeast Rotted Woods (Rotted Woods)",
+    "hostile": 45,
+    "replaced": 45,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_36_40",
+    "name": "Forsaken Hollows - South-eastern Tower",
+    "hostile": 2,
+    "replaced": 2,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_36_50",
+    "name": "Limveld - South Mistwood (Noklateo)",
+    "hostile": 29,
+    "replaced": 29,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_37_00",
+    "name": "Limveld - Central Mistwood",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_37_20",
+    "name": "Limveld - Central Mistwood (Crater)",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_37_30",
+    "name": "Limveld - Northeast Rotted Woods (Rotted Woods)",
+    "hostile": 49,
+    "replaced": 49,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_37_40",
+    "name": "Forsaken Hollows - Ruined Ridge",
+    "hostile": 58,
+    "replaced": 58,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_37_50",
+    "name": "Limveld - Central Mistwood (Noklateo)",
+    "hostile": 17,
+    "replaced": 17,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_38_00",
+    "name": "Limveld - Road to Third Church",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_38_20",
+    "name": "Limveld - Road to Third Church (Crater)",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_38_30",
+    "name": "Limveld - Road to Third Church (Rotted Woods)",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_38_40",
+    "name": "Forsaken Hollows - Flooded Ruins",
+    "hostile": 28,
+    "replaced": 28,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_38_50",
+    "name": "Limveld - Road to Third Church (Noklateo)",
+    "hostile": 8,
+    "replaced": 8,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_39_00",
+    "name": "Limveld - Summonwater",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_39_20",
+    "name": "Limveld - Summonwater (Crater)",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_39_30",
+    "name": "Limveld - Summonwater (Rotted Woods)",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_39_40",
+    "name": "Forsaken Hollows - Waterfall",
+    "hostile": 19,
+    "replaced": 19,
+    "retained": 0,
+    "supported": true
+   },
+   {
+    "map": "m60_45_39_50",
+    "name": "Limveld - Summonwater (Noklateo)",
+    "hostile": 31,
+    "replaced": 31,
+    "retained": 0,
+    "supported": true
+   }
+  ],
+  "hostile": 6455,
+  "replaced": 6323,
+  "retained": 132,
+  "supported_retained": 0,
+  "intentional_retained": 0,
+  "unexpected_retained": 0
+ },
+ "fallbacks": [
+  {
+   "slot": "m10_00_00_00/c0000_9067",
+   "policy": "retain_native",
+   "npc": 521060700,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c3703_9000",
+   "policy": "retain_native",
+   "npc": 137030020,
+   "model": "c3703",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c3850_9002",
+   "policy": "retain_native",
+   "npc": 38502100,
+   "model": "c3850",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c4340_9000",
+   "policy": "retain_native",
+   "npc": 143400020,
+   "model": "c4340",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c4961_9000",
+   "policy": "retain_native",
+   "npc": 149610020,
+   "model": "c4961",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c6001_9000",
+   "policy": "retain_native",
+   "npc": 60019000,
+   "model": "c6001",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c6001_9002",
+   "policy": "retain_native",
+   "npc": 60019000,
+   "model": "c6001",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c6001_9004",
+   "policy": "retain_native",
+   "npc": 60019000,
+   "model": "c6001",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c6001_9006",
+   "policy": "retain_native",
+   "npc": 60019000,
+   "model": "c6001",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c8130_9000",
+   "policy": "retain_native",
+   "npc": 81300000,
+   "model": "c8130",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c8131_9000",
+   "policy": "retain_native",
+   "npc": 81310000,
+   "model": "c8131",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c8131_9003",
+   "policy": "retain_native",
+   "npc": 81310000,
+   "model": "c8131",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c8131_9004",
+   "policy": "retain_native",
+   "npc": 81310000,
+   "model": "c8131",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m10_00_00_00/c8132_9000",
+   "policy": "retain_native",
+   "npc": 81320000,
+   "model": "c8132",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold"
+  },
+  {
+   "slot": "m11_00_00_00/c0000_9000",
+   "policy": "retain_native",
+   "npc": 0,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold Ending"
+  },
+  {
+   "slot": "m11_00_00_00/c0000_9001",
+   "policy": "retain_native",
+   "npc": 0,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Roundtable Hold Ending"
+  },
+  {
+   "slot": "m13_00_00_00/c0000_9000",
+   "policy": "retain_native",
+   "npc": 521080700,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: High Clifftop"
+  },
+  {
+   "slot": "m13_20_00_00/c0000_9000",
+   "policy": "retain_native",
+   "npc": 521050700,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Amphitheatre"
+  },
+  {
+   "slot": "m13_20_00_00/c3400_9001",
+   "policy": "retain_native",
+   "npc": 34000700,
+   "model": "c3400",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Amphitheatre"
+  },
+  {
+   "slot": "m13_20_00_00/c4270_9001",
+   "policy": "retain_native",
+   "npc": 42700700,
+   "model": "c4270",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Amphitheatre"
+  },
+  {
+   "slot": "m13_20_00_00/c4640_9001",
+   "policy": "retain_native",
+   "npc": 46400700,
+   "model": "c4640",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Amphitheatre"
+  },
+  {
+   "slot": "m15_00_00_00/c0000_9000",
+   "policy": "retain_native",
+   "npc": 0,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c0000_9001",
+   "policy": "retain_native",
+   "npc": 0,
+   "model": "c0000",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9000",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9001",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9002",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9003",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9004",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9005",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9006",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9007",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9008",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9009",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9010",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9011",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9012",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9013",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9014",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9015",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9016",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9017",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9018",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9019",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9020",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9021",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9022",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9023",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9024",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9025",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9026",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9027",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9028",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9029",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9030",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9031",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9032",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9033",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9034",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9035",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9036",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9037",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9038",
+   "policy": "retain_native",
+   "npc": 36610700,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c3661_9039",
+   "policy": "retain_native",
+   "npc": 36610710,
+   "model": "c3661",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m15_00_00_00/c4021_9000",
+   "policy": "retain_native",
+   "npc": 40210700,
+   "model": "c4021",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Library"
+  },
+  {
+   "slot": "m16_00_00_00/c2150_9000",
+   "policy": "retain_native",
+   "npc": 21500600,
+   "model": "c2150",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c2150_9001",
+   "policy": "retain_native",
+   "npc": 21500610,
+   "model": "c2150",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c2150_9002",
+   "policy": "retain_native",
+   "npc": 21500620,
+   "model": "c2150",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c4641_9000",
+   "policy": "retain_native",
+   "npc": 46410010,
+   "model": "c4641",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9000",
+   "policy": "retain_native",
+   "npc": 76200010,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9001",
+   "policy": "retain_native",
+   "npc": 76200020,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9002",
+   "policy": "retain_native",
+   "npc": 76200030,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9003",
+   "policy": "retain_native",
+   "npc": 76200040,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9004",
+   "policy": "retain_native",
+   "npc": 76200050,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9005",
+   "policy": "retain_native",
+   "npc": 76200060,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9006",
+   "policy": "retain_native",
+   "npc": 76200070,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9007",
+   "policy": "retain_native",
+   "npc": 76200210,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9008",
+   "policy": "retain_native",
+   "npc": 76200220,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9009",
+   "policy": "retain_native",
+   "npc": 76200230,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9010",
+   "policy": "retain_native",
+   "npc": 76200240,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9011",
+   "policy": "retain_native",
+   "npc": 76200250,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9012",
+   "policy": "retain_native",
+   "npc": 76200260,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9013",
+   "policy": "retain_native",
+   "npc": 76200270,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9014",
+   "policy": "retain_native",
+   "npc": 76200310,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9015",
+   "policy": "retain_native",
+   "npc": 76200320,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9016",
+   "policy": "retain_native",
+   "npc": 76200330,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9017",
+   "policy": "retain_native",
+   "npc": 76200340,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9018",
+   "policy": "retain_native",
+   "npc": 76200350,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9019",
+   "policy": "retain_native",
+   "npc": 76200360,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_00_00_00/c7620_9020",
+   "policy": "retain_native",
+   "npc": 76200370,
+   "model": "c7620",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Balancers - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7610_9000",
+   "policy": "retain_native",
+   "npc": 76100010,
+   "model": "c7610",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9000",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9001",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9002",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9003",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9004",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9005",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9006",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7650_9007",
+   "policy": "retain_native",
+   "npc": 76500010,
+   "model": "c7650",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9000",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9001",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9002",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9003",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9004",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9005",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9006",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9007",
+   "policy": "retain_native",
+   "npc": 76510010,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9008",
+   "policy": "retain_native",
+   "npc": 76510110,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9009",
+   "policy": "retain_native",
+   "npc": 76510110,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7651_9010",
+   "policy": "retain_native",
+   "npc": 76510110,
+   "model": "c7651",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7660_9000",
+   "policy": "retain_native",
+   "npc": 76600010,
+   "model": "c7660",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7660_9001",
+   "policy": "retain_native",
+   "npc": 76600010,
+   "model": "c7660",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_10_00_00/c7660_9002",
+   "policy": "retain_native",
+   "npc": 76600010,
+   "model": "c7660",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord & Co - Boss Arena"
+  },
+  {
+   "slot": "m16_11_00_00/c7610_9000",
+   "policy": "retain_native",
+   "npc": 76100020,
+   "model": "c7610",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Dreglord - Boss Arena"
+  },
+  {
+   "slot": "m18_00_00_00/c7580_9000",
+   "policy": "retain_native",
+   "npc": 75800010,
+   "model": "c7580",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Nightlord - Final Boss"
+  },
+  {
+   "slot": "m18_00_00_00/c7580_9001",
+   "policy": "retain_native",
+   "npc": 75802010,
+   "model": "c7580",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Nightlord - Final Boss"
+  },
+  {
+   "slot": "m18_00_00_00/c7580_9002",
+   "policy": "retain_native",
+   "npc": 75802000,
+   "model": "c7580",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Nightlord - Final Boss"
+  },
+  {
+   "slot": "m20_00_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 0"
+  },
+  {
+   "slot": "m20_10_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 1"
+  },
+  {
+   "slot": "m20_20_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 2"
+  },
+  {
+   "slot": "m20_30_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 3"
+  },
+  {
+   "slot": "m20_40_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 4"
+  },
+  {
+   "slot": "m20_50_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 5"
+  },
+  {
+   "slot": "m20_60_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 6"
+  },
+  {
+   "slot": "m20_70_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 7"
+  },
+  {
+   "slot": "m20_80_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 8"
+  },
+  {
+   "slot": "m20_90_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 9"
+  },
+  {
+   "slot": "m21_00_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 10"
+  },
+  {
+   "slot": "m21_10_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 11"
+  },
+  {
+   "slot": "m21_20_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 12"
+  },
+  {
+   "slot": "m21_30_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 13"
+  },
+  {
+   "slot": "m21_40_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 14"
+  },
+  {
+   "slot": "m21_50_00_00/c4680_9000",
+   "policy": "retain_native",
+   "npc": 46801010,
+   "model": "c4680",
+   "supported_map": false,
+   "intentional": false,
+   "reason": "unsupported map contract: Map Event - 15"
+  }
+ ],
+ "excluded": [
+  {
+   "registry": "bloodborne.blood_starved_beast",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.cleric_beast",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.darkbeast_paarl",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.father_gascoigne",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.gehrman",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.lady_maria",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.ludwig",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.martyr_logarius",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.orphan_of_kos",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "bloodborne.vicar_amelia",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.artorias",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.bell_gargoyles",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.black_knight_sword",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.butcher",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c0000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c1200",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c1201",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c1202",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c1203",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2060",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2210",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2260",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2270",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2280",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2290",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2300",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2310",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2330",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2370",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2380",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2390",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2400",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2410",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2430",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2510",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2530",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2570",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2590",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2591",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2600",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2640",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2650",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2670",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2680",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2690",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2700",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2730",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2731",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2750",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2780",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2791",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2792",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2793",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2794",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2795",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2800",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2811",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2820",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2830",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2860",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2900",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2910",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2920",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2930",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2940",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2950",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c2960",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3090",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3110",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3200",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3210",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3220",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3230",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3240",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3250",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3270",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3290",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3300",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3320",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3330",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3340",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3341",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3350",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3370",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3380",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3390",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3400",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3410",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3420",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3421",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3422",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3430",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3431",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3440",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3450",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3451",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3460",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3461",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3470",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3471",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3472",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3480",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3490",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3491",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3501",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3510",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3511",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3520",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3530",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c3531",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4090",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4091",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4095",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4110",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4120",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4130",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4140",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4150",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4160",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4170",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4171",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4172",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4180",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4190",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4510",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4511",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4520",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4530",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c4531",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5200",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5201",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5202",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5220",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5230",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5231",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5240",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5250",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5260",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5261",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5271",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5290",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5291",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5300",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5310",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5320",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5330",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5340",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5351",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5352",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5353",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5360",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5361",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5362",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5390",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5400",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c5401",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.c9990",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.demon_firesage",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.engorged_zombie",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.gwyn",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.infested_barbarian_club",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.iron_golem",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.manus",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.ornstein",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.pinwheel_clone",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ds1.sentinel",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.sif",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.smough",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds1.stray_demon",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ds2.darklurkerclone",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ds2.lookingglassphantomhalberd",
+   "reason": "Owner 2026-11-09: only Looking Glass Knight's shield summons; never ordinary enemies or pre-boss approach actors."
+  },
+  {
+   "registry": "ds2.lookingglassphantomugs",
+   "reason": "Owner 2026-11-09: only Looking Glass Knight's shield summons; never ordinary enemies or pre-boss approach actors."
+  },
+  {
+   "registry": "ds2.ruinsentinels_b",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ds2.ruinsentinels_c",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ds2.zallen",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ds3.abyss_watcher_add",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.abyss_watcher_red_eye",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.abyss_watchers_phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.angel",
+   "reason": "member/phase of ds3.angel_pilgrim"
+  },
+  {
+   "registry": "ds3.angel_pilgrim",
+   "reason": "Reserved for authored pre-boss approaches: Retire the isolated Dreg Heap camp; reserve the paired Pilgrim and Angel source contract for suitable arena approaches."
+  },
+  {
+   "registry": "ds3.blackflame_friede",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.crystal_lizard",
+   "reason": "Reserved for authored pre-boss approaches: Retire the duplicate one-creature Cemetery/Untended POIs; the two Gundyrs now share the fallen-knight pool."
+  },
+  {
+   "registry": "ds3.crystal_sage_clone",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.father_ariandel",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.friede_with_ariandel",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.iudex_gundyr_phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.lorian_and_lothric",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.lothric",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.pontiff_clone",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.slave_knight_gael_phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "ds3.soul_of_cinder_phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "encounter.brown_ape",
+   "reason": "alias of sekiro.brown_ape"
+  },
+  {
+   "registry": "encounter.god_devouring_serpent",
+   "reason": "alias of er.rykard.serpent"
+  },
+  {
+   "registry": "encounter.headless_sword_ape",
+   "reason": "alias of sekiro.guardian_ape_headless"
+  },
+  {
+   "registry": "encounter.margit",
+   "reason": "alias of nr.c2130"
+  },
+  {
+   "registry": "encounter.tung_guest",
+   "reason": "alias of tung.tung_tung_tung_sahur"
+  },
+  {
+   "registry": "er.consort_radahn.phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.fire_giant.phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.godfrey.hoarah_loux",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.malenia.phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.maliketh.phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.messmer.base_serpent",
+   "reason": "source-event summon of er.messmer.phase2 (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.messmer.phase2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.messmer.small_serpent",
+   "reason": "source-event summon of er.messmer.phase2 (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.morgott",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "er.rennala.summon.bloodhound_knight",
+   "reason": "source-event summon of er.rennala (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.rennala.summon.glintstone_dragon",
+   "reason": "source-event summon of er.rennala (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.rennala.summon.troll",
+   "reason": "source-event summon of er.rennala (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.rennala.summon.wolf",
+   "reason": "source-event summon of er.rennala (effect_helpers); never placed on its own"
+  },
+  {
+   "registry": "er.rykard",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.scadutree_avatar.body2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "er.scadutree_avatar.body3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "hd2.annihilator_tank",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.barrager_tank",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.berserker",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.claw_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.commissar",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.conflagration_devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.cyborg_elite",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.cyborg_rusher",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.factory_strider",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.gunship",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.heavy_devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.hulk",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.hulk_bruiser",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.hulk_firebomber",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.hulk_obliterator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.hulk_scorcher",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.ic_shield_devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.incineration_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_berserker",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_claw_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_commissar",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_hulk_bruiser",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_hulk_scorcher",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.jet_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.pyro_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.rocket_devastator",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.rocket_strider",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.scout_strider",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.scout_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.shotgun_trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.shredder_tank",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.trooper",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "hd2.war_strider",
+   "reason": "Automaton invasion-only roster; requires an authored invasion"
+  },
+  {
+   "registry": "minecraft.end_crystal",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "minecraft.impact",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "minecraft.impact_ror2",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "native.c0000.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c0120.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c2100.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c2130.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c2150.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c2500.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3050.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3100.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3150.boss",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c3160.boss",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c3181.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3250.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3251.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3252.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3400.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3460.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3550.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3560.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3570.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3600.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3664.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3703.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c3800.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c3850.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c3910.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4020.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4021.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4050.enemy",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4060.enemy",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4100.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4130.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4171.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4181.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c4241.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4260.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4270.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4290.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4340.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c4353.boss",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4353.enemy",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4363.boss",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4363.enemy",
+   "reason": "native rider/mount requires its source riding relationship"
+  },
+  {
+   "registry": "native.c4420.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4460.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4470.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4480.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4481.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4500.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4503.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4505.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4510.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4560.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4561.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4580.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4600.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4601.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4602.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4603.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4620.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4630.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4640.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4641.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4650.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4670.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4680.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4690.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4750.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4770.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4800.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4801.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4810.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4811.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4900.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4901.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4910.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4911.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4950.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4960.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c4961.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c4980.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5010.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5011.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5040.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5070.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5081.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5110.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c5160.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5210.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5250.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5312.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5810.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5810.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c5820.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c5860.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c6001.support",
+   "reason": "native actor has no ordinary-enemy combat correction contract"
+  },
+  {
+   "registry": "native.c7100.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7500.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7510.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7511.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7520.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7521.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7530.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7540.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7541.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7560.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7561.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7580.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7600.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7610.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7620.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7650.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7651.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7660.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7700.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7710.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7711.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7712.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7720.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7800.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7810.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7820.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7900.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7910.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7920.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7930.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7931.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.c7932.boss",
+   "reason": "native actor requires a complete source boss encounter contract"
+  },
+  {
+   "registry": "native.encounter.179687f2b5df.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.2c60286a3328.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.2c60286a3328.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.414bc44d645b.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.49bcc46e10b1.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.49bcc46e10b1.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member10",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member4",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member5",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member6",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member7",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member8",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.57d1c734682d.member9",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.5b5660dfbe20.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.68964be1de6a.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.9f676dfd3b2d.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.bc1517a333e9.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.bd1a31ffe22c.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.bd1a31ffe22c.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.c2859ed56ffc.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.c92292aa339c.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.c92292aa339c.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.caaf5db38d6b.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.caaf5db38d6b.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.caaf5db38d6b.member3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.caaf5db38d6b.member4",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.dbdf1551fa07.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.e138354944b8.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.e138354944b8.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.e138354944b8.member3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.e95e715f7daa.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.efc2f10bdde3.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.efc2f10bdde3.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.f9f767b01b1c.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.fd7ce1f1c3b1.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.fe5402fd3aae.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.ff491ab7563e.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.encounter.ff491ab7563e.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member4",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member5",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.23afbb68ff1f.member6",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.2fbb48c7f15a",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.458f84fc6249",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.70eb4383d928",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.77cf35f74425",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.c3001ec8fc01",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.cfe3a79372b7",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member1",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member2",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member3",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member4",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member5",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.dbaf880a7f7d.member6",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "native.nightlord.f5e52d6c3878",
+   "reason": "vanilla Nightlord encounter: custom designs only (no random placement)"
+  },
+  {
+   "registry": "nr.c0000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c0010",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c0100",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c0120",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c1000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2040",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2041",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2100",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2130",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2140",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2150",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2270",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2271",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2276",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c2500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3010",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3020",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3050",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3060",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3080",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3100",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3150",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3160",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3170",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3180",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3181",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3200",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3250",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3251",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3252",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3300",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3320",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3350",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3360",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3361",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3370",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3371",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3400",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3450",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3451",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3460",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3470",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3471",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3550",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3560",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3570",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3600",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3610",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3620",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3650",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3660",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3661",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3662",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3664",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3700",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3701",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3702",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3703",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3704",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3810",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3900",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3901",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3910",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3950",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c3970",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4020",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4021",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4040",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4050",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4060",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4070",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4071",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4080",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4090",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4100",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4101",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4110",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4120",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4130",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4150",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4160",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4161",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4164",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4165",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4166",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4170",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4171",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4180",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4181",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4190",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4191",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4200",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4201",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4230",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4240",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4241",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4250",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4260",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4270",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4280",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4281",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4290",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4300",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4310",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4311",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4313",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4314",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4315",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4320",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4321",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4340",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4350",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4351",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4353",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4354",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4355",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4360",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4363",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4370",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4371",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4372",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4373",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4374",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4375",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4377",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4380",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4381",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4382",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4383",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4384",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4386",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4440",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4450",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4460",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4470",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4480",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4481",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4490",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4491",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4501",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4503",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4505",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4510",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4550",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4560",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4570",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4580",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4602",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4620",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4630",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4640",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4650",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4660",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4670",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4680",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4690",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4750",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4770",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4810",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4900",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4901",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4910",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4911",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4950",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4960",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4961",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c4980",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c5010",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c5011",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c5110",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c5810",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c6000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c6001",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7100",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7500",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7510",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7511",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7520",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7521",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7530",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7540",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7560",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7561",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7570",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7580",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7600",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7610",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7620",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7700",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "nr.c7710",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "nr.c7711",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7712",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7800",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7810",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7820",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7900",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7910",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c7920",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8000",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8130",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8131",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8132",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8910",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "nr.c8911",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ror2.brotherhurt",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "ror2.falsesonboss",
+   "reason": "registry status is not available for combat"
+  },
+  {
+   "registry": "ror2.voidjailer",
+   "reason": "Reserved for authored pre-boss approaches: Owner 2026-11-30: void jailer will just show up for preboss before voidling."
+  },
+  {
+   "registry": "sekiro.brown_ape",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.corrupted_monk_clone",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.corrupted_monk_phase2",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.guardian_ape_headless",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.isshin_phase2",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.isshin_phase3",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "sekiro.long_arm_centipede_giraffe",
+   "reason": "Reserved for authored pre-boss approaches: Retire the one-creature Gun Fort POI; keep Long-arm Centipede as a specialist pre-night enemy."
+  },
+  {
+   "registry": "sekiro.way_of_tomoe",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "valheim.tentaroot",
+   "reason": "support/summon dependency"
+  },
+  {
+   "registry": "vanilla.marionette_soldier",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "registry": "vanilla.troll",
+   "reason": "not spawnable with a loaded combat controller"
+  },
+  {
+   "encounter": "vanilla.nightlord.tricephalos_gladius",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.gaping_jaw_adel",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.sentient_pest_gnoster",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.augur_maris",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.equilibrious_beast_libra",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.darkdrift_knight_fulghor",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.fissure_in_the_fog_caligo",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.night_aspect_heolstor",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.balancers_harmonia",
+   "reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.dreglord_straghess",
+   "reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_tricephalos_gladius",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_gaping_jaw_adel",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_sentient_pest_gnoster",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_augur_maris",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_equilibrious_beast_libra",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_darkdrift_knight_fulghor",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.everdark_sovereign_fissure_in_the_fog_caligo",
+   "reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "vanilla.nightlord.salvation_s_standard_bearers_balancers_harmonia",
+   "reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ]
+  },
+  {
+   "encounter": "universal.ds3.iudex_gundyr",
+   "reason": "missing spawn difficulty: ds3.iudex_gundyr_phase2"
+  },
+  {
+   "encounter": "universal.sekiro.corrupted_monk",
+   "reason": "missing spawn difficulty: sekiro.corrupted_monk_clone"
+  },
+  {
+   "encounter": "authored.night2.bell_gargoyles",
+   "reason": "PENDING_DEPENDENCIES"
+  }
+ ],
+ "native_encounter_exclusions": [
+  {
+   "slot": "m32_10_00_00/32105810",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m32_10_00_00/32105820",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m32_20_00_00/32205800",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m34_00_00_00/34005800",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m34_00_00_00/34005820",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m34_10_00_00/34105820",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m34_10_00_00/34105830",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m46_62_00_00/46620800",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m48_50_00_00/48505800",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m48_60_00_00/48605800",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m49_28_00_00/49280800",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m49_28_00_00/49285800",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m50_11_00_00/50115820",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m50_11_00_00/50115830",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m50_11_00_00/50115840",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m50_11_00_00/50115860",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m60_42_36_40/1026405800",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  },
+  {
+   "slot": "m60_42_38_10/1028105820",
+   "reason": "native riding relationship requires a dedicated encounter adapter"
+  },
+  {
+   "slot": "m60_43_39_10/1039105810",
+   "reason": "source actors staged in separate spaces; phase adapter unavailable"
+  }
+ ],
+ "multiplayer_synchronization_verified": false
+}

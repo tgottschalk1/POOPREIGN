@@ -1,0 +1,41 @@
+{
+  "id": "terraria.the_twins",
+  "name": "The Twins",
+  "source_game": "Terraria",
+  "backend": "terraria",
+  "boss_key": "the_twins",
+  "npc": 125,
+  "difficulty": 0,
+  "native_per_source_hp": 0.144674,
+  "native_per_source_damage": 11.1111,
+  "source_life": 43000,
+  "source_hit": 45,
+  "budget_share": 1.0,
+  "scenery_model": "c8451",
+  "scenery_npc_param": 68440024,
+  "scenery_think_param": 68421500,
+  "half_width": 19.5,
+  "source_world_scale": 0.03,
+  "source_visual_scale": 0.03,
+  "plane_yaw_degrees": 0.0,
+  "entry_offset": 1.0,
+  "floor_height": 509.31,
+  "return_floor_height": 9.31,
+  "spawn_x": 0.0,
+  "jump_scale": 1.0,
+  "camera": {
+    "vertical_fov_degrees": 24.0,
+    "distance": 44.22,
+    "height": 3.7,
+    "follow_horizontal": true,
+    "follow_limit": 19.5,
+    "follow_vertical": true,
+    "vertical_follow_limit": 16.0
+  },
+  "visual_bounds": [
+    -32.0,
+    -5.75,
+    32.0,
+    32.0
+  ]
+}

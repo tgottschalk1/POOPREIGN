@@ -1,0 +1,154 @@
+{
+  "comment": "Source-derived table (2026-11-16 roster import). Seath bands approximate battle529000 (thresholds 9.4 / 17.6 m: breaths far, body / leg / tail close). Crystal breath emitters 52900-52920 -> clusters 52901-52921 (Crystal Burst), nova 52908 / 52911 (Comet hit); curse 5295 dropped.",
+  "walk": 200,
+  "run": 500,
+  "run_distance": 9.0,
+  "turn": {
+    "left90": 602,
+    "right90": 603,
+    "left180": 604,
+    "right180": 605
+  },
+  "turn_speed_deg": 90.0,
+  "attacks": {
+    "3000": {
+      "min": 0.0,
+      "max": 17.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3001": {
+      "min": 0.0,
+      "max": 17.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3002": {
+      "min": 0.0,
+      "max": 17.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3003": {
+      "min": 5.3,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3004": {
+      "min": 6.4,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3005": {
+      "min": 0.0,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3006": {
+      "min": 0.0,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3007": {
+      "min": 0.0,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3008": {
+      "min": 0.0,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3009": {
+      "min": 0.0,
+      "max": 9.4,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    },
+    "3010": {
+      "min": 0.0,
+      "max": 17.6,
+      "combo_require_range": false,
+      "aim_tolerance_deg": 5
+    }
+  },
+  "bands": [
+    {
+      "min_dist": 17.6,
+      "weights": {
+        "3000": 30,
+        "3001": 30,
+        "3002": 30,
+        "3010": 10
+      }
+    },
+    {
+      "min_dist": 9.4,
+      "weights": {
+        "3000": 20,
+        "3001": 20,
+        "3002": 20,
+        "3005": 10,
+        "3010": 15,
+        "3006": 8,
+        "3007": 7
+      }
+    },
+    {
+      "min_dist": 0,
+      "weights": {
+        "3003": 15,
+        "3004": 15,
+        "3005": 15,
+        "3006": 15,
+        "3007": 15,
+        "3008": 10,
+        "3009": 10,
+        "3000": 5
+      }
+    }
+  ],
+  "reposition_odds": {
+    "3000": 30,
+    "3001": 30,
+    "3002": 30,
+    "3003": 30,
+    "3004": 30,
+    "3005": 30,
+    "3006": 30,
+    "3007": 30,
+    "3008": 30,
+    "3009": 30,
+    "3010": 30
+  },
+  "reposition": {
+    "step_back": 201,
+    "step_back_weight": 30,
+    "strafe_left": 201,
+    "strafe_right": 201,
+    "strafe_weight": 55,
+    "strafe_time": 2.5,
+    "leave": 201,
+    "leave_weight": 15,
+    "leave_time": 2.0
+  },
+  "track_time": 0.5,
+  "recover_time": [
+    0.3,
+    1.2
+  ],
+  "reactions": [
+    1500,
+    1750
+  ],
+  "death": 2200,
+  "owner_fixes": [
+    "2026-12-13 stationary audit: clamp measured melee/follow-up ranges inside connected hit bands (up to 0.3 m outer margin), preserve close_ok and source turn commits; extend tracking only with positive source turn evidence, add a 5-degree start gate where no aim tolerance was authored. See docs/OWNER_NOTES_DS_STATUS.md#stationary-miss-audit."
+  ]
+}

@@ -1,0 +1,457 @@
+[
+ {
+  "key": "lemurian",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 7, plain locomotion 6.348; Nightreign move_speed 4.469 (body scale 0.638394377825105)"
+  ],
+  "ror2_states": [
+   "Bite",
+   "ChargeFireball",
+   "FireFireball"
+  ],
+  "nr_steps": [
+   "Bite",
+   "ChargeFireball",
+   "FireFireball"
+  ]
+ },
+ {
+  "key": "beetle",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 6, plain locomotion 5.899; Nightreign move_speed 1.247 (body scale 0.20775296163623988)"
+  ],
+  "ror2_states": [
+   "HeadbuttState"
+  ],
+  "nr_steps": [
+   "HeadbuttState"
+  ]
+ },
+ {
+  "key": "golem",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 6.6, plain locomotion 5.944; Nightreign move_speed 2.399 (body scale 0.3634629820727758)"
+  ],
+  "ror2_states": [
+   "ChargeLaser",
+   "ClapState",
+   "FireLaser"
+  ],
+  "nr_steps": [
+   "ChargeLaser",
+   "ClapState",
+   "FireLaser"
+  ]
+ },
+ {
+  "key": "wisp",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 6, plain locomotion 5.075; Nightreign move_speed 3.212 (body scale 0.5353075300739926)"
+  ],
+  "ror2_states": [
+   "ChargeEmbers",
+   "FireEmbers"
+  ],
+  "nr_steps": [
+   "ChargeEmbers",
+   "FireEmbers"
+  ]
+ },
+ {
+  "key": "greaterwisp",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 7, plain locomotion None; Nightreign move_speed 2.87 (body scale 0.41006803540303693)"
+  ],
+  "ror2_states": [
+   "ChargeCannons",
+   "FireCannons"
+  ],
+  "nr_steps": [
+   "ChargeCannons",
+   "FireCannons"
+  ]
+ },
+ {
+  "key": "lemurianbruiser",
+  "gaps": [],
+  "notes": [
+   "projectile LemurianBigFireball (20x, 44.378 m/s) not named in the controller",
+   "RoR2 base speed 13, plain locomotion 6.011; Nightreign move_speed 4.622 (body scale 0.35551577581556826)"
+  ],
+  "ror2_states": [
+   "ChargeMegaFireball",
+   "FireMegaFireball",
+   "Flamebreath"
+  ],
+  "nr_steps": [
+   "ChargeMegaFireball",
+   "FireMegaFireball",
+   "Flamebreath"
+  ]
+ },
+ {
+  "key": "claybruiser",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 6, plain locomotion 5.731; Nightreign move_speed 2.084 (body scale 0.34731947278071895)"
+  ],
+  "ror2_states": [
+   "FireSonicBoom",
+   "MinigunFire",
+   "MinigunSpinDown",
+   "MinigunSpinUp"
+  ],
+  "nr_steps": [
+   "FireSonicBoom",
+   "MinigunFire",
+   "MinigunSpinDown",
+   "MinigunSpinUp"
+  ]
+ },
+ {
+  "key": "titan",
+  "gaps": [],
+  "notes": [
+   "projectile TitanPreFistProjectile (4x, 0.0 m/s) not named in the controller",
+   "RoR2 base speed 5, plain locomotion 4.196; Nightreign move_speed 2.218 (body scale 0.4436274568820245)"
+  ],
+  "ror2_states": [
+   "FireFist"
+  ],
+  "nr_steps": [
+   "ChargeMegaLaser",
+   "FireFist",
+   "FireMegaLaser",
+   "RechargeRocks"
+  ]
+ },
+ {
+  "key": "beetlequeen",
+  "gaps": [],
+  "notes": [
+   "RoR2 effect BeetleGuardStep (8x) not referenced by any step (may be impact / footstep)",
+   "RoR2 effect BeetleGuardDeathImpact (23x) not referenced by any step (may be impact / footstep)",
+   "RoR2 base speed 6, plain locomotion 2.656; Nightreign move_speed 1.601 (body scale 0.2668152299961183)"
+  ],
+  "ror2_states": [
+   "ChargeSpit",
+   "FireSpit",
+   "SummonEggs"
+  ],
+  "nr_steps": [
+   "ChargeSpit",
+   "FireSpit",
+   "SpawnWards",
+   "SummonEggs"
+  ]
+ },
+ {
+  "key": "impboss",
+  "gaps": [],
+  "notes": [
+   "projectile ImpVoidspikeProjectile (36x, 64.808 m/s) not named in the controller",
+   "RoR2 base speed 13, plain locomotion None; Nightreign move_speed 3.476 (body scale 0.2673823577771758)"
+  ],
+  "ror2_states": [
+   "BlinkState",
+   "FireVoidspikes",
+   "GroundPound"
+  ],
+  "nr_steps": [
+   "BlinkState",
+   "FireVoidspikes",
+   "GroundPound"
+  ]
+ },
+ {
+  "key": "clayboss",
+  "gaps": [
+   "line renderer FakeFoot1 (aim laser / beam) not converted",
+   "line renderer FakeFoot2 (aim laser / beam) not converted",
+   "line renderer FakeFoot3 (aim laser / beam) not converted",
+   "line renderer FakeFoot4 (aim laser / beam) not converted",
+   "line renderer FakeFoot5 (aim laser / beam) not converted",
+   "line renderer FakeFoot6 (aim laser / beam) not converted",
+   "line renderer FakeFoot7 (aim laser / beam) not converted",
+   "line renderer FakeFoot8 (aim laser / beam) not converted"
+  ],
+  "notes": [
+   "RoR2 base speed 9, plain locomotion 1.781; Nightreign move_speed 4.474 (body scale 0.49710836815802584)"
+  ],
+  "ror2_states": [
+   "ChargeBombardment",
+   "FireBombardment"
+  ],
+  "nr_steps": [
+   "ChargeBombardment",
+   "FireBombardment",
+   "FireTarball",
+   "PrepTarBall",
+   "Recover",
+   "RecoverExit"
+  ]
+ },
+ {
+  "key": "grandparent",
+  "gaps": [],
+  "notes": [
+   "RoR2 effect GrandparentSpawnImpact (3x) not referenced by any step (may be impact / footstep)",
+   "RoR2 effect GrandparentTurnImpact (7x) not referenced by any step (may be impact / footstep)",
+   "projectile GrandparentBoulder (2x, 61.159 m/s) not named in the controller",
+   "projectile GrandparentMiniBoulder (10x, 37.356 m/s) not named in the controller",
+   "RoR2 base speed 0, plain locomotion None; Nightreign move_speed 0.0 (body scale 0.1441993787737834)"
+  ],
+  "ror2_states": [
+   "FireSecondaryProjectile",
+   "GroundSwipe"
+  ],
+  "nr_steps": [
+   "ChannelSun",
+   "ChannelSunEnd",
+   "ChannelSunStart",
+   "FireSecondaryProjectile",
+   "GroundSwipe"
+  ]
+ },
+ {
+  "key": "brother",
+  "gaps": [
+   "state SlideIntroState (seen 19x in RoR2) has no controller step",
+   "state SlideLeftState (seen 5x in RoR2) has no controller step",
+   "state SlideBackwardState (seen 5x in RoR2) has no controller step",
+   "state SlideRightState (seen 5x in RoR2) has no controller step"
+  ],
+  "notes": [
+   "RoR2 effect BrotherSlamImpact (20x) not referenced by any step (may be impact / footstep)",
+   "RoR2 effect BrotherBigFootstep (94x) not referenced by any step (may be impact / footstep)",
+   "RoR2 base speed 15, plain locomotion 12.342; Nightreign move_speed 7.063 (body scale 0.4708639602998884)"
+  ],
+  "ror2_states": [
+   "SlideBackwardState",
+   "SlideForwardState",
+   "SlideIntroState",
+   "SlideLeftState",
+   "SlideRightState",
+   "SprintBash",
+   "WeaponSlam"
+  ],
+  "nr_steps": [
+   "EnterSkyLeap",
+   "ExitSkyLeap",
+   "FireLunarShards",
+   "SlideForwardState",
+   "SprintBash",
+   "UltChannelState",
+   "UltEnterState",
+   "UltExitState",
+   "WeaponSlam"
+  ]
+ },
+ {
+  "key": "vagrant",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 6, plain locomotion 4.583; Nightreign move_speed 1.937 (body scale 0.32288515396801803)"
+  ],
+  "ror2_states": [
+   "JellyBarrage"
+  ],
+  "nr_steps": [
+   "ChargeMegaNova",
+   "ChargeTrackingBomb",
+   "FireMegaNova",
+   "FireTrackingBomb",
+   "JellyBarrage"
+  ]
+ },
+ {
+  "key": "magmaworm",
+  "gaps": [
+   "state SteerAtTarget (seen 18x in RoR2) has no controller step"
+  ],
+  "notes": [
+   "RoR2 base speed 20, plain locomotion 18.713; Nightreign move_speed 8.273 (body scale 0.3347934948341237)"
+  ],
+  "ror2_states": [
+   "BlinkState",
+   "SteerAtTarget",
+   "SwitchStance"
+  ],
+  "nr_steps": [
+   "BlinkState",
+   "SwitchStance"
+  ]
+ },
+ {
+  "key": "voidraidcrab",
+  "gaps": [],
+  "notes": [
+   "RoR2 effect VoidRaidCrabHugeLanding (3x) not referenced by any step (may be impact / footstep)",
+   "projectile VoidRaidCrabMissileProjectile (90x, 68.85 m/s) not named in the controller",
+   "RoR2 base speed 45, plain locomotion 3.55; Nightreign move_speed 8.754 (body scale 0.19453826673279312)"
+  ],
+  "ror2_states": [
+   "ChargeMissiles",
+   "FireMissiles"
+  ],
+  "nr_steps": [
+   "ChargeGravityBump",
+   "ChargeMissiles",
+   "ChargeMultiBeam",
+   "ChargeWardWipe",
+   "FireGravityBump",
+   "FireMissiles",
+   "FireMultiBeamFinale",
+   "FireMultiBeamSmall",
+   "FireWardWipe",
+   "SpinBeamAttack",
+   "SpinBeamEnter",
+   "SpinBeamExit",
+   "SpinBeamWindDown",
+   "SpinBeamWindUp",
+   "VacuumAttack",
+   "VacuumEnter",
+   "VacuumExit"
+  ]
+ },
+ {
+  "key": "voidjailer",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 7, plain locomotion 6.038; Nightreign move_speed 2.508 (body scale 0.35834117299953694)"
+  ],
+  "ror2_states": [
+   "ChargeFire",
+   "Fire"
+  ],
+  "nr_steps": [
+   "Capture2",
+   "ChargeCapture",
+   "ChargeFire",
+   "ExitCapture",
+   "Fire"
+  ]
+ },
+ {
+  "key": "falsesonboss",
+  "gaps": [
+   "state FalseSonBossGenericStateWithSwing (seen 20x in RoR2) has no controller step",
+   "overlay placeholder: attach LightningStrikeInstance_Large",
+   "overlay placeholder: attach LightningStrikeInstance",
+   "overlay placeholder: projectile FissureSlamInAirExplosion"
+  ],
+  "notes": [
+   "projectile FalseSonFissurePillar (40x, 11.945 m/s) not named in the controller",
+   "projectile LunarSpikeBoss (36x, 62.039 m/s) not named in the controller",
+   "RoR2 base speed 14, plain locomotion None; Nightreign move_speed 4.927 (body scale 0.3519019476798752)"
+  ],
+  "ror2_states": [
+   "CorruptedPathsDash",
+   "FalseSonBossGenericStateWithSwing",
+   "FissureSlam",
+   "FissureSlamWindup",
+   "SwatAwayPlayersSlam",
+   "SwatAwayPlayersWindup",
+   "TaintedOffering"
+  ],
+  "nr_steps": [
+   "CorruptedPathsDash",
+   "FissureSlam",
+   "FissureSlamWindup",
+   "LunarGazeExitLeap",
+   "LunarGazeLaserCharge",
+   "LunarGazeLaserFire",
+   "LunarRain",
+   "PrimeDevastator",
+   "SwatAwayPlayersSlam",
+   "SwatAwayPlayersWindup",
+   "TaintedOffering"
+  ]
+ },
+ {
+  "key": "brotherhurt",
+  "gaps": [
+   "state SpellChannelState (seen 1x in RoR2) has no controller step",
+   "state SpellChannelExitState (seen 1x in RoR2) has no controller step"
+  ],
+  "notes": [
+   "RoR2 effect ItemStealEndMuzzleflash (6x) not referenced by any step (may be impact / footstep)",
+   "projectile LunarShardProjectile (60x, 115.37 m/s) not named in the controller",
+   "RoR2 base speed 4, plain locomotion 3.875; Nightreign move_speed 1.883 (body scale 0.4708639602998884)"
+  ],
+  "ror2_states": [
+   "FireLunarShardsHurt",
+   "SpellChannelExitState",
+   "SpellChannelState"
+  ],
+  "nr_steps": [
+   "FireLunarShardsHurt",
+   "FistSlam"
+  ]
+ },
+ {
+  "key": "parent",
+  "gaps": [],
+  "notes": [
+   "RoR2 effect ParentSlamEffect (15x) not referenced by any step (may be impact / footstep)",
+   "RoR2 base speed 11, plain locomotion 8.381; Nightreign move_speed 2.947 (body scale 0.26789055161061814)"
+  ],
+  "ror2_states": [
+   "GroundSlam"
+  ],
+  "nr_steps": [
+   "GroundSlam",
+   "LoomingPresence"
+  ]
+ },
+ {
+  "key": "jellyfish",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 10, plain locomotion 9.202; Nightreign move_speed 5.051 (body scale 0.5050771768402046)"
+  ],
+  "ror2_states": [
+   "JellyNova"
+  ],
+  "nr_steps": [
+   "JellyNova"
+  ]
+ },
+ {
+  "key": "beetleguard",
+  "gaps": [],
+  "notes": [
+   "RoR2 effect BeetleGuardStep (11x) not referenced by any step (may be impact / footstep)",
+   "RoR2 effect BeetleGuardSunderPop (8x) not referenced by any step (may be impact / footstep)",
+   "RoR2 base speed 17, plain locomotion 14.141; Nightreign move_speed 4.613 (body scale 0.27136766273757607)"
+  ],
+  "ror2_states": [
+   "FireSunder",
+   "GroundSlam"
+  ],
+  "nr_steps": [
+   "FireSunder",
+   "GroundSlam"
+  ]
+ },
+ {
+  "key": "imp",
+  "gaps": [],
+  "notes": [
+   "RoR2 base speed 10, plain locomotion 6.983; Nightreign move_speed 5.061 (body scale 0.5061396542747384)"
+  ],
+  "ror2_states": [
+   "BlinkState",
+   "DoubleSlash"
+  ],
+  "nr_steps": [
+   "BlinkState",
+   "DoubleSlash"
+  ]
+ }
+]

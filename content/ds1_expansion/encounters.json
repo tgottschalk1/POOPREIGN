@@ -1,0 +1,49 @@
+{
+  "status": "POLICY_SOURCE_ONLY_NOT_CONNECTED_TO_LAB",
+  "implementation": "src/lab/ds1/encounter.cpp",
+  "four_kings": {
+    "source_map": "m16_00_00_00",
+    "source_spawner": 1603000,
+    "source_events": [11605392, 11605350],
+    "source_shared_npc": 539000,
+    "source_individual_npc": 539001,
+    "base_shared_hp": 4320,
+    "base_individual_hp": 1080,
+    "spawn_interval_s": 40,
+    "actor_pool": 4,
+    "spawn_animation": 6200,
+    "shared_death_animation": 7000,
+    "damage_note": "Forward actual damage including overkill exactly once. Existing lab summed companion HP is not the source shared-pool behavior. Resolve damage hooks before activation."
+  },
+  "pinwheel": {
+    "source_map": "m13_00_00_00",
+    "source_events": [11305396, 11305397, 11305398, 11305350, 11305370],
+    "source_npc": 332000,
+    "source_clone_npc": 332001,
+    "source_clone_think": 332001,
+    "clone_hp": 1,
+    "clone_pool": 14,
+    "normal_region_pairs": [[1302600, 1302612], [1302601, 1302611], [1302602, 1302610], [1302603, 1302609], [1302604, 1302608], [1302605, 1302607], [1302606, 1302606]],
+    "frenzy_below_hp": 0.3,
+    "frenzy_region_pairs": [[1302602, 1302603], [1302604, 1302605], [1302607, 1302608], [1302609, 1302612]],
+    "frenzy_waves": 1,
+    "teleport_regions": [1302600, 1302602, 1302604, 1302605, 1302606, 1302608, 1302612],
+    "teleport_ack_timeout_s": 5,
+    "teleport_after_ack_s": 3,
+    "emerge_animation": 7000,
+    "clone_dismiss_animation": 3009,
+    "signals": { "600": "boss disappearance", "700": "request clone pair or frenzy wave", "710": "clone disappears" },
+    "signal_transport": "Original TAE231 ESD requests. These IDs are not native TAE300 event payloads.",
+    "clone_combat_status": "Original clone battle332001 inspected, but ranged projectile/effect adaptation and per-clone BossController binding remain missing. Policy alone does not make clones combat-ready."
+  },
+  "nito": {
+    "source_map": "m13_01_00_00",
+    "source_event": 11310000,
+    "source_entities": [1310120, 1310121, 1310122, 1310123, 1310124, 1310125],
+    "source_npcs": [290030, 290032, 290030, 291012, 291012, 291012],
+    "source_think": [290000, 290002, 290000, 291000, 291000, 291000],
+    "activation_s": [0, 0.3, 0.8, 1, 1.3, 2],
+    "activation_animation": 9061,
+    "limitations": "These are six initially placed guards, not timed reinforcements. Their source skeleton imports, resurrection, divine permanent death, and original proximity activation are not implemented."
+  }
+}

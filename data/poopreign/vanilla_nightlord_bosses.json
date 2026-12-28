@@ -1,0 +1,624 @@
+{
+ "schema": 1,
+ "comment": "Vanilla final Nightlord encounters belong to the GENERAL BOSS pool, never to the owner's custom Nightlord pool. All known menu fights included, one entry per complete fight; actor/phase references do not add votes. Pending adapters stay disabled.",
+ "entries": [
+  {
+   "id": "vanilla.nightlord.tricephalos_gladius",
+   "display_name": "Tricephalos / Gladius",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 0,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7500.boss",
+    "nr.c7500"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7500.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.gaping_jaw_adel",
+   "display_name": "Gaping Jaw / Adel",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 1,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7510.boss",
+    "native.c7511.boss",
+    "nr.c7510",
+    "nr.c7511"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7510.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.sentient_pest_gnoster",
+   "display_name": "Sentient Pest / Gnoster",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 2,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7520.boss",
+    "nr.c7520"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7520.boss",
+    "native.c7530.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.augur_maris",
+   "display_name": "Augur / Maris",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 3,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c4181.support",
+    "native.c5110.support",
+    "native.c7540.boss",
+    "nr.c4181",
+    "nr.c5110",
+    "nr.c7540"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7540.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.equilibrious_beast_libra",
+   "display_name": "Equilibrious Beast / Libra",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 4,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7560.boss",
+    "native.c7561.boss",
+    "nr.c7560",
+    "nr.c7561",
+    "nr.c7570"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7560.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.darkdrift_knight_fulghor",
+   "display_name": "Darkdrift Knight / Fulghor",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 5,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7600.boss",
+    "nr.c7600"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7600.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.fissure_in_the_fog_caligo",
+   "display_name": "Fissure in the Fog / Caligo",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 6,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c4900.boss",
+    "native.c4901.boss",
+    "nr.c4900",
+    "nr.c4901"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c4900.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.night_aspect_heolstor",
+   "display_name": "Night Aspect / Heolstor",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 7,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7580.boss",
+    "nr.c7580"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7580.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.balancers_harmonia",
+   "display_name": "Balancers / Harmonia",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 8,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [],
+   "integration_status": "PENDING_ADAPTER",
+   "integration_reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter."
+  },
+  {
+   "id": "vanilla.nightlord.dreglord_straghess",
+   "display_name": "Dreglord / Straghess",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 9,
+   "variant": "standard",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [],
+   "integration_status": "PENDING_ADAPTER",
+   "integration_reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "default_rating": 9.5,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter."
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_tricephalos_gladius",
+   "display_name": "[Everdark Sovereign] Tricephalos / Gladius",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 10,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7500.boss",
+    "nr.c7500"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7500.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_gaping_jaw_adel",
+   "display_name": "[Everdark Sovereign] Gaping Jaw / Adel",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 11,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7510.boss",
+    "native.c7511.boss",
+    "nr.c7510",
+    "nr.c7511"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7511.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_sentient_pest_gnoster",
+   "display_name": "[Everdark Sovereign] Sentient Pest / Gnoster",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 12,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7520.boss",
+    "nr.c7520"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7521.boss",
+    "native.c7530.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_augur_maris",
+   "display_name": "[Everdark Sovereign] Augur / Maris",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 13,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c4181.support",
+    "native.c5110.support",
+    "native.c7540.boss",
+    "nr.c4181",
+    "nr.c5110",
+    "nr.c7540"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7540.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_equilibrious_beast_libra",
+   "display_name": "[Everdark Sovereign] Equilibrious Beast / Libra",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 14,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7560.boss",
+    "native.c7561.boss",
+    "nr.c7560",
+    "nr.c7561",
+    "nr.c7570"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7561.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_darkdrift_knight_fulghor",
+   "display_name": "[Everdark Sovereign] Darkdrift Knight / Fulghor",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 15,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c7600.boss",
+    "nr.c7600"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c7600.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.everdark_sovereign_fissure_in_the_fog_caligo",
+   "display_name": "[Everdark Sovereign] Fissure in the Fog / Caligo",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 16,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [
+    "native.c4900.boss",
+    "native.c4901.boss",
+    "nr.c4900",
+    "nr.c4901"
+   ],
+   "integration_status": "PORTABLE_BODIES",
+   "integration_reason": "Owner 2026-11-06: custom designs use the native bodies with their own AI in the open (arena scripting / terrain not carried; attacks happen in the open). docs/NIGHTLORD_ADAPTERS_PLAN.md",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter.",
+   "portable_bodies": [
+    "native.c4901.boss"
+   ]
+  },
+  {
+   "id": "vanilla.nightlord.salvation_s_standard_bearers_balancers_harmonia",
+   "display_name": "[Salvation's Standard-Bearers] Balancers / Harmonia",
+   "source_game": "Nightreign",
+   "kind": "boss",
+   "origin": "existing",
+   "status": "PENDING_ADAPTER",
+   "spawnable": false,
+   "definition": "data/poopreign/vanilla_nightlord_bosses.json",
+   "original_menu_row": 18,
+   "variant": "enhanced",
+   "intended_pools": [
+    "boss",
+    "field_boss",
+    "poi",
+    "night1",
+    "night2"
+   ],
+   "excluded_pools": [
+    "custom_nightlord"
+   ],
+   "source_registry_ids": [],
+   "integration_status": "PENDING_ADAPTER",
+   "integration_reason": "Complete vanilla Nightlord encounter/phase/arena adapter required; individual bodies are not a complete boss fight.",
+   "default_rating": 10,
+   "weight": 1,
+   "notes": "Owner moved the vanilla final fight into the general boss roster. Rating bands and clearance still constrain actual placements. This planning row does not enable an adapter."
+  }
+ ]
+}

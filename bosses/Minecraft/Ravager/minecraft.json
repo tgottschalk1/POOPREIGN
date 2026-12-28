@@ -1,0 +1,111 @@
+{
+ "comment": "Minecraft 26.3: Ravager.registerGoals (4 MeleeAttackGoal(1.0, true), 5 stroll 0.4, 6 LookAtPlayer(6), 10 LookAtPlayer(Mob 8); targets 2 HurtBy(Raider), 3 NearestAttackableTarget(Player), 4 villagers / golems), doHurtTarget (attackTick 10, 12 damage, attack knockback 1.5); stun / roar only after a shield block (no shields here); measured (data/reference/minecraft/ravager.json): chase 5.2-5.4 b/s, 12 damage every 29 ticks from 1.3-1.6 m",
+ "mob": "ravager",
+ "clips": {
+  "Idle": 3000,
+  "Walk": 3002,
+  "Chase": 3003,
+  "Attack": 3004,
+  "AttackMoving": 3005,
+  "Death": 3006,
+  "Hurt": 3007,
+  "IdleHurt": 3040,
+  "WalkHurt": 3041,
+  "ChaseHurt": 3042
+ },
+ "speeds": {
+  "Walk": 0.634,
+  "Chase": 5.2,
+  "AttackMoving": 5.2,
+  "WalkHurt": 0.634,
+  "ChaseHurt": 5.2
+ },
+ "health": 100,
+ "width": 1.95,
+ "height": 2.2,
+ "eye_height": 2.1,
+ "follow_range": 32,
+ "movement_speed": 0.3,
+ "attack_reach": 0.8283,
+ "attack_interval_ticks": 20,
+ "swing_ticks": 10,
+ "look_at_player_range": 6,
+ "stroll_interval": 120,
+ "turn_deg_s": 360,
+ "chr_hit_width": 1.0,
+ "sounds": {
+  "ambient": {
+   "event": "entity.ravager.ambient",
+   "files": [
+    "mob_ravager_idle1.wav",
+    "mob_ravager_idle2.wav",
+    "mob_ravager_idle3.wav",
+    "mob_ravager_idle4.wav",
+    "mob_ravager_idle5.wav",
+    "mob_ravager_idle6.wav",
+    "mob_ravager_idle7.wav",
+    "mob_ravager_idle8.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "hurt": {
+   "event": "entity.ravager.hurt",
+   "files": [
+    "mob_ravager_hurt1.wav",
+    "mob_ravager_hurt2.wav",
+    "mob_ravager_hurt3.wav",
+    "mob_ravager_hurt4.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "death": {
+   "event": "entity.ravager.death",
+   "files": [
+    "mob_ravager_death1.wav",
+    "mob_ravager_death2.wav",
+    "mob_ravager_death3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "attack": {
+   "event": "entity.ravager.attack",
+   "files": [
+    "mob_ravager_bite1.wav",
+    "mob_ravager_bite2.wav",
+    "mob_ravager_bite3.wav"
+   ],
+   "volume": 1.0,
+   "pitch": [
+    0.8,
+    1.2
+   ]
+  },
+  "step": {
+   "event": "entity.ravager.step",
+   "files": [
+    "mob_ravager_step1.wav",
+    "mob_ravager_step2.wav",
+    "mob_ravager_step3.wav",
+    "mob_ravager_step4.wav",
+    "mob_ravager_step5.wav"
+   ],
+   "volume": 0.15,
+   "pitch": [
+    1.0,
+    1.0
+   ]
+  }
+ }
+}

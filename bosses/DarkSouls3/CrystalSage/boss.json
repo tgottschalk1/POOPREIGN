@@ -1,0 +1,109 @@
+{
+  "id": "ds3.crystal_sage",
+  "display_name": "Crystal Sage",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6312",
+    "npc_param": 66312000,
+    "think_param": 66312000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Crystal Sage",
+  "test_arena": {
+    "spawn_distance_m": 12
+  },
+  "source": {
+    "chr": "c1320",
+    "npc_param": 132000,
+    "think_param": 132000,
+    "battle_goal": 132000,
+    "goal_name": "GOAL_OldmanCrystal_132000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m33_00_00_00 placement entity 3300850 (NpcParam 132000), boss bar 901320; BGM regions 3304851 / 3304852 (common event 20005831, heat-up flag 13305851)."
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "human",
+    "hp": 2723,
+    "source_hp": 1757,
+    "area_scaling": {
+      "id": 7030,
+      "hp": 1.55,
+      "atkPhys": 1.345,
+      "atkMag": 1.345,
+      "atkFire": 1.345,
+      "atkThun": 1.345,
+      "atkDark": 1.345
+    },
+    "statuses": {},
+    "poise": 250,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3000": [
+        170
+      ],
+      "3001": [
+        50
+      ],
+      "3002": [
+        112
+      ],
+      "3003": [
+        190
+      ],
+      "3004": [
+        140
+      ],
+      "3005": [
+        150
+      ],
+      "3006": [
+        160
+      ],
+      "3008": [
+        180
+      ],
+      "3014": [
+        155
+      ],
+      "3024": [
+        112
+      ],
+      "1003000": [
+        170
+      ],
+      "1003002": [
+        112
+      ],
+      "1003004": [
+        140
+      ],
+      "1003005": [
+        150
+      ],
+      "1003006": [
+        160
+      ],
+      "1003008": [
+        180
+      ],
+      "1003014": [
+        155
+      ],
+      "1003024": [
+        112
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 95 clips; AI from GOAL_OldmanCrystal_132000_Battle (16 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

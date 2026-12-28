@@ -1,0 +1,165 @@
+{
+  "id": "ds3.vordt",
+  "display_name": "Vordt of the Boreal Valley",
+  "source_game": "Dark Souls III",
+  "kind": "boss",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c6301",
+    "npc_param": 66301000,
+    "think_param": 66301000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Vordt of the Boreal Valley",
+  "test_arena": {
+    "spawn_distance_m": 10
+  },
+  "source": {
+    "chr": "c2240",
+    "npc_param": 224000,
+    "think_param": 224000,
+    "battle_goal": 224000,
+    "goal_name": "GOAL_Fullarmor224000_Battle",
+    "anim_group": 0,
+    "effects": [],
+    "evidence": "m30_00_00_00 placement c2240_0000 entity 3000800 (NpcParam 224000), boss bar 902240; BGM regions 3002805 / 3002806 (common events 20001836 / 20005831); frost build-up: DS3 SpEffect 24008 (+90) = native 24008"
+  },
+  "controller": {
+    "type": "import-table",
+    "config": "ai.json"
+  },
+  "pipeline": {
+    "tool": "tools/ds3/build_ds3_enemy.py",
+    "size": "large",
+    "hp": 1328,
+    "source_hp": 1190,
+    "area_scaling": {
+      "id": 7010,
+      "hp": 1.116,
+      "atkPhys": 1.113,
+      "atkMag": 1.113,
+      "atkFire": 1.113,
+      "atkThun": 1.113,
+      "atkDark": 1.113
+    },
+    "statuses": {
+      "2240100": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240102": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240110": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240131": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240140": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240150": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240153": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240154": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240155": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240156": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240158": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240160": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240162": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240164": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240167": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240170": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240171": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240174": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240177": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240179": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      },
+      "2240181": {
+        "ds3": 24008,
+        "native": 24008,
+        "freezeAttackPower": 90
+      }
+    },
+    "poise": 400,
+    "skipped_judges": [],
+    "projectile_events": {
+      "3018": [
+        176,
+        270
+      ]
+    },
+    "limitations": []
+  },
+  "notes": "Original model / textures / skeleton / 52 clips; AI from GOAL_Fullarmor224000_Battle (19 heads, 2 phase(s)); source hitboxes / damage with DS3 area scaling. Gameplay testing by the owner pending."
+}

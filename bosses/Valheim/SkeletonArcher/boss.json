@@ -1,0 +1,37 @@
+{
+  "id": "valheim.skeleton_archer",
+  "display_name": "Skeleton Archer",
+  "source_game": "Valheim",
+  "kind": "enemy",
+  "origin": "import",
+  "status": "IMPLEMENTED_PENDING_USER_TEST",
+  "spawnable": true,
+  "spawn": {
+    "model": "c8605",
+    "npc_param": 68605000,
+    "think_param": 68605000,
+    "chara_init_param": -1
+  },
+  "health_bar_name": "Skeleton Archer",
+  "test_arena": {
+    "spawn_distance_m": 12.0
+  },
+  "source": {
+    "prefab": "Assets/Characters/Skeleton/Skeleton.prefab",
+    "version": "Valheim (Unity 6000.0.75f1)"
+  },
+  "controller": {
+    "type": "valheim",
+    "config": "valheim.json"
+  },
+  "pipeline": {
+    "tool": "tools/valheim/build_valheim_enemy.py",
+    "size": "human",
+    "physics": "fitted-capsules",
+    "critical": "none",
+    "hp": 180,
+    "poise": 999,
+    "attacks": []
+  },
+  "notes": "Valheim Skeleton Archer: the game's own model, textures and clips (16, sampled by the reference lab), MonsterAI port (DLL). Gameplay testing by user pending."
+}
