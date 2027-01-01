@@ -31,7 +31,7 @@ central scaling.** The original plan had several material assumptions wrong:
   7440 has `bGameClearBonus=1`; observed HP did not include its nominal HP rate.
 
 Two offline sessions yielded 45,072 modded-map and 15,290 native-map actor
-samples, with no unreadable effect lists. Native-map capture had POOPREIGN
+samples, with no unreadable effect lists. Native-map capture had CRUDREIGN
 disabled and zero live param writes. Day 1 observed; **Day 2, active Night fights,
 area/depth controls and party sizes 2/3 remain unverified**. A 23:59 circle clock
 did not activate Night 1 while the player stayed outside the final area.
@@ -65,7 +65,7 @@ facts above and the analysis file for subsequent work.
   `Draw()`, Tung hit -> random boss swap), `src/lab/arena2d.{hpp,cpp}` (public `InstallHooks`, `SetCameraOverride`
   with pitch + explicit vertical FOV, applied in ComposeHook when no 2D arena runs), `registry.{hpp,cpp}` (types
   "tung", "granny"), `CMakeLists.txt`, `tools/validate_roster.py` (tung / granny branches), `.gitignore`,
-  `data/enemies.json`, `data/poopreign/installed_rows.json` (POOPREIGN reinstall).
+  `data/enemies.json`, `data/poopreign/installed_rows.json` (CRUDREIGN reinstall).
 - **Not from this session** (pre-existing uncommitted, leave as found): `data/ds1_mission.json`,
   `tools/game_window.sh`, `tools/lab_test.sh`, `DS1_OPTIMIZATION_PROGRESS.md`, `tools/convert/ds1_bosses_a_source.py`,
   `tools/ds1/dsr_params_dump.py`.
@@ -74,7 +74,7 @@ facts above and the analysis file for subsequent work.
 
 ## 2. Hard-won facts (also in the progress files)
 
-- **Regulation rebuilds with POOPREIGN installed**: `build_sekiro_regulation.py --install` refuses while
+- **Regulation rebuilds with CRUDREIGN installed**: `build_sekiro_regulation.py --install` refuses while
   `extracted/poopreign/native_owned.json` exists. Do the full cycle, in this order:
   1. `tools/poopreign/native_encounters.py --uninstall`
   2. `tools/convert/build_sekiro_regulation.py --install`  (skipping this left Tung's rows out: he spawned at 39 HP)
@@ -82,7 +82,7 @@ facts above and the analysis file for subsequent work.
   Then diff `extracted/poopreign/native_package/201030/plan.json` against a copy taken before. The first reinstall
   this session reshuffled 8968/8970 picks (registry changed since Oct 30); later ones were identical. Old plan kept in
   `extracted/poopreign/native_package/plan_201030_before_tung.json` (owner informed).
-- New imports are excluded from POOPREIGN automatically ("runtime registry rejected combat controller").
+- New imports are excluded from CRUDREIGN automatically ("runtime registry rejected combat controller").
 - `lab::Draw()` returns early when the F1 menu is closed: anything that must draw in normal play goes before that
   return (Tung uses a scope guard at the top).
 - Camera control: `arena2d::SetCameraOverride` (verified CSPersCam compose hook RVA 0x372800; hooks install lazily).
@@ -100,7 +100,7 @@ Owner priorities (verbatim brief is in the conversation; the summary and data ar
    so Nightreign's own progression applies once; scale every attack source (AtkParam, bullets, impact host hits).
 3. Unified pools from registry + catalog (vanilla included), duos / companions and phase chains as one entry,
    Night 1 = entries with a boss health bar, weight 1 per encounter.
-4. POOPREIGN "universal" mode in `native_encounters.py`: replace every supported native placement from the pools
+4. CRUDREIGN "universal" mode in `native_encounters.py`: replace every supported native placement from the pools
    instead of the workbook; report each remaining fallback (last seed: 2,267) with its reason. Owner: camps / POIs
    must not stay vanilla.
 5. Validation offline (coverage, distribution over seeds), then in-game; multiplayer synchronization is **not**

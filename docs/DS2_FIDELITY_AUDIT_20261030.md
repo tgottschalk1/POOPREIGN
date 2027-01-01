@@ -275,7 +275,7 @@ player of unrecorded level). Moving a boss to tier 7756 is a one-line roster ove
 | `build_sekiro_regulation` | concatenates rows, no multipliers | none |
 | DLL spawn | writes only the NpcParam id; `SetHp` only sets *current* HP | none |
 | Nightreign engine | the tier above - no longer an unexplained x1.58 | accounted for |
-| POOPREIGN loop | `stat_scale` is a flat 1.0 and is never consumed | none |
+| CRUDREIGN loop | `stat_scale` is a flat 1.0 and is never consumed | none |
 
 One consequence worth stating: the non-boss `ai.stagger` threshold in `build_ds3_enemy.finalize` is an **absolute**
 HP amount taken from the authored HP, while the actor's real maximum is authored x the tier rate. It is recomputed
@@ -559,7 +559,7 @@ hashed, copied or modified), launched through `tools/launch_bosslab.bat`, owners
 
 **Observed (logs in `logs/bosslab.log`, screenshots `logs/rt_*.png`, `logs/ctl_*.png`, `logs/mv_*.png`):**
 
-- Version guard OK (NR 1.3.3), all 6 POOPREIGN params verified, 601 catalog entries, overlay up.
+- Version guard OK (NR 1.3.3), all 6 CRUDREIGN params verified, 601 catalog entries, overlay up.
 - **Spawn + named health bar + rendered model**: Najka, Giant Lord (`c6411 / NpcParam 66411000`), Pursuer,
   Last Giant (`c6401 / NpcParam 66401000`).
 - **Source-driven attack selection inside the source ranges**, e.g. Najka `65131011` at 5.0 m (range 2.9-5.0),

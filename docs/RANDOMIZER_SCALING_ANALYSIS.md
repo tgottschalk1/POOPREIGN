@@ -63,7 +63,7 @@ the first session had nearby imported enemies and storm knockback/damage.
    effect lists, 152 NPC/effect/HP/context groups (124 under Day 1 flags; the rest
    under unknown/hold flags). These include helpers and preloaded actors, not
    152 distinct hostile encounters. The owned package was temporarily uninstalled
-   and POOPREIGN disabled: telemetry verifies `native_package=false` and
+   and CRUDREIGN disabled: telemetry verifies `native_package=false` and
    `params_changed=0`. Two native calendar rates were briefly accelerated to 10x
    using the existing byte guards/offsets from `expedition_clock.cpp`; no combat
    deltas or NPC stats were written. The rate writes were restored before exit.
@@ -87,7 +87,7 @@ PlayerIns objects, demonstrating why it must not be used as party-size evidence.
 The exact staged package was then reinstalled **without regeneration or a
 regulation rebuild** (no parameter/spec changes were made): **489 installed
 files compared byte-identically** against the pre-uninstall snapshot. Seed
-201030 / Wither / Mithrix and every pick are preserved. Config and POOPREIGN run
+201030 / Wither / Mithrix and every pick are preserved. Config and CRUDREIGN run
 state were restored. Only `BossLab.sl2` was restored to its pre-native-test
 snapshot; `NR0000.sl2` was never accessed. Restoration snapshots are under
 `backups/scaling_survey_20261031/`. Launch preflight passes after restoration.
@@ -163,7 +163,7 @@ Per source game (initial factors; [D] where crossovers exist, [E] elsewhere):
 - Per-pipeline hardcoded scales: RoR2 `HP_SCALE` 2/2/1, Sekiro `HP_SCALE` boss 1.5, Minecraft HP x25 / damage x50,
   Valheim x4.5-12 by biome, DS3 `hp_scale` overrides (0.5, 0.0035), Granny 46,134 by owner rule. Many also inherit
   static 7740 from their native template (section 0); progression behavior must be measured, not presumed absent.
-- POOPREIGN native adapter (`tools/poopreign/native_encounters.py`): workbook-driven; the last staged seed kept
+- CRUDREIGN native adapter (`tools/poopreign/native_encounters.py`): workbook-driven; the last staged seed kept
   **2,267 placements as native fallbacks** in an older seed/package. The current installed seed has one recorded
   fallback (section 0); a full hostile-placement coverage audit is still needed.
 
@@ -176,7 +176,7 @@ Per source game (initial factors; [D] where crossovers exist, [E] elsewhere):
 - **Unified pools**: registry + catalog -> enemy pool (every playable non-boss, vanilla included), boss pool
   (encounters: duos / companions as one entry, phases as one entry), Night 1 pool (entries with a boss health bar).
   Weight 1 per encounter (no duplicates dominating).
-- **Full spawn randomization**: a POOPREIGN "universal" mode in the native adapter that replaces every supported
+- **Full spawn randomization**: a CRUDREIGN "universal" mode in the native adapter that replaces every supported
   native placement from the pools instead of the workbook, and reduces the fallback list (each remaining fallback
   reported with its reason).
 - **Validation**: offline counts (coverage per map / slot type, pool distribution over seeds), then in-game sessions

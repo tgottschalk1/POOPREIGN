@@ -43,7 +43,7 @@ POI slots (1,421 of 8,973 slot alternatives). Open-field-only flag for source ca
 `ROR2_BATCH_PROGRESS.md` ("Effect accuracy pass"). Common to all: Codex's 10-21 timing/behaviour repairs (state budgets,
 Voidling missile waves, independent eye attacks, Imp layered clock), re-extracted effects (post-Steam-update loader
 fixes), meshes drawn from their real geometry, built-in Unity meshes, 512 px textures, noise -> random turns, particle
-trails -> streaks. Combined regulation rebuilt (only the RoR2 rows changed), POOPREIGN seed 201030 regenerated
+trails -> streaks. Combined regulation rebuilt (only the RoR2 rows changed), CRUDREIGN seed 201030 regenerated
 (Night 1 Wither / Night 2 Mithrix, 242 maps / 8,973 alternatives), validators and tests pass.
 
 In game (agent, 2026-10-22): Lemurian ChargeFireball flame renders large and bright on the mouth like the RefLab

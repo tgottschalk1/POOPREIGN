@@ -286,7 +286,7 @@ Same seed 201030 and forced Wither/Mithrix preserved. Install/audit evidence:
 ## Verification
 
 - Five final CTest checks passed: arena plane, controller recovery (including
-  Minecraft impact owner), registry load, POOPREIGN engine, scaling impact bridge.
+  Minecraft impact owner), registry load, CRUDREIGN engine, scaling impact bridge.
 - Python: 26 native adapter, 15 universal pool/scaling, 10 recorder and 3
   preflight checks passed. Package dependency/hash preflight passed.
 - Seeds 201030, 17, 20261101 passed coverage/distribution audits with stable pool

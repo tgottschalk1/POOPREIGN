@@ -63,7 +63,7 @@ builds or tests are dispatched. Never install with Nightreign open.
 and enables the original actors using `content/eldenring/lab_actors.json`. It
 preserves matching already-installed rows and refuses collisions. If rows must
 be appended, it uses the established combined builder around the exact cached
-native POOPREIGN package, preserving the selected encounters without invoking
+native CRUDREIGN package, preserving the selected encounters without invoking
 the controller test executable or selector simulations. Never install with
 Nightreign open. It does not launch/control a game or run test suites.
 
@@ -158,7 +158,7 @@ The existing combined builder already picks up `c*.json` specifications. Its
 normal later workflow remains `tools/convert/build_sekiro_regulation.py --install`;
 **this was not run**, under the owner's no-build/no-test instruction. Do not use
 a standalone ER/vanilla regulation replacement or rebase the frozen combined
-base. Concurrent POOPREIGN uses fingerprints maintained by that combined workflow.
+base. Concurrent CRUDREIGN uses fingerprints maintained by that combined workflow.
 
 `shared_assets.py` extracts missing original ER common-effect banks into
 `source/files/sfx/`, including DLC02. Original DLC02 entries are staged into NR's

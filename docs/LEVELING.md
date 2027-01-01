@@ -1,4 +1,4 @@
-# Uncapped levels (POOPREIGN, 2026-11-01)
+# Uncapped levels (CRUDREIGN, 2026-11-01)
 
 Owner request: uncap the level; rune costs keep rising at the same rate as the vanilla levels, and every level keeps
 giving its bonuses at the same rate. Installed with the universal package (seed 201030).
@@ -55,5 +55,5 @@ Lab F1 menu has a "Level (uncapped)" section (level, runes, next cost, "Set leve
 ## Rebuild
 
 `tools/.venv/Scripts/python.exe tools/poopreign/gen_levels.py` (needs `extracted/nightreign/params/HeroStatusParam.json`
-and `CalcCorrectGraph.json`, vanilla exports), then the POOPREIGN cycle: `native_encounters.py --uninstall`,
+and `CalcCorrectGraph.json`, vanilla exports), then the CRUDREIGN cycle: `native_encounters.py --uninstall`,
 `build_sekiro_regulation.py --install`, `native_encounters.py --mode universal ... --install`.

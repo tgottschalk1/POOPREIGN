@@ -109,7 +109,7 @@ they are not simultaneous active encounter counts.
   ownership/rollback, missing/stale outputs, day gates, final-phase completion,
   unloaded actors and ready-NPC HUD registration.
 - `validate_roster.py --assets` still fails for the same 21 pre-existing ER
-  `PARTIAL_BLOCKED` status labels. It is not a passing check; no POOPREIGN asset
+  `PARTIAL_BLOCKED` status labels. It is not a passing check; no CRUDREIGN asset
   error was reported.
 
 ## Final gameplay evidence

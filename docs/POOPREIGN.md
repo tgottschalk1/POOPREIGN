@@ -1,11 +1,11 @@
-# POOPREIGN - the gamemode
+# CRUDREIGN - the gamemode
 
 **Current implementation (2026-10-20):** see [Native encounter replacement](POOPREIGN_NATIVE_REPLACEMENT.md).
 It supersedes the additive/spatial takeover prototypes below. Map/event packages now own encounter actors and
 progression; source controllers adopt the native actors. Night choices are prepared with the game closed.
 Read `POOPREIGN_PROGRESS.md` for actual gameplay evidence and remaining limitations.
 
-POOPREIGN turns Nightreign's expedition into an endless roguelike: every three-day cycle draws its Nightlord, its two
+CRUDREIGN turns Nightreign's expedition into an endless roguelike: every three-day cycle draws its Nightlord, its two
 night bosses, its field bosses, its POI enemy sets and its roaming groups from configurable pools, and every loop
 draws harder ones. Boss Lab (F1 -> "Boss Lab (developer tools)") stays the developer tool for testing imported
 characters. Progress / what is verified: `POOPREIGN_PROGRESS.md`.
@@ -23,7 +23,7 @@ characters. Progress / what is verified: `POOPREIGN_PROGRESS.md`.
 | Live params | `src/game/params.*`, `data/poopreign/params.json` | finds + verifies the regulation tables in memory, writes rows, restores vanilla |
 | Character census | `src/game/chars.*`, `data/poopreign/npc_roles.json` | every live character with its NpcParam: what the expedition really spawned, where the run is |
 
-POOPREIGN supports **Limveld only**. The Nightlord pool/planner allow native menu rows 0..7 and 10..16; DLC and random
+CRUDREIGN supports **Limveld only**. The Nightlord pool/planner allow native menu rows 0..7 and 10..16; DLC and random
 expeditions are excluded. Great Hollow attach points are omitted from the planner. Both ordinary and chaos weights
 of the ten Great Hollow MapPatternSet variants are disabled by `data/poopreign/limveld_amendments.json`, installed
 statically as well as set at runtime because the engine caches the map table at boot. Secret menu behavior is retained.
@@ -31,7 +31,7 @@ statically as well as set at runtime because the engine caches the map table at 
 Generated data (re-run after a game patch): `tools/poopreign/export_vanilla.py` (vanilla pools + map context),
 `tools/poopreign/gen_params.py` (param layouts / fingerprints), `tools/poopreign/export_roles.py` (NpcParam roles).
 
-### The game's own expedition structure (what POOPREIGN rewrites)
+### The game's own expedition structure (what CRUDREIGN rewrites)
 
 Verified by reading the regulation and by expeditions with the rewritten tables (field bosses on the map = the plan):
 
@@ -44,7 +44,7 @@ Verified by reading the regulation and by expeditions with the rewritten tables 
 - `SmallBaseAndSpotAttachPoint`: the attach points with world positions. The DLC map repeats every point at id + 2000:
   `map_m60.json` merges them into one physical slot with `aliases`.
 
-POOPREIGN never moves geometry. A POI keeps its tile and gets a new enemy set valid for that tile. A field boss slot gets
+CRUDREIGN never moves geometry. A POI keeps its tile and gets a new enemy set valid for that tile. A field boss slot gets
 any field boss piece the game accepts there. The validity rules come from the game itself: only combinations some
 vanilla pattern uses (`map_m60.json` `pieces`).
 
@@ -232,7 +232,7 @@ Phases (tracked from the census, `data/poopreign/npc_roles.json`): `roundtable` 
 appears) -> `day2` (it died) -> `night2` -> `day3` -> `nightlord` (a Nightlord appears) -> `decision` (it died).
 
 At `decision` the overlay shows "CONTINUE / CONCLUDE" (F1 opens the buttons). `multiplayer.decision_policy: "host"`: the
-host's choice applies to the whole group (the host's DLL plans and applies; every player needs the same POOPREIGN
+host's choice applies to the whole group (the host's DLL plans and applies; every player needs the same CRUDREIGN
 data).
 
 - CONTINUE: loop + 1, a new plan (new secret Nightlord, new night bosses, harder curves) written into the tables.

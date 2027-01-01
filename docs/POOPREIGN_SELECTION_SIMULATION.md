@@ -1,4 +1,4 @@
-# POOPREIGN selection simulation
+# CRUDREIGN selection simulation
 
 1,000 hypothetical runs per day; 60 draws per run, using the native compiler's actual selector and registry pool.
 

@@ -82,7 +82,7 @@ Sif was relocated from native c5210 to private c9521; original Dancing Lion asse
   the player died and respawned 47 m away (lab tests cancel on warps, by design; the cancel itself is not logged).
 - Seen: individual enemy HP bars still float over actors in the lab preview (designs ask `suppress_individual`).
 - Test counts were only in the design file for the test run; the file was restored byte-identical afterwards.
-- Not tested: the native final-arena package (needs POOPREIGN reinstalled with the custom pool enabled).
+- Not tested: the native final-arena package (needs CRUDREIGN reinstalled with the custom pool enabled).
 
 **Actor mapping**: 88 design actors that were text labels now point at existing registry imports (exact labels only:
 Minecraft zombies/spiders/skeletons/pillagers/vindicators/ravagers, RoR2 beetles/lemurians/Elder Lemurians/imps/greater

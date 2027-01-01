@@ -1,4 +1,4 @@
-# Claude -> Codex handoff: POOPREIGN
+# Claude -> Codex handoff: CRUDREIGN
 
 **2026-10-20 update:** start with `docs/POOPREIGN_NATIVE_REPLACEMENT.md` and the
 new top section of `POOPREIGN_PROGRESS.md`. The owner reauthorized all needed
@@ -83,13 +83,13 @@ progress file and this handoff. Existing uncommitted work was preserved; no Elde
 
 The regulation builder's new `--amend-only data/poopreign/limveld_amendments.json --install` snapshots and preserves
 the CURRENT combined regulation, applies only the ten explicit map amendments, guards concurrent changes, keeps a backup,
-and refreshes POOPREIGN fingerprints. It avoids installing pending import specs. Full builds also include authored
+and refreshes CRUDREIGN fingerprints. It avoids installing pending import specs. Full builds also include authored
 `data/poopreign/*_amendments.json`, so they retain the map fix.
 
 Offline results obtained before the no-testing instruction: DLL compilation succeeded; PoopreignTests passed,
 including new landing/phase/awareness/map regressions and refreshed distributions; BossControllerTests registry passed
 (481 definitions, 102 spawnable). Roster validation exited 1 solely for the 21 existing ER `PARTIAL_BLOCKED` unknown
-status labels. It did not report POOPREIGN asset failures. Do not label that validator result a pass.
+status labels. It did not report CRUDREIGN asset failures. Do not label that validator result a pass.
 
 Next owner observations that would help:
 
@@ -156,9 +156,9 @@ still relies on already-verified layout flags. None of the updated behavior has 
   - phase successors, registry companions and controller summons join the same group;
   - per-actor report (`ReportWorld(std::vector<WorldActor>)`), with queued spawns and fallen phases awaiting a
     successor marked as pending;
-  - the POOPREIGN encounter bar is drawn above the Boss Lab bar.
+  - the CRUDREIGN encounter bar is drawn above the Boss Lab bar.
 
-## 2. Files (this session's POOPREIGN work; all uncommitted on `minecraft-import`)
+## 2. Files (this session's CRUDREIGN work; all uncommitted on `minecraft-import`)
 
 **New:**
 
@@ -181,7 +181,7 @@ still relies on already-verified layout flags. None of the updated behavior has 
 - `docs/POOPREIGN.md`
 - `POOPREIGN_PROGRESS.md`
 
-**Earlier POOPREIGN framework (same branch, also uncommitted):**
+**Earlier CRUDREIGN framework (same branch, also uncommitted):**
 
 - `src/poopreign/*`
 - `src/game/{params,chars}.*`

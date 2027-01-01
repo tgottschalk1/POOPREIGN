@@ -1,4 +1,4 @@
-# POOPREIGN: an AI-made endless roguelike mod for ELDEN RING NIGHTREIGN
+# CRUDREIGN: an AI-made endless roguelike mod for ELDEN RING NIGHTREIGN
 
 **This project is AI-generated.** The code, tools, data and documents were written by AI agents (mostly Claude, some
 Codex), directed and play-tested by one person. Expect rough edges.

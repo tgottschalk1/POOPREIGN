@@ -40,7 +40,7 @@ This changes the expedition path, not a separate mock environment.
 - A native play-area calendar/circle window gates Night acquisition. Preloaded landing instances can become
   eligible in that window; the 90 s landing baseline still protects Day 1. This is a calendar/role/proximity
   inference, **not a resolved native boss-HUD/event-state subscription**.
-- F1 -> POOPREIGN run -> **Force Night 1 / Force Night 2**. Choose an eligible encounter or Random (weighted).
+- F1 -> CRUDREIGN run -> **Force Night 1 / Force Night 2**. Choose an eligible encounter or Random (weighted).
   A force can change only a Night that has not begun. Failed force requests retain the existing choice and log
   the rejection. Forces are session settings; config defaults live at `selection.forced_night1/forced_night2`.
   Example: `night.guardian_ape`. No other random pick overwrites an accepted force before spawning.
@@ -71,7 +71,7 @@ This changes the expedition path, not a separate mock environment.
 - The normal field adapter defers nearby location bosses to the POI adapter. Standalone field and roaming choices
   use the same eligibility, capacity accounting and difficulty-weight implementation as POI choices.
 - Failed replacement spawns cancel remaining requests/custom actors and restore native positions without awarding
-  a custom victory. Disabling POOPREIGN also cancels its pending work and restores held native positions.
+  a custom victory. Disabling CRUDREIGN also cancels its pending work and restores held native positions.
 - World Minecraft/Valheim actors now request the existing impact host, so their projectile controllers have the
   native strike delivery dependency outside Boss Lab. This remains the existing shared-host design/cooldown.
 
@@ -95,7 +95,7 @@ can change in the current session without rebuilding.
 
 ### Expedition Time Controls
 
-F1 -> POOPREIGN run -> **Expedition Time Controls**: Normal, 2x, 5x, 10x, Skip to Night. Debug equivalents:
+F1 -> CRUDREIGN run -> **Expedition Time Controls**: Normal, 2x, 5x, 10x, Skip to Night. Debug equivalents:
 `poopreign normal`, `poopreign 2x`, `poopreign 5x`, `poopreign 10x`, `poopreign skipnight`.
 Default `config.time.day_speed` is 1. Skip is unavailable during loading, the landing baseline and active Night fights.
 

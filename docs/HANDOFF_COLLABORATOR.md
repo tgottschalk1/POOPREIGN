@@ -14,7 +14,7 @@ Written 2026-10-30. Setup and Git workflow: `docs/COLLABORATING.md`. Full rules 
   Smithbox's libraries) turn the owner's own game files into Nightreign characters: model, skeleton, animations, TAE
   events, params (regulation rows), effects (FXR), sounds and music. Output goes to the ignored `mod/` folder.
 - **Data**: `data/*_roster.json` (what to import and how), `bosses/<Game>/<Boss>/` (generated per-boss definitions the
-  DLL reads at run time), `data/enemies.json` (catalog), `data/poopreign/` (the POOPREIGN game mode).
+  DLL reads at run time), `data/enemies.json` (catalog), `data/poopreign/` (the CRUDREIGN game mode).
 
 ## Current work (October 2026)
 

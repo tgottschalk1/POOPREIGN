@@ -135,7 +135,7 @@ Reports also expose `bGameClearBonus`: membership of a conditional effect does
 not establish its contribution to maximum HP. The first native Day 1 capture
 and remaining observation gaps are documented in section 0 of the analysis.
 
-The installed POOPREIGN seed is preserved by this workflow. A capture in that
+The installed CRUDREIGN seed is preserved by this workflow. A capture in that
 package can inspect remaining native actors but must be labeled as modded.
 A clean day/area/party scaling claim needs observations under that actual
 context. Offline solo observations cannot establish multiplayer scaling.
